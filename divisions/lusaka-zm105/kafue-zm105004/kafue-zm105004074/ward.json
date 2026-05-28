@@ -1,0 +1,1136 @@
+[
+  {
+    "id": "ZM105004074014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chifwema",
+      "en": "Chifwema",
+      "slug": "chifwema"
+    },
+    "code": {
+      "id": "ZM105004074014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105004074",
+      "level": 3,
+      "name": {
+        "local": "Kafue",
+        "en": "Kafue",
+        "slug": "kafue-zm105004074"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105004",
+        "level": 2,
+        "name": {
+          "local": "Kafue",
+          "en": "Kafue",
+          "slug": "kafue-zm105004"
+        }
+      },
+      {
+        "id": "ZM105004074",
+        "level": 3,
+        "name": {
+          "local": "Kafue",
+          "en": "Kafue",
+          "slug": "kafue-zm105004074"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.729",
+      "lon": "28.512"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105004074002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chikupi",
+      "en": "Chikupi",
+      "slug": "chikupi"
+    },
+    "code": {
+      "id": "ZM105004074002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105004074",
+      "level": 3,
+      "name": {
+        "local": "Kafue",
+        "en": "Kafue",
+        "slug": "kafue-zm105004074"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105004",
+        "level": 2,
+        "name": {
+          "local": "Kafue",
+          "en": "Kafue",
+          "slug": "kafue-zm105004"
+        }
+      },
+      {
+        "id": "ZM105004074",
+        "level": 3,
+        "name": {
+          "local": "Kafue",
+          "en": "Kafue",
+          "slug": "kafue-zm105004074"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.635",
+      "lon": "28.086"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105004074015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chisakila",
+      "en": "Chisakila",
+      "slug": "chisakila"
+    },
+    "code": {
+      "id": "ZM105004074015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105004074",
+      "level": 3,
+      "name": {
+        "local": "Kafue",
+        "en": "Kafue",
+        "slug": "kafue-zm105004074"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105004",
+        "level": 2,
+        "name": {
+          "local": "Kafue",
+          "en": "Kafue",
+          "slug": "kafue-zm105004"
+        }
+      },
+      {
+        "id": "ZM105004074",
+        "level": 3,
+        "name": {
+          "local": "Kafue",
+          "en": "Kafue",
+          "slug": "kafue-zm105004074"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.839",
+      "lon": "28.665"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105004074013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chisankane",
+      "en": "Chisankane",
+      "slug": "chisankane"
+    },
+    "code": {
+      "id": "ZM105004074013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105004074",
+      "level": 3,
+      "name": {
+        "local": "Kafue",
+        "en": "Kafue",
+        "slug": "kafue-zm105004074"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105004",
+        "level": 2,
+        "name": {
+          "local": "Kafue",
+          "en": "Kafue",
+          "slug": "kafue-zm105004"
+        }
+      },
+      {
+        "id": "ZM105004074",
+        "level": 3,
+        "name": {
+          "local": "Kafue",
+          "en": "Kafue",
+          "slug": "kafue-zm105004074"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.544",
+      "lon": "28.404"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105004074017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chitende",
+      "en": "Chitende",
+      "slug": "chitende"
+    },
+    "code": {
+      "id": "ZM105004074017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105004074",
+      "level": 3,
+      "name": {
+        "local": "Kafue",
+        "en": "Kafue",
+        "slug": "kafue-zm105004074"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105004",
+        "level": 2,
+        "name": {
+          "local": "Kafue",
+          "en": "Kafue",
+          "slug": "kafue-zm105004"
+        }
+      },
+      {
+        "id": "ZM105004074",
+        "level": 3,
+        "name": {
+          "local": "Kafue",
+          "en": "Kafue",
+          "slug": "kafue-zm105004074"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.778",
+      "lon": "28.839"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105004074018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chiyaba",
+      "en": "Chiyaba",
+      "slug": "chiyaba"
+    },
+    "code": {
+      "id": "ZM105004074018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105004074",
+      "level": 3,
+      "name": {
+        "local": "Kafue",
+        "en": "Kafue",
+        "slug": "kafue-zm105004074"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105004",
+        "level": 2,
+        "name": {
+          "local": "Kafue",
+          "en": "Kafue",
+          "slug": "kafue-zm105004"
+        }
+      },
+      {
+        "id": "ZM105004074",
+        "level": 3,
+        "name": {
+          "local": "Kafue",
+          "en": "Kafue",
+          "slug": "kafue-zm105004074"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.721",
+      "lon": "29.123"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105004074004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kabweza",
+      "en": "Kabweza",
+      "slug": "kabweza"
+    },
+    "code": {
+      "id": "ZM105004074004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105004074",
+      "level": 3,
+      "name": {
+        "local": "Kafue",
+        "en": "Kafue",
+        "slug": "kafue-zm105004074"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105004",
+        "level": 2,
+        "name": {
+          "local": "Kafue",
+          "en": "Kafue",
+          "slug": "kafue-zm105004"
+        }
+      },
+      {
+        "id": "ZM105004074",
+        "level": 3,
+        "name": {
+          "local": "Kafue",
+          "en": "Kafue",
+          "slug": "kafue-zm105004074"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.686",
+      "lon": "28.184"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105004074009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kafue",
+      "en": "Kafue",
+      "slug": "kafue"
+    },
+    "code": {
+      "id": "ZM105004074009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105004074",
+      "level": 3,
+      "name": {
+        "local": "Kafue",
+        "en": "Kafue",
+        "slug": "kafue-zm105004074"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105004",
+        "level": 2,
+        "name": {
+          "local": "Kafue",
+          "en": "Kafue",
+          "slug": "kafue-zm105004"
+        }
+      },
+      {
+        "id": "ZM105004074",
+        "level": 3,
+        "name": {
+          "local": "Kafue",
+          "en": "Kafue",
+          "slug": "kafue-zm105004074"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.768",
+      "lon": "28.234"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105004074016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kambale",
+      "en": "Kambale",
+      "slug": "kambale"
+    },
+    "code": {
+      "id": "ZM105004074016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105004074",
+      "level": 3,
+      "name": {
+        "local": "Kafue",
+        "en": "Kafue",
+        "slug": "kafue-zm105004074"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105004",
+        "level": 2,
+        "name": {
+          "local": "Kafue",
+          "en": "Kafue",
+          "slug": "kafue-zm105004"
+        }
+      },
+      {
+        "id": "ZM105004074",
+        "level": 3,
+        "name": {
+          "local": "Kafue",
+          "en": "Kafue",
+          "slug": "kafue-zm105004074"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.874",
+      "lon": "28.85"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105004074005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kasenje",
+      "en": "Kasenje",
+      "slug": "kasenje"
+    },
+    "code": {
+      "id": "ZM105004074005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105004074",
+      "level": 3,
+      "name": {
+        "local": "Kafue",
+        "en": "Kafue",
+        "slug": "kafue-zm105004074"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105004",
+        "level": 2,
+        "name": {
+          "local": "Kafue",
+          "en": "Kafue",
+          "slug": "kafue-zm105004"
+        }
+      },
+      {
+        "id": "ZM105004074",
+        "level": 3,
+        "name": {
+          "local": "Kafue",
+          "en": "Kafue",
+          "slug": "kafue-zm105004074"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.727",
+      "lon": "28.155"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105004074010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lukolongo",
+      "en": "Lukolongo",
+      "slug": "lukolongo"
+    },
+    "code": {
+      "id": "ZM105004074010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105004074",
+      "level": 3,
+      "name": {
+        "local": "Kafue",
+        "en": "Kafue",
+        "slug": "kafue-zm105004074"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105004",
+        "level": 2,
+        "name": {
+          "local": "Kafue",
+          "en": "Kafue",
+          "slug": "kafue-zm105004"
+        }
+      },
+      {
+        "id": "ZM105004074",
+        "level": 3,
+        "name": {
+          "local": "Kafue",
+          "en": "Kafue",
+          "slug": "kafue-zm105004074"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.749",
+      "lon": "28.315"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105004074001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Magoba",
+      "en": "Magoba",
+      "slug": "magoba"
+    },
+    "code": {
+      "id": "ZM105004074001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105004074",
+      "level": 3,
+      "name": {
+        "local": "Kafue",
+        "en": "Kafue",
+        "slug": "kafue-zm105004074"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105004",
+        "level": 2,
+        "name": {
+          "local": "Kafue",
+          "en": "Kafue",
+          "slug": "kafue-zm105004"
+        }
+      },
+      {
+        "id": "ZM105004074",
+        "level": 3,
+        "name": {
+          "local": "Kafue",
+          "en": "Kafue",
+          "slug": "kafue-zm105004074"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.67",
+      "lon": "27.951"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105004074012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Malundu",
+      "en": "Malundu",
+      "slug": "malundu"
+    },
+    "code": {
+      "id": "ZM105004074012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105004074",
+      "level": 3,
+      "name": {
+        "local": "Kafue",
+        "en": "Kafue",
+        "slug": "kafue-zm105004074"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105004",
+        "level": 2,
+        "name": {
+          "local": "Kafue",
+          "en": "Kafue",
+          "slug": "kafue-zm105004"
+        }
+      },
+      {
+        "id": "ZM105004074",
+        "level": 3,
+        "name": {
+          "local": "Kafue",
+          "en": "Kafue",
+          "slug": "kafue-zm105004074"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.666",
+      "lon": "28.36"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105004074008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Matanda",
+      "en": "Matanda",
+      "slug": "matanda"
+    },
+    "code": {
+      "id": "ZM105004074008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105004074",
+      "level": 3,
+      "name": {
+        "local": "Kafue",
+        "en": "Kafue",
+        "slug": "kafue-zm105004074"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105004",
+        "level": 2,
+        "name": {
+          "local": "Kafue",
+          "en": "Kafue",
+          "slug": "kafue-zm105004"
+        }
+      },
+      {
+        "id": "ZM105004074",
+        "level": 3,
+        "name": {
+          "local": "Kafue",
+          "en": "Kafue",
+          "slug": "kafue-zm105004074"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.804",
+      "lon": "28.195"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105004074003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mungu",
+      "en": "Mungu",
+      "slug": "mungu"
+    },
+    "code": {
+      "id": "ZM105004074003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105004074",
+      "level": 3,
+      "name": {
+        "local": "Kafue",
+        "en": "Kafue",
+        "slug": "kafue-zm105004074"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105004",
+        "level": 2,
+        "name": {
+          "local": "Kafue",
+          "en": "Kafue",
+          "slug": "kafue-zm105004"
+        }
+      },
+      {
+        "id": "ZM105004074",
+        "level": 3,
+        "name": {
+          "local": "Kafue",
+          "en": "Kafue",
+          "slug": "kafue-zm105004074"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.719",
+      "lon": "28.12"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105004074007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Shabusale",
+      "en": "Shabusale",
+      "slug": "shabusale"
+    },
+    "code": {
+      "id": "ZM105004074007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105004074",
+      "level": 3,
+      "name": {
+        "local": "Kafue",
+        "en": "Kafue",
+        "slug": "kafue-zm105004074"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105004",
+        "level": 2,
+        "name": {
+          "local": "Kafue",
+          "en": "Kafue",
+          "slug": "kafue-zm105004"
+        }
+      },
+      {
+        "id": "ZM105004074",
+        "level": 3,
+        "name": {
+          "local": "Kafue",
+          "en": "Kafue",
+          "slug": "kafue-zm105004074"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.758",
+      "lon": "28.153"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105004074006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Shikoswe",
+      "en": "Shikoswe",
+      "slug": "shikoswe"
+    },
+    "code": {
+      "id": "ZM105004074006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105004074",
+      "level": 3,
+      "name": {
+        "local": "Kafue",
+        "en": "Kafue",
+        "slug": "kafue-zm105004074"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105004",
+        "level": 2,
+        "name": {
+          "local": "Kafue",
+          "en": "Kafue",
+          "slug": "kafue-zm105004"
+        }
+      },
+      {
+        "id": "ZM105004074",
+        "level": 3,
+        "name": {
+          "local": "Kafue",
+          "en": "Kafue",
+          "slug": "kafue-zm105004074"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.728",
+      "lon": "28.186"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105004074011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Shimabala",
+      "en": "Shimabala",
+      "slug": "shimabala"
+    },
+    "code": {
+      "id": "ZM105004074011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105004074",
+      "level": 3,
+      "name": {
+        "local": "Kafue",
+        "en": "Kafue",
+        "slug": "kafue-zm105004074"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105004",
+        "level": 2,
+        "name": {
+          "local": "Kafue",
+          "en": "Kafue",
+          "slug": "kafue-zm105004"
+        }
+      },
+      {
+        "id": "ZM105004074",
+        "level": 3,
+        "name": {
+          "local": "Kafue",
+          "en": "Kafue",
+          "slug": "kafue-zm105004074"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.682",
+      "lon": "28.266"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

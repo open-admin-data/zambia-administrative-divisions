@@ -1,0 +1,58 @@
+[
+  {
+    "id": "ZM106002087",
+    "level": 3,
+    "level_name": {
+      "local": "Constituency",
+      "en": "Constituency"
+    },
+    "name": {
+      "local": "Chinsali",
+      "en": "Chinsali",
+      "slug": "chinsali-zm106002087"
+    },
+    "code": {
+      "id": "ZM106002087",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106002",
+      "level": 2,
+      "name": {
+        "local": "Chinsali",
+        "en": "Chinsali",
+        "slug": "chinsali-zm106002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106002",
+        "level": 2,
+        "name": {
+          "local": "Chinsali",
+          "en": "Chinsali",
+          "slug": "chinsali-zm106002"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 17
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.298",
+      "lon": "32.215"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

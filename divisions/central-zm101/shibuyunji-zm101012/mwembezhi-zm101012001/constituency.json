@@ -1,0 +1,56 @@
+{
+  "id": "ZM101012001",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Mwembezhi",
+    "en": "Mwembezhi",
+    "slug": "mwembezhi-zm101012001"
+  },
+  "code": {
+    "id": "ZM101012001",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM101012",
+    "level": 2,
+    "name": {
+      "local": "Shibuyunji",
+      "en": "Shibuyunji",
+      "slug": "shibuyunji-zm101012"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM101",
+      "level": 1,
+      "name": {
+        "local": "Central",
+        "en": "Central",
+        "slug": "central-zm101"
+      }
+    },
+    {
+      "id": "ZM101012",
+      "level": 2,
+      "name": {
+        "local": "Shibuyunji",
+        "en": "Shibuyunji",
+        "slug": "shibuyunji-zm101012"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 12
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-15.332",
+    "lon": "27.683"
+  },
+  "metadata": {},
+  "source": {}
+}

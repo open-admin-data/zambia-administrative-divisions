@@ -1,0 +1,58 @@
+[
+  {
+    "id": "ZM110016156",
+    "level": 3,
+    "level_name": {
+      "local": "Constituency",
+      "en": "Constituency"
+    },
+    "name": {
+      "local": "Sioma",
+      "en": "Sioma",
+      "slug": "sioma-zm110016156"
+    },
+    "code": {
+      "id": "ZM110016156",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110016",
+      "level": 2,
+      "name": {
+        "local": "Sioma",
+        "en": "Sioma",
+        "slug": "sioma-zm110016"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110016",
+        "level": 2,
+        "name": {
+          "local": "Sioma",
+          "en": "Sioma",
+          "slug": "sioma-zm110016"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.757",
+      "lon": "23.145"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

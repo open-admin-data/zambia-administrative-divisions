@@ -1,0 +1,1073 @@
+[
+  {
+    "id": "ZM110005144004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Dongwe",
+      "en": "Dongwe",
+      "slug": "dongwe"
+    },
+    "code": {
+      "id": "ZM110005144004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110005144",
+      "level": 3,
+      "name": {
+        "local": "Lukulu East",
+        "en": "Lukulu East",
+        "slug": "lukulu-east-zm110005144"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110005",
+        "level": 2,
+        "name": {
+          "local": "Lukulu",
+          "en": "Lukulu",
+          "slug": "lukulu-zm110005"
+        }
+      },
+      {
+        "id": "ZM110005144",
+        "level": 3,
+        "name": {
+          "local": "Lukulu East",
+          "en": "Lukulu East",
+          "slug": "lukulu-east-zm110005144"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.128",
+      "lon": "24.255"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110005144003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kaluwawa",
+      "en": "Kaluwawa",
+      "slug": "kaluwawa"
+    },
+    "code": {
+      "id": "ZM110005144003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110005144",
+      "level": 3,
+      "name": {
+        "local": "Lukulu East",
+        "en": "Lukulu East",
+        "slug": "lukulu-east-zm110005144"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110005",
+        "level": 2,
+        "name": {
+          "local": "Lukulu",
+          "en": "Lukulu",
+          "slug": "lukulu-zm110005"
+        }
+      },
+      {
+        "id": "ZM110005144",
+        "level": 3,
+        "name": {
+          "local": "Lukulu East",
+          "en": "Lukulu East",
+          "slug": "lukulu-east-zm110005144"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.075",
+      "lon": "23.708"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110005144002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kamilende",
+      "en": "Kamilende",
+      "slug": "kamilende"
+    },
+    "code": {
+      "id": "ZM110005144002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110005144",
+      "level": 3,
+      "name": {
+        "local": "Lukulu East",
+        "en": "Lukulu East",
+        "slug": "lukulu-east-zm110005144"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110005",
+        "level": 2,
+        "name": {
+          "local": "Lukulu",
+          "en": "Lukulu",
+          "slug": "lukulu-zm110005"
+        }
+      },
+      {
+        "id": "ZM110005144",
+        "level": 3,
+        "name": {
+          "local": "Lukulu East",
+          "en": "Lukulu East",
+          "slug": "lukulu-east-zm110005144"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.162",
+      "lon": "23.542"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110005144008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kang'oti",
+      "en": "Kang'oti",
+      "slug": "kangoti"
+    },
+    "code": {
+      "id": "ZM110005144008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110005144",
+      "level": 3,
+      "name": {
+        "local": "Lukulu East",
+        "en": "Lukulu East",
+        "slug": "lukulu-east-zm110005144"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110005",
+        "level": 2,
+        "name": {
+          "local": "Lukulu",
+          "en": "Lukulu",
+          "slug": "lukulu-zm110005"
+        }
+      },
+      {
+        "id": "ZM110005144",
+        "level": 3,
+        "name": {
+          "local": "Lukulu East",
+          "en": "Lukulu East",
+          "slug": "lukulu-east-zm110005144"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.405",
+      "lon": "23.49"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110005144005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kashamba",
+      "en": "Kashamba",
+      "slug": "kashamba"
+    },
+    "code": {
+      "id": "ZM110005144005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110005144",
+      "level": 3,
+      "name": {
+        "local": "Lukulu East",
+        "en": "Lukulu East",
+        "slug": "lukulu-east-zm110005144"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110005",
+        "level": 2,
+        "name": {
+          "local": "Lukulu",
+          "en": "Lukulu",
+          "slug": "lukulu-zm110005"
+        }
+      },
+      {
+        "id": "ZM110005144",
+        "level": 3,
+        "name": {
+          "local": "Lukulu East",
+          "en": "Lukulu East",
+          "slug": "lukulu-east-zm110005144"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.344",
+      "lon": "24.175"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110005144013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kawaya",
+      "en": "Kawaya",
+      "slug": "kawaya"
+    },
+    "code": {
+      "id": "ZM110005144013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110005144",
+      "level": 3,
+      "name": {
+        "local": "Lukulu East",
+        "en": "Lukulu East",
+        "slug": "lukulu-east-zm110005144"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110005",
+        "level": 2,
+        "name": {
+          "local": "Lukulu",
+          "en": "Lukulu",
+          "slug": "lukulu-zm110005"
+        }
+      },
+      {
+        "id": "ZM110005144",
+        "level": 3,
+        "name": {
+          "local": "Lukulu East",
+          "en": "Lukulu East",
+          "slug": "lukulu-east-zm110005144"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.504",
+      "lon": "23.226"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110005144017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Likapai",
+      "en": "Likapai",
+      "slug": "likapai"
+    },
+    "code": {
+      "id": "ZM110005144017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110005144",
+      "level": 3,
+      "name": {
+        "local": "Lukulu East",
+        "en": "Lukulu East",
+        "slug": "lukulu-east-zm110005144"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110005",
+        "level": 2,
+        "name": {
+          "local": "Lukulu",
+          "en": "Lukulu",
+          "slug": "lukulu-zm110005"
+        }
+      },
+      {
+        "id": "ZM110005144",
+        "level": 3,
+        "name": {
+          "local": "Lukulu East",
+          "en": "Lukulu East",
+          "slug": "lukulu-east-zm110005144"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.791",
+      "lon": "23.086"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110005144009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Luanchuma",
+      "en": "Luanchuma",
+      "slug": "luanchuma"
+    },
+    "code": {
+      "id": "ZM110005144009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110005144",
+      "level": 3,
+      "name": {
+        "local": "Lukulu East",
+        "en": "Lukulu East",
+        "slug": "lukulu-east-zm110005144"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110005",
+        "level": 2,
+        "name": {
+          "local": "Lukulu",
+          "en": "Lukulu",
+          "slug": "lukulu-zm110005"
+        }
+      },
+      {
+        "id": "ZM110005144",
+        "level": 3,
+        "name": {
+          "local": "Lukulu East",
+          "en": "Lukulu East",
+          "slug": "lukulu-east-zm110005144"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.33",
+      "lon": "23.381"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110005144014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lukau",
+      "en": "Lukau",
+      "slug": "lukau"
+    },
+    "code": {
+      "id": "ZM110005144014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110005144",
+      "level": 3,
+      "name": {
+        "local": "Lukulu East",
+        "en": "Lukulu East",
+        "slug": "lukulu-east-zm110005144"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110005",
+        "level": 2,
+        "name": {
+          "local": "Lukulu",
+          "en": "Lukulu",
+          "slug": "lukulu-zm110005"
+        }
+      },
+      {
+        "id": "ZM110005144",
+        "level": 3,
+        "name": {
+          "local": "Lukulu East",
+          "en": "Lukulu East",
+          "slug": "lukulu-east-zm110005144"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.632",
+      "lon": "23.368"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110005144016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lyambai",
+      "en": "Lyambai",
+      "slug": "lyambai"
+    },
+    "code": {
+      "id": "ZM110005144016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110005144",
+      "level": 3,
+      "name": {
+        "local": "Lukulu East",
+        "en": "Lukulu East",
+        "slug": "lukulu-east-zm110005144"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110005",
+        "level": 2,
+        "name": {
+          "local": "Lukulu",
+          "en": "Lukulu",
+          "slug": "lukulu-zm110005"
+        }
+      },
+      {
+        "id": "ZM110005144",
+        "level": 3,
+        "name": {
+          "local": "Lukulu East",
+          "en": "Lukulu East",
+          "slug": "lukulu-east-zm110005144"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.634",
+      "lon": "23.134"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110005144015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbanga",
+      "en": "Mbanga",
+      "slug": "mbanga"
+    },
+    "code": {
+      "id": "ZM110005144015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110005144",
+      "level": 3,
+      "name": {
+        "local": "Lukulu East",
+        "en": "Lukulu East",
+        "slug": "lukulu-east-zm110005144"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110005",
+        "level": 2,
+        "name": {
+          "local": "Lukulu",
+          "en": "Lukulu",
+          "slug": "lukulu-zm110005"
+        }
+      },
+      {
+        "id": "ZM110005144",
+        "level": 3,
+        "name": {
+          "local": "Lukulu East",
+          "en": "Lukulu East",
+          "slug": "lukulu-east-zm110005144"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.69",
+      "lon": "23.231"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110005144011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwandi",
+      "en": "Mwandi",
+      "slug": "mwandi"
+    },
+    "code": {
+      "id": "ZM110005144011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110005144",
+      "level": 3,
+      "name": {
+        "local": "Lukulu East",
+        "en": "Lukulu East",
+        "slug": "lukulu-east-zm110005144"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110005",
+        "level": 2,
+        "name": {
+          "local": "Lukulu",
+          "en": "Lukulu",
+          "slug": "lukulu-zm110005"
+        }
+      },
+      {
+        "id": "ZM110005144",
+        "level": 3,
+        "name": {
+          "local": "Lukulu East",
+          "en": "Lukulu East",
+          "slug": "lukulu-east-zm110005144"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.396",
+      "lon": "23.255"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110005144006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwito",
+      "en": "Mwito",
+      "slug": "mwito"
+    },
+    "code": {
+      "id": "ZM110005144006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110005144",
+      "level": 3,
+      "name": {
+        "local": "Lukulu East",
+        "en": "Lukulu East",
+        "slug": "lukulu-east-zm110005144"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110005",
+        "level": 2,
+        "name": {
+          "local": "Lukulu",
+          "en": "Lukulu",
+          "slug": "lukulu-zm110005"
+        }
+      },
+      {
+        "id": "ZM110005144",
+        "level": 3,
+        "name": {
+          "local": "Lukulu East",
+          "en": "Lukulu East",
+          "slug": "lukulu-east-zm110005144"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.337",
+      "lon": "23.831"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110005144010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Namayula",
+      "en": "Namayula",
+      "slug": "namayula"
+    },
+    "code": {
+      "id": "ZM110005144010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110005144",
+      "level": 3,
+      "name": {
+        "local": "Lukulu East",
+        "en": "Lukulu East",
+        "slug": "lukulu-east-zm110005144"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110005",
+        "level": 2,
+        "name": {
+          "local": "Lukulu",
+          "en": "Lukulu",
+          "slug": "lukulu-zm110005"
+        }
+      },
+      {
+        "id": "ZM110005144",
+        "level": 3,
+        "name": {
+          "local": "Lukulu East",
+          "en": "Lukulu East",
+          "slug": "lukulu-east-zm110005144"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.304",
+      "lon": "23.243"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110005144012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ngimbu",
+      "en": "Ngimbu",
+      "slug": "ngimbu"
+    },
+    "code": {
+      "id": "ZM110005144012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110005144",
+      "level": 3,
+      "name": {
+        "local": "Lukulu East",
+        "en": "Lukulu East",
+        "slug": "lukulu-east-zm110005144"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110005",
+        "level": 2,
+        "name": {
+          "local": "Lukulu",
+          "en": "Lukulu",
+          "slug": "lukulu-zm110005"
+        }
+      },
+      {
+        "id": "ZM110005144",
+        "level": 3,
+        "name": {
+          "local": "Lukulu East",
+          "en": "Lukulu East",
+          "slug": "lukulu-east-zm110005144"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.398",
+      "lon": "23.353"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110005144007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Shizize",
+      "en": "Shizize",
+      "slug": "shizize"
+    },
+    "code": {
+      "id": "ZM110005144007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110005144",
+      "level": 3,
+      "name": {
+        "local": "Lukulu East",
+        "en": "Lukulu East",
+        "slug": "lukulu-east-zm110005144"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110005",
+        "level": 2,
+        "name": {
+          "local": "Lukulu",
+          "en": "Lukulu",
+          "slug": "lukulu-zm110005"
+        }
+      },
+      {
+        "id": "ZM110005144",
+        "level": 3,
+        "name": {
+          "local": "Lukulu East",
+          "en": "Lukulu East",
+          "slug": "lukulu-east-zm110005144"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.419",
+      "lon": "23.644"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110005144001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Simakumba",
+      "en": "Simakumba",
+      "slug": "simakumba"
+    },
+    "code": {
+      "id": "ZM110005144001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110005144",
+      "level": 3,
+      "name": {
+        "local": "Lukulu East",
+        "en": "Lukulu East",
+        "slug": "lukulu-east-zm110005144"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110005",
+        "level": 2,
+        "name": {
+          "local": "Lukulu",
+          "en": "Lukulu",
+          "slug": "lukulu-zm110005"
+        }
+      },
+      {
+        "id": "ZM110005144",
+        "level": 3,
+        "name": {
+          "local": "Lukulu East",
+          "en": "Lukulu East",
+          "slug": "lukulu-east-zm110005144"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.198",
+      "lon": "23.35"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

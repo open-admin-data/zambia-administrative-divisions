@@ -1,0 +1,506 @@
+[
+  {
+    "id": "ZM104001056007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kapwepwe",
+      "en": "Kapwepwe",
+      "slug": "kapwepwe"
+    },
+    "code": {
+      "id": "ZM104001056007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104001056",
+      "level": 3,
+      "name": {
+        "local": "Chembe",
+        "en": "Chembe",
+        "slug": "chembe-zm104001056"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104001",
+        "level": 2,
+        "name": {
+          "local": "Chembe",
+          "en": "Chembe",
+          "slug": "chembe-zm104001"
+        }
+      },
+      {
+        "id": "ZM104001056",
+        "level": 3,
+        "name": {
+          "local": "Chembe",
+          "en": "Chembe",
+          "slug": "chembe-zm104001056"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.809",
+      "lon": "28.523"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104001056003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kasomalwela",
+      "en": "Kasomalwela",
+      "slug": "kasomalwela"
+    },
+    "code": {
+      "id": "ZM104001056003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104001056",
+      "level": 3,
+      "name": {
+        "local": "Chembe",
+        "en": "Chembe",
+        "slug": "chembe-zm104001056"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104001",
+        "level": 2,
+        "name": {
+          "local": "Chembe",
+          "en": "Chembe",
+          "slug": "chembe-zm104001"
+        }
+      },
+      {
+        "id": "ZM104001056",
+        "level": 3,
+        "name": {
+          "local": "Chembe",
+          "en": "Chembe",
+          "slug": "chembe-zm104001056"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.85",
+      "lon": "28.93"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104001056001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kundamfumu",
+      "en": "Kundamfumu",
+      "slug": "kundamfumu"
+    },
+    "code": {
+      "id": "ZM104001056001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104001056",
+      "level": 3,
+      "name": {
+        "local": "Chembe",
+        "en": "Chembe",
+        "slug": "chembe-zm104001056"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104001",
+        "level": 2,
+        "name": {
+          "local": "Chembe",
+          "en": "Chembe",
+          "slug": "chembe-zm104001"
+        }
+      },
+      {
+        "id": "ZM104001056",
+        "level": 3,
+        "name": {
+          "local": "Chembe",
+          "en": "Chembe",
+          "slug": "chembe-zm104001056"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.589",
+      "lon": "28.744"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104001056005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Luapula",
+      "en": "Luapula",
+      "slug": "luapula"
+    },
+    "code": {
+      "id": "ZM104001056005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104001056",
+      "level": 3,
+      "name": {
+        "local": "Chembe",
+        "en": "Chembe",
+        "slug": "chembe-zm104001056"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104001",
+        "level": 2,
+        "name": {
+          "local": "Chembe",
+          "en": "Chembe",
+          "slug": "chembe-zm104001"
+        }
+      },
+      {
+        "id": "ZM104001056",
+        "level": 3,
+        "name": {
+          "local": "Chembe",
+          "en": "Chembe",
+          "slug": "chembe-zm104001056"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.934",
+      "lon": "28.705"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104001056002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lukola",
+      "en": "Lukola",
+      "slug": "lukola"
+    },
+    "code": {
+      "id": "ZM104001056002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104001056",
+      "level": 3,
+      "name": {
+        "local": "Chembe",
+        "en": "Chembe",
+        "slug": "chembe-zm104001056"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104001",
+        "level": 2,
+        "name": {
+          "local": "Chembe",
+          "en": "Chembe",
+          "slug": "chembe-zm104001"
+        }
+      },
+      {
+        "id": "ZM104001056",
+        "level": 3,
+        "name": {
+          "local": "Chembe",
+          "en": "Chembe",
+          "slug": "chembe-zm104001056"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.712",
+      "lon": "28.742"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104001056006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Luwo",
+      "en": "Luwo",
+      "slug": "luwo"
+    },
+    "code": {
+      "id": "ZM104001056006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104001056",
+      "level": 3,
+      "name": {
+        "local": "Chembe",
+        "en": "Chembe",
+        "slug": "chembe-zm104001056"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104001",
+        "level": 2,
+        "name": {
+          "local": "Chembe",
+          "en": "Chembe",
+          "slug": "chembe-zm104001"
+        }
+      },
+      {
+        "id": "ZM104001056",
+        "level": 3,
+        "name": {
+          "local": "Chembe",
+          "en": "Chembe",
+          "slug": "chembe-zm104001056"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.81",
+      "lon": "28.714"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104001056008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mumfula",
+      "en": "Mumfula",
+      "slug": "mumfula"
+    },
+    "code": {
+      "id": "ZM104001056008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104001056",
+      "level": 3,
+      "name": {
+        "local": "Chembe",
+        "en": "Chembe",
+        "slug": "chembe-zm104001056"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104001",
+        "level": 2,
+        "name": {
+          "local": "Chembe",
+          "en": "Chembe",
+          "slug": "chembe-zm104001"
+        }
+      },
+      {
+        "id": "ZM104001056",
+        "level": 3,
+        "name": {
+          "local": "Chembe",
+          "en": "Chembe",
+          "slug": "chembe-zm104001056"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.655",
+      "lon": "28.524"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104001056004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mushingwa",
+      "en": "Mushingwa",
+      "slug": "mushingwa"
+    },
+    "code": {
+      "id": "ZM104001056004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104001056",
+      "level": 3,
+      "name": {
+        "local": "Chembe",
+        "en": "Chembe",
+        "slug": "chembe-zm104001056"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104001",
+        "level": 2,
+        "name": {
+          "local": "Chembe",
+          "en": "Chembe",
+          "slug": "chembe-zm104001"
+        }
+      },
+      {
+        "id": "ZM104001056",
+        "level": 3,
+        "name": {
+          "local": "Chembe",
+          "en": "Chembe",
+          "slug": "chembe-zm104001056"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.893",
+      "lon": "28.823"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

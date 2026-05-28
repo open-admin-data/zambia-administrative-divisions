@@ -1,0 +1,884 @@
+[
+  {
+    "id": "ZM107011103014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bwandela",
+      "en": "Bwandela",
+      "slug": "bwandela"
+    },
+    "code": {
+      "id": "ZM107011103014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107011103",
+      "level": 3,
+      "name": {
+        "local": "Lunte",
+        "en": "Lunte",
+        "slug": "lunte-zm107011103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107011",
+        "level": 2,
+        "name": {
+          "local": "Lunte",
+          "en": "Lunte",
+          "slug": "lunte-zm107011"
+        }
+      },
+      {
+        "id": "ZM107011103",
+        "level": 3,
+        "name": {
+          "local": "Lunte",
+          "en": "Lunte",
+          "slug": "lunte-zm107011103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.785",
+      "lon": "29.977"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107011103001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chewe",
+      "en": "Chewe",
+      "slug": "chewe"
+    },
+    "code": {
+      "id": "ZM107011103001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107011103",
+      "level": 3,
+      "name": {
+        "local": "Lunte",
+        "en": "Lunte",
+        "slug": "lunte-zm107011103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107011",
+        "level": 2,
+        "name": {
+          "local": "Lunte",
+          "en": "Lunte",
+          "slug": "lunte-zm107011"
+        }
+      },
+      {
+        "id": "ZM107011103",
+        "level": 3,
+        "name": {
+          "local": "Lunte",
+          "en": "Lunte",
+          "slug": "lunte-zm107011103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.642",
+      "lon": "30.011"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107011103004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Isenga",
+      "en": "Isenga",
+      "slug": "isenga"
+    },
+    "code": {
+      "id": "ZM107011103004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107011103",
+      "level": 3,
+      "name": {
+        "local": "Lunte",
+        "en": "Lunte",
+        "slug": "lunte-zm107011103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107011",
+        "level": 2,
+        "name": {
+          "local": "Lunte",
+          "en": "Lunte",
+          "slug": "lunte-zm107011"
+        }
+      },
+      {
+        "id": "ZM107011103",
+        "level": 3,
+        "name": {
+          "local": "Lunte",
+          "en": "Lunte",
+          "slug": "lunte-zm107011103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.582",
+      "lon": "30.653"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107011103009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kalungwishi",
+      "en": "Kalungwishi",
+      "slug": "kalungwishi"
+    },
+    "code": {
+      "id": "ZM107011103009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107011103",
+      "level": 3,
+      "name": {
+        "local": "Lunte",
+        "en": "Lunte",
+        "slug": "lunte-zm107011103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107011",
+        "level": 2,
+        "name": {
+          "local": "Lunte",
+          "en": "Lunte",
+          "slug": "lunte-zm107011"
+        }
+      },
+      {
+        "id": "ZM107011103",
+        "level": 3,
+        "name": {
+          "local": "Lunte",
+          "en": "Lunte",
+          "slug": "lunte-zm107011103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.876",
+      "lon": "30.296"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107011103010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kanyanta",
+      "en": "Kanyanta",
+      "slug": "kanyanta"
+    },
+    "code": {
+      "id": "ZM107011103010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107011103",
+      "level": 3,
+      "name": {
+        "local": "Lunte",
+        "en": "Lunte",
+        "slug": "lunte-zm107011103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107011",
+        "level": 2,
+        "name": {
+          "local": "Lunte",
+          "en": "Lunte",
+          "slug": "lunte-zm107011"
+        }
+      },
+      {
+        "id": "ZM107011103",
+        "level": 3,
+        "name": {
+          "local": "Lunte",
+          "en": "Lunte",
+          "slug": "lunte-zm107011103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.112",
+      "lon": "30.463"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107011103003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kasanshi",
+      "en": "Kasanshi",
+      "slug": "kasanshi"
+    },
+    "code": {
+      "id": "ZM107011103003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107011103",
+      "level": 3,
+      "name": {
+        "local": "Lunte",
+        "en": "Lunte",
+        "slug": "lunte-zm107011103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107011",
+        "level": 2,
+        "name": {
+          "local": "Lunte",
+          "en": "Lunte",
+          "slug": "lunte-zm107011"
+        }
+      },
+      {
+        "id": "ZM107011103",
+        "level": 3,
+        "name": {
+          "local": "Lunte",
+          "en": "Lunte",
+          "slug": "lunte-zm107011103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.427",
+      "lon": "30.609"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107011103002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Luangwa",
+      "en": "Luangwa",
+      "slug": "luangwa"
+    },
+    "code": {
+      "id": "ZM107011103002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107011103",
+      "level": 3,
+      "name": {
+        "local": "Lunte",
+        "en": "Lunte",
+        "slug": "lunte-zm107011103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107011",
+        "level": 2,
+        "name": {
+          "local": "Lunte",
+          "en": "Lunte",
+          "slug": "lunte-zm107011"
+        }
+      },
+      {
+        "id": "ZM107011103",
+        "level": 3,
+        "name": {
+          "local": "Lunte",
+          "en": "Lunte",
+          "slug": "lunte-zm107011103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.598",
+      "lon": "30.421"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107011103011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lubushi",
+      "en": "Lubushi",
+      "slug": "lubushi"
+    },
+    "code": {
+      "id": "ZM107011103011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107011103",
+      "level": 3,
+      "name": {
+        "local": "Lunte",
+        "en": "Lunte",
+        "slug": "lunte-zm107011103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107011",
+        "level": 2,
+        "name": {
+          "local": "Lunte",
+          "en": "Lunte",
+          "slug": "lunte-zm107011"
+        }
+      },
+      {
+        "id": "ZM107011103",
+        "level": 3,
+        "name": {
+          "local": "Lunte",
+          "en": "Lunte",
+          "slug": "lunte-zm107011103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.229",
+      "lon": "30.342"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107011103012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lunte",
+      "en": "Lunte",
+      "slug": "lunte"
+    },
+    "code": {
+      "id": "ZM107011103012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107011103",
+      "level": 3,
+      "name": {
+        "local": "Lunte",
+        "en": "Lunte",
+        "slug": "lunte-zm107011103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107011",
+        "level": 2,
+        "name": {
+          "local": "Lunte",
+          "en": "Lunte",
+          "slug": "lunte-zm107011"
+        }
+      },
+      {
+        "id": "ZM107011103",
+        "level": 3,
+        "name": {
+          "local": "Lunte",
+          "en": "Lunte",
+          "slug": "lunte-zm107011103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.097",
+      "lon": "30.192"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107011103007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Malaila",
+      "en": "Malaila",
+      "slug": "malaila"
+    },
+    "code": {
+      "id": "ZM107011103007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107011103",
+      "level": 3,
+      "name": {
+        "local": "Lunte",
+        "en": "Lunte",
+        "slug": "lunte-zm107011103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107011",
+        "level": 2,
+        "name": {
+          "local": "Lunte",
+          "en": "Lunte",
+          "slug": "lunte-zm107011"
+        }
+      },
+      {
+        "id": "ZM107011103",
+        "level": 3,
+        "name": {
+          "local": "Lunte",
+          "en": "Lunte",
+          "slug": "lunte-zm107011103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.681",
+      "lon": "31.085"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107011103008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Malambwa",
+      "en": "Malambwa",
+      "slug": "malambwa"
+    },
+    "code": {
+      "id": "ZM107011103008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107011103",
+      "level": 3,
+      "name": {
+        "local": "Lunte",
+        "en": "Lunte",
+        "slug": "lunte-zm107011103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107011",
+        "level": 2,
+        "name": {
+          "local": "Lunte",
+          "en": "Lunte",
+          "slug": "lunte-zm107011"
+        }
+      },
+      {
+        "id": "ZM107011103",
+        "level": 3,
+        "name": {
+          "local": "Lunte",
+          "en": "Lunte",
+          "slug": "lunte-zm107011103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.842",
+      "lon": "30.832"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107011103013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Masonde",
+      "en": "Masonde",
+      "slug": "masonde"
+    },
+    "code": {
+      "id": "ZM107011103013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107011103",
+      "level": 3,
+      "name": {
+        "local": "Lunte",
+        "en": "Lunte",
+        "slug": "lunte-zm107011103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107011",
+        "level": 2,
+        "name": {
+          "local": "Lunte",
+          "en": "Lunte",
+          "slug": "lunte-zm107011"
+        }
+      },
+      {
+        "id": "ZM107011103",
+        "level": 3,
+        "name": {
+          "local": "Lunte",
+          "en": "Lunte",
+          "slug": "lunte-zm107011103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.031",
+      "lon": "30.035"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107011103006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Myangaluba",
+      "en": "Myangaluba",
+      "slug": "myangaluba"
+    },
+    "code": {
+      "id": "ZM107011103006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107011103",
+      "level": 3,
+      "name": {
+        "local": "Lunte",
+        "en": "Lunte",
+        "slug": "lunte-zm107011103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107011",
+        "level": 2,
+        "name": {
+          "local": "Lunte",
+          "en": "Lunte",
+          "slug": "lunte-zm107011"
+        }
+      },
+      {
+        "id": "ZM107011103",
+        "level": 3,
+        "name": {
+          "local": "Lunte",
+          "en": "Lunte",
+          "slug": "lunte-zm107011103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.718",
+      "lon": "30.906"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107011103005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nchelenje",
+      "en": "Nchelenje",
+      "slug": "nchelenje"
+    },
+    "code": {
+      "id": "ZM107011103005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107011103",
+      "level": 3,
+      "name": {
+        "local": "Lunte",
+        "en": "Lunte",
+        "slug": "lunte-zm107011103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107011",
+        "level": 2,
+        "name": {
+          "local": "Lunte",
+          "en": "Lunte",
+          "slug": "lunte-zm107011"
+        }
+      },
+      {
+        "id": "ZM107011103",
+        "level": 3,
+        "name": {
+          "local": "Lunte",
+          "en": "Lunte",
+          "slug": "lunte-zm107011103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.74",
+      "lon": "30.675"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

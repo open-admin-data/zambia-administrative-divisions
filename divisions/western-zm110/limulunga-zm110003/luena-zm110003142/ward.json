@@ -1,0 +1,821 @@
+[
+  {
+    "id": "ZM110003142005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ikwichi",
+      "en": "Ikwichi",
+      "slug": "ikwichi"
+    },
+    "code": {
+      "id": "ZM110003142005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110003142",
+      "level": 3,
+      "name": {
+        "local": "Luena",
+        "en": "Luena",
+        "slug": "luena-zm110003142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110003",
+        "level": 2,
+        "name": {
+          "local": "Limulunga",
+          "en": "Limulunga",
+          "slug": "limulunga-zm110003"
+        }
+      },
+      {
+        "id": "ZM110003142",
+        "level": 3,
+        "name": {
+          "local": "Luena",
+          "en": "Luena",
+          "slug": "luena-zm110003142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.028",
+      "lon": "23.216"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110003142013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ituku",
+      "en": "Ituku",
+      "slug": "ituku"
+    },
+    "code": {
+      "id": "ZM110003142013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110003142",
+      "level": 3,
+      "name": {
+        "local": "Luena",
+        "en": "Luena",
+        "slug": "luena-zm110003142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110003",
+        "level": 2,
+        "name": {
+          "local": "Limulunga",
+          "en": "Limulunga",
+          "slug": "limulunga-zm110003"
+        }
+      },
+      {
+        "id": "ZM110003142",
+        "level": 3,
+        "name": {
+          "local": "Luena",
+          "en": "Luena",
+          "slug": "luena-zm110003142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.07",
+      "lon": "23.576"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110003142006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Limulunga East",
+      "en": "Limulunga East",
+      "slug": "limulunga-east"
+    },
+    "code": {
+      "id": "ZM110003142006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110003142",
+      "level": 3,
+      "name": {
+        "local": "Luena",
+        "en": "Luena",
+        "slug": "luena-zm110003142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110003",
+        "level": 2,
+        "name": {
+          "local": "Limulunga",
+          "en": "Limulunga",
+          "slug": "limulunga-zm110003"
+        }
+      },
+      {
+        "id": "ZM110003142",
+        "level": 3,
+        "name": {
+          "local": "Luena",
+          "en": "Luena",
+          "slug": "luena-zm110003142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.131",
+      "lon": "23.173"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110003142001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Limulunga West",
+      "en": "Limulunga West",
+      "slug": "limulunga-west"
+    },
+    "code": {
+      "id": "ZM110003142001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110003142",
+      "level": 3,
+      "name": {
+        "local": "Luena",
+        "en": "Luena",
+        "slug": "luena-zm110003142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110003",
+        "level": 2,
+        "name": {
+          "local": "Limulunga",
+          "en": "Limulunga",
+          "slug": "limulunga-zm110003"
+        }
+      },
+      {
+        "id": "ZM110003142",
+        "level": 3,
+        "name": {
+          "local": "Luena",
+          "en": "Luena",
+          "slug": "luena-zm110003142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.125",
+      "lon": "23.12"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110003142003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mabili",
+      "en": "Mabili",
+      "slug": "mabili"
+    },
+    "code": {
+      "id": "ZM110003142003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110003142",
+      "level": 3,
+      "name": {
+        "local": "Luena",
+        "en": "Luena",
+        "slug": "luena-zm110003142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110003",
+        "level": 2,
+        "name": {
+          "local": "Limulunga",
+          "en": "Limulunga",
+          "slug": "limulunga-zm110003"
+        }
+      },
+      {
+        "id": "ZM110003142",
+        "level": 3,
+        "name": {
+          "local": "Luena",
+          "en": "Luena",
+          "slug": "luena-zm110003142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.869",
+      "lon": "23.112"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110003142002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Makuku",
+      "en": "Makuku",
+      "slug": "makuku"
+    },
+    "code": {
+      "id": "ZM110003142002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110003142",
+      "level": 3,
+      "name": {
+        "local": "Luena",
+        "en": "Luena",
+        "slug": "luena-zm110003142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110003",
+        "level": 2,
+        "name": {
+          "local": "Limulunga",
+          "en": "Limulunga",
+          "slug": "limulunga-zm110003"
+        }
+      },
+      {
+        "id": "ZM110003142",
+        "level": 3,
+        "name": {
+          "local": "Luena",
+          "en": "Luena",
+          "slug": "luena-zm110003142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.063",
+      "lon": "23.025"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110003142008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Miulwe",
+      "en": "Miulwe",
+      "slug": "miulwe"
+    },
+    "code": {
+      "id": "ZM110003142008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110003142",
+      "level": 3,
+      "name": {
+        "local": "Luena",
+        "en": "Luena",
+        "slug": "luena-zm110003142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110003",
+        "level": 2,
+        "name": {
+          "local": "Limulunga",
+          "en": "Limulunga",
+          "slug": "limulunga-zm110003"
+        }
+      },
+      {
+        "id": "ZM110003142",
+        "level": 3,
+        "name": {
+          "local": "Luena",
+          "en": "Luena",
+          "slug": "luena-zm110003142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.171",
+      "lon": "23.389"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110003142007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Namboma",
+      "en": "Namboma",
+      "slug": "namboma"
+    },
+    "code": {
+      "id": "ZM110003142007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110003142",
+      "level": 3,
+      "name": {
+        "local": "Luena",
+        "en": "Luena",
+        "slug": "luena-zm110003142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110003",
+        "level": 2,
+        "name": {
+          "local": "Limulunga",
+          "en": "Limulunga",
+          "slug": "limulunga-zm110003"
+        }
+      },
+      {
+        "id": "ZM110003142",
+        "level": 3,
+        "name": {
+          "local": "Luena",
+          "en": "Luena",
+          "slug": "luena-zm110003142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.105",
+      "lon": "23.305"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110003142009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nangula",
+      "en": "Nangula",
+      "slug": "nangula"
+    },
+    "code": {
+      "id": "ZM110003142009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110003142",
+      "level": 3,
+      "name": {
+        "local": "Luena",
+        "en": "Luena",
+        "slug": "luena-zm110003142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110003",
+        "level": 2,
+        "name": {
+          "local": "Limulunga",
+          "en": "Limulunga",
+          "slug": "limulunga-zm110003"
+        }
+      },
+      {
+        "id": "ZM110003142",
+        "level": 3,
+        "name": {
+          "local": "Luena",
+          "en": "Luena",
+          "slug": "luena-zm110003142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.013",
+      "lon": "23.443"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110003142012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ndanda",
+      "en": "Ndanda",
+      "slug": "ndanda"
+    },
+    "code": {
+      "id": "ZM110003142012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110003142",
+      "level": 3,
+      "name": {
+        "local": "Luena",
+        "en": "Luena",
+        "slug": "luena-zm110003142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110003",
+        "level": 2,
+        "name": {
+          "local": "Limulunga",
+          "en": "Limulunga",
+          "slug": "limulunga-zm110003"
+        }
+      },
+      {
+        "id": "ZM110003142",
+        "level": 3,
+        "name": {
+          "local": "Luena",
+          "en": "Luena",
+          "slug": "luena-zm110003142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.982",
+      "lon": "23.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110003142011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Simaa",
+      "en": "Simaa",
+      "slug": "simaa"
+    },
+    "code": {
+      "id": "ZM110003142011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110003142",
+      "level": 3,
+      "name": {
+        "local": "Luena",
+        "en": "Luena",
+        "slug": "luena-zm110003142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110003",
+        "level": 2,
+        "name": {
+          "local": "Limulunga",
+          "en": "Limulunga",
+          "slug": "limulunga-zm110003"
+        }
+      },
+      {
+        "id": "ZM110003142",
+        "level": 3,
+        "name": {
+          "local": "Luena",
+          "en": "Luena",
+          "slug": "luena-zm110003142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.777",
+      "lon": "23.641"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110003142010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sitoya",
+      "en": "Sitoya",
+      "slug": "sitoya"
+    },
+    "code": {
+      "id": "ZM110003142010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110003142",
+      "level": 3,
+      "name": {
+        "local": "Luena",
+        "en": "Luena",
+        "slug": "luena-zm110003142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110003",
+        "level": 2,
+        "name": {
+          "local": "Limulunga",
+          "en": "Limulunga",
+          "slug": "limulunga-zm110003"
+        }
+      },
+      {
+        "id": "ZM110003142",
+        "level": 3,
+        "name": {
+          "local": "Luena",
+          "en": "Luena",
+          "slug": "luena-zm110003142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.809",
+      "lon": "23.495"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110003142004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ushaa",
+      "en": "Ushaa",
+      "slug": "ushaa"
+    },
+    "code": {
+      "id": "ZM110003142004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110003142",
+      "level": 3,
+      "name": {
+        "local": "Luena",
+        "en": "Luena",
+        "slug": "luena-zm110003142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110003",
+        "level": 2,
+        "name": {
+          "local": "Limulunga",
+          "en": "Limulunga",
+          "slug": "limulunga-zm110003"
+        }
+      },
+      {
+        "id": "ZM110003142",
+        "level": 3,
+        "name": {
+          "local": "Luena",
+          "en": "Luena",
+          "slug": "luena-zm110003142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.903",
+      "lon": "23.309"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

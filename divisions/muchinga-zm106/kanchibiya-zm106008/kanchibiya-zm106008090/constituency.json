@@ -1,0 +1,56 @@
+{
+  "id": "ZM106008090",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Kanchibiya",
+    "en": "Kanchibiya",
+    "slug": "kanchibiya-zm106008090"
+  },
+  "code": {
+    "id": "ZM106008090",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM106008",
+    "level": 2,
+    "name": {
+      "local": "Kanchibiya",
+      "en": "Kanchibiya",
+      "slug": "kanchibiya-zm106008"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM106",
+      "level": 1,
+      "name": {
+        "local": "Muchinga",
+        "en": "Muchinga",
+        "slug": "muchinga-zm106"
+      }
+    },
+    {
+      "id": "ZM106008",
+      "level": 2,
+      "name": {
+        "local": "Kanchibiya",
+        "en": "Kanchibiya",
+        "slug": "kanchibiya-zm106008"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 10
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-11.535",
+    "lon": "30.863"
+  },
+  "metadata": {},
+  "source": {}
+}

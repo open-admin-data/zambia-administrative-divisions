@@ -1,0 +1,947 @@
+[
+  {
+    "id": "ZM108001108004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chambi Mandalo",
+      "en": "Chambi Mandalo",
+      "slug": "chambi-mandalo"
+    },
+    "code": {
+      "id": "ZM108001108004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108001108",
+      "level": 3,
+      "name": {
+        "local": "Chavuma",
+        "en": "Chavuma",
+        "slug": "chavuma-zm108001108"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108001",
+        "level": 2,
+        "name": {
+          "local": "Chavuma",
+          "en": "Chavuma",
+          "slug": "chavuma-zm108001"
+        }
+      },
+      {
+        "id": "ZM108001108",
+        "level": 3,
+        "name": {
+          "local": "Chavuma",
+          "en": "Chavuma",
+          "slug": "chavuma-zm108001108"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.045",
+      "lon": "22.644"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108001108006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chavuma Central",
+      "en": "Chavuma Central",
+      "slug": "chavuma-central"
+    },
+    "code": {
+      "id": "ZM108001108006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108001108",
+      "level": 3,
+      "name": {
+        "local": "Chavuma",
+        "en": "Chavuma",
+        "slug": "chavuma-zm108001108"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108001",
+        "level": 2,
+        "name": {
+          "local": "Chavuma",
+          "en": "Chavuma",
+          "slug": "chavuma-zm108001"
+        }
+      },
+      {
+        "id": "ZM108001108",
+        "level": 3,
+        "name": {
+          "local": "Chavuma",
+          "en": "Chavuma",
+          "slug": "chavuma-zm108001108"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.093",
+      "lon": "22.697"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108001108012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chivombo Mbalango",
+      "en": "Chivombo Mbalango",
+      "slug": "chivombo-mbalango"
+    },
+    "code": {
+      "id": "ZM108001108012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108001108",
+      "level": 3,
+      "name": {
+        "local": "Chavuma",
+        "en": "Chavuma",
+        "slug": "chavuma-zm108001108"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108001",
+        "level": 2,
+        "name": {
+          "local": "Chavuma",
+          "en": "Chavuma",
+          "slug": "chavuma-zm108001"
+        }
+      },
+      {
+        "id": "ZM108001108",
+        "level": 3,
+        "name": {
+          "local": "Chavuma",
+          "en": "Chavuma",
+          "slug": "chavuma-zm108001108"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.097",
+      "lon": "22.887"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108001108008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chiyeke",
+      "en": "Chiyeke",
+      "slug": "chiyeke"
+    },
+    "code": {
+      "id": "ZM108001108008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108001108",
+      "level": 3,
+      "name": {
+        "local": "Chavuma",
+        "en": "Chavuma",
+        "slug": "chavuma-zm108001108"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108001",
+        "level": 2,
+        "name": {
+          "local": "Chavuma",
+          "en": "Chavuma",
+          "slug": "chavuma-zm108001"
+        }
+      },
+      {
+        "id": "ZM108001108",
+        "level": 3,
+        "name": {
+          "local": "Chavuma",
+          "en": "Chavuma",
+          "slug": "chavuma-zm108001108"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.057",
+      "lon": "22.732"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108001108009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kakhoma",
+      "en": "Kakhoma",
+      "slug": "kakhoma"
+    },
+    "code": {
+      "id": "ZM108001108009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108001108",
+      "level": 3,
+      "name": {
+        "local": "Chavuma",
+        "en": "Chavuma",
+        "slug": "chavuma-zm108001108"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108001",
+        "level": 2,
+        "name": {
+          "local": "Chavuma",
+          "en": "Chavuma",
+          "slug": "chavuma-zm108001"
+        }
+      },
+      {
+        "id": "ZM108001108",
+        "level": 3,
+        "name": {
+          "local": "Chavuma",
+          "en": "Chavuma",
+          "slug": "chavuma-zm108001108"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.081",
+      "lon": "22.78"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108001108011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kalombo Kamisamba",
+      "en": "Kalombo Kamisamba",
+      "slug": "kalombo-kamisamba"
+    },
+    "code": {
+      "id": "ZM108001108011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108001108",
+      "level": 3,
+      "name": {
+        "local": "Chavuma",
+        "en": "Chavuma",
+        "slug": "chavuma-zm108001108"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108001",
+        "level": 2,
+        "name": {
+          "local": "Chavuma",
+          "en": "Chavuma",
+          "slug": "chavuma-zm108001"
+        }
+      },
+      {
+        "id": "ZM108001108",
+        "level": 3,
+        "name": {
+          "local": "Chavuma",
+          "en": "Chavuma",
+          "slug": "chavuma-zm108001108"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.083",
+      "lon": "22.818"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108001108015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kambuya Mukelangombe",
+      "en": "Kambuya Mukelangombe",
+      "slug": "kambuya-mukelangombe"
+    },
+    "code": {
+      "id": "ZM108001108015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108001108",
+      "level": 3,
+      "name": {
+        "local": "Chavuma",
+        "en": "Chavuma",
+        "slug": "chavuma-zm108001108"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108001",
+        "level": 2,
+        "name": {
+          "local": "Chavuma",
+          "en": "Chavuma",
+          "slug": "chavuma-zm108001"
+        }
+      },
+      {
+        "id": "ZM108001108",
+        "level": 3,
+        "name": {
+          "local": "Chavuma",
+          "en": "Chavuma",
+          "slug": "chavuma-zm108001108"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.125",
+      "lon": "22.507"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108001108010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lingelengenda Chinwandumba",
+      "en": "Lingelengenda Chinwandumba",
+      "slug": "lingelengenda-chinwandumba"
+    },
+    "code": {
+      "id": "ZM108001108010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108001108",
+      "level": 3,
+      "name": {
+        "local": "Chavuma",
+        "en": "Chavuma",
+        "slug": "chavuma-zm108001108"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108001",
+        "level": 2,
+        "name": {
+          "local": "Chavuma",
+          "en": "Chavuma",
+          "slug": "chavuma-zm108001"
+        }
+      },
+      {
+        "id": "ZM108001108",
+        "level": 3,
+        "name": {
+          "local": "Chavuma",
+          "en": "Chavuma",
+          "slug": "chavuma-zm108001108"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.022",
+      "lon": "22.765"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108001108013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lingundu Kayinda",
+      "en": "Lingundu Kayinda",
+      "slug": "lingundu-kayinda"
+    },
+    "code": {
+      "id": "ZM108001108013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108001108",
+      "level": 3,
+      "name": {
+        "local": "Chavuma",
+        "en": "Chavuma",
+        "slug": "chavuma-zm108001108"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108001",
+        "level": 2,
+        "name": {
+          "local": "Chavuma",
+          "en": "Chavuma",
+          "slug": "chavuma-zm108001"
+        }
+      },
+      {
+        "id": "ZM108001108",
+        "level": 3,
+        "name": {
+          "local": "Chavuma",
+          "en": "Chavuma",
+          "slug": "chavuma-zm108001108"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.275",
+      "lon": "22.707"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108001108014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lukolwe Musunga",
+      "en": "Lukolwe Musunga",
+      "slug": "lukolwe-musunga"
+    },
+    "code": {
+      "id": "ZM108001108014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108001108",
+      "level": 3,
+      "name": {
+        "local": "Chavuma",
+        "en": "Chavuma",
+        "slug": "chavuma-zm108001108"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108001",
+        "level": 2,
+        "name": {
+          "local": "Chavuma",
+          "en": "Chavuma",
+          "slug": "chavuma-zm108001"
+        }
+      },
+      {
+        "id": "ZM108001108",
+        "level": 3,
+        "name": {
+          "local": "Chavuma",
+          "en": "Chavuma",
+          "slug": "chavuma-zm108001108"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.206",
+      "lon": "22.478"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108001108001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nguvu Mukuku",
+      "en": "Nguvu Mukuku",
+      "slug": "nguvu-mukuku"
+    },
+    "code": {
+      "id": "ZM108001108001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108001108",
+      "level": 3,
+      "name": {
+        "local": "Chavuma",
+        "en": "Chavuma",
+        "slug": "chavuma-zm108001108"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108001",
+        "level": 2,
+        "name": {
+          "local": "Chavuma",
+          "en": "Chavuma",
+          "slug": "chavuma-zm108001"
+        }
+      },
+      {
+        "id": "ZM108001108",
+        "level": 3,
+        "name": {
+          "local": "Chavuma",
+          "en": "Chavuma",
+          "slug": "chavuma-zm108001108"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.437",
+      "lon": "22.174"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108001108003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyambingila",
+      "en": "Nyambingila",
+      "slug": "nyambingila"
+    },
+    "code": {
+      "id": "ZM108001108003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108001108",
+      "level": 3,
+      "name": {
+        "local": "Chavuma",
+        "en": "Chavuma",
+        "slug": "chavuma-zm108001108"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108001",
+        "level": 2,
+        "name": {
+          "local": "Chavuma",
+          "en": "Chavuma",
+          "slug": "chavuma-zm108001"
+        }
+      },
+      {
+        "id": "ZM108001108",
+        "level": 3,
+        "name": {
+          "local": "Chavuma",
+          "en": "Chavuma",
+          "slug": "chavuma-zm108001108"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.058",
+      "lon": "22.304"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108001108002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyatanda",
+      "en": "Nyatanda",
+      "slug": "nyatanda"
+    },
+    "code": {
+      "id": "ZM108001108002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108001108",
+      "level": 3,
+      "name": {
+        "local": "Chavuma",
+        "en": "Chavuma",
+        "slug": "chavuma-zm108001108"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108001",
+        "level": 2,
+        "name": {
+          "local": "Chavuma",
+          "en": "Chavuma",
+          "slug": "chavuma-zm108001"
+        }
+      },
+      {
+        "id": "ZM108001108",
+        "level": 3,
+        "name": {
+          "local": "Chavuma",
+          "en": "Chavuma",
+          "slug": "chavuma-zm108001108"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.182",
+      "lon": "22.188"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108001108005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sanjongo Mavili",
+      "en": "Sanjongo Mavili",
+      "slug": "sanjongo-mavili"
+    },
+    "code": {
+      "id": "ZM108001108005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108001108",
+      "level": 3,
+      "name": {
+        "local": "Chavuma",
+        "en": "Chavuma",
+        "slug": "chavuma-zm108001108"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108001",
+        "level": 2,
+        "name": {
+          "local": "Chavuma",
+          "en": "Chavuma",
+          "slug": "chavuma-zm108001"
+        }
+      },
+      {
+        "id": "ZM108001108",
+        "level": 3,
+        "name": {
+          "local": "Chavuma",
+          "en": "Chavuma",
+          "slug": "chavuma-zm108001108"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.113",
+      "lon": "22.733"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108001108007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sewe Mungole",
+      "en": "Sewe Mungole",
+      "slug": "sewe-mungole"
+    },
+    "code": {
+      "id": "ZM108001108007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108001108",
+      "level": 3,
+      "name": {
+        "local": "Chavuma",
+        "en": "Chavuma",
+        "slug": "chavuma-zm108001108"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108001",
+        "level": 2,
+        "name": {
+          "local": "Chavuma",
+          "en": "Chavuma",
+          "slug": "chavuma-zm108001"
+        }
+      },
+      {
+        "id": "ZM108001108",
+        "level": 3,
+        "name": {
+          "local": "Chavuma",
+          "en": "Chavuma",
+          "slug": "chavuma-zm108001108"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.028",
+      "lon": "22.689"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

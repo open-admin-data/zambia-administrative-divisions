@@ -1,0 +1,48 @@
+{
+  "id": "ZM109006",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Livingstone",
+    "en": "Livingstone",
+    "slug": "livingstone-zm109006"
+  },
+  "code": {
+    "id": "ZM109006",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM109",
+    "level": 1,
+    "name": {
+      "local": "Southern",
+      "en": "Southern",
+      "slug": "southern-zm109"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM109",
+      "level": 1,
+      "name": {
+        "local": "Southern",
+        "en": "Southern",
+        "slug": "southern-zm109"
+      }
+    }
+  ],
+  "children_count": {
+    "constituency": 1,
+    "ward": 20
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-17.81",
+    "lon": "25.825"
+  },
+  "metadata": {},
+  "source": {}
+}

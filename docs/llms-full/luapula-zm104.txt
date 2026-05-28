@@ -1,0 +1,328 @@
+# Luapula — Zambia Administrative Divisions
+
+> 12 districts, 15 constituencys, 169 wards
+> Code: ZM104
+> Coordinates: -10.419, 29.048
+> Last updated: 2026-05-28. License: CC-BY-4.0.
+
+## Districts
+
+### Chembe
+
+Code: ZM104001, Coordinates: -11.746, 28.642
+Constituencys: 1, Wards: 8
+
+#### Chembe
+
+Code: ZM104001056, Coordinates: -11.746, 28.642
+
+Wards:
+- Kapwepwe [ZM104001056007]
+- Kasomalwela [ZM104001056003]
+- Kundamfumu [ZM104001056001]
+- Luapula [ZM104001056005]
+- Lukola [ZM104001056002]
+- Luwo [ZM104001056006]
+- Mumfula [ZM104001056008]
+- Mushingwa [ZM104001056004]
+
+### Chienge
+
+Code: ZM104002, Coordinates: -8.777, 29.11
+Constituencys: 1, Wards: 15
+
+#### Chienge
+
+Code: ZM104002057, Coordinates: -8.777, 29.11
+
+Wards:
+- Chibamba [ZM104002057002]
+- Chienge [ZM104002057007]
+- Chipamba [ZM104002057010]
+- Chipungu [ZM104002057003]
+- Chitunda [ZM104002057005]
+- Chitutu [ZM104002057012]
+- Ifuna [ZM104002057009]
+- Kalobwa [ZM104002057011]
+- Kalungwishi [ZM104002057013]
+- Katete [ZM104002057008]
+- Lambwe Chomba [ZM104002057006]
+- Luau [ZM104002057004]
+- Lunchinda [ZM104002057001]
+- Mununga [ZM104002057015]
+- Munwa [ZM104002057014]
+
+### Chifunabuli
+
+Code: ZM104012, Coordinates: -11.09, 29.657
+Constituencys: 1, Wards: 13
+
+#### Chifunabuli
+
+Code: ZM104012070, Coordinates: -11.09, 29.657
+
+Wards:
+- Chifunabuli [ZM104012070005]
+- Chinkutila [ZM104012070009]
+- Chishi [ZM104012070002]
+- Kafumbo [ZM104012070003]
+- Kapamba [ZM104012070012]
+- Kapeshi [ZM104012070013]
+- Kasaba [ZM104012070011]
+- Kasansa [ZM104012070010]
+- Kasongole [ZM104012070006]
+- Lubwe [ZM104012070004]
+- Masonde [ZM104012070008]
+- Mbabala [ZM104012070001]
+- Mubansenshi [ZM104012070007]
+
+### Chipili
+
+Code: ZM104003, Coordinates: -10.48, 29.14
+Constituencys: 1, Wards: 12
+
+#### Chipili
+
+Code: ZM104003058, Coordinates: -10.48, 29.14
+
+Wards:
+- Chibalashi [ZM104003058007]
+- Chulu Luongo [ZM104003058012]
+- Kabuta [ZM104003058005]
+- Kanshimba [ZM104003058008]
+- Lufubu [ZM104003058006]
+- Makabe [ZM104003058001]
+- Mumbwe [ZM104003058004]
+- Musufya [ZM104003058011]
+- Mweshi [ZM104003058003]
+- Nalupembe [ZM104003058009]
+- Nkonge [ZM104003058010]
+- Nsenga [ZM104003058002]
+
+### Kawambwa
+
+Code: ZM104004, Coordinates: -9.765, 29.376
+Constituencys: 2, Wards: 18
+
+#### Kawambwa
+
+Code: ZM104004059, Coordinates: -9.673, 29.123
+
+Wards:
+- Fisaka [ZM104004059003]
+- Iyanga [ZM104004059001]
+- Kala [ZM104004059008]
+- Kawambwa [ZM104004059005]
+- Luena [ZM104004059009]
+- Lushiba [ZM104004059002]
+- Ng&#39;ona [ZM104004059004]
+- Ntumbachushi [ZM104004059006]
+- Senga [ZM104004059007]
+
+#### Pambashe
+
+Code: ZM104004060, Coordinates: -9.916, 29.616
+
+Wards:
+- Chibote [ZM104004060015]
+- Chikanda [ZM104004060017]
+- Chimpili [ZM104004060016]
+- Filenge [ZM104004060013]
+- Ilombe [ZM104004060011]
+- Kabanse [ZM104004060010]
+- Luongo [ZM104004060018]
+- Mulunda [ZM104004060014]
+- Pambashe [ZM104004060012]
+
+### Lunga
+
+Code: ZM104005, Coordinates: -11.57, 30.123
+Constituencys: 1, Wards: 10
+
+#### Luapula
+
+Code: ZM104005061, Coordinates: -11.57, 30.123
+
+Wards:
+- Chumbwe [ZM104005061007]
+- Itala [ZM104005061003]
+- Lubale [ZM104005061005]
+- Lunga [ZM104005061002]
+- Mashiba [ZM104005061004]
+- Mweshi [ZM104005061001]
+- Ncheta [ZM104005061009]
+- Nkutila [ZM104005061010]
+- Nsalushi [ZM104005061006]
+- Shinga [ZM104005061008]
+
+### Mansa
+
+Code: ZM104006, Coordinates: -11.124, 28.965
+Constituencys: 2, Wards: 20
+
+#### Bahati
+
+Code: ZM104006062, Coordinates: -11.003, 29
+
+Wards:
+- Chipoka [ZM104006062009]
+- Chofoshi [ZM104006062005]
+- Kampemba [ZM104006062002]
+- Kaole [ZM104006062004]
+- Katangashi [ZM104006062010]
+- Mansa [ZM104006062007]
+- Misakalala [ZM104006062006]
+- Mushipashi [ZM104006062003]
+- Mutuna [ZM104006062001]
+- Myulu [ZM104006062008]
+
+#### Mansa Central
+
+Code: ZM104006063, Coordinates: -11.395, 28.96
+
+Wards:
+- Chansunsu [ZM104006063013]
+- Chibeleka [ZM104006063020]
+- Chilyapa [ZM104006063015]
+- Fimpulu [ZM104006063019]
+- Lukangaba [ZM104006063018]
+- Lwingishi [ZM104006063012]
+- Muchinka [ZM104006063016]
+- Mulenshi [ZM104006063017]
+- Musaba [ZM104006063011]
+- Namwandwe [ZM104006063014]
+
+### Milenge
+
+Code: ZM104007, Coordinates: -11.938, 29.212
+Constituencys: 1, Wards: 15
+
+#### Milenge
+
+Code: ZM104007064, Coordinates: -11.938, 29.212
+
+Wards:
+- Chipundu [ZM104007064010]
+- Fibalala [ZM104007064005]
+- Fishikwa [ZM104007064003]
+- Kapalala [ZM104007064014]
+- Katena [ZM104007064013]
+- Lusumbwe [ZM104007064006]
+- Lwela [ZM104007064002]
+- Matontola [ZM104007064001]
+- Mikula [ZM104007064012]
+- Milambo [ZM104007064008]
+- Mulumbi [ZM104007064004]
+- Mumbotuta [ZM104007064015]
+- Nsaka [ZM104007064007]
+- Nsunga [ZM104007064009]
+- Sokontwe [ZM104007064011]
+
+### Mwansabombwe
+
+Code: ZM104008, Coordinates: -9.955, 28.778
+Constituencys: 1, Wards: 12
+
+#### Mwansabombwe
+
+Code: ZM104008065, Coordinates: -9.955, 28.778
+
+Wards:
+- Chipita [ZM104008065006]
+- Kabalenge [ZM104008065003]
+- Kakose [ZM104008065004]
+- Kayo [ZM104008065001]
+- Kazembe [ZM104008065005]
+- Lufubu [ZM104008065009]
+- Mbereshi [ZM104008065002]
+- Mulele [ZM104008065010]
+- Mununshi [ZM104008065012]
+- Mwansabombwe [ZM104008065007]
+- Pembe [ZM104008065008]
+- Salanga [ZM104008065011]
+
+### Mwense
+
+Code: ZM104009, Coordinates: -10.52, 28.74
+Constituencys: 2, Wards: 21
+
+#### Mambilima
+
+Code: ZM104009066, Coordinates: -10.7, 28.72
+
+Wards:
+- Chansha [ZM104009066009]
+- Chibembe [ZM104009066003]
+- Kalanga [ZM104009066010]
+- Lundashi [ZM104009066005]
+- Mambilima [ZM104009066006]
+- Michelo [ZM104009066001]
+- Mpasa [ZM104009066002]
+- Munwa [ZM104009066007]
+- Musonda [ZM104009066004]
+- Nsomfi [ZM104009066008]
+
+#### Mwense
+
+Code: ZM104009067, Coordinates: -10.234, 28.741
+
+Wards:
+- Chachacha [ZM104009067014]
+- Chiwasha [ZM104009067019]
+- Kaombe [ZM104009067021]
+- Kapamba [ZM104009067018]
+- Kapela [ZM104009067015]
+- Kasengu [ZM104009067012]
+- Katiti [ZM104009067013]
+- Luche [ZM104009067017]
+- Mwense [ZM104009067011]
+- Nkanga [ZM104009067020]
+- Pebekabesa [ZM104009067016]
+
+### Nchelenge
+
+Code: ZM104010, Coordinates: -9.368, 28.727
+Constituencys: 1, Wards: 15
+
+#### Nchelenge
+
+Code: ZM104010068, Coordinates: -9.368, 28.727
+
+Wards:
+- Chilongo [ZM104010068004]
+- Chisenga [ZM104010068011]
+- Isokwe [ZM104010068008]
+- Kabuta [ZM104010068001]
+- Kasamba [ZM104010068010]
+- Kashikishi [ZM104010068005]
+- Katofyo [ZM104010068015]
+- Kilwa [ZM104010068007]
+- Mofwe [ZM104010068014]
+- Mulwe [ZM104010068012]
+- Munkombwe [ZM104010068002]
+- Mwatishi [ZM104010068003]
+- Nchelenge [ZM104010068009]
+- Nsembaishe [ZM104010068006]
+- Shabo [ZM104010068013]
+
+### Samfya
+
+Code: ZM104011, Coordinates: -11.747, 29.648
+Constituencys: 1, Wards: 10
+
+#### Bangweulu
+
+Code: ZM104011069, Coordinates: -11.747, 29.648
+
+Wards:
+- Chimana [ZM104011069010]
+- Isamba [ZM104011069005]
+- Kapata [ZM104011069006]
+- Kapilibila [ZM104011069002]
+- Katanshya [ZM104011069007]
+- Lufwishi [ZM104011069003]
+- Lumamya [ZM104011069001]
+- Lupili [ZM104011069009]
+- Mano [ZM104011069008]
+- Musaba [ZM104011069004]
+

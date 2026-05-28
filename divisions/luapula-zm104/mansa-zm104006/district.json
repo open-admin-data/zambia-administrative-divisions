@@ -1,0 +1,48 @@
+{
+  "id": "ZM104006",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Mansa",
+    "en": "Mansa",
+    "slug": "mansa-zm104006"
+  },
+  "code": {
+    "id": "ZM104006",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM104",
+    "level": 1,
+    "name": {
+      "local": "Luapula",
+      "en": "Luapula",
+      "slug": "luapula-zm104"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM104",
+      "level": 1,
+      "name": {
+        "local": "Luapula",
+        "en": "Luapula",
+        "slug": "luapula-zm104"
+      }
+    }
+  ],
+  "children_count": {
+    "constituency": 2,
+    "ward": 20
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-11.124",
+    "lon": "28.965"
+  },
+  "metadata": {},
+  "source": {}
+}

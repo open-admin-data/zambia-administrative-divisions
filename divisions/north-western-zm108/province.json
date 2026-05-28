@@ -1,0 +1,31 @@
+{
+  "id": "ZM108",
+  "level": 1,
+  "level_name": {
+    "local": "Province",
+    "en": "Province"
+  },
+  "name": {
+    "local": "North-Western",
+    "en": "North-Western",
+    "slug": "north-western-zm108"
+  },
+  "code": {
+    "id": "ZM108",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 11,
+    "ward": 162,
+    "constituency": 12
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-12.811",
+    "lon": "25.402"
+  },
+  "metadata": {},
+  "source": {}
+}

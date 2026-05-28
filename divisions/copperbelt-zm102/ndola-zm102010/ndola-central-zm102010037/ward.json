@@ -1,0 +1,443 @@
+[
+  {
+    "id": "ZM102010037024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Dag Hammersjoeld",
+      "en": "Dag Hammersjoeld",
+      "slug": "dag-hammersjoeld"
+    },
+    "code": {
+      "id": "ZM102010037024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102010037",
+      "level": 3,
+      "name": {
+        "local": "Ndola Central",
+        "en": "Ndola Central",
+        "slug": "ndola-central-zm102010037"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102010",
+        "level": 2,
+        "name": {
+          "local": "Ndola",
+          "en": "Ndola",
+          "slug": "ndola-zm102010"
+        }
+      },
+      {
+        "id": "ZM102010037",
+        "level": 3,
+        "name": {
+          "local": "Ndola Central",
+          "en": "Ndola Central",
+          "slug": "ndola-central-zm102010037"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.87",
+      "lon": "28.422"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102010037026",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kanini",
+      "en": "Kanini",
+      "slug": "kanini"
+    },
+    "code": {
+      "id": "ZM102010037026",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102010037",
+      "level": 3,
+      "name": {
+        "local": "Ndola Central",
+        "en": "Ndola Central",
+        "slug": "ndola-central-zm102010037"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102010",
+        "level": 2,
+        "name": {
+          "local": "Ndola",
+          "en": "Ndola",
+          "slug": "ndola-zm102010"
+        }
+      },
+      {
+        "id": "ZM102010037",
+        "level": 3,
+        "name": {
+          "local": "Ndola Central",
+          "en": "Ndola Central",
+          "slug": "ndola-central-zm102010037"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.982",
+      "lon": "28.624"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102010037027",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kansenshi",
+      "en": "Kansenshi",
+      "slug": "kansenshi"
+    },
+    "code": {
+      "id": "ZM102010037027",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102010037",
+      "level": 3,
+      "name": {
+        "local": "Ndola Central",
+        "en": "Ndola Central",
+        "slug": "ndola-central-zm102010037"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102010",
+        "level": 2,
+        "name": {
+          "local": "Ndola",
+          "en": "Ndola",
+          "slug": "ndola-zm102010"
+        }
+      },
+      {
+        "id": "ZM102010037",
+        "level": 3,
+        "name": {
+          "local": "Ndola Central",
+          "en": "Ndola Central",
+          "slug": "ndola-central-zm102010037"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.954",
+      "lon": "28.625"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102010037030",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mapalo",
+      "en": "Mapalo",
+      "slug": "mapalo"
+    },
+    "code": {
+      "id": "ZM102010037030",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102010037",
+      "level": 3,
+      "name": {
+        "local": "Ndola Central",
+        "en": "Ndola Central",
+        "slug": "ndola-central-zm102010037"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102010",
+        "level": 2,
+        "name": {
+          "local": "Ndola",
+          "en": "Ndola",
+          "slug": "ndola-zm102010"
+        }
+      },
+      {
+        "id": "ZM102010037",
+        "level": 3,
+        "name": {
+          "local": "Ndola Central",
+          "en": "Ndola Central",
+          "slug": "ndola-central-zm102010037"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.958",
+      "lon": "28.66"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102010037028",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nkwazi",
+      "en": "Nkwazi",
+      "slug": "nkwazi"
+    },
+    "code": {
+      "id": "ZM102010037028",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102010037",
+      "level": 3,
+      "name": {
+        "local": "Ndola Central",
+        "en": "Ndola Central",
+        "slug": "ndola-central-zm102010037"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102010",
+        "level": 2,
+        "name": {
+          "local": "Ndola",
+          "en": "Ndola",
+          "slug": "ndola-zm102010"
+        }
+      },
+      {
+        "id": "ZM102010037",
+        "level": 3,
+        "name": {
+          "local": "Ndola Central",
+          "en": "Ndola Central",
+          "slug": "ndola-central-zm102010037"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.939",
+      "lon": "28.644"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102010037025",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Twapia",
+      "en": "Twapia",
+      "slug": "twapia"
+    },
+    "code": {
+      "id": "ZM102010037025",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102010037",
+      "level": 3,
+      "name": {
+        "local": "Ndola Central",
+        "en": "Ndola Central",
+        "slug": "ndola-central-zm102010037"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102010",
+        "level": 2,
+        "name": {
+          "local": "Ndola",
+          "en": "Ndola",
+          "slug": "ndola-zm102010"
+        }
+      },
+      {
+        "id": "ZM102010037",
+        "level": 3,
+        "name": {
+          "local": "Ndola Central",
+          "en": "Ndola Central",
+          "slug": "ndola-central-zm102010037"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.99",
+      "lon": "28.588"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102010037029",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Yengwe",
+      "en": "Yengwe",
+      "slug": "yengwe"
+    },
+    "code": {
+      "id": "ZM102010037029",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102010037",
+      "level": 3,
+      "name": {
+        "local": "Ndola Central",
+        "en": "Ndola Central",
+        "slug": "ndola-central-zm102010037"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102010",
+        "level": 2,
+        "name": {
+          "local": "Ndola",
+          "en": "Ndola",
+          "slug": "ndola-zm102010"
+        }
+      },
+      {
+        "id": "ZM102010037",
+        "level": 3,
+        "name": {
+          "local": "Ndola Central",
+          "en": "Ndola Central",
+          "slug": "ndola-central-zm102010037"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.954",
+      "lon": "28.642"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

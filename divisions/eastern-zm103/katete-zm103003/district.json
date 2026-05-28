@@ -1,0 +1,48 @@
+{
+  "id": "ZM103003",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Katete",
+    "en": "Katete",
+    "slug": "katete-zm103003"
+  },
+  "code": {
+    "id": "ZM103003",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM103",
+    "level": 1,
+    "name": {
+      "local": "Eastern",
+      "en": "Eastern",
+      "slug": "eastern-zm103"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM103",
+      "level": 1,
+      "name": {
+        "local": "Eastern",
+        "en": "Eastern",
+        "slug": "eastern-zm103"
+      }
+    }
+  ],
+  "children_count": {
+    "constituency": 2,
+    "ward": 22
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-14.048",
+    "lon": "32.022"
+  },
+  "metadata": {},
+  "source": {}
+}

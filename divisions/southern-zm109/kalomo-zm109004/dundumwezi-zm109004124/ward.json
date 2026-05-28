@@ -1,0 +1,506 @@
+[
+  {
+    "id": "ZM109004124003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bbilili",
+      "en": "Bbilili",
+      "slug": "bbilili"
+    },
+    "code": {
+      "id": "ZM109004124003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109004124",
+      "level": 3,
+      "name": {
+        "local": "Dundumwezi",
+        "en": "Dundumwezi",
+        "slug": "dundumwezi-zm109004124"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109004",
+        "level": 2,
+        "name": {
+          "local": "Kalomo",
+          "en": "Kalomo",
+          "slug": "kalomo-zm109004"
+        }
+      },
+      {
+        "id": "ZM109004124",
+        "level": 3,
+        "name": {
+          "local": "Dundumwezi",
+          "en": "Dundumwezi",
+          "slug": "dundumwezi-zm109004124"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.819",
+      "lon": "26.272"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109004124008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chamuka",
+      "en": "Chamuka",
+      "slug": "chamuka"
+    },
+    "code": {
+      "id": "ZM109004124008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109004124",
+      "level": 3,
+      "name": {
+        "local": "Dundumwezi",
+        "en": "Dundumwezi",
+        "slug": "dundumwezi-zm109004124"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109004",
+        "level": 2,
+        "name": {
+          "local": "Kalomo",
+          "en": "Kalomo",
+          "slug": "kalomo-zm109004"
+        }
+      },
+      {
+        "id": "ZM109004124",
+        "level": 3,
+        "name": {
+          "local": "Dundumwezi",
+          "en": "Dundumwezi",
+          "slug": "dundumwezi-zm109004124"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.538",
+      "lon": "26.646"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109004124007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chikanta",
+      "en": "Chikanta",
+      "slug": "chikanta"
+    },
+    "code": {
+      "id": "ZM109004124007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109004124",
+      "level": 3,
+      "name": {
+        "local": "Dundumwezi",
+        "en": "Dundumwezi",
+        "slug": "dundumwezi-zm109004124"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109004",
+        "level": 2,
+        "name": {
+          "local": "Kalomo",
+          "en": "Kalomo",
+          "slug": "kalomo-zm109004"
+        }
+      },
+      {
+        "id": "ZM109004124",
+        "level": 3,
+        "name": {
+          "local": "Dundumwezi",
+          "en": "Dundumwezi",
+          "slug": "dundumwezi-zm109004124"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.358",
+      "lon": "26.577"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109004124001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kasukwe",
+      "en": "Kasukwe",
+      "slug": "kasukwe"
+    },
+    "code": {
+      "id": "ZM109004124001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109004124",
+      "level": 3,
+      "name": {
+        "local": "Dundumwezi",
+        "en": "Dundumwezi",
+        "slug": "dundumwezi-zm109004124"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109004",
+        "level": 2,
+        "name": {
+          "local": "Kalomo",
+          "en": "Kalomo",
+          "slug": "kalomo-zm109004"
+        }
+      },
+      {
+        "id": "ZM109004124",
+        "level": 3,
+        "name": {
+          "local": "Dundumwezi",
+          "en": "Dundumwezi",
+          "slug": "dundumwezi-zm109004124"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.546",
+      "lon": "26.488"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109004124004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Katanda",
+      "en": "Katanda",
+      "slug": "katanda"
+    },
+    "code": {
+      "id": "ZM109004124004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109004124",
+      "level": 3,
+      "name": {
+        "local": "Dundumwezi",
+        "en": "Dundumwezi",
+        "slug": "dundumwezi-zm109004124"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109004",
+        "level": 2,
+        "name": {
+          "local": "Kalomo",
+          "en": "Kalomo",
+          "slug": "kalomo-zm109004"
+        }
+      },
+      {
+        "id": "ZM109004124",
+        "level": 3,
+        "name": {
+          "local": "Dundumwezi",
+          "en": "Dundumwezi",
+          "slug": "dundumwezi-zm109004124"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.696",
+      "lon": "26.144"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109004124006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mikata",
+      "en": "Mikata",
+      "slug": "mikata"
+    },
+    "code": {
+      "id": "ZM109004124006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109004124",
+      "level": 3,
+      "name": {
+        "local": "Dundumwezi",
+        "en": "Dundumwezi",
+        "slug": "dundumwezi-zm109004124"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109004",
+        "level": 2,
+        "name": {
+          "local": "Kalomo",
+          "en": "Kalomo",
+          "slug": "kalomo-zm109004"
+        }
+      },
+      {
+        "id": "ZM109004124",
+        "level": 3,
+        "name": {
+          "local": "Dundumwezi",
+          "en": "Dundumwezi",
+          "slug": "dundumwezi-zm109004124"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.413",
+      "lon": "26.309"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109004124002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Naluja",
+      "en": "Naluja",
+      "slug": "naluja"
+    },
+    "code": {
+      "id": "ZM109004124002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109004124",
+      "level": 3,
+      "name": {
+        "local": "Dundumwezi",
+        "en": "Dundumwezi",
+        "slug": "dundumwezi-zm109004124"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109004",
+        "level": 2,
+        "name": {
+          "local": "Kalomo",
+          "en": "Kalomo",
+          "slug": "kalomo-zm109004"
+        }
+      },
+      {
+        "id": "ZM109004124",
+        "level": 3,
+        "name": {
+          "local": "Dundumwezi",
+          "en": "Dundumwezi",
+          "slug": "dundumwezi-zm109004124"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.757",
+      "lon": "26.371"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109004124005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Omba",
+      "en": "Omba",
+      "slug": "omba"
+    },
+    "code": {
+      "id": "ZM109004124005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109004124",
+      "level": 3,
+      "name": {
+        "local": "Dundumwezi",
+        "en": "Dundumwezi",
+        "slug": "dundumwezi-zm109004124"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109004",
+        "level": 2,
+        "name": {
+          "local": "Kalomo",
+          "en": "Kalomo",
+          "slug": "kalomo-zm109004"
+        }
+      },
+      {
+        "id": "ZM109004124",
+        "level": 3,
+        "name": {
+          "local": "Dundumwezi",
+          "en": "Dundumwezi",
+          "slug": "dundumwezi-zm109004124"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.513",
+      "lon": "26.178"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

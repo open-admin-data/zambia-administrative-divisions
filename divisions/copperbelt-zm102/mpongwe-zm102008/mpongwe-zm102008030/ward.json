@@ -1,0 +1,947 @@
+[
+  {
+    "id": "ZM102008030010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chisapa",
+      "en": "Chisapa",
+      "slug": "chisapa"
+    },
+    "code": {
+      "id": "ZM102008030010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102008030",
+      "level": 3,
+      "name": {
+        "local": "Mpongwe",
+        "en": "Mpongwe",
+        "slug": "mpongwe-zm102008030"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102008",
+        "level": 2,
+        "name": {
+          "local": "Mpongwe",
+          "en": "Mpongwe",
+          "slug": "mpongwe-zm102008"
+        }
+      },
+      {
+        "id": "ZM102008030",
+        "level": 3,
+        "name": {
+          "local": "Mpongwe",
+          "en": "Mpongwe",
+          "slug": "mpongwe-zm102008030"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.614",
+      "lon": "28.426"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102008030009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ibenga",
+      "en": "Ibenga",
+      "slug": "ibenga"
+    },
+    "code": {
+      "id": "ZM102008030009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102008030",
+      "level": 3,
+      "name": {
+        "local": "Mpongwe",
+        "en": "Mpongwe",
+        "slug": "mpongwe-zm102008030"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102008",
+        "level": 2,
+        "name": {
+          "local": "Mpongwe",
+          "en": "Mpongwe",
+          "slug": "mpongwe-zm102008"
+        }
+      },
+      {
+        "id": "ZM102008030",
+        "level": 3,
+        "name": {
+          "local": "Mpongwe",
+          "en": "Mpongwe",
+          "slug": "mpongwe-zm102008030"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.441",
+      "lon": "28.442"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102008030004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ipumbu",
+      "en": "Ipumbu",
+      "slug": "ipumbu"
+    },
+    "code": {
+      "id": "ZM102008030004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102008030",
+      "level": 3,
+      "name": {
+        "local": "Mpongwe",
+        "en": "Mpongwe",
+        "slug": "mpongwe-zm102008030"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102008",
+        "level": 2,
+        "name": {
+          "local": "Mpongwe",
+          "en": "Mpongwe",
+          "slug": "mpongwe-zm102008"
+        }
+      },
+      {
+        "id": "ZM102008030",
+        "level": 3,
+        "name": {
+          "local": "Mpongwe",
+          "en": "Mpongwe",
+          "slug": "mpongwe-zm102008030"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.676",
+      "lon": "27.937"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102008030011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kalweo",
+      "en": "Kalweo",
+      "slug": "kalweo"
+    },
+    "code": {
+      "id": "ZM102008030011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102008030",
+      "level": 3,
+      "name": {
+        "local": "Mpongwe",
+        "en": "Mpongwe",
+        "slug": "mpongwe-zm102008030"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102008",
+        "level": 2,
+        "name": {
+          "local": "Mpongwe",
+          "en": "Mpongwe",
+          "slug": "mpongwe-zm102008"
+        }
+      },
+      {
+        "id": "ZM102008030",
+        "level": 3,
+        "name": {
+          "local": "Mpongwe",
+          "en": "Mpongwe",
+          "slug": "mpongwe-zm102008030"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.808",
+      "lon": "28.469"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102008030007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kanyenda",
+      "en": "Kanyenda",
+      "slug": "kanyenda"
+    },
+    "code": {
+      "id": "ZM102008030007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102008030",
+      "level": 3,
+      "name": {
+        "local": "Mpongwe",
+        "en": "Mpongwe",
+        "slug": "mpongwe-zm102008030"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102008",
+        "level": 2,
+        "name": {
+          "local": "Mpongwe",
+          "en": "Mpongwe",
+          "slug": "mpongwe-zm102008"
+        }
+      },
+      {
+        "id": "ZM102008030",
+        "level": 3,
+        "name": {
+          "local": "Mpongwe",
+          "en": "Mpongwe",
+          "slug": "mpongwe-zm102008030"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.398",
+      "lon": "28.268"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102008030008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kasamba",
+      "en": "Kasamba",
+      "slug": "kasamba"
+    },
+    "code": {
+      "id": "ZM102008030008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102008030",
+      "level": 3,
+      "name": {
+        "local": "Mpongwe",
+        "en": "Mpongwe",
+        "slug": "mpongwe-zm102008030"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102008",
+        "level": 2,
+        "name": {
+          "local": "Mpongwe",
+          "en": "Mpongwe",
+          "slug": "mpongwe-zm102008"
+        }
+      },
+      {
+        "id": "ZM102008030",
+        "level": 3,
+        "name": {
+          "local": "Mpongwe",
+          "en": "Mpongwe",
+          "slug": "mpongwe-zm102008030"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.308",
+      "lon": "28.257"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102008030005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kashiba",
+      "en": "Kashiba",
+      "slug": "kashiba"
+    },
+    "code": {
+      "id": "ZM102008030005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102008030",
+      "level": 3,
+      "name": {
+        "local": "Mpongwe",
+        "en": "Mpongwe",
+        "slug": "mpongwe-zm102008030"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102008",
+        "level": 2,
+        "name": {
+          "local": "Mpongwe",
+          "en": "Mpongwe",
+          "slug": "mpongwe-zm102008"
+        }
+      },
+      {
+        "id": "ZM102008030",
+        "level": 3,
+        "name": {
+          "local": "Mpongwe",
+          "en": "Mpongwe",
+          "slug": "mpongwe-zm102008030"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.451",
+      "lon": "27.985"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102008030002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kasonga",
+      "en": "Kasonga",
+      "slug": "kasonga"
+    },
+    "code": {
+      "id": "ZM102008030002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102008030",
+      "level": 3,
+      "name": {
+        "local": "Mpongwe",
+        "en": "Mpongwe",
+        "slug": "mpongwe-zm102008030"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102008",
+        "level": 2,
+        "name": {
+          "local": "Mpongwe",
+          "en": "Mpongwe",
+          "slug": "mpongwe-zm102008"
+        }
+      },
+      {
+        "id": "ZM102008030",
+        "level": 3,
+        "name": {
+          "local": "Mpongwe",
+          "en": "Mpongwe",
+          "slug": "mpongwe-zm102008030"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.626",
+      "lon": "27.457"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102008030001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Luswishi",
+      "en": "Luswishi",
+      "slug": "luswishi"
+    },
+    "code": {
+      "id": "ZM102008030001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102008030",
+      "level": 3,
+      "name": {
+        "local": "Mpongwe",
+        "en": "Mpongwe",
+        "slug": "mpongwe-zm102008030"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102008",
+        "level": 2,
+        "name": {
+          "local": "Mpongwe",
+          "en": "Mpongwe",
+          "slug": "mpongwe-zm102008"
+        }
+      },
+      {
+        "id": "ZM102008030",
+        "level": 3,
+        "name": {
+          "local": "Mpongwe",
+          "en": "Mpongwe",
+          "slug": "mpongwe-zm102008030"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.569",
+      "lon": "27.068"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102008030013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mikata",
+      "en": "Mikata",
+      "slug": "mikata"
+    },
+    "code": {
+      "id": "ZM102008030013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102008030",
+      "level": 3,
+      "name": {
+        "local": "Mpongwe",
+        "en": "Mpongwe",
+        "slug": "mpongwe-zm102008030"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102008",
+        "level": 2,
+        "name": {
+          "local": "Mpongwe",
+          "en": "Mpongwe",
+          "slug": "mpongwe-zm102008"
+        }
+      },
+      {
+        "id": "ZM102008030",
+        "level": 3,
+        "name": {
+          "local": "Mpongwe",
+          "en": "Mpongwe",
+          "slug": "mpongwe-zm102008030"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.632",
+      "lon": "28.27"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102008030006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mpongwe Central",
+      "en": "Mpongwe Central",
+      "slug": "mpongwe-central"
+    },
+    "code": {
+      "id": "ZM102008030006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102008030",
+      "level": 3,
+      "name": {
+        "local": "Mpongwe",
+        "en": "Mpongwe",
+        "slug": "mpongwe-zm102008030"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102008",
+        "level": 2,
+        "name": {
+          "local": "Mpongwe",
+          "en": "Mpongwe",
+          "slug": "mpongwe-zm102008"
+        }
+      },
+      {
+        "id": "ZM102008030",
+        "level": 3,
+        "name": {
+          "local": "Mpongwe",
+          "en": "Mpongwe",
+          "slug": "mpongwe-zm102008030"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.453",
+      "lon": "28.143"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102008030003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Munkumpu",
+      "en": "Munkumpu",
+      "slug": "munkumpu"
+    },
+    "code": {
+      "id": "ZM102008030003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102008030",
+      "level": 3,
+      "name": {
+        "local": "Mpongwe",
+        "en": "Mpongwe",
+        "slug": "mpongwe-zm102008030"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102008",
+        "level": 2,
+        "name": {
+          "local": "Mpongwe",
+          "en": "Mpongwe",
+          "slug": "mpongwe-zm102008"
+        }
+      },
+      {
+        "id": "ZM102008030",
+        "level": 3,
+        "name": {
+          "local": "Mpongwe",
+          "en": "Mpongwe",
+          "slug": "mpongwe-zm102008030"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.517",
+      "lon": "27.819"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102008030015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Musofu",
+      "en": "Musofu",
+      "slug": "musofu"
+    },
+    "code": {
+      "id": "ZM102008030015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102008030",
+      "level": 3,
+      "name": {
+        "local": "Mpongwe",
+        "en": "Mpongwe",
+        "slug": "mpongwe-zm102008030"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102008",
+        "level": 2,
+        "name": {
+          "local": "Mpongwe",
+          "en": "Mpongwe",
+          "slug": "mpongwe-zm102008"
+        }
+      },
+      {
+        "id": "ZM102008030",
+        "level": 3,
+        "name": {
+          "local": "Mpongwe",
+          "en": "Mpongwe",
+          "slug": "mpongwe-zm102008030"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.826",
+      "lon": "27.995"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102008030014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nampamba",
+      "en": "Nampamba",
+      "slug": "nampamba"
+    },
+    "code": {
+      "id": "ZM102008030014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102008030",
+      "level": 3,
+      "name": {
+        "local": "Mpongwe",
+        "en": "Mpongwe",
+        "slug": "mpongwe-zm102008030"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102008",
+        "level": 2,
+        "name": {
+          "local": "Mpongwe",
+          "en": "Mpongwe",
+          "slug": "mpongwe-zm102008"
+        }
+      },
+      {
+        "id": "ZM102008030",
+        "level": 3,
+        "name": {
+          "local": "Mpongwe",
+          "en": "Mpongwe",
+          "slug": "mpongwe-zm102008030"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.643",
+      "lon": "28.12"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102008030012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ntanda",
+      "en": "Ntanda",
+      "slug": "ntanda"
+    },
+    "code": {
+      "id": "ZM102008030012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102008030",
+      "level": 3,
+      "name": {
+        "local": "Mpongwe",
+        "en": "Mpongwe",
+        "slug": "mpongwe-zm102008030"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102008",
+        "level": 2,
+        "name": {
+          "local": "Mpongwe",
+          "en": "Mpongwe",
+          "slug": "mpongwe-zm102008"
+        }
+      },
+      {
+        "id": "ZM102008030",
+        "level": 3,
+        "name": {
+          "local": "Mpongwe",
+          "en": "Mpongwe",
+          "slug": "mpongwe-zm102008030"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.763",
+      "lon": "28.225"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

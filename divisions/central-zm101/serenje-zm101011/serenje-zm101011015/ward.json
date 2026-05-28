@@ -1,0 +1,569 @@
+[
+  {
+    "id": "ZM101011015007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chisangwa",
+      "en": "Chisangwa",
+      "slug": "chisangwa"
+    },
+    "code": {
+      "id": "ZM101011015007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101011015",
+      "level": 3,
+      "name": {
+        "local": "Serenje",
+        "en": "Serenje",
+        "slug": "serenje-zm101011015"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101011",
+        "level": 2,
+        "name": {
+          "local": "Serenje",
+          "en": "Serenje",
+          "slug": "serenje-zm101011"
+        }
+      },
+      {
+        "id": "ZM101011015",
+        "level": 3,
+        "name": {
+          "local": "Serenje",
+          "en": "Serenje",
+          "slug": "serenje-zm101011015"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.251",
+      "lon": "30.156"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101011015006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ibolelo",
+      "en": "Ibolelo",
+      "slug": "ibolelo"
+    },
+    "code": {
+      "id": "ZM101011015006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101011015",
+      "level": 3,
+      "name": {
+        "local": "Serenje",
+        "en": "Serenje",
+        "slug": "serenje-zm101011015"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101011",
+        "level": 2,
+        "name": {
+          "local": "Serenje",
+          "en": "Serenje",
+          "slug": "serenje-zm101011"
+        }
+      },
+      {
+        "id": "ZM101011015",
+        "level": 3,
+        "name": {
+          "local": "Serenje",
+          "en": "Serenje",
+          "slug": "serenje-zm101011015"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.211",
+      "lon": "30.252"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101011015009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kabamba",
+      "en": "Kabamba",
+      "slug": "kabamba"
+    },
+    "code": {
+      "id": "ZM101011015009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101011015",
+      "level": 3,
+      "name": {
+        "local": "Serenje",
+        "en": "Serenje",
+        "slug": "serenje-zm101011015"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101011",
+        "level": 2,
+        "name": {
+          "local": "Serenje",
+          "en": "Serenje",
+          "slug": "serenje-zm101011"
+        }
+      },
+      {
+        "id": "ZM101011015",
+        "level": 3,
+        "name": {
+          "local": "Serenje",
+          "en": "Serenje",
+          "slug": "serenje-zm101011015"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.176",
+      "lon": "30.413"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101011015003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kashishi",
+      "en": "Kashishi",
+      "slug": "kashishi"
+    },
+    "code": {
+      "id": "ZM101011015003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101011015",
+      "level": 3,
+      "name": {
+        "local": "Serenje",
+        "en": "Serenje",
+        "slug": "serenje-zm101011015"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101011",
+        "level": 2,
+        "name": {
+          "local": "Serenje",
+          "en": "Serenje",
+          "slug": "serenje-zm101011"
+        }
+      },
+      {
+        "id": "ZM101011015",
+        "level": 3,
+        "name": {
+          "local": "Serenje",
+          "en": "Serenje",
+          "slug": "serenje-zm101011015"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.72",
+      "lon": "30.136"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101011015004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lupiya",
+      "en": "Lupiya",
+      "slug": "lupiya"
+    },
+    "code": {
+      "id": "ZM101011015004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101011015",
+      "level": 3,
+      "name": {
+        "local": "Serenje",
+        "en": "Serenje",
+        "slug": "serenje-zm101011015"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101011",
+        "level": 2,
+        "name": {
+          "local": "Serenje",
+          "en": "Serenje",
+          "slug": "serenje-zm101011"
+        }
+      },
+      {
+        "id": "ZM101011015",
+        "level": 3,
+        "name": {
+          "local": "Serenje",
+          "en": "Serenje",
+          "slug": "serenje-zm101011015"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.981",
+      "lon": "30.094"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101011015008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbaswa",
+      "en": "Mbaswa",
+      "slug": "mbaswa"
+    },
+    "code": {
+      "id": "ZM101011015008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101011015",
+      "level": 3,
+      "name": {
+        "local": "Serenje",
+        "en": "Serenje",
+        "slug": "serenje-zm101011015"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101011",
+        "level": 2,
+        "name": {
+          "local": "Serenje",
+          "en": "Serenje",
+          "slug": "serenje-zm101011"
+        }
+      },
+      {
+        "id": "ZM101011015",
+        "level": 3,
+        "name": {
+          "local": "Serenje",
+          "en": "Serenje",
+          "slug": "serenje-zm101011015"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.332",
+      "lon": "30.211"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101011015005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Milenje",
+      "en": "Milenje",
+      "slug": "milenje"
+    },
+    "code": {
+      "id": "ZM101011015005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101011015",
+      "level": 3,
+      "name": {
+        "local": "Serenje",
+        "en": "Serenje",
+        "slug": "serenje-zm101011015"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101011",
+        "level": 2,
+        "name": {
+          "local": "Serenje",
+          "en": "Serenje",
+          "slug": "serenje-zm101011"
+        }
+      },
+      {
+        "id": "ZM101011015",
+        "level": 3,
+        "name": {
+          "local": "Serenje",
+          "en": "Serenje",
+          "slug": "serenje-zm101011015"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.069",
+      "lon": "30.291"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101011015001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Muchinda",
+      "en": "Muchinda",
+      "slug": "muchinda"
+    },
+    "code": {
+      "id": "ZM101011015001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101011015",
+      "level": 3,
+      "name": {
+        "local": "Serenje",
+        "en": "Serenje",
+        "slug": "serenje-zm101011015"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101011",
+        "level": 2,
+        "name": {
+          "local": "Serenje",
+          "en": "Serenje",
+          "slug": "serenje-zm101011"
+        }
+      },
+      {
+        "id": "ZM101011015",
+        "level": 3,
+        "name": {
+          "local": "Serenje",
+          "en": "Serenje",
+          "slug": "serenje-zm101011015"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.303",
+      "lon": "29.933"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101011015002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Musangashi",
+      "en": "Musangashi",
+      "slug": "musangashi"
+    },
+    "code": {
+      "id": "ZM101011015002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101011015",
+      "level": 3,
+      "name": {
+        "local": "Serenje",
+        "en": "Serenje",
+        "slug": "serenje-zm101011015"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101011",
+        "level": 2,
+        "name": {
+          "local": "Serenje",
+          "en": "Serenje",
+          "slug": "serenje-zm101011"
+        }
+      },
+      {
+        "id": "ZM101011015",
+        "level": 3,
+        "name": {
+          "local": "Serenje",
+          "en": "Serenje",
+          "slug": "serenje-zm101011015"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.894",
+      "lon": "29.913"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

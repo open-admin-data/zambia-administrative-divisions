@@ -1,0 +1,48 @@
+{
+  "id": "ZM107006",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Mporokoso",
+    "en": "Mporokoso",
+    "slug": "mporokoso-zm107006"
+  },
+  "code": {
+    "id": "ZM107006",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM107",
+    "level": 1,
+    "name": {
+      "local": "Northern",
+      "en": "Northern",
+      "slug": "northern-zm107"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM107",
+      "level": 1,
+      "name": {
+        "local": "Northern",
+        "en": "Northern",
+        "slug": "northern-zm107"
+      }
+    }
+  ],
+  "children_count": {
+    "constituency": 1,
+    "ward": 12
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-9.463",
+    "lon": "29.931"
+  },
+  "metadata": {},
+  "source": {}
+}

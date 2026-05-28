@@ -1,0 +1,821 @@
+[
+  {
+    "id": "ZM101001002011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chaloshi",
+      "en": "Chaloshi",
+      "slug": "chaloshi"
+    },
+    "code": {
+      "id": "ZM101001002011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101001002",
+      "level": 3,
+      "name": {
+        "local": "Keembe",
+        "en": "Keembe",
+        "slug": "keembe-zm101001002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101001",
+        "level": 2,
+        "name": {
+          "local": "Chibombo",
+          "en": "Chibombo",
+          "slug": "chibombo-zm101001"
+        }
+      },
+      {
+        "id": "ZM101001002",
+        "level": 3,
+        "name": {
+          "local": "Keembe",
+          "en": "Keembe",
+          "slug": "keembe-zm101001002"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.937",
+      "lon": "28.114"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101001002012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chibombo",
+      "en": "Chibombo",
+      "slug": "chibombo"
+    },
+    "code": {
+      "id": "ZM101001002012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101001002",
+      "level": 3,
+      "name": {
+        "local": "Keembe",
+        "en": "Keembe",
+        "slug": "keembe-zm101001002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101001",
+        "level": 2,
+        "name": {
+          "local": "Chibombo",
+          "en": "Chibombo",
+          "slug": "chibombo-zm101001"
+        }
+      },
+      {
+        "id": "ZM101001002",
+        "level": 3,
+        "name": {
+          "local": "Keembe",
+          "en": "Keembe",
+          "slug": "keembe-zm101001002"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.618",
+      "lon": "28.053"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101001002013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chikobo",
+      "en": "Chikobo",
+      "slug": "chikobo"
+    },
+    "code": {
+      "id": "ZM101001002013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101001002",
+      "level": 3,
+      "name": {
+        "local": "Keembe",
+        "en": "Keembe",
+        "slug": "keembe-zm101001002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101001",
+        "level": 2,
+        "name": {
+          "local": "Chibombo",
+          "en": "Chibombo",
+          "slug": "chibombo-zm101001"
+        }
+      },
+      {
+        "id": "ZM101001002",
+        "level": 3,
+        "name": {
+          "local": "Keembe",
+          "en": "Keembe",
+          "slug": "keembe-zm101001002"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.753",
+      "lon": "28.024"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101001002018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chitanda",
+      "en": "Chitanda",
+      "slug": "chitanda"
+    },
+    "code": {
+      "id": "ZM101001002018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101001002",
+      "level": 3,
+      "name": {
+        "local": "Keembe",
+        "en": "Keembe",
+        "slug": "keembe-zm101001002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101001",
+        "level": 2,
+        "name": {
+          "local": "Chibombo",
+          "en": "Chibombo",
+          "slug": "chibombo-zm101001"
+        }
+      },
+      {
+        "id": "ZM101001002",
+        "level": 3,
+        "name": {
+          "local": "Keembe",
+          "en": "Keembe",
+          "slug": "keembe-zm101001002"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.594",
+      "lon": "27.675"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101001002020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ipongo",
+      "en": "Ipongo",
+      "slug": "ipongo"
+    },
+    "code": {
+      "id": "ZM101001002020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101001002",
+      "level": 3,
+      "name": {
+        "local": "Keembe",
+        "en": "Keembe",
+        "slug": "keembe-zm101001002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101001",
+        "level": 2,
+        "name": {
+          "local": "Chibombo",
+          "en": "Chibombo",
+          "slug": "chibombo-zm101001"
+        }
+      },
+      {
+        "id": "ZM101001002",
+        "level": 3,
+        "name": {
+          "local": "Keembe",
+          "en": "Keembe",
+          "slug": "keembe-zm101001002"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.62",
+      "lon": "27.288"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101001002021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Itumbwe",
+      "en": "Itumbwe",
+      "slug": "itumbwe"
+    },
+    "code": {
+      "id": "ZM101001002021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101001002",
+      "level": 3,
+      "name": {
+        "local": "Keembe",
+        "en": "Keembe",
+        "slug": "keembe-zm101001002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101001",
+        "level": 2,
+        "name": {
+          "local": "Chibombo",
+          "en": "Chibombo",
+          "slug": "chibombo-zm101001"
+        }
+      },
+      {
+        "id": "ZM101001002",
+        "level": 3,
+        "name": {
+          "local": "Keembe",
+          "en": "Keembe",
+          "slug": "keembe-zm101001002"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.553",
+      "lon": "27.185"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101001002014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kakoma",
+      "en": "Kakoma",
+      "slug": "kakoma"
+    },
+    "code": {
+      "id": "ZM101001002014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101001002",
+      "level": 3,
+      "name": {
+        "local": "Keembe",
+        "en": "Keembe",
+        "slug": "keembe-zm101001002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101001",
+        "level": 2,
+        "name": {
+          "local": "Chibombo",
+          "en": "Chibombo",
+          "slug": "chibombo-zm101001"
+        }
+      },
+      {
+        "id": "ZM101001002",
+        "level": 3,
+        "name": {
+          "local": "Keembe",
+          "en": "Keembe",
+          "slug": "keembe-zm101001002"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.647",
+      "lon": "27.864"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101001002010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kalola",
+      "en": "Kalola",
+      "slug": "kalola"
+    },
+    "code": {
+      "id": "ZM101001002010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101001002",
+      "level": 3,
+      "name": {
+        "local": "Keembe",
+        "en": "Keembe",
+        "slug": "keembe-zm101001002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101001",
+        "level": 2,
+        "name": {
+          "local": "Chibombo",
+          "en": "Chibombo",
+          "slug": "chibombo-zm101001"
+        }
+      },
+      {
+        "id": "ZM101001002",
+        "level": 3,
+        "name": {
+          "local": "Keembe",
+          "en": "Keembe",
+          "slug": "keembe-zm101001002"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.992",
+      "lon": "27.912"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101001002009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Keembe",
+      "en": "Keembe",
+      "slug": "keembe"
+    },
+    "code": {
+      "id": "ZM101001002009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101001002",
+      "level": 3,
+      "name": {
+        "local": "Keembe",
+        "en": "Keembe",
+        "slug": "keembe-zm101001002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101001",
+        "level": 2,
+        "name": {
+          "local": "Chibombo",
+          "en": "Chibombo",
+          "slug": "chibombo-zm101001"
+        }
+      },
+      {
+        "id": "ZM101001002",
+        "level": 3,
+        "name": {
+          "local": "Keembe",
+          "en": "Keembe",
+          "slug": "keembe-zm101001002"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.008",
+      "lon": "27.731"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101001002017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lunjofwa",
+      "en": "Lunjofwa",
+      "slug": "lunjofwa"
+    },
+    "code": {
+      "id": "ZM101001002017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101001002",
+      "level": 3,
+      "name": {
+        "local": "Keembe",
+        "en": "Keembe",
+        "slug": "keembe-zm101001002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101001",
+        "level": 2,
+        "name": {
+          "local": "Chibombo",
+          "en": "Chibombo",
+          "slug": "chibombo-zm101001"
+        }
+      },
+      {
+        "id": "ZM101001002",
+        "level": 3,
+        "name": {
+          "local": "Keembe",
+          "en": "Keembe",
+          "slug": "keembe-zm101001002"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.801",
+      "lon": "27.569"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101001002016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Malambanyama",
+      "en": "Malambanyama",
+      "slug": "malambanyama"
+    },
+    "code": {
+      "id": "ZM101001002016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101001002",
+      "level": 3,
+      "name": {
+        "local": "Keembe",
+        "en": "Keembe",
+        "slug": "keembe-zm101001002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101001",
+        "level": 2,
+        "name": {
+          "local": "Chibombo",
+          "en": "Chibombo",
+          "slug": "chibombo-zm101001"
+        }
+      },
+      {
+        "id": "ZM101001002",
+        "level": 3,
+        "name": {
+          "local": "Keembe",
+          "en": "Keembe",
+          "slug": "keembe-zm101001002"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.894",
+      "lon": "27.571"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101001002015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mashikili",
+      "en": "Mashikili",
+      "slug": "mashikili"
+    },
+    "code": {
+      "id": "ZM101001002015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101001002",
+      "level": 3,
+      "name": {
+        "local": "Keembe",
+        "en": "Keembe",
+        "slug": "keembe-zm101001002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101001",
+        "level": 2,
+        "name": {
+          "local": "Chibombo",
+          "en": "Chibombo",
+          "slug": "chibombo-zm101001"
+        }
+      },
+      {
+        "id": "ZM101001002",
+        "level": 3,
+        "name": {
+          "local": "Keembe",
+          "en": "Keembe",
+          "slug": "keembe-zm101001002"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.823",
+      "lon": "27.814"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101001002019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Muundu",
+      "en": "Muundu",
+      "slug": "muundu"
+    },
+    "code": {
+      "id": "ZM101001002019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101001002",
+      "level": 3,
+      "name": {
+        "local": "Keembe",
+        "en": "Keembe",
+        "slug": "keembe-zm101001002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101001",
+        "level": 2,
+        "name": {
+          "local": "Chibombo",
+          "en": "Chibombo",
+          "slug": "chibombo-zm101001"
+        }
+      },
+      {
+        "id": "ZM101001002",
+        "level": 3,
+        "name": {
+          "local": "Keembe",
+          "en": "Keembe",
+          "slug": "keembe-zm101001002"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.649",
+      "lon": "27.456"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

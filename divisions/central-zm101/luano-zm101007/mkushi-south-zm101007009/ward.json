@@ -1,0 +1,758 @@
+[
+  {
+    "id": "ZM101007009012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chimika",
+      "en": "Chimika",
+      "slug": "chimika"
+    },
+    "code": {
+      "id": "ZM101007009012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101007009",
+      "level": 3,
+      "name": {
+        "local": "Mkushi South",
+        "en": "Mkushi South",
+        "slug": "mkushi-south-zm101007009"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101007",
+        "level": 2,
+        "name": {
+          "local": "Luano",
+          "en": "Luano",
+          "slug": "luano-zm101007"
+        }
+      },
+      {
+        "id": "ZM101007009",
+        "level": 3,
+        "name": {
+          "local": "Mkushi South",
+          "en": "Mkushi South",
+          "slug": "mkushi-south-zm101007009"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.826",
+      "lon": "29.045"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101007009009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ching'ombe",
+      "en": "Ching'ombe",
+      "slug": "chingombe"
+    },
+    "code": {
+      "id": "ZM101007009009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101007009",
+      "level": 3,
+      "name": {
+        "local": "Mkushi South",
+        "en": "Mkushi South",
+        "slug": "mkushi-south-zm101007009"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101007",
+        "level": 2,
+        "name": {
+          "local": "Luano",
+          "en": "Luano",
+          "slug": "luano-zm101007"
+        }
+      },
+      {
+        "id": "ZM101007009",
+        "level": 3,
+        "name": {
+          "local": "Mkushi South",
+          "en": "Mkushi South",
+          "slug": "mkushi-south-zm101007009"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.328",
+      "lon": "29.976"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101007009010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chipaba",
+      "en": "Chipaba",
+      "slug": "chipaba"
+    },
+    "code": {
+      "id": "ZM101007009010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101007009",
+      "level": 3,
+      "name": {
+        "local": "Mkushi South",
+        "en": "Mkushi South",
+        "slug": "mkushi-south-zm101007009"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101007",
+        "level": 2,
+        "name": {
+          "local": "Luano",
+          "en": "Luano",
+          "slug": "luano-zm101007"
+        }
+      },
+      {
+        "id": "ZM101007009",
+        "level": 3,
+        "name": {
+          "local": "Mkushi South",
+          "en": "Mkushi South",
+          "slug": "mkushi-south-zm101007009"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.637",
+      "lon": "29.734"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101007009005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kamimbya",
+      "en": "Kamimbya",
+      "slug": "kamimbya"
+    },
+    "code": {
+      "id": "ZM101007009005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101007009",
+      "level": 3,
+      "name": {
+        "local": "Mkushi South",
+        "en": "Mkushi South",
+        "slug": "mkushi-south-zm101007009"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101007",
+        "level": 2,
+        "name": {
+          "local": "Luano",
+          "en": "Luano",
+          "slug": "luano-zm101007"
+        }
+      },
+      {
+        "id": "ZM101007009",
+        "level": 3,
+        "name": {
+          "local": "Mkushi South",
+          "en": "Mkushi South",
+          "slug": "mkushi-south-zm101007009"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.497",
+      "lon": "29.255"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101007009003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Katukutu",
+      "en": "Katukutu",
+      "slug": "katukutu"
+    },
+    "code": {
+      "id": "ZM101007009003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101007009",
+      "level": 3,
+      "name": {
+        "local": "Mkushi South",
+        "en": "Mkushi South",
+        "slug": "mkushi-south-zm101007009"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101007",
+        "level": 2,
+        "name": {
+          "local": "Luano",
+          "en": "Luano",
+          "slug": "luano-zm101007"
+        }
+      },
+      {
+        "id": "ZM101007009",
+        "level": 3,
+        "name": {
+          "local": "Mkushi South",
+          "en": "Mkushi South",
+          "slug": "mkushi-south-zm101007009"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.175",
+      "lon": "29.215"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101007009006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lundashi",
+      "en": "Lundashi",
+      "slug": "lundashi"
+    },
+    "code": {
+      "id": "ZM101007009006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101007009",
+      "level": 3,
+      "name": {
+        "local": "Mkushi South",
+        "en": "Mkushi South",
+        "slug": "mkushi-south-zm101007009"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101007",
+        "level": 2,
+        "name": {
+          "local": "Luano",
+          "en": "Luano",
+          "slug": "luano-zm101007"
+        }
+      },
+      {
+        "id": "ZM101007009",
+        "level": 3,
+        "name": {
+          "local": "Mkushi South",
+          "en": "Mkushi South",
+          "slug": "mkushi-south-zm101007009"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.525",
+      "lon": "29.473"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101007009004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lwambulu",
+      "en": "Lwambulu",
+      "slug": "lwambulu"
+    },
+    "code": {
+      "id": "ZM101007009004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101007009",
+      "level": 3,
+      "name": {
+        "local": "Mkushi South",
+        "en": "Mkushi South",
+        "slug": "mkushi-south-zm101007009"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101007",
+        "level": 2,
+        "name": {
+          "local": "Luano",
+          "en": "Luano",
+          "slug": "luano-zm101007"
+        }
+      },
+      {
+        "id": "ZM101007009",
+        "level": 3,
+        "name": {
+          "local": "Mkushi South",
+          "en": "Mkushi South",
+          "slug": "mkushi-south-zm101007009"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.458",
+      "lon": "29.175"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101007009001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mibanga",
+      "en": "Mibanga",
+      "slug": "mibanga"
+    },
+    "code": {
+      "id": "ZM101007009001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101007009",
+      "level": 3,
+      "name": {
+        "local": "Mkushi South",
+        "en": "Mkushi South",
+        "slug": "mkushi-south-zm101007009"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101007",
+        "level": 2,
+        "name": {
+          "local": "Luano",
+          "en": "Luano",
+          "slug": "luano-zm101007"
+        }
+      },
+      {
+        "id": "ZM101007009",
+        "level": 3,
+        "name": {
+          "local": "Mkushi South",
+          "en": "Mkushi South",
+          "slug": "mkushi-south-zm101007009"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.052",
+      "lon": "29.146"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101007009002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Munda",
+      "en": "Munda",
+      "slug": "munda"
+    },
+    "code": {
+      "id": "ZM101007009002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101007009",
+      "level": 3,
+      "name": {
+        "local": "Mkushi South",
+        "en": "Mkushi South",
+        "slug": "mkushi-south-zm101007009"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101007",
+        "level": 2,
+        "name": {
+          "local": "Luano",
+          "en": "Luano",
+          "slug": "luano-zm101007"
+        }
+      },
+      {
+        "id": "ZM101007009",
+        "level": 3,
+        "name": {
+          "local": "Mkushi South",
+          "en": "Mkushi South",
+          "slug": "mkushi-south-zm101007009"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.999",
+      "lon": "29.251"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101007009008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Muswishi",
+      "en": "Muswishi",
+      "slug": "muswishi"
+    },
+    "code": {
+      "id": "ZM101007009008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101007009",
+      "level": 3,
+      "name": {
+        "local": "Mkushi South",
+        "en": "Mkushi South",
+        "slug": "mkushi-south-zm101007009"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101007",
+        "level": 2,
+        "name": {
+          "local": "Luano",
+          "en": "Luano",
+          "slug": "luano-zm101007"
+        }
+      },
+      {
+        "id": "ZM101007009",
+        "level": 3,
+        "name": {
+          "local": "Mkushi South",
+          "en": "Mkushi South",
+          "slug": "mkushi-south-zm101007009"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.095",
+      "lon": "30.159"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101007009011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwalala",
+      "en": "Mwalala",
+      "slug": "mwalala"
+    },
+    "code": {
+      "id": "ZM101007009011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101007009",
+      "level": 3,
+      "name": {
+        "local": "Mkushi South",
+        "en": "Mkushi South",
+        "slug": "mkushi-south-zm101007009"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101007",
+        "level": 2,
+        "name": {
+          "local": "Luano",
+          "en": "Luano",
+          "slug": "luano-zm101007"
+        }
+      },
+      {
+        "id": "ZM101007009",
+        "level": 3,
+        "name": {
+          "local": "Mkushi South",
+          "en": "Mkushi South",
+          "slug": "mkushi-south-zm101007009"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.796",
+      "lon": "29.366"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101007009007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nkomashi",
+      "en": "Nkomashi",
+      "slug": "nkomashi"
+    },
+    "code": {
+      "id": "ZM101007009007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101007009",
+      "level": 3,
+      "name": {
+        "local": "Mkushi South",
+        "en": "Mkushi South",
+        "slug": "mkushi-south-zm101007009"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101007",
+        "level": 2,
+        "name": {
+          "local": "Luano",
+          "en": "Luano",
+          "slug": "luano-zm101007"
+        }
+      },
+      {
+        "id": "ZM101007009",
+        "level": 3,
+        "name": {
+          "local": "Mkushi South",
+          "en": "Mkushi South",
+          "slug": "mkushi-south-zm101007009"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.27",
+      "lon": "29.649"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

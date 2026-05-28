@@ -1,0 +1,569 @@
+[
+  {
+    "id": "ZM104004060015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chibote",
+      "en": "Chibote",
+      "slug": "chibote"
+    },
+    "code": {
+      "id": "ZM104004060015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104004060",
+      "level": 3,
+      "name": {
+        "local": "Pambashe",
+        "en": "Pambashe",
+        "slug": "pambashe-zm104004060"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104004",
+        "level": 2,
+        "name": {
+          "local": "Kawambwa",
+          "en": "Kawambwa",
+          "slug": "kawambwa-zm104004"
+        }
+      },
+      {
+        "id": "ZM104004060",
+        "level": 3,
+        "name": {
+          "local": "Pambashe",
+          "en": "Pambashe",
+          "slug": "pambashe-zm104004060"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.818",
+      "lon": "29.655"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104004060017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chikanda",
+      "en": "Chikanda",
+      "slug": "chikanda"
+    },
+    "code": {
+      "id": "ZM104004060017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104004060",
+      "level": 3,
+      "name": {
+        "local": "Pambashe",
+        "en": "Pambashe",
+        "slug": "pambashe-zm104004060"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104004",
+        "level": 2,
+        "name": {
+          "local": "Kawambwa",
+          "en": "Kawambwa",
+          "slug": "kawambwa-zm104004"
+        }
+      },
+      {
+        "id": "ZM104004060",
+        "level": 3,
+        "name": {
+          "local": "Pambashe",
+          "en": "Pambashe",
+          "slug": "pambashe-zm104004060"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.055",
+      "lon": "29.581"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104004060016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chimpili",
+      "en": "Chimpili",
+      "slug": "chimpili"
+    },
+    "code": {
+      "id": "ZM104004060016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104004060",
+      "level": 3,
+      "name": {
+        "local": "Pambashe",
+        "en": "Pambashe",
+        "slug": "pambashe-zm104004060"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104004",
+        "level": 2,
+        "name": {
+          "local": "Kawambwa",
+          "en": "Kawambwa",
+          "slug": "kawambwa-zm104004"
+        }
+      },
+      {
+        "id": "ZM104004060",
+        "level": 3,
+        "name": {
+          "local": "Pambashe",
+          "en": "Pambashe",
+          "slug": "pambashe-zm104004060"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.971",
+      "lon": "29.83"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104004060013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Filenge",
+      "en": "Filenge",
+      "slug": "filenge"
+    },
+    "code": {
+      "id": "ZM104004060013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104004060",
+      "level": 3,
+      "name": {
+        "local": "Pambashe",
+        "en": "Pambashe",
+        "slug": "pambashe-zm104004060"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104004",
+        "level": 2,
+        "name": {
+          "local": "Kawambwa",
+          "en": "Kawambwa",
+          "slug": "kawambwa-zm104004"
+        }
+      },
+      {
+        "id": "ZM104004060",
+        "level": 3,
+        "name": {
+          "local": "Pambashe",
+          "en": "Pambashe",
+          "slug": "pambashe-zm104004060"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.029",
+      "lon": "29.355"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104004060011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ilombe",
+      "en": "Ilombe",
+      "slug": "ilombe"
+    },
+    "code": {
+      "id": "ZM104004060011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104004060",
+      "level": 3,
+      "name": {
+        "local": "Pambashe",
+        "en": "Pambashe",
+        "slug": "pambashe-zm104004060"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104004",
+        "level": 2,
+        "name": {
+          "local": "Kawambwa",
+          "en": "Kawambwa",
+          "slug": "kawambwa-zm104004"
+        }
+      },
+      {
+        "id": "ZM104004060",
+        "level": 3,
+        "name": {
+          "local": "Pambashe",
+          "en": "Pambashe",
+          "slug": "pambashe-zm104004060"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.79",
+      "lon": "29.369"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104004060010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kabanse",
+      "en": "Kabanse",
+      "slug": "kabanse"
+    },
+    "code": {
+      "id": "ZM104004060010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104004060",
+      "level": 3,
+      "name": {
+        "local": "Pambashe",
+        "en": "Pambashe",
+        "slug": "pambashe-zm104004060"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104004",
+        "level": 2,
+        "name": {
+          "local": "Kawambwa",
+          "en": "Kawambwa",
+          "slug": "kawambwa-zm104004"
+        }
+      },
+      {
+        "id": "ZM104004060",
+        "level": 3,
+        "name": {
+          "local": "Pambashe",
+          "en": "Pambashe",
+          "slug": "pambashe-zm104004060"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.634",
+      "lon": "29.345"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104004060018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Luongo",
+      "en": "Luongo",
+      "slug": "luongo"
+    },
+    "code": {
+      "id": "ZM104004060018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104004060",
+      "level": 3,
+      "name": {
+        "local": "Pambashe",
+        "en": "Pambashe",
+        "slug": "pambashe-zm104004060"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104004",
+        "level": 2,
+        "name": {
+          "local": "Kawambwa",
+          "en": "Kawambwa",
+          "slug": "kawambwa-zm104004"
+        }
+      },
+      {
+        "id": "ZM104004060",
+        "level": 3,
+        "name": {
+          "local": "Pambashe",
+          "en": "Pambashe",
+          "slug": "pambashe-zm104004060"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.164",
+      "lon": "29.756"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104004060014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mulunda",
+      "en": "Mulunda",
+      "slug": "mulunda"
+    },
+    "code": {
+      "id": "ZM104004060014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104004060",
+      "level": 3,
+      "name": {
+        "local": "Pambashe",
+        "en": "Pambashe",
+        "slug": "pambashe-zm104004060"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104004",
+        "level": 2,
+        "name": {
+          "local": "Kawambwa",
+          "en": "Kawambwa",
+          "slug": "kawambwa-zm104004"
+        }
+      },
+      {
+        "id": "ZM104004060",
+        "level": 3,
+        "name": {
+          "local": "Pambashe",
+          "en": "Pambashe",
+          "slug": "pambashe-zm104004060"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.726",
+      "lon": "29.502"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104004060012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Pambashe",
+      "en": "Pambashe",
+      "slug": "pambashe"
+    },
+    "code": {
+      "id": "ZM104004060012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104004060",
+      "level": 3,
+      "name": {
+        "local": "Pambashe",
+        "en": "Pambashe",
+        "slug": "pambashe-zm104004060"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104004",
+        "level": 2,
+        "name": {
+          "local": "Kawambwa",
+          "en": "Kawambwa",
+          "slug": "kawambwa-zm104004"
+        }
+      },
+      {
+        "id": "ZM104004060",
+        "level": 3,
+        "name": {
+          "local": "Pambashe",
+          "en": "Pambashe",
+          "slug": "pambashe-zm104004060"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.929",
+      "lon": "29.349"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

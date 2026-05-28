@@ -1,0 +1,56 @@
+{
+  "id": "ZM106007094",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Shiwang'andu",
+    "en": "Shiwang'andu",
+    "slug": "shiwangandu-zm106007094"
+  },
+  "code": {
+    "id": "ZM106007094",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM106007",
+    "level": 2,
+    "name": {
+      "local": "Shiwang'andu",
+      "en": "Shiwang'andu",
+      "slug": "shiwangandu-zm106007"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM106",
+      "level": 1,
+      "name": {
+        "local": "Muchinga",
+        "en": "Muchinga",
+        "slug": "muchinga-zm106"
+      }
+    },
+    {
+      "id": "ZM106007",
+      "level": 2,
+      "name": {
+        "local": "Shiwang'andu",
+        "en": "Shiwang'andu",
+        "slug": "shiwangandu-zm106007"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 17
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-11.088",
+    "lon": "31.835"
+  },
+  "metadata": {},
+  "source": {}
+}

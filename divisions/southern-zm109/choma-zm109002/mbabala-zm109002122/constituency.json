@@ -1,0 +1,56 @@
+{
+  "id": "ZM109002122",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Mbabala",
+    "en": "Mbabala",
+    "slug": "mbabala-zm109002122"
+  },
+  "code": {
+    "id": "ZM109002122",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM109002",
+    "level": 2,
+    "name": {
+      "local": "Choma",
+      "en": "Choma",
+      "slug": "choma-zm109002"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM109",
+      "level": 1,
+      "name": {
+        "local": "Southern",
+        "en": "Southern",
+        "slug": "southern-zm109"
+      }
+    },
+    {
+      "id": "ZM109002",
+      "level": 2,
+      "name": {
+        "local": "Choma",
+        "en": "Choma",
+        "slug": "choma-zm109002"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 12
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-16.416",
+    "lon": "26.893"
+  },
+  "metadata": {},
+  "source": {}
+}

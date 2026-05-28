@@ -1,0 +1,758 @@
+[
+  {
+    "id": "ZM105002072003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chirundu",
+      "en": "Chirundu",
+      "slug": "chirundu"
+    },
+    "code": {
+      "id": "ZM105002072003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105002072",
+      "level": 3,
+      "name": {
+        "local": "Chirundu",
+        "en": "Chirundu",
+        "slug": "chirundu-zm105002072"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105002",
+        "level": 2,
+        "name": {
+          "local": "Chirundu",
+          "en": "Chirundu",
+          "slug": "chirundu-zm105002"
+        }
+      },
+      {
+        "id": "ZM105002072",
+        "level": 3,
+        "name": {
+          "local": "Chirundu",
+          "en": "Chirundu",
+          "slug": "chirundu-zm105002072"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.02",
+      "lon": "28.855"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105002072004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chirundu West",
+      "en": "Chirundu West",
+      "slug": "chirundu-west"
+    },
+    "code": {
+      "id": "ZM105002072004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105002072",
+      "level": 3,
+      "name": {
+        "local": "Chirundu",
+        "en": "Chirundu",
+        "slug": "chirundu-zm105002072"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105002",
+        "level": 2,
+        "name": {
+          "local": "Chirundu",
+          "en": "Chirundu",
+          "slug": "chirundu-zm105002"
+        }
+      },
+      {
+        "id": "ZM105002072",
+        "level": 3,
+        "name": {
+          "local": "Chirundu",
+          "en": "Chirundu",
+          "slug": "chirundu-zm105002072"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.019",
+      "lon": "28.812"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105002072012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ibbwemunyama",
+      "en": "Ibbwemunyama",
+      "slug": "ibbwemunyama"
+    },
+    "code": {
+      "id": "ZM105002072012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105002072",
+      "level": 3,
+      "name": {
+        "local": "Chirundu",
+        "en": "Chirundu",
+        "slug": "chirundu-zm105002072"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105002",
+        "level": 2,
+        "name": {
+          "local": "Chirundu",
+          "en": "Chirundu",
+          "slug": "chirundu-zm105002"
+        }
+      },
+      {
+        "id": "ZM105002072",
+        "level": 3,
+        "name": {
+          "local": "Chirundu",
+          "en": "Chirundu",
+          "slug": "chirundu-zm105002072"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.116",
+      "lon": "28.524"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105002072010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kanyanga",
+      "en": "Kanyanga",
+      "slug": "kanyanga"
+    },
+    "code": {
+      "id": "ZM105002072010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105002072",
+      "level": 3,
+      "name": {
+        "local": "Chirundu",
+        "en": "Chirundu",
+        "slug": "chirundu-zm105002072"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105002",
+        "level": 2,
+        "name": {
+          "local": "Chirundu",
+          "en": "Chirundu",
+          "slug": "chirundu-zm105002"
+        }
+      },
+      {
+        "id": "ZM105002072",
+        "level": 3,
+        "name": {
+          "local": "Chirundu",
+          "en": "Chirundu",
+          "slug": "chirundu-zm105002072"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.187",
+      "lon": "28.577"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105002072002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kapululira",
+      "en": "Kapululira",
+      "slug": "kapululira"
+    },
+    "code": {
+      "id": "ZM105002072002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105002072",
+      "level": 3,
+      "name": {
+        "local": "Chirundu",
+        "en": "Chirundu",
+        "slug": "chirundu-zm105002072"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105002",
+        "level": 2,
+        "name": {
+          "local": "Chirundu",
+          "en": "Chirundu",
+          "slug": "chirundu-zm105002"
+        }
+      },
+      {
+        "id": "ZM105002072",
+        "level": 3,
+        "name": {
+          "local": "Chirundu",
+          "en": "Chirundu",
+          "slug": "chirundu-zm105002072"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.991",
+      "lon": "28.817"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105002072009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lusitu",
+      "en": "Lusitu",
+      "slug": "lusitu"
+    },
+    "code": {
+      "id": "ZM105002072009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105002072",
+      "level": 3,
+      "name": {
+        "local": "Chirundu",
+        "en": "Chirundu",
+        "slug": "chirundu-zm105002072"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105002",
+        "level": 2,
+        "name": {
+          "local": "Chirundu",
+          "en": "Chirundu",
+          "slug": "chirundu-zm105002"
+        }
+      },
+      {
+        "id": "ZM105002072",
+        "level": 3,
+        "name": {
+          "local": "Chirundu",
+          "en": "Chirundu",
+          "slug": "chirundu-zm105002072"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.218",
+      "lon": "28.672"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105002072001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Musaya",
+      "en": "Musaya",
+      "slug": "musaya"
+    },
+    "code": {
+      "id": "ZM105002072001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105002072",
+      "level": 3,
+      "name": {
+        "local": "Chirundu",
+        "en": "Chirundu",
+        "slug": "chirundu-zm105002072"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105002",
+        "level": 2,
+        "name": {
+          "local": "Chirundu",
+          "en": "Chirundu",
+          "slug": "chirundu-zm105002"
+        }
+      },
+      {
+        "id": "ZM105002072",
+        "level": 3,
+        "name": {
+          "local": "Chirundu",
+          "en": "Chirundu",
+          "slug": "chirundu-zm105002072"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.975",
+      "lon": "28.645"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105002072005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mushungu",
+      "en": "Mushungu",
+      "slug": "mushungu"
+    },
+    "code": {
+      "id": "ZM105002072005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105002072",
+      "level": 3,
+      "name": {
+        "local": "Chirundu",
+        "en": "Chirundu",
+        "slug": "chirundu-zm105002072"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105002",
+        "level": 2,
+        "name": {
+          "local": "Chirundu",
+          "en": "Chirundu",
+          "slug": "chirundu-zm105002"
+        }
+      },
+      {
+        "id": "ZM105002072",
+        "level": 3,
+        "name": {
+          "local": "Chirundu",
+          "en": "Chirundu",
+          "slug": "chirundu-zm105002072"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.093",
+      "lon": "28.837"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105002072007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ng'ombe Ilede",
+      "en": "Ng'ombe Ilede",
+      "slug": "ngombe-ilede"
+    },
+    "code": {
+      "id": "ZM105002072007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105002072",
+      "level": 3,
+      "name": {
+        "local": "Chirundu",
+        "en": "Chirundu",
+        "slug": "chirundu-zm105002072"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105002",
+        "level": 2,
+        "name": {
+          "local": "Chirundu",
+          "en": "Chirundu",
+          "slug": "chirundu-zm105002"
+        }
+      },
+      {
+        "id": "ZM105002072",
+        "level": 3,
+        "name": {
+          "local": "Chirundu",
+          "en": "Chirundu",
+          "slug": "chirundu-zm105002072"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.156",
+      "lon": "28.797"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105002072006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Njame",
+      "en": "Njame",
+      "slug": "njame"
+    },
+    "code": {
+      "id": "ZM105002072006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105002072",
+      "level": 3,
+      "name": {
+        "local": "Chirundu",
+        "en": "Chirundu",
+        "slug": "chirundu-zm105002072"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105002",
+        "level": 2,
+        "name": {
+          "local": "Chirundu",
+          "en": "Chirundu",
+          "slug": "chirundu-zm105002"
+        }
+      },
+      {
+        "id": "ZM105002072",
+        "level": 3,
+        "name": {
+          "local": "Chirundu",
+          "en": "Chirundu",
+          "slug": "chirundu-zm105002072"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.099",
+      "lon": "28.759"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105002072008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nkandabwe",
+      "en": "Nkandabwe",
+      "slug": "nkandabwe"
+    },
+    "code": {
+      "id": "ZM105002072008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105002072",
+      "level": 3,
+      "name": {
+        "local": "Chirundu",
+        "en": "Chirundu",
+        "slug": "chirundu-zm105002072"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105002",
+        "level": 2,
+        "name": {
+          "local": "Chirundu",
+          "en": "Chirundu",
+          "slug": "chirundu-zm105002"
+        }
+      },
+      {
+        "id": "ZM105002072",
+        "level": 3,
+        "name": {
+          "local": "Chirundu",
+          "en": "Chirundu",
+          "slug": "chirundu-zm105002072"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.209",
+      "lon": "28.802"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105002072011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sikoongo",
+      "en": "Sikoongo",
+      "slug": "sikoongo"
+    },
+    "code": {
+      "id": "ZM105002072011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105002072",
+      "level": 3,
+      "name": {
+        "local": "Chirundu",
+        "en": "Chirundu",
+        "slug": "chirundu-zm105002072"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105002",
+        "level": 2,
+        "name": {
+          "local": "Chirundu",
+          "en": "Chirundu",
+          "slug": "chirundu-zm105002"
+        }
+      },
+      {
+        "id": "ZM105002072",
+        "level": 3,
+        "name": {
+          "local": "Chirundu",
+          "en": "Chirundu",
+          "slug": "chirundu-zm105002072"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.084",
+      "lon": "28.686"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

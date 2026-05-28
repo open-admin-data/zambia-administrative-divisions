@@ -1,0 +1,1073 @@
+[
+  {
+    "id": "ZM107002096010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chipili",
+      "en": "Chipili",
+      "slug": "chipili"
+    },
+    "code": {
+      "id": "ZM107002096010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107002096",
+      "level": 3,
+      "name": {
+        "local": "Kaputa",
+        "en": "Kaputa",
+        "slug": "kaputa-zm107002096"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107002",
+        "level": 2,
+        "name": {
+          "local": "Kaputa",
+          "en": "Kaputa",
+          "slug": "kaputa-zm107002"
+        }
+      },
+      {
+        "id": "ZM107002096",
+        "level": 3,
+        "name": {
+          "local": "Kaputa",
+          "en": "Kaputa",
+          "slug": "kaputa-zm107002096"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.618",
+      "lon": "29.641"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107002096014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chisoko",
+      "en": "Chisoko",
+      "slug": "chisoko"
+    },
+    "code": {
+      "id": "ZM107002096014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107002096",
+      "level": 3,
+      "name": {
+        "local": "Kaputa",
+        "en": "Kaputa",
+        "slug": "kaputa-zm107002096"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107002",
+        "level": 2,
+        "name": {
+          "local": "Kaputa",
+          "en": "Kaputa",
+          "slug": "kaputa-zm107002"
+        }
+      },
+      {
+        "id": "ZM107002096",
+        "level": 3,
+        "name": {
+          "local": "Kaputa",
+          "en": "Kaputa",
+          "slug": "kaputa-zm107002096"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.094",
+      "lon": "29.664"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107002096008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chitandala",
+      "en": "Chitandala",
+      "slug": "chitandala"
+    },
+    "code": {
+      "id": "ZM107002096008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107002096",
+      "level": 3,
+      "name": {
+        "local": "Kaputa",
+        "en": "Kaputa",
+        "slug": "kaputa-zm107002096"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107002",
+        "level": 2,
+        "name": {
+          "local": "Kaputa",
+          "en": "Kaputa",
+          "slug": "kaputa-zm107002"
+        }
+      },
+      {
+        "id": "ZM107002096",
+        "level": 3,
+        "name": {
+          "local": "Kaputa",
+          "en": "Kaputa",
+          "slug": "kaputa-zm107002096"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.497",
+      "lon": "29.68"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107002096013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chiyilunda",
+      "en": "Chiyilunda",
+      "slug": "chiyilunda"
+    },
+    "code": {
+      "id": "ZM107002096013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107002096",
+      "level": 3,
+      "name": {
+        "local": "Kaputa",
+        "en": "Kaputa",
+        "slug": "kaputa-zm107002096"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107002",
+        "level": 2,
+        "name": {
+          "local": "Kaputa",
+          "en": "Kaputa",
+          "slug": "kaputa-zm107002"
+        }
+      },
+      {
+        "id": "ZM107002096",
+        "level": 3,
+        "name": {
+          "local": "Kaputa",
+          "en": "Kaputa",
+          "slug": "kaputa-zm107002096"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.999",
+      "lon": "29.466"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107002096009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Choma",
+      "en": "Choma",
+      "slug": "choma"
+    },
+    "code": {
+      "id": "ZM107002096009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107002096",
+      "level": 3,
+      "name": {
+        "local": "Kaputa",
+        "en": "Kaputa",
+        "slug": "kaputa-zm107002096"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107002",
+        "level": 2,
+        "name": {
+          "local": "Kaputa",
+          "en": "Kaputa",
+          "slug": "kaputa-zm107002"
+        }
+      },
+      {
+        "id": "ZM107002096",
+        "level": 3,
+        "name": {
+          "local": "Kaputa",
+          "en": "Kaputa",
+          "slug": "kaputa-zm107002096"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.469",
+      "lon": "29.602"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107002096004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kaleulu",
+      "en": "Kaleulu",
+      "slug": "kaleulu"
+    },
+    "code": {
+      "id": "ZM107002096004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107002096",
+      "level": 3,
+      "name": {
+        "local": "Kaputa",
+        "en": "Kaputa",
+        "slug": "kaputa-zm107002096"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107002",
+        "level": 2,
+        "name": {
+          "local": "Kaputa",
+          "en": "Kaputa",
+          "slug": "kaputa-zm107002"
+        }
+      },
+      {
+        "id": "ZM107002096",
+        "level": 3,
+        "name": {
+          "local": "Kaputa",
+          "en": "Kaputa",
+          "slug": "kaputa-zm107002096"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.507",
+      "lon": "29.8"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107002096016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kalungwishi",
+      "en": "Kalungwishi",
+      "slug": "kalungwishi"
+    },
+    "code": {
+      "id": "ZM107002096016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107002096",
+      "level": 3,
+      "name": {
+        "local": "Kaputa",
+        "en": "Kaputa",
+        "slug": "kaputa-zm107002096"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107002",
+        "level": 2,
+        "name": {
+          "local": "Kaputa",
+          "en": "Kaputa",
+          "slug": "kaputa-zm107002"
+        }
+      },
+      {
+        "id": "ZM107002096",
+        "level": 3,
+        "name": {
+          "local": "Kaputa",
+          "en": "Kaputa",
+          "slug": "kaputa-zm107002096"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.069",
+      "lon": "29.296"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107002096003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kapulwa",
+      "en": "Kapulwa",
+      "slug": "kapulwa"
+    },
+    "code": {
+      "id": "ZM107002096003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107002096",
+      "level": 3,
+      "name": {
+        "local": "Kaputa",
+        "en": "Kaputa",
+        "slug": "kaputa-zm107002096"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107002",
+        "level": 2,
+        "name": {
+          "local": "Kaputa",
+          "en": "Kaputa",
+          "slug": "kaputa-zm107002"
+        }
+      },
+      {
+        "id": "ZM107002096",
+        "level": 3,
+        "name": {
+          "local": "Kaputa",
+          "en": "Kaputa",
+          "slug": "kaputa-zm107002096"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.5",
+      "lon": "29.913"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107002096012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kayamba",
+      "en": "Kayamba",
+      "slug": "kayamba"
+    },
+    "code": {
+      "id": "ZM107002096012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107002096",
+      "level": 3,
+      "name": {
+        "local": "Kaputa",
+        "en": "Kaputa",
+        "slug": "kaputa-zm107002096"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107002",
+        "level": 2,
+        "name": {
+          "local": "Kaputa",
+          "en": "Kaputa",
+          "slug": "kaputa-zm107002"
+        }
+      },
+      {
+        "id": "ZM107002096",
+        "level": 3,
+        "name": {
+          "local": "Kaputa",
+          "en": "Kaputa",
+          "slug": "kaputa-zm107002096"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.946",
+      "lon": "29.366"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107002096005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lubendwa",
+      "en": "Lubendwa",
+      "slug": "lubendwa"
+    },
+    "code": {
+      "id": "ZM107002096005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107002096",
+      "level": 3,
+      "name": {
+        "local": "Kaputa",
+        "en": "Kaputa",
+        "slug": "kaputa-zm107002096"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107002",
+        "level": 2,
+        "name": {
+          "local": "Kaputa",
+          "en": "Kaputa",
+          "slug": "kaputa-zm107002"
+        }
+      },
+      {
+        "id": "ZM107002096",
+        "level": 3,
+        "name": {
+          "local": "Kaputa",
+          "en": "Kaputa",
+          "slug": "kaputa-zm107002096"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.381",
+      "lon": "29.794"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107002096017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Luntomfwe",
+      "en": "Luntomfwe",
+      "slug": "luntomfwe"
+    },
+    "code": {
+      "id": "ZM107002096017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107002096",
+      "level": 3,
+      "name": {
+        "local": "Kaputa",
+        "en": "Kaputa",
+        "slug": "kaputa-zm107002096"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107002",
+        "level": 2,
+        "name": {
+          "local": "Kaputa",
+          "en": "Kaputa",
+          "slug": "kaputa-zm107002"
+        }
+      },
+      {
+        "id": "ZM107002096",
+        "level": 3,
+        "name": {
+          "local": "Kaputa",
+          "en": "Kaputa",
+          "slug": "kaputa-zm107002096"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.041",
+      "lon": "29.208"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107002096007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Miyonga",
+      "en": "Miyonga",
+      "slug": "miyonga"
+    },
+    "code": {
+      "id": "ZM107002096007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107002096",
+      "level": 3,
+      "name": {
+        "local": "Kaputa",
+        "en": "Kaputa",
+        "slug": "kaputa-zm107002096"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107002",
+        "level": 2,
+        "name": {
+          "local": "Kaputa",
+          "en": "Kaputa",
+          "slug": "kaputa-zm107002"
+        }
+      },
+      {
+        "id": "ZM107002096",
+        "level": 3,
+        "name": {
+          "local": "Kaputa",
+          "en": "Kaputa",
+          "slug": "kaputa-zm107002096"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.488",
+      "lon": "29.721"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107002096015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mofwe",
+      "en": "Mofwe",
+      "slug": "mofwe"
+    },
+    "code": {
+      "id": "ZM107002096015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107002096",
+      "level": 3,
+      "name": {
+        "local": "Kaputa",
+        "en": "Kaputa",
+        "slug": "kaputa-zm107002096"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107002",
+        "level": 2,
+        "name": {
+          "local": "Kaputa",
+          "en": "Kaputa",
+          "slug": "kaputa-zm107002"
+        }
+      },
+      {
+        "id": "ZM107002096",
+        "level": 3,
+        "name": {
+          "local": "Kaputa",
+          "en": "Kaputa",
+          "slug": "kaputa-zm107002096"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.182",
+      "lon": "29.465"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107002096006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mowa",
+      "en": "Mowa",
+      "slug": "mowa"
+    },
+    "code": {
+      "id": "ZM107002096006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107002096",
+      "level": 3,
+      "name": {
+        "local": "Kaputa",
+        "en": "Kaputa",
+        "slug": "kaputa-zm107002096"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107002",
+        "level": 2,
+        "name": {
+          "local": "Kaputa",
+          "en": "Kaputa",
+          "slug": "kaputa-zm107002"
+        }
+      },
+      {
+        "id": "ZM107002096",
+        "level": 3,
+        "name": {
+          "local": "Kaputa",
+          "en": "Kaputa",
+          "slug": "kaputa-zm107002096"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.414",
+      "lon": "29.683"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107002096001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Munkonge",
+      "en": "Munkonge",
+      "slug": "munkonge"
+    },
+    "code": {
+      "id": "ZM107002096001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107002096",
+      "level": 3,
+      "name": {
+        "local": "Kaputa",
+        "en": "Kaputa",
+        "slug": "kaputa-zm107002096"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107002",
+        "level": 2,
+        "name": {
+          "local": "Kaputa",
+          "en": "Kaputa",
+          "slug": "kaputa-zm107002"
+        }
+      },
+      {
+        "id": "ZM107002096",
+        "level": 3,
+        "name": {
+          "local": "Kaputa",
+          "en": "Kaputa",
+          "slug": "kaputa-zm107002096"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.414",
+      "lon": "30.07"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107002096002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwawe",
+      "en": "Mwawe",
+      "slug": "mwawe"
+    },
+    "code": {
+      "id": "ZM107002096002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107002096",
+      "level": 3,
+      "name": {
+        "local": "Kaputa",
+        "en": "Kaputa",
+        "slug": "kaputa-zm107002096"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107002",
+        "level": 2,
+        "name": {
+          "local": "Kaputa",
+          "en": "Kaputa",
+          "slug": "kaputa-zm107002"
+        }
+      },
+      {
+        "id": "ZM107002096",
+        "level": 3,
+        "name": {
+          "local": "Kaputa",
+          "en": "Kaputa",
+          "slug": "kaputa-zm107002096"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.403",
+      "lon": "29.91"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107002096011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nkonta",
+      "en": "Nkonta",
+      "slug": "nkonta"
+    },
+    "code": {
+      "id": "ZM107002096011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107002096",
+      "level": 3,
+      "name": {
+        "local": "Kaputa",
+        "en": "Kaputa",
+        "slug": "kaputa-zm107002096"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107002",
+        "level": 2,
+        "name": {
+          "local": "Kaputa",
+          "en": "Kaputa",
+          "slug": "kaputa-zm107002"
+        }
+      },
+      {
+        "id": "ZM107002096",
+        "level": 3,
+        "name": {
+          "local": "Kaputa",
+          "en": "Kaputa",
+          "slug": "kaputa-zm107002096"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.797",
+      "lon": "29.474"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

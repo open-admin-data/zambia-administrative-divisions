@@ -1,0 +1,884 @@
+[
+  {
+    "id": "ZM101005007025",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chirwa",
+      "en": "Chirwa",
+      "slug": "chirwa"
+    },
+    "code": {
+      "id": "ZM101005007025",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101005007",
+      "level": 3,
+      "name": {
+        "local": "Kabwe Central",
+        "en": "Kabwe Central",
+        "slug": "kabwe-central-zm101005007"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101005",
+        "level": 2,
+        "name": {
+          "local": "Kabwe",
+          "en": "Kabwe",
+          "slug": "kabwe-zm101005"
+        }
+      },
+      {
+        "id": "ZM101005007",
+        "level": 3,
+        "name": {
+          "local": "Kabwe Central",
+          "en": "Kabwe Central",
+          "slug": "kabwe-central-zm101005007"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.458",
+      "lon": "28.454"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101005007029",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "David Ramushu",
+      "en": "David Ramushu",
+      "slug": "david-ramushu"
+    },
+    "code": {
+      "id": "ZM101005007029",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101005007",
+      "level": 3,
+      "name": {
+        "local": "Kabwe Central",
+        "en": "Kabwe Central",
+        "slug": "kabwe-central-zm101005007"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101005",
+        "level": 2,
+        "name": {
+          "local": "Kabwe",
+          "en": "Kabwe",
+          "slug": "kabwe-zm101005"
+        }
+      },
+      {
+        "id": "ZM101005007",
+        "level": 3,
+        "name": {
+          "local": "Kabwe Central",
+          "en": "Kabwe Central",
+          "slug": "kabwe-central-zm101005007"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.461",
+      "lon": "28.412"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101005007027",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Highridge",
+      "en": "Highridge",
+      "slug": "highridge"
+    },
+    "code": {
+      "id": "ZM101005007027",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101005007",
+      "level": 3,
+      "name": {
+        "local": "Kabwe Central",
+        "en": "Kabwe Central",
+        "slug": "kabwe-central-zm101005007"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101005",
+        "level": 2,
+        "name": {
+          "local": "Kabwe",
+          "en": "Kabwe",
+          "slug": "kabwe-zm101005"
+        }
+      },
+      {
+        "id": "ZM101005007",
+        "level": 3,
+        "name": {
+          "local": "Kabwe Central",
+          "en": "Kabwe Central",
+          "slug": "kabwe-central-zm101005007"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.447",
+      "lon": "28.463"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101005007028",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Justine Kabwe",
+      "en": "Justine Kabwe",
+      "slug": "justine-kabwe"
+    },
+    "code": {
+      "id": "ZM101005007028",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101005007",
+      "level": 3,
+      "name": {
+        "local": "Kabwe Central",
+        "en": "Kabwe Central",
+        "slug": "kabwe-central-zm101005007"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101005",
+        "level": 2,
+        "name": {
+          "local": "Kabwe",
+          "en": "Kabwe",
+          "slug": "kabwe-zm101005"
+        }
+      },
+      {
+        "id": "ZM101005007",
+        "level": 3,
+        "name": {
+          "local": "Kabwe Central",
+          "en": "Kabwe Central",
+          "slug": "kabwe-central-zm101005007"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.452",
+      "lon": "28.429"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101005007018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kalonga",
+      "en": "Kalonga",
+      "slug": "kalonga"
+    },
+    "code": {
+      "id": "ZM101005007018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101005007",
+      "level": 3,
+      "name": {
+        "local": "Kabwe Central",
+        "en": "Kabwe Central",
+        "slug": "kabwe-central-zm101005007"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101005",
+        "level": 2,
+        "name": {
+          "local": "Kabwe",
+          "en": "Kabwe",
+          "slug": "kabwe-zm101005"
+        }
+      },
+      {
+        "id": "ZM101005007",
+        "level": 3,
+        "name": {
+          "local": "Kabwe Central",
+          "en": "Kabwe Central",
+          "slug": "kabwe-central-zm101005007"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.427",
+      "lon": "28.475"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101005007020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kaputula",
+      "en": "Kaputula",
+      "slug": "kaputula"
+    },
+    "code": {
+      "id": "ZM101005007020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101005007",
+      "level": 3,
+      "name": {
+        "local": "Kabwe Central",
+        "en": "Kabwe Central",
+        "slug": "kabwe-central-zm101005007"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101005",
+        "level": 2,
+        "name": {
+          "local": "Kabwe",
+          "en": "Kabwe",
+          "slug": "kabwe-zm101005"
+        }
+      },
+      {
+        "id": "ZM101005007",
+        "level": 3,
+        "name": {
+          "local": "Kabwe Central",
+          "en": "Kabwe Central",
+          "slug": "kabwe-central-zm101005007"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.396",
+      "lon": "28.472"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101005007024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Katondo",
+      "en": "Katondo",
+      "slug": "katondo"
+    },
+    "code": {
+      "id": "ZM101005007024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101005007",
+      "level": 3,
+      "name": {
+        "local": "Kabwe Central",
+        "en": "Kabwe Central",
+        "slug": "kabwe-central-zm101005007"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101005",
+        "level": 2,
+        "name": {
+          "local": "Kabwe",
+          "en": "Kabwe",
+          "slug": "kabwe-zm101005"
+        }
+      },
+      {
+        "id": "ZM101005007",
+        "level": 3,
+        "name": {
+          "local": "Kabwe Central",
+          "en": "Kabwe Central",
+          "slug": "kabwe-central-zm101005007"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.462",
+      "lon": "28.462"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101005007016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Luangwa",
+      "en": "Luangwa",
+      "slug": "luangwa"
+    },
+    "code": {
+      "id": "ZM101005007016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101005007",
+      "level": 3,
+      "name": {
+        "local": "Kabwe Central",
+        "en": "Kabwe Central",
+        "slug": "kabwe-central-zm101005007"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101005",
+        "level": 2,
+        "name": {
+          "local": "Kabwe",
+          "en": "Kabwe",
+          "slug": "kabwe-zm101005"
+        }
+      },
+      {
+        "id": "ZM101005007",
+        "level": 3,
+        "name": {
+          "local": "Kabwe Central",
+          "en": "Kabwe Central",
+          "slug": "kabwe-central-zm101005007"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.429",
+      "lon": "28.433"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101005007022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Luansase",
+      "en": "Luansase",
+      "slug": "luansase"
+    },
+    "code": {
+      "id": "ZM101005007022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101005007",
+      "level": 3,
+      "name": {
+        "local": "Kabwe Central",
+        "en": "Kabwe Central",
+        "slug": "kabwe-central-zm101005007"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101005",
+        "level": 2,
+        "name": {
+          "local": "Kabwe",
+          "en": "Kabwe",
+          "slug": "kabwe-zm101005"
+        }
+      },
+      {
+        "id": "ZM101005007",
+        "level": 3,
+        "name": {
+          "local": "Kabwe Central",
+          "en": "Kabwe Central",
+          "slug": "kabwe-central-zm101005007"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.5",
+      "lon": "28.533"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101005007017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lukanga",
+      "en": "Lukanga",
+      "slug": "lukanga"
+    },
+    "code": {
+      "id": "ZM101005007017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101005007",
+      "level": 3,
+      "name": {
+        "local": "Kabwe Central",
+        "en": "Kabwe Central",
+        "slug": "kabwe-central-zm101005007"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101005",
+        "level": 2,
+        "name": {
+          "local": "Kabwe",
+          "en": "Kabwe",
+          "slug": "kabwe-zm101005"
+        }
+      },
+      {
+        "id": "ZM101005007",
+        "level": 3,
+        "name": {
+          "local": "Kabwe Central",
+          "en": "Kabwe Central",
+          "slug": "kabwe-central-zm101005007"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.428",
+      "lon": "28.452"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101005007021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mpima",
+      "en": "Mpima",
+      "slug": "mpima"
+    },
+    "code": {
+      "id": "ZM101005007021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101005007",
+      "level": 3,
+      "name": {
+        "local": "Kabwe Central",
+        "en": "Kabwe Central",
+        "slug": "kabwe-central-zm101005007"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101005",
+        "level": 2,
+        "name": {
+          "local": "Kabwe",
+          "en": "Kabwe",
+          "slug": "kabwe-zm101005"
+        }
+      },
+      {
+        "id": "ZM101005007",
+        "level": 3,
+        "name": {
+          "local": "Kabwe Central",
+          "en": "Kabwe Central",
+          "slug": "kabwe-central-zm101005007"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.365",
+      "lon": "28.546"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101005007019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nakoli",
+      "en": "Nakoli",
+      "slug": "nakoli"
+    },
+    "code": {
+      "id": "ZM101005007019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101005007",
+      "level": 3,
+      "name": {
+        "local": "Kabwe Central",
+        "en": "Kabwe Central",
+        "slug": "kabwe-central-zm101005007"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101005",
+        "level": 2,
+        "name": {
+          "local": "Kabwe",
+          "en": "Kabwe",
+          "slug": "kabwe-zm101005"
+        }
+      },
+      {
+        "id": "ZM101005007",
+        "level": 3,
+        "name": {
+          "local": "Kabwe Central",
+          "en": "Kabwe Central",
+          "slug": "kabwe-central-zm101005007"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.405",
+      "lon": "28.45"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101005007026",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Njanji",
+      "en": "Njanji",
+      "slug": "njanji"
+    },
+    "code": {
+      "id": "ZM101005007026",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101005007",
+      "level": 3,
+      "name": {
+        "local": "Kabwe Central",
+        "en": "Kabwe Central",
+        "slug": "kabwe-central-zm101005007"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101005",
+        "level": 2,
+        "name": {
+          "local": "Kabwe",
+          "en": "Kabwe",
+          "slug": "kabwe-zm101005"
+        }
+      },
+      {
+        "id": "ZM101005007",
+        "level": 3,
+        "name": {
+          "local": "Kabwe Central",
+          "en": "Kabwe Central",
+          "slug": "kabwe-central-zm101005007"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.458",
+      "lon": "28.446"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101005007023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Waya",
+      "en": "Waya",
+      "slug": "waya"
+    },
+    "code": {
+      "id": "ZM101005007023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101005007",
+      "level": 3,
+      "name": {
+        "local": "Kabwe Central",
+        "en": "Kabwe Central",
+        "slug": "kabwe-central-zm101005007"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101005",
+        "level": 2,
+        "name": {
+          "local": "Kabwe",
+          "en": "Kabwe",
+          "slug": "kabwe-zm101005"
+        }
+      },
+      {
+        "id": "ZM101005007",
+        "level": 3,
+        "name": {
+          "local": "Kabwe Central",
+          "en": "Kabwe Central",
+          "slug": "kabwe-central-zm101005007"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.493",
+      "lon": "28.479"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

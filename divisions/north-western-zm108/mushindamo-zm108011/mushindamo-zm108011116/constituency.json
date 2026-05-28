@@ -1,0 +1,56 @@
+{
+  "id": "ZM108011116",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Mushindamo",
+    "en": "Mushindamo",
+    "slug": "mushindamo-zm108011116"
+  },
+  "code": {
+    "id": "ZM108011116",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM108011",
+    "level": 2,
+    "name": {
+      "local": "Mushindamo",
+      "en": "Mushindamo",
+      "slug": "mushindamo-zm108011"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM108",
+      "level": 1,
+      "name": {
+        "local": "North-Western",
+        "en": "North-Western",
+        "slug": "north-western-zm108"
+      }
+    },
+    {
+      "id": "ZM108011",
+      "level": 2,
+      "name": {
+        "local": "Mushindamo",
+        "en": "Mushindamo",
+        "slug": "mushindamo-zm108011"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-12.5",
+    "lon": "26.836"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,1073 @@
+[
+  {
+    "id": "ZM107007105002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chibulula",
+      "en": "Chibulula",
+      "slug": "chibulula"
+    },
+    "code": {
+      "id": "ZM107007105002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107007105",
+      "level": 3,
+      "name": {
+        "local": "Mpulungu",
+        "en": "Mpulungu",
+        "slug": "mpulungu-zm107007105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107007",
+        "level": 2,
+        "name": {
+          "local": "Mpulungu",
+          "en": "Mpulungu",
+          "slug": "mpulungu-zm107007"
+        }
+      },
+      {
+        "id": "ZM107007105",
+        "level": 3,
+        "name": {
+          "local": "Mpulungu",
+          "en": "Mpulungu",
+          "slug": "mpulungu-zm107007105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.734",
+      "lon": "31.013"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107007105005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chilumba",
+      "en": "Chilumba",
+      "slug": "chilumba"
+    },
+    "code": {
+      "id": "ZM107007105005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107007105",
+      "level": 3,
+      "name": {
+        "local": "Mpulungu",
+        "en": "Mpulungu",
+        "slug": "mpulungu-zm107007105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107007",
+        "level": 2,
+        "name": {
+          "local": "Mpulungu",
+          "en": "Mpulungu",
+          "slug": "mpulungu-zm107007"
+        }
+      },
+      {
+        "id": "ZM107007105",
+        "level": 3,
+        "name": {
+          "local": "Mpulungu",
+          "en": "Mpulungu",
+          "slug": "mpulungu-zm107007105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.653",
+      "lon": "31.211"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107007105015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chisha",
+      "en": "Chisha",
+      "slug": "chisha"
+    },
+    "code": {
+      "id": "ZM107007105015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107007105",
+      "level": 3,
+      "name": {
+        "local": "Mpulungu",
+        "en": "Mpulungu",
+        "slug": "mpulungu-zm107007105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107007",
+        "level": 2,
+        "name": {
+          "local": "Mpulungu",
+          "en": "Mpulungu",
+          "slug": "mpulungu-zm107007"
+        }
+      },
+      {
+        "id": "ZM107007105",
+        "level": 3,
+        "name": {
+          "local": "Mpulungu",
+          "en": "Mpulungu",
+          "slug": "mpulungu-zm107007105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.256",
+      "lon": "30.754"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107007105012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chitimbwa",
+      "en": "Chitimbwa",
+      "slug": "chitimbwa"
+    },
+    "code": {
+      "id": "ZM107007105012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107007105",
+      "level": 3,
+      "name": {
+        "local": "Mpulungu",
+        "en": "Mpulungu",
+        "slug": "mpulungu-zm107007105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107007",
+        "level": 2,
+        "name": {
+          "local": "Mpulungu",
+          "en": "Mpulungu",
+          "slug": "mpulungu-zm107007"
+        }
+      },
+      {
+        "id": "ZM107007105",
+        "level": 3,
+        "name": {
+          "local": "Mpulungu",
+          "en": "Mpulungu",
+          "slug": "mpulungu-zm107007105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.879",
+      "lon": "30.827"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107007105006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Isoko",
+      "en": "Isoko",
+      "slug": "isoko"
+    },
+    "code": {
+      "id": "ZM107007105006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107007105",
+      "level": 3,
+      "name": {
+        "local": "Mpulungu",
+        "en": "Mpulungu",
+        "slug": "mpulungu-zm107007105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107007",
+        "level": 2,
+        "name": {
+          "local": "Mpulungu",
+          "en": "Mpulungu",
+          "slug": "mpulungu-zm107007"
+        }
+      },
+      {
+        "id": "ZM107007105",
+        "level": 3,
+        "name": {
+          "local": "Mpulungu",
+          "en": "Mpulungu",
+          "slug": "mpulungu-zm107007105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.799",
+      "lon": "31.253"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107007105017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Isunga",
+      "en": "Isunga",
+      "slug": "isunga"
+    },
+    "code": {
+      "id": "ZM107007105017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107007105",
+      "level": 3,
+      "name": {
+        "local": "Mpulungu",
+        "en": "Mpulungu",
+        "slug": "mpulungu-zm107007105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107007",
+        "level": 2,
+        "name": {
+          "local": "Mpulungu",
+          "en": "Mpulungu",
+          "slug": "mpulungu-zm107007"
+        }
+      },
+      {
+        "id": "ZM107007105",
+        "level": 3,
+        "name": {
+          "local": "Mpulungu",
+          "en": "Mpulungu",
+          "slug": "mpulungu-zm107007105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.586",
+      "lon": "30.826"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107007105010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Itimbwe",
+      "en": "Itimbwe",
+      "slug": "itimbwe"
+    },
+    "code": {
+      "id": "ZM107007105010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107007105",
+      "level": 3,
+      "name": {
+        "local": "Mpulungu",
+        "en": "Mpulungu",
+        "slug": "mpulungu-zm107007105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107007",
+        "level": 2,
+        "name": {
+          "local": "Mpulungu",
+          "en": "Mpulungu",
+          "slug": "mpulungu-zm107007"
+        }
+      },
+      {
+        "id": "ZM107007105",
+        "level": 3,
+        "name": {
+          "local": "Mpulungu",
+          "en": "Mpulungu",
+          "slug": "mpulungu-zm107007105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.001",
+      "lon": "30.497"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107007105009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Iyendwe",
+      "en": "Iyendwe",
+      "slug": "iyendwe"
+    },
+    "code": {
+      "id": "ZM107007105009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107007105",
+      "level": 3,
+      "name": {
+        "local": "Mpulungu",
+        "en": "Mpulungu",
+        "slug": "mpulungu-zm107007105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107007",
+        "level": 2,
+        "name": {
+          "local": "Mpulungu",
+          "en": "Mpulungu",
+          "slug": "mpulungu-zm107007"
+        }
+      },
+      {
+        "id": "ZM107007105",
+        "level": 3,
+        "name": {
+          "local": "Mpulungu",
+          "en": "Mpulungu",
+          "slug": "mpulungu-zm107007105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.765",
+      "lon": "30.5"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107007105001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kapembwa",
+      "en": "Kapembwa",
+      "slug": "kapembwa"
+    },
+    "code": {
+      "id": "ZM107007105001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107007105",
+      "level": 3,
+      "name": {
+        "local": "Mpulungu",
+        "en": "Mpulungu",
+        "slug": "mpulungu-zm107007105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107007",
+        "level": 2,
+        "name": {
+          "local": "Mpulungu",
+          "en": "Mpulungu",
+          "slug": "mpulungu-zm107007"
+        }
+      },
+      {
+        "id": "ZM107007105",
+        "level": 3,
+        "name": {
+          "local": "Mpulungu",
+          "en": "Mpulungu",
+          "slug": "mpulungu-zm107007105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.534",
+      "lon": "30.773"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107007105016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lwambazi",
+      "en": "Lwambazi",
+      "slug": "lwambazi"
+    },
+    "code": {
+      "id": "ZM107007105016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107007105",
+      "level": 3,
+      "name": {
+        "local": "Mpulungu",
+        "en": "Mpulungu",
+        "slug": "mpulungu-zm107007105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107007",
+        "level": 2,
+        "name": {
+          "local": "Mpulungu",
+          "en": "Mpulungu",
+          "slug": "mpulungu-zm107007"
+        }
+      },
+      {
+        "id": "ZM107007105",
+        "level": 3,
+        "name": {
+          "local": "Mpulungu",
+          "en": "Mpulungu",
+          "slug": "mpulungu-zm107007105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.323",
+      "lon": "31.127"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107007105007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mankonga",
+      "en": "Mankonga",
+      "slug": "mankonga"
+    },
+    "code": {
+      "id": "ZM107007105007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107007105",
+      "level": 3,
+      "name": {
+        "local": "Mpulungu",
+        "en": "Mpulungu",
+        "slug": "mpulungu-zm107007105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107007",
+        "level": 2,
+        "name": {
+          "local": "Mpulungu",
+          "en": "Mpulungu",
+          "slug": "mpulungu-zm107007"
+        }
+      },
+      {
+        "id": "ZM107007105",
+        "level": 3,
+        "name": {
+          "local": "Mpulungu",
+          "en": "Mpulungu",
+          "slug": "mpulungu-zm107007105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.832",
+      "lon": "31.125"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107007105003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mpulungu Central",
+      "en": "Mpulungu Central",
+      "slug": "mpulungu-central"
+    },
+    "code": {
+      "id": "ZM107007105003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107007105",
+      "level": 3,
+      "name": {
+        "local": "Mpulungu",
+        "en": "Mpulungu",
+        "slug": "mpulungu-zm107007105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107007",
+        "level": 2,
+        "name": {
+          "local": "Mpulungu",
+          "en": "Mpulungu",
+          "slug": "mpulungu-zm107007"
+        }
+      },
+      {
+        "id": "ZM107007105",
+        "level": 3,
+        "name": {
+          "local": "Mpulungu",
+          "en": "Mpulungu",
+          "slug": "mpulungu-zm107007105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.701",
+      "lon": "31.099"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107007105011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mumila",
+      "en": "Mumila",
+      "slug": "mumila"
+    },
+    "code": {
+      "id": "ZM107007105011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107007105",
+      "level": 3,
+      "name": {
+        "local": "Mpulungu",
+        "en": "Mpulungu",
+        "slug": "mpulungu-zm107007105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107007",
+        "level": 2,
+        "name": {
+          "local": "Mpulungu",
+          "en": "Mpulungu",
+          "slug": "mpulungu-zm107007"
+        }
+      },
+      {
+        "id": "ZM107007105",
+        "level": 3,
+        "name": {
+          "local": "Mpulungu",
+          "en": "Mpulungu",
+          "slug": "mpulungu-zm107007105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.937",
+      "lon": "30.704"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107007105013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Musengenzi",
+      "en": "Musengenzi",
+      "slug": "musengenzi"
+    },
+    "code": {
+      "id": "ZM107007105013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107007105",
+      "level": 3,
+      "name": {
+        "local": "Mpulungu",
+        "en": "Mpulungu",
+        "slug": "mpulungu-zm107007105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107007",
+        "level": 2,
+        "name": {
+          "local": "Mpulungu",
+          "en": "Mpulungu",
+          "slug": "mpulungu-zm107007"
+        }
+      },
+      {
+        "id": "ZM107007105",
+        "level": 3,
+        "name": {
+          "local": "Mpulungu",
+          "en": "Mpulungu",
+          "slug": "mpulungu-zm107007105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.942",
+      "lon": "30.975"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107007105004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Namukale",
+      "en": "Namukale",
+      "slug": "namukale"
+    },
+    "code": {
+      "id": "ZM107007105004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107007105",
+      "level": 3,
+      "name": {
+        "local": "Mpulungu",
+        "en": "Mpulungu",
+        "slug": "mpulungu-zm107007105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107007",
+        "level": 2,
+        "name": {
+          "local": "Mpulungu",
+          "en": "Mpulungu",
+          "slug": "mpulungu-zm107007"
+        }
+      },
+      {
+        "id": "ZM107007105",
+        "level": 3,
+        "name": {
+          "local": "Mpulungu",
+          "en": "Mpulungu",
+          "slug": "mpulungu-zm107007105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.689",
+      "lon": "31.171"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107007105008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Tanganyika",
+      "en": "Tanganyika",
+      "slug": "tanganyika"
+    },
+    "code": {
+      "id": "ZM107007105008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107007105",
+      "level": 3,
+      "name": {
+        "local": "Mpulungu",
+        "en": "Mpulungu",
+        "slug": "mpulungu-zm107007105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107007",
+        "level": 2,
+        "name": {
+          "local": "Mpulungu",
+          "en": "Mpulungu",
+          "slug": "mpulungu-zm107007"
+        }
+      },
+      {
+        "id": "ZM107007105",
+        "level": 3,
+        "name": {
+          "local": "Mpulungu",
+          "en": "Mpulungu",
+          "slug": "mpulungu-zm107007105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.777",
+      "lon": "31.108"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107007105014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Vyamba",
+      "en": "Vyamba",
+      "slug": "vyamba"
+    },
+    "code": {
+      "id": "ZM107007105014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107007105",
+      "level": 3,
+      "name": {
+        "local": "Mpulungu",
+        "en": "Mpulungu",
+        "slug": "mpulungu-zm107007105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107007",
+        "level": 2,
+        "name": {
+          "local": "Mpulungu",
+          "en": "Mpulungu",
+          "slug": "mpulungu-zm107007"
+        }
+      },
+      {
+        "id": "ZM107007105",
+        "level": 3,
+        "name": {
+          "local": "Mpulungu",
+          "en": "Mpulungu",
+          "slug": "mpulungu-zm107007105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.998",
+      "lon": "31.093"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

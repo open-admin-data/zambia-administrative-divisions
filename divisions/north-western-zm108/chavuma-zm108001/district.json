@@ -1,0 +1,48 @@
+{
+  "id": "ZM108001",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Chavuma",
+    "en": "Chavuma",
+    "slug": "chavuma-zm108001"
+  },
+  "code": {
+    "id": "ZM108001",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM108",
+    "level": 1,
+    "name": {
+      "local": "North-Western",
+      "en": "North-Western",
+      "slug": "north-western-zm108"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM108",
+      "level": 1,
+      "name": {
+        "local": "North-Western",
+        "en": "North-Western",
+        "slug": "north-western-zm108"
+      }
+    }
+  ],
+  "children_count": {
+    "constituency": 1,
+    "ward": 15
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-13.293",
+    "lon": "22.32"
+  },
+  "metadata": {},
+  "source": {}
+}

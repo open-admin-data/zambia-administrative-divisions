@@ -1,0 +1,317 @@
+[
+  {
+    "id": "ZM103007050017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kanyanga",
+      "en": "Kanyanga",
+      "slug": "kanyanga"
+    },
+    "code": {
+      "id": "ZM103007050017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103007050",
+      "level": 3,
+      "name": {
+        "local": "Kaumbwe",
+        "en": "Kaumbwe",
+        "slug": "kaumbwe-zm103007050"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103007",
+        "level": 2,
+        "name": {
+          "local": "Petauke",
+          "en": "Petauke",
+          "slug": "petauke-zm103007"
+        }
+      },
+      {
+        "id": "ZM103007050",
+        "level": 3,
+        "name": {
+          "local": "Kaumbwe",
+          "en": "Kaumbwe",
+          "slug": "kaumbwe-zm103007050"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.544",
+      "lon": "31.121"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103007050015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kaumbwe",
+      "en": "Kaumbwe",
+      "slug": "kaumbwe"
+    },
+    "code": {
+      "id": "ZM103007050015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103007050",
+      "level": 3,
+      "name": {
+        "local": "Kaumbwe",
+        "en": "Kaumbwe",
+        "slug": "kaumbwe-zm103007050"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103007",
+        "level": 2,
+        "name": {
+          "local": "Petauke",
+          "en": "Petauke",
+          "slug": "petauke-zm103007"
+        }
+      },
+      {
+        "id": "ZM103007050",
+        "level": 3,
+        "name": {
+          "local": "Kaumbwe",
+          "en": "Kaumbwe",
+          "slug": "kaumbwe-zm103007050"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.575",
+      "lon": "31.335"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103007050014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lusinde",
+      "en": "Lusinde",
+      "slug": "lusinde"
+    },
+    "code": {
+      "id": "ZM103007050014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103007050",
+      "level": 3,
+      "name": {
+        "local": "Kaumbwe",
+        "en": "Kaumbwe",
+        "slug": "kaumbwe-zm103007050"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103007",
+        "level": 2,
+        "name": {
+          "local": "Petauke",
+          "en": "Petauke",
+          "slug": "petauke-zm103007"
+        }
+      },
+      {
+        "id": "ZM103007050",
+        "level": 3,
+        "name": {
+          "local": "Kaumbwe",
+          "en": "Kaumbwe",
+          "slug": "kaumbwe-zm103007050"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.55",
+      "lon": "31.48"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103007050016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Manjazi",
+      "en": "Manjazi",
+      "slug": "manjazi"
+    },
+    "code": {
+      "id": "ZM103007050016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103007050",
+      "level": 3,
+      "name": {
+        "local": "Kaumbwe",
+        "en": "Kaumbwe",
+        "slug": "kaumbwe-zm103007050"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103007",
+        "level": 2,
+        "name": {
+          "local": "Petauke",
+          "en": "Petauke",
+          "slug": "petauke-zm103007"
+        }
+      },
+      {
+        "id": "ZM103007050",
+        "level": 3,
+        "name": {
+          "local": "Kaumbwe",
+          "en": "Kaumbwe",
+          "slug": "kaumbwe-zm103007050"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.606",
+      "lon": "31.221"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103007050018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Manyane",
+      "en": "Manyane",
+      "slug": "manyane"
+    },
+    "code": {
+      "id": "ZM103007050018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103007050",
+      "level": 3,
+      "name": {
+        "local": "Kaumbwe",
+        "en": "Kaumbwe",
+        "slug": "kaumbwe-zm103007050"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103007",
+        "level": 2,
+        "name": {
+          "local": "Petauke",
+          "en": "Petauke",
+          "slug": "petauke-zm103007"
+        }
+      },
+      {
+        "id": "ZM103007050",
+        "level": 3,
+        "name": {
+          "local": "Kaumbwe",
+          "en": "Kaumbwe",
+          "slug": "kaumbwe-zm103007050"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.665",
+      "lon": "31.125"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

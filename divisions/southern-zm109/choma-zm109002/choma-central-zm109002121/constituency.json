@@ -1,0 +1,56 @@
+{
+  "id": "ZM109002121",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Choma Central",
+    "en": "Choma Central",
+    "slug": "choma-central-zm109002121"
+  },
+  "code": {
+    "id": "ZM109002121",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM109002",
+    "level": 2,
+    "name": {
+      "local": "Choma",
+      "en": "Choma",
+      "slug": "choma-zm109002"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM109",
+      "level": 1,
+      "name": {
+        "local": "Southern",
+        "en": "Southern",
+        "slug": "southern-zm109"
+      }
+    },
+    {
+      "id": "ZM109002",
+      "level": 2,
+      "name": {
+        "local": "Choma",
+        "en": "Choma",
+        "slug": "choma-zm109002"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 16
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-17.011",
+    "lon": "27.081"
+  },
+  "metadata": {},
+  "source": {}
+}

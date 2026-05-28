@@ -1,0 +1,48 @@
+{
+  "id": "ZM110006",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Mitete",
+    "en": "Mitete",
+    "slug": "mitete-zm110006"
+  },
+  "code": {
+    "id": "ZM110006",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM110",
+    "level": 1,
+    "name": {
+      "local": "Western",
+      "en": "Western",
+      "slug": "western-zm110"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM110",
+      "level": 1,
+      "name": {
+        "local": "Western",
+        "en": "Western",
+        "slug": "western-zm110"
+      }
+    }
+  ],
+  "children_count": {
+    "constituency": 1,
+    "ward": 13
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-14.284",
+    "lon": "22.938"
+  },
+  "metadata": {},
+  "source": {}
+}

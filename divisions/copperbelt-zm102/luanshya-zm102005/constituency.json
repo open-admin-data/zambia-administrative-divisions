@@ -1,0 +1,114 @@
+[
+  {
+    "id": "ZM102005025",
+    "level": 3,
+    "level_name": {
+      "local": "Constituency",
+      "en": "Constituency"
+    },
+    "name": {
+      "local": "Luanshya",
+      "en": "Luanshya",
+      "slug": "luanshya-zm102005025"
+    },
+    "code": {
+      "id": "ZM102005025",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102005",
+      "level": 2,
+      "name": {
+        "local": "Luanshya",
+        "en": "Luanshya",
+        "slug": "luanshya-zm102005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102005",
+        "level": 2,
+        "name": {
+          "local": "Luanshya",
+          "en": "Luanshya",
+          "slug": "luanshya-zm102005"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 16
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.098",
+      "lon": "28.434"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102005026",
+    "level": 3,
+    "level_name": {
+      "local": "Constituency",
+      "en": "Constituency"
+    },
+    "name": {
+      "local": "Roan",
+      "en": "Roan",
+      "slug": "roan-zm102005026"
+    },
+    "code": {
+      "id": "ZM102005026",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102005",
+      "level": 2,
+      "name": {
+        "local": "Luanshya",
+        "en": "Luanshya",
+        "slug": "luanshya-zm102005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102005",
+        "level": 2,
+        "name": {
+          "local": "Luanshya",
+          "en": "Luanshya",
+          "slug": "luanshya-zm102005"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 14
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.074",
+      "lon": "28.28"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

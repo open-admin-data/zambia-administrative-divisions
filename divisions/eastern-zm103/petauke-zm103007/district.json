@@ -1,0 +1,48 @@
+{
+  "id": "ZM103007",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Petauke",
+    "en": "Petauke",
+    "slug": "petauke-zm103007"
+  },
+  "code": {
+    "id": "ZM103007",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM103",
+    "level": 1,
+    "name": {
+      "local": "Eastern",
+      "en": "Eastern",
+      "slug": "eastern-zm103"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM103",
+      "level": 1,
+      "name": {
+        "local": "Eastern",
+        "en": "Eastern",
+        "slug": "eastern-zm103"
+      }
+    }
+  ],
+  "children_count": {
+    "constituency": 2,
+    "ward": 18
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-14.377",
+    "lon": "31.283"
+  },
+  "metadata": {},
+  "source": {}
+}

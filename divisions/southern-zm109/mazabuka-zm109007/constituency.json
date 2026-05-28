@@ -1,0 +1,114 @@
+[
+  {
+    "id": "ZM109007128",
+    "level": 3,
+    "level_name": {
+      "local": "Constituency",
+      "en": "Constituency"
+    },
+    "name": {
+      "local": "Magoye",
+      "en": "Magoye",
+      "slug": "magoye-zm109007128"
+    },
+    "code": {
+      "id": "ZM109007128",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109007",
+      "level": 2,
+      "name": {
+        "local": "Mazabuka",
+        "en": "Mazabuka",
+        "slug": "mazabuka-zm109007"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109007",
+        "level": 2,
+        "name": {
+          "local": "Mazabuka",
+          "en": "Mazabuka",
+          "slug": "mazabuka-zm109007"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.894",
+      "lon": "27.558"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109007129",
+    "level": 3,
+    "level_name": {
+      "local": "Constituency",
+      "en": "Constituency"
+    },
+    "name": {
+      "local": "Mazabuka Central",
+      "en": "Mazabuka Central",
+      "slug": "mazabuka-central-zm109007129"
+    },
+    "code": {
+      "id": "ZM109007129",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109007",
+      "level": 2,
+      "name": {
+        "local": "Mazabuka",
+        "en": "Mazabuka",
+        "slug": "mazabuka-zm109007"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109007",
+        "level": 2,
+        "name": {
+          "local": "Mazabuka",
+          "en": "Mazabuka",
+          "slug": "mazabuka-zm109007"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.868",
+      "lon": "27.878"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

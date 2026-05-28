@@ -1,0 +1,48 @@
+{
+  "id": "ZM102002",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Chingola",
+    "en": "Chingola",
+    "slug": "chingola-zm102002"
+  },
+  "code": {
+    "id": "ZM102002",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM102",
+    "level": 1,
+    "name": {
+      "local": "Copperbelt",
+      "en": "Copperbelt",
+      "slug": "copperbelt-zm102"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM102",
+      "level": 1,
+      "name": {
+        "local": "Copperbelt",
+        "en": "Copperbelt",
+        "slug": "copperbelt-zm102"
+      }
+    }
+  ],
+  "children_count": {
+    "constituency": 2,
+    "ward": 29
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-12.504",
+    "lon": "27.788"
+  },
+  "metadata": {},
+  "source": {}
+}

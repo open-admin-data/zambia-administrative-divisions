@@ -1,0 +1,632 @@
+[
+  {
+    "id": "ZM110001139020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kuuli",
+      "en": "Kuuli",
+      "slug": "kuuli"
+    },
+    "code": {
+      "id": "ZM110001139020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110001139",
+      "level": 3,
+      "name": {
+        "local": "Liuwa",
+        "en": "Liuwa",
+        "slug": "liuwa-zm110001139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110001",
+        "level": 2,
+        "name": {
+          "local": "Kalabo",
+          "en": "Kalabo",
+          "slug": "kalabo-zm110001"
+        }
+      },
+      {
+        "id": "ZM110001139",
+        "level": 3,
+        "name": {
+          "local": "Liuwa",
+          "en": "Liuwa",
+          "slug": "liuwa-zm110001139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.521",
+      "lon": "22.65"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110001139023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Libonda",
+      "en": "Libonda",
+      "slug": "libonda"
+    },
+    "code": {
+      "id": "ZM110001139023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110001139",
+      "level": 3,
+      "name": {
+        "local": "Liuwa",
+        "en": "Liuwa",
+        "slug": "liuwa-zm110001139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110001",
+        "level": 2,
+        "name": {
+          "local": "Kalabo",
+          "en": "Kalabo",
+          "slug": "kalabo-zm110001"
+        }
+      },
+      {
+        "id": "ZM110001139",
+        "level": 3,
+        "name": {
+          "local": "Liuwa",
+          "en": "Liuwa",
+          "slug": "liuwa-zm110001139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.88",
+      "lon": "22.909"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110001139018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Likulundundu",
+      "en": "Likulundundu",
+      "slug": "likulundundu"
+    },
+    "code": {
+      "id": "ZM110001139018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110001139",
+      "level": 3,
+      "name": {
+        "local": "Liuwa",
+        "en": "Liuwa",
+        "slug": "liuwa-zm110001139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110001",
+        "level": 2,
+        "name": {
+          "local": "Kalabo",
+          "en": "Kalabo",
+          "slug": "kalabo-zm110001"
+        }
+      },
+      {
+        "id": "ZM110001139",
+        "level": 3,
+        "name": {
+          "local": "Liuwa",
+          "en": "Liuwa",
+          "slug": "liuwa-zm110001139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.263",
+      "lon": "22.128"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110001139016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Luola",
+      "en": "Luola",
+      "slug": "luola"
+    },
+    "code": {
+      "id": "ZM110001139016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110001139",
+      "level": 3,
+      "name": {
+        "local": "Liuwa",
+        "en": "Liuwa",
+        "slug": "liuwa-zm110001139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110001",
+        "level": 2,
+        "name": {
+          "local": "Kalabo",
+          "en": "Kalabo",
+          "slug": "kalabo-zm110001"
+        }
+      },
+      {
+        "id": "ZM110001139",
+        "level": 3,
+        "name": {
+          "local": "Liuwa",
+          "en": "Liuwa",
+          "slug": "liuwa-zm110001139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.535",
+      "lon": "22.326"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110001139021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mishulundu",
+      "en": "Mishulundu",
+      "slug": "mishulundu"
+    },
+    "code": {
+      "id": "ZM110001139021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110001139",
+      "level": 3,
+      "name": {
+        "local": "Liuwa",
+        "en": "Liuwa",
+        "slug": "liuwa-zm110001139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110001",
+        "level": 2,
+        "name": {
+          "local": "Kalabo",
+          "en": "Kalabo",
+          "slug": "kalabo-zm110001"
+        }
+      },
+      {
+        "id": "ZM110001139",
+        "level": 3,
+        "name": {
+          "local": "Liuwa",
+          "en": "Liuwa",
+          "slug": "liuwa-zm110001139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.749",
+      "lon": "22.757"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110001139024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ng'unyama",
+      "en": "Ng'unyama",
+      "slug": "ngunyama"
+    },
+    "code": {
+      "id": "ZM110001139024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110001139",
+      "level": 3,
+      "name": {
+        "local": "Liuwa",
+        "en": "Liuwa",
+        "slug": "liuwa-zm110001139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110001",
+        "level": 2,
+        "name": {
+          "local": "Kalabo",
+          "en": "Kalabo",
+          "slug": "kalabo-zm110001"
+        }
+      },
+      {
+        "id": "ZM110001139",
+        "level": 3,
+        "name": {
+          "local": "Liuwa",
+          "en": "Liuwa",
+          "slug": "liuwa-zm110001139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.093",
+      "lon": "22.891"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110001139015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Salunda",
+      "en": "Salunda",
+      "slug": "salunda"
+    },
+    "code": {
+      "id": "ZM110001139015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110001139",
+      "level": 3,
+      "name": {
+        "local": "Liuwa",
+        "en": "Liuwa",
+        "slug": "liuwa-zm110001139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110001",
+        "level": 2,
+        "name": {
+          "local": "Kalabo",
+          "en": "Kalabo",
+          "slug": "kalabo-zm110001"
+        }
+      },
+      {
+        "id": "ZM110001139",
+        "level": 3,
+        "name": {
+          "local": "Liuwa",
+          "en": "Liuwa",
+          "slug": "liuwa-zm110001139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.809",
+      "lon": "22.591"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110001139017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Siluwe",
+      "en": "Siluwe",
+      "slug": "siluwe"
+    },
+    "code": {
+      "id": "ZM110001139017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110001139",
+      "level": 3,
+      "name": {
+        "local": "Liuwa",
+        "en": "Liuwa",
+        "slug": "liuwa-zm110001139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110001",
+        "level": 2,
+        "name": {
+          "local": "Kalabo",
+          "en": "Kalabo",
+          "slug": "kalabo-zm110001"
+        }
+      },
+      {
+        "id": "ZM110001139",
+        "level": 3,
+        "name": {
+          "local": "Liuwa",
+          "en": "Liuwa",
+          "slug": "liuwa-zm110001139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.346",
+      "lon": "22.062"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110001139022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sishekanu",
+      "en": "Sishekanu",
+      "slug": "sishekanu"
+    },
+    "code": {
+      "id": "ZM110001139022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110001139",
+      "level": 3,
+      "name": {
+        "local": "Liuwa",
+        "en": "Liuwa",
+        "slug": "liuwa-zm110001139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110001",
+        "level": 2,
+        "name": {
+          "local": "Kalabo",
+          "en": "Kalabo",
+          "slug": "kalabo-zm110001"
+        }
+      },
+      {
+        "id": "ZM110001139",
+        "level": 3,
+        "name": {
+          "local": "Liuwa",
+          "en": "Liuwa",
+          "slug": "liuwa-zm110001139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.925",
+      "lon": "22.74"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110001139019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Upangoma",
+      "en": "Upangoma",
+      "slug": "upangoma"
+    },
+    "code": {
+      "id": "ZM110001139019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110001139",
+      "level": 3,
+      "name": {
+        "local": "Liuwa",
+        "en": "Liuwa",
+        "slug": "liuwa-zm110001139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110001",
+        "level": 2,
+        "name": {
+          "local": "Kalabo",
+          "en": "Kalabo",
+          "slug": "kalabo-zm110001"
+        }
+      },
+      {
+        "id": "ZM110001139",
+        "level": 3,
+        "name": {
+          "local": "Liuwa",
+          "en": "Liuwa",
+          "slug": "liuwa-zm110001139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.247",
+      "lon": "22.346"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

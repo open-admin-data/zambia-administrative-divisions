@@ -1,0 +1,48 @@
+{
+  "id": "ZM101011",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Serenje",
+    "en": "Serenje",
+    "slug": "serenje-zm101011"
+  },
+  "code": {
+    "id": "ZM101011",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM101",
+    "level": 1,
+    "name": {
+      "local": "Central",
+      "en": "Central",
+      "slug": "central-zm101"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM101",
+      "level": 1,
+      "name": {
+        "local": "Central",
+        "en": "Central",
+        "slug": "central-zm101"
+      }
+    }
+  ],
+  "children_count": {
+    "constituency": 2,
+    "ward": 21
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-13.189",
+    "lon": "30.598"
+  },
+  "metadata": {},
+  "source": {}
+}

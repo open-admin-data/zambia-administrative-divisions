@@ -1,0 +1,201 @@
+# Muchinga — Zambia Administrative Divisions
+
+> 8 districts, 8 constituencys, 104 wards
+> Code: ZM106
+> Coordinates: -11.246, 31.487
+> Last updated: 2026-05-28. License: CC-BY-4.0.
+
+## Districts
+
+### Chinsali
+
+Code: ZM106002, Coordinates: -10.298, 32.215
+Constituencys: 1, Wards: 17
+
+#### Chinsali
+
+Code: ZM106002087, Coordinates: -10.298, 32.215
+
+Wards:
+- Chambeshi [ZM106002087017]
+- Chilinda [ZM106002087004]
+- Chilunda [ZM106002087003]
+- Chinsali [ZM106002087016]
+- Chipanga [ZM106002087009]
+- Chunga [ZM106002087002]
+- Ichinga [ZM106002087015]
+- Itapa [ZM106002087001]
+- Ituntwe [ZM106002087012]
+- Kaunga [ZM106002087007]
+- Lubu [ZM106002087010]
+- Lubwa [ZM106002087014]
+- Malalo [ZM106002087008]
+- Mikunku [ZM106002087005]
+- Milemba [ZM106002087006]
+- Munwakubili [ZM106002087011]
+- Nkakula [ZM106002087013]
+
+### Isoka
+
+Code: ZM106003, Coordinates: -10.022, 32.773
+Constituencys: 1, Wards: 14
+
+#### Isoka
+
+Code: ZM106003088, Coordinates: -10.022, 32.773
+
+Wards:
+- Chinyonga [ZM106003088003]
+- Itukuta [ZM106003088002]
+- Kabandama [ZM106003088012]
+- Kalungu [ZM106003088008]
+- Kantenshya [ZM106003088006]
+- Kanyala [ZM106003088011]
+- Kapililonga [ZM106003088007]
+- Kasoka [ZM106003088004]
+- Kawenga [ZM106003088005]
+- Luangwa [ZM106003088013]
+- Milongo [ZM106003088001]
+- Mpungu [ZM106003088010]
+- Nkombwa [ZM106003088014]
+- Sansamwenje [ZM106003088009]
+
+### Kanchibiya
+
+Code: ZM106008, Coordinates: -11.535, 30.863
+Constituencys: 1, Wards: 10
+
+#### Kanchibiya
+
+Code: ZM106008090, Coordinates: -11.535, 30.863
+
+Wards:
+- Chambeshi [ZM106008090001]
+- Chewe Shimfwamba [ZM106008090006]
+- Chibwa [ZM106008090005]
+- Chinama [ZM106008090007]
+- Lubaleshi [ZM106008090004]
+- Lulingila [ZM106008090009]
+- Mansha [ZM106008090002]
+- Mbati [ZM106008090010]
+- Mumbubu [ZM106008090003]
+- Munikashi [ZM106008090008]
+
+### Lavushimanda
+
+Code: ZM106009, Coordinates: -12.593, 31.023
+Constituencys: 1, Wards: 6
+
+#### Mfuwe
+
+Code: ZM106009091, Coordinates: -12.593, 31.023
+
+Wards:
+- Chikanda [ZM106009091006]
+- Lukulu [ZM106009091002]
+- Lulimala [ZM106009091001]
+- Lupembashi [ZM106009091003]
+- Mupamadzi [ZM106009091005]
+- Mutinondo [ZM106009091004]
+
+### Mafinga
+
+Code: ZM106004, Coordinates: -10.323, 33.263
+Constituencys: 1, Wards: 13
+
+#### Mafinga
+
+Code: ZM106004089, Coordinates: -10.323, 33.263
+
+Wards:
+- Bemba [ZM106004089007]
+- Kakoma [ZM106004089008]
+- Kalanga [ZM106004089010]
+- Luhoka [ZM106004089012]
+- Mafinga [ZM106004089001]
+- Mahobe [ZM106004089009]
+- Mukutu [ZM106004089013]
+- Mululu [ZM106004089006]
+- Musipizi [ZM106004089002]
+- Ntonga [ZM106004089004]
+- Senje [ZM106004089003]
+- Thendere [ZM106004089005]
+- Vumbo [ZM106004089011]
+
+### Mpika
+
+Code: ZM106005, Coordinates: -12.05, 31.764
+Constituencys: 1, Wards: 12
+
+#### Mpika
+
+Code: ZM106005092, Coordinates: -12.05, 31.764
+
+Wards:
+- Chifungwe [ZM106005092004]
+- Chipembele [ZM106005092001]
+- Chishibesonde [ZM106005092007]
+- Kapamba [ZM106005092003]
+- Lubambala [ZM106005092008]
+- Lwitikila [ZM106005092011]
+- Muchinga [ZM106005092005]
+- Mukungwa [ZM106005092010]
+- Musakanya [ZM106005092009]
+- Mutamba [ZM106005092012]
+- Mutekwe [ZM106005092002]
+- Nachikufu [ZM106005092006]
+
+### Nakonde
+
+Code: ZM106006, Coordinates: -9.465, 32.609
+Constituencys: 1, Wards: 15
+
+#### Nakonde
+
+Code: ZM106006093, Coordinates: -9.465, 32.609
+
+Wards:
+- Chiwanza [ZM106006093014]
+- Ikumbi [ZM106006093007]
+- Ilonda [ZM106006093015]
+- Isunda [ZM106006093009]
+- Luchinde [ZM106006093003]
+- Mpande [ZM106006093012]
+- Mukulika [ZM106006093013]
+- Mulalo [ZM106006093002]
+- Musele [ZM106006093011]
+- Musyani [ZM106006093006]
+- Mwanga [ZM106006093001]
+- Nakonde [ZM106006093008]
+- Ng&#39;umba [ZM106006093004]
+- Old Fife [ZM106006093010]
+- Popomozi [ZM106006093005]
+
+### Shiwang&#39;andu
+
+Code: ZM106007, Coordinates: -11.088, 31.835
+Constituencys: 1, Wards: 17
+
+#### Shiwang&#39;andu
+
+Code: ZM106007094, Coordinates: -11.088, 31.835
+
+Wards:
+- Chamusenga [ZM106007094008]
+- Chandaula [ZM106007094009]
+- Chibinda [ZM106007094015]
+- Chimpundu [ZM106007094003]
+- Ichingo [ZM106007094016]
+- Kalebe [ZM106007094004]
+- Kulamwele [ZM106007094012]
+- Lukalashi [ZM106007094013]
+- Manshya [ZM106007094010]
+- Mayembe [ZM106007094014]
+- Muchinga [ZM106007094006]
+- Mukumbi [ZM106007094011]
+- Mwambwa [ZM106007094007]
+- Mwiche [ZM106007094017]
+- Mwilakabuswe [ZM106007094005]
+- Nkulungwe [ZM106007094001]
+- Nyimbwe [ZM106007094002]
+

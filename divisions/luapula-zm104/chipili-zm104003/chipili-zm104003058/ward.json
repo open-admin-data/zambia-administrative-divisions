@@ -1,0 +1,758 @@
+[
+  {
+    "id": "ZM104003058007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chibalashi",
+      "en": "Chibalashi",
+      "slug": "chibalashi"
+    },
+    "code": {
+      "id": "ZM104003058007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104003058",
+      "level": 3,
+      "name": {
+        "local": "Chipili",
+        "en": "Chipili",
+        "slug": "chipili-zm104003058"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104003",
+        "level": 2,
+        "name": {
+          "local": "Chipili",
+          "en": "Chipili",
+          "slug": "chipili-zm104003"
+        }
+      },
+      {
+        "id": "ZM104003058",
+        "level": 3,
+        "name": {
+          "local": "Chipili",
+          "en": "Chipili",
+          "slug": "chipili-zm104003058"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.505",
+      "lon": "29.173"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104003058012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chulu Luongo",
+      "en": "Chulu Luongo",
+      "slug": "chulu-luongo"
+    },
+    "code": {
+      "id": "ZM104003058012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104003058",
+      "level": 3,
+      "name": {
+        "local": "Chipili",
+        "en": "Chipili",
+        "slug": "chipili-zm104003058"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104003",
+        "level": 2,
+        "name": {
+          "local": "Chipili",
+          "en": "Chipili",
+          "slug": "chipili-zm104003"
+        }
+      },
+      {
+        "id": "ZM104003058",
+        "level": 3,
+        "name": {
+          "local": "Chipili",
+          "en": "Chipili",
+          "slug": "chipili-zm104003058"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.402",
+      "lon": "28.95"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104003058005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kabuta",
+      "en": "Kabuta",
+      "slug": "kabuta"
+    },
+    "code": {
+      "id": "ZM104003058005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104003058",
+      "level": 3,
+      "name": {
+        "local": "Chipili",
+        "en": "Chipili",
+        "slug": "chipili-zm104003058"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104003",
+        "level": 2,
+        "name": {
+          "local": "Chipili",
+          "en": "Chipili",
+          "slug": "chipili-zm104003"
+        }
+      },
+      {
+        "id": "ZM104003058",
+        "level": 3,
+        "name": {
+          "local": "Chipili",
+          "en": "Chipili",
+          "slug": "chipili-zm104003058"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.382",
+      "lon": "29.396"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104003058008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kanshimba",
+      "en": "Kanshimba",
+      "slug": "kanshimba"
+    },
+    "code": {
+      "id": "ZM104003058008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104003058",
+      "level": 3,
+      "name": {
+        "local": "Chipili",
+        "en": "Chipili",
+        "slug": "chipili-zm104003058"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104003",
+        "level": 2,
+        "name": {
+          "local": "Chipili",
+          "en": "Chipili",
+          "slug": "chipili-zm104003"
+        }
+      },
+      {
+        "id": "ZM104003058",
+        "level": 3,
+        "name": {
+          "local": "Chipili",
+          "en": "Chipili",
+          "slug": "chipili-zm104003058"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.656",
+      "lon": "29.175"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104003058006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lufubu",
+      "en": "Lufubu",
+      "slug": "lufubu"
+    },
+    "code": {
+      "id": "ZM104003058006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104003058",
+      "level": 3,
+      "name": {
+        "local": "Chipili",
+        "en": "Chipili",
+        "slug": "chipili-zm104003058"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104003",
+        "level": 2,
+        "name": {
+          "local": "Chipili",
+          "en": "Chipili",
+          "slug": "chipili-zm104003"
+        }
+      },
+      {
+        "id": "ZM104003058",
+        "level": 3,
+        "name": {
+          "local": "Chipili",
+          "en": "Chipili",
+          "slug": "chipili-zm104003058"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.5",
+      "lon": "29.274"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104003058001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Makabe",
+      "en": "Makabe",
+      "slug": "makabe"
+    },
+    "code": {
+      "id": "ZM104003058001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104003058",
+      "level": 3,
+      "name": {
+        "local": "Chipili",
+        "en": "Chipili",
+        "slug": "chipili-zm104003058"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104003",
+        "level": 2,
+        "name": {
+          "local": "Chipili",
+          "en": "Chipili",
+          "slug": "chipili-zm104003"
+        }
+      },
+      {
+        "id": "ZM104003058",
+        "level": 3,
+        "name": {
+          "local": "Chipili",
+          "en": "Chipili",
+          "slug": "chipili-zm104003058"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.227",
+      "lon": "28.967"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104003058004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mumbwe",
+      "en": "Mumbwe",
+      "slug": "mumbwe"
+    },
+    "code": {
+      "id": "ZM104003058004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104003058",
+      "level": 3,
+      "name": {
+        "local": "Chipili",
+        "en": "Chipili",
+        "slug": "chipili-zm104003058"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104003",
+        "level": 2,
+        "name": {
+          "local": "Chipili",
+          "en": "Chipili",
+          "slug": "chipili-zm104003"
+        }
+      },
+      {
+        "id": "ZM104003058",
+        "level": 3,
+        "name": {
+          "local": "Chipili",
+          "en": "Chipili",
+          "slug": "chipili-zm104003058"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.247",
+      "lon": "29.418"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104003058011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Musufya",
+      "en": "Musufya",
+      "slug": "musufya"
+    },
+    "code": {
+      "id": "ZM104003058011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104003058",
+      "level": 3,
+      "name": {
+        "local": "Chipili",
+        "en": "Chipili",
+        "slug": "chipili-zm104003058"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104003",
+        "level": 2,
+        "name": {
+          "local": "Chipili",
+          "en": "Chipili",
+          "slug": "chipili-zm104003"
+        }
+      },
+      {
+        "id": "ZM104003058",
+        "level": 3,
+        "name": {
+          "local": "Chipili",
+          "en": "Chipili",
+          "slug": "chipili-zm104003058"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.562",
+      "lon": "28.911"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104003058003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mweshi",
+      "en": "Mweshi",
+      "slug": "mweshi"
+    },
+    "code": {
+      "id": "ZM104003058003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104003058",
+      "level": 3,
+      "name": {
+        "local": "Chipili",
+        "en": "Chipili",
+        "slug": "chipili-zm104003058"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104003",
+        "level": 2,
+        "name": {
+          "local": "Chipili",
+          "en": "Chipili",
+          "slug": "chipili-zm104003"
+        }
+      },
+      {
+        "id": "ZM104003058",
+        "level": 3,
+        "name": {
+          "local": "Chipili",
+          "en": "Chipili",
+          "slug": "chipili-zm104003058"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.238",
+      "lon": "29.181"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104003058009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nalupembe",
+      "en": "Nalupembe",
+      "slug": "nalupembe"
+    },
+    "code": {
+      "id": "ZM104003058009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104003058",
+      "level": 3,
+      "name": {
+        "local": "Chipili",
+        "en": "Chipili",
+        "slug": "chipili-zm104003058"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104003",
+        "level": 2,
+        "name": {
+          "local": "Chipili",
+          "en": "Chipili",
+          "slug": "chipili-zm104003"
+        }
+      },
+      {
+        "id": "ZM104003058",
+        "level": 3,
+        "name": {
+          "local": "Chipili",
+          "en": "Chipili",
+          "slug": "chipili-zm104003058"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.818",
+      "lon": "29.113"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104003058010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nkonge",
+      "en": "Nkonge",
+      "slug": "nkonge"
+    },
+    "code": {
+      "id": "ZM104003058010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104003058",
+      "level": 3,
+      "name": {
+        "local": "Chipili",
+        "en": "Chipili",
+        "slug": "chipili-zm104003058"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104003",
+        "level": 2,
+        "name": {
+          "local": "Chipili",
+          "en": "Chipili",
+          "slug": "chipili-zm104003"
+        }
+      },
+      {
+        "id": "ZM104003058",
+        "level": 3,
+        "name": {
+          "local": "Chipili",
+          "en": "Chipili",
+          "slug": "chipili-zm104003058"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.534",
+      "lon": "29.068"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104003058002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nsenga",
+      "en": "Nsenga",
+      "slug": "nsenga"
+    },
+    "code": {
+      "id": "ZM104003058002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104003058",
+      "level": 3,
+      "name": {
+        "local": "Chipili",
+        "en": "Chipili",
+        "slug": "chipili-zm104003058"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104003",
+        "level": 2,
+        "name": {
+          "local": "Chipili",
+          "en": "Chipili",
+          "slug": "chipili-zm104003"
+        }
+      },
+      {
+        "id": "ZM104003058",
+        "level": 3,
+        "name": {
+          "local": "Chipili",
+          "en": "Chipili",
+          "slug": "chipili-zm104003058"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.352",
+      "lon": "29.079"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

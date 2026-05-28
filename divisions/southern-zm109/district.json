@@ -1,0 +1,674 @@
+[
+  {
+    "id": "ZM109001",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chikankata",
+      "en": "Chikankata",
+      "slug": "chikankata-zm109001"
+    },
+    "code": {
+      "id": "ZM109001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109",
+      "level": 1,
+      "name": {
+        "local": "Southern",
+        "en": "Southern",
+        "slug": "southern-zm109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 14
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.032",
+      "lon": "28.22"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109002",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Choma",
+      "en": "Choma",
+      "slug": "choma-zm109002"
+    },
+    "code": {
+      "id": "ZM109002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109",
+      "level": 1,
+      "name": {
+        "local": "Southern",
+        "en": "Southern",
+        "slug": "southern-zm109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 2,
+      "ward": 28
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.86",
+      "lon": "27.048"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109003",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Gwembe",
+      "en": "Gwembe",
+      "slug": "gwembe-zm109003"
+    },
+    "code": {
+      "id": "ZM109003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109",
+      "level": 1,
+      "name": {
+        "local": "Southern",
+        "en": "Southern",
+        "slug": "southern-zm109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 16
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.661",
+      "lon": "28.005"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109014",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Itezhi-Tezhi",
+      "en": "Itezhi-Tezhi",
+      "slug": "itezhi-tezhi-zm109014"
+    },
+    "code": {
+      "id": "ZM109014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109",
+      "level": 1,
+      "name": {
+        "local": "Southern",
+        "en": "Southern",
+        "slug": "southern-zm109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 15
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.923",
+      "lon": "25.873"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109004",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kalomo",
+      "en": "Kalomo",
+      "slug": "kalomo-zm109004"
+    },
+    "code": {
+      "id": "ZM109004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109",
+      "level": 1,
+      "name": {
+        "local": "Southern",
+        "en": "Southern",
+        "slug": "southern-zm109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 2,
+      "ward": 20
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.843",
+      "lon": "26.431"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109005",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kazungula",
+      "en": "Kazungula",
+      "slug": "kazungula-zm109005"
+    },
+    "code": {
+      "id": "ZM109005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109",
+      "level": 1,
+      "name": {
+        "local": "Southern",
+        "en": "Southern",
+        "slug": "southern-zm109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 16
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.051",
+      "lon": "25.695"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109006",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Livingstone",
+      "en": "Livingstone",
+      "slug": "livingstone-zm109006"
+    },
+    "code": {
+      "id": "ZM109006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109",
+      "level": 1,
+      "name": {
+        "local": "Southern",
+        "en": "Southern",
+        "slug": "southern-zm109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 20
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.81",
+      "lon": "25.825"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109007",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mazabuka",
+      "en": "Mazabuka",
+      "slug": "mazabuka-zm109007"
+    },
+    "code": {
+      "id": "ZM109007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109",
+      "level": 1,
+      "name": {
+        "local": "Southern",
+        "en": "Southern",
+        "slug": "southern-zm109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 2,
+      "ward": 20
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.894",
+      "lon": "27.777"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109008",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Monze",
+      "en": "Monze",
+      "slug": "monze-zm109008"
+    },
+    "code": {
+      "id": "ZM109008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109",
+      "level": 1,
+      "name": {
+        "local": "Southern",
+        "en": "Southern",
+        "slug": "southern-zm109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 3,
+      "ward": 25
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.129",
+      "lon": "27.342"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109009",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Namwala",
+      "en": "Namwala",
+      "slug": "namwala-zm109009"
+    },
+    "code": {
+      "id": "ZM109009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109",
+      "level": 1,
+      "name": {
+        "local": "Southern",
+        "en": "Southern",
+        "slug": "southern-zm109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 16
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.957",
+      "lon": "26.792"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109010",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pemba",
+      "en": "Pemba",
+      "slug": "pemba-zm109010"
+    },
+    "code": {
+      "id": "ZM109010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109",
+      "level": 1,
+      "name": {
+        "local": "Southern",
+        "en": "Southern",
+        "slug": "southern-zm109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.756",
+      "lon": "27.403"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109011",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Siavonga",
+      "en": "Siavonga",
+      "slug": "siavonga-zm109011"
+    },
+    "code": {
+      "id": "ZM109011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109",
+      "level": 1,
+      "name": {
+        "local": "Southern",
+        "en": "Southern",
+        "slug": "southern-zm109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.408",
+      "lon": "28.478"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109012",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sinazongwe",
+      "en": "Sinazongwe",
+      "slug": "sinazongwe-zm109012"
+    },
+    "code": {
+      "id": "ZM109012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109",
+      "level": 1,
+      "name": {
+        "local": "Southern",
+        "en": "Southern",
+        "slug": "southern-zm109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 16
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.457",
+      "lon": "27.282"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109013",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zimba",
+      "en": "Zimba",
+      "slug": "zimba-zm109013"
+    },
+    "code": {
+      "id": "ZM109013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109",
+      "level": 1,
+      "name": {
+        "local": "Southern",
+        "en": "Southern",
+        "slug": "southern-zm109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.667",
+      "lon": "26.619"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

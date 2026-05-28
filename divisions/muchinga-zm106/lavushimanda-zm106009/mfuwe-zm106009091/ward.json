@@ -1,0 +1,380 @@
+[
+  {
+    "id": "ZM106009091006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chikanda",
+      "en": "Chikanda",
+      "slug": "chikanda"
+    },
+    "code": {
+      "id": "ZM106009091006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106009091",
+      "level": 3,
+      "name": {
+        "local": "Mfuwe",
+        "en": "Mfuwe",
+        "slug": "mfuwe-zm106009091"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106009",
+        "level": 2,
+        "name": {
+          "local": "Lavushimanda",
+          "en": "Lavushimanda",
+          "slug": "lavushimanda-zm106009"
+        }
+      },
+      {
+        "id": "ZM106009091",
+        "level": 3,
+        "name": {
+          "local": "Mfuwe",
+          "en": "Mfuwe",
+          "slug": "mfuwe-zm106009091"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.675",
+      "lon": "30.886"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106009091002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lukulu",
+      "en": "Lukulu",
+      "slug": "lukulu"
+    },
+    "code": {
+      "id": "ZM106009091002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106009091",
+      "level": 3,
+      "name": {
+        "local": "Mfuwe",
+        "en": "Mfuwe",
+        "slug": "mfuwe-zm106009091"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106009",
+        "level": 2,
+        "name": {
+          "local": "Lavushimanda",
+          "en": "Lavushimanda",
+          "slug": "lavushimanda-zm106009"
+        }
+      },
+      {
+        "id": "ZM106009091",
+        "level": 3,
+        "name": {
+          "local": "Mfuwe",
+          "en": "Mfuwe",
+          "slug": "mfuwe-zm106009091"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.092",
+      "lon": "30.287"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106009091001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lulimala",
+      "en": "Lulimala",
+      "slug": "lulimala"
+    },
+    "code": {
+      "id": "ZM106009091001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106009091",
+      "level": 3,
+      "name": {
+        "local": "Mfuwe",
+        "en": "Mfuwe",
+        "slug": "mfuwe-zm106009091"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106009",
+        "level": 2,
+        "name": {
+          "local": "Lavushimanda",
+          "en": "Lavushimanda",
+          "slug": "lavushimanda-zm106009"
+        }
+      },
+      {
+        "id": "ZM106009091",
+        "level": 3,
+        "name": {
+          "local": "Mfuwe",
+          "en": "Mfuwe",
+          "slug": "mfuwe-zm106009091"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.42",
+      "lon": "30.722"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106009091003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lupembashi",
+      "en": "Lupembashi",
+      "slug": "lupembashi"
+    },
+    "code": {
+      "id": "ZM106009091003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106009091",
+      "level": 3,
+      "name": {
+        "local": "Mfuwe",
+        "en": "Mfuwe",
+        "slug": "mfuwe-zm106009091"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106009",
+        "level": 2,
+        "name": {
+          "local": "Lavushimanda",
+          "en": "Lavushimanda",
+          "slug": "lavushimanda-zm106009"
+        }
+      },
+      {
+        "id": "ZM106009091",
+        "level": 3,
+        "name": {
+          "local": "Mfuwe",
+          "en": "Mfuwe",
+          "slug": "mfuwe-zm106009091"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.043",
+      "lon": "30.669"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106009091005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mupamadzi",
+      "en": "Mupamadzi",
+      "slug": "mupamadzi"
+    },
+    "code": {
+      "id": "ZM106009091005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106009091",
+      "level": 3,
+      "name": {
+        "local": "Mfuwe",
+        "en": "Mfuwe",
+        "slug": "mfuwe-zm106009091"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106009",
+        "level": 2,
+        "name": {
+          "local": "Lavushimanda",
+          "en": "Lavushimanda",
+          "slug": "lavushimanda-zm106009"
+        }
+      },
+      {
+        "id": "ZM106009091",
+        "level": 3,
+        "name": {
+          "local": "Mfuwe",
+          "en": "Mfuwe",
+          "slug": "mfuwe-zm106009091"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.012",
+      "lon": "31.624"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106009091004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mutinondo",
+      "en": "Mutinondo",
+      "slug": "mutinondo"
+    },
+    "code": {
+      "id": "ZM106009091004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106009091",
+      "level": 3,
+      "name": {
+        "local": "Mfuwe",
+        "en": "Mfuwe",
+        "slug": "mfuwe-zm106009091"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106009",
+        "level": 2,
+        "name": {
+          "local": "Lavushimanda",
+          "en": "Lavushimanda",
+          "slug": "lavushimanda-zm106009"
+        }
+      },
+      {
+        "id": "ZM106009091",
+        "level": 3,
+        "name": {
+          "local": "Mfuwe",
+          "en": "Mfuwe",
+          "slug": "mfuwe-zm106009091"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.488",
+      "lon": "31.217"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

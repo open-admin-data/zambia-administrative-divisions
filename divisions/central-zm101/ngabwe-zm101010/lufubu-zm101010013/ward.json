@@ -1,0 +1,506 @@
+[
+  {
+    "id": "ZM101010013005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chilwa",
+      "en": "Chilwa",
+      "slug": "chilwa"
+    },
+    "code": {
+      "id": "ZM101010013005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101010013",
+      "level": 3,
+      "name": {
+        "local": "Lufubu",
+        "en": "Lufubu",
+        "slug": "lufubu-zm101010013"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101010",
+        "level": 2,
+        "name": {
+          "local": "Ngabwe",
+          "en": "Ngabwe",
+          "slug": "ngabwe-zm101010"
+        }
+      },
+      {
+        "id": "ZM101010013",
+        "level": 3,
+        "name": {
+          "local": "Lufubu",
+          "en": "Lufubu",
+          "slug": "lufubu-zm101010013"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.379",
+      "lon": "27.78"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101010013008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chisanga",
+      "en": "Chisanga",
+      "slug": "chisanga"
+    },
+    "code": {
+      "id": "ZM101010013008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101010013",
+      "level": 3,
+      "name": {
+        "local": "Lufubu",
+        "en": "Lufubu",
+        "slug": "lufubu-zm101010013"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101010",
+        "level": 2,
+        "name": {
+          "local": "Ngabwe",
+          "en": "Ngabwe",
+          "slug": "ngabwe-zm101010"
+        }
+      },
+      {
+        "id": "ZM101010013",
+        "level": 3,
+        "name": {
+          "local": "Lufubu",
+          "en": "Lufubu",
+          "slug": "lufubu-zm101010013"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.806",
+      "lon": "27.833"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101010013003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chisangwa",
+      "en": "Chisangwa",
+      "slug": "chisangwa"
+    },
+    "code": {
+      "id": "ZM101010013003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101010013",
+      "level": 3,
+      "name": {
+        "local": "Lufubu",
+        "en": "Lufubu",
+        "slug": "lufubu-zm101010013"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101010",
+        "level": 2,
+        "name": {
+          "local": "Ngabwe",
+          "en": "Ngabwe",
+          "slug": "ngabwe-zm101010"
+        }
+      },
+      {
+        "id": "ZM101010013",
+        "level": 3,
+        "name": {
+          "local": "Lufubu",
+          "en": "Lufubu",
+          "slug": "lufubu-zm101010013"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.17",
+      "lon": "27.248"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101010013006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chitumba",
+      "en": "Chitumba",
+      "slug": "chitumba"
+    },
+    "code": {
+      "id": "ZM101010013006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101010013",
+      "level": 3,
+      "name": {
+        "local": "Lufubu",
+        "en": "Lufubu",
+        "slug": "lufubu-zm101010013"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101010",
+        "level": 2,
+        "name": {
+          "local": "Ngabwe",
+          "en": "Ngabwe",
+          "slug": "ngabwe-zm101010"
+        }
+      },
+      {
+        "id": "ZM101010013",
+        "level": 3,
+        "name": {
+          "local": "Lufubu",
+          "en": "Lufubu",
+          "slug": "lufubu-zm101010013"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.06",
+      "lon": "27.598"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101010013004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Iwonde",
+      "en": "Iwonde",
+      "slug": "iwonde"
+    },
+    "code": {
+      "id": "ZM101010013004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101010013",
+      "level": 3,
+      "name": {
+        "local": "Lufubu",
+        "en": "Lufubu",
+        "slug": "lufubu-zm101010013"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101010",
+        "level": 2,
+        "name": {
+          "local": "Ngabwe",
+          "en": "Ngabwe",
+          "slug": "ngabwe-zm101010"
+        }
+      },
+      {
+        "id": "ZM101010013",
+        "level": 3,
+        "name": {
+          "local": "Lufubu",
+          "en": "Lufubu",
+          "slug": "lufubu-zm101010013"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.141",
+      "lon": "27.525"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101010013002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Luamala",
+      "en": "Luamala",
+      "slug": "luamala"
+    },
+    "code": {
+      "id": "ZM101010013002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101010013",
+      "level": 3,
+      "name": {
+        "local": "Lufubu",
+        "en": "Lufubu",
+        "slug": "lufubu-zm101010013"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101010",
+        "level": 2,
+        "name": {
+          "local": "Ngabwe",
+          "en": "Ngabwe",
+          "slug": "ngabwe-zm101010"
+        }
+      },
+      {
+        "id": "ZM101010013",
+        "level": 3,
+        "name": {
+          "local": "Lufubu",
+          "en": "Lufubu",
+          "slug": "lufubu-zm101010013"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.075",
+      "lon": "27.049"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101010013007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mukubwe",
+      "en": "Mukubwe",
+      "slug": "mukubwe"
+    },
+    "code": {
+      "id": "ZM101010013007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101010013",
+      "level": 3,
+      "name": {
+        "local": "Lufubu",
+        "en": "Lufubu",
+        "slug": "lufubu-zm101010013"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101010",
+        "level": 2,
+        "name": {
+          "local": "Ngabwe",
+          "en": "Ngabwe",
+          "slug": "ngabwe-zm101010"
+        }
+      },
+      {
+        "id": "ZM101010013",
+        "level": 3,
+        "name": {
+          "local": "Lufubu",
+          "en": "Lufubu",
+          "slug": "lufubu-zm101010013"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.925",
+      "lon": "27.749"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101010013001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ngabwe",
+      "en": "Ngabwe",
+      "slug": "ngabwe"
+    },
+    "code": {
+      "id": "ZM101010013001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101010013",
+      "level": 3,
+      "name": {
+        "local": "Lufubu",
+        "en": "Lufubu",
+        "slug": "lufubu-zm101010013"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101010",
+        "level": 2,
+        "name": {
+          "local": "Ngabwe",
+          "en": "Ngabwe",
+          "slug": "ngabwe-zm101010"
+        }
+      },
+      {
+        "id": "ZM101010013",
+        "level": 3,
+        "name": {
+          "local": "Lufubu",
+          "en": "Lufubu",
+          "slug": "lufubu-zm101010013"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.9",
+      "lon": "27.156"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

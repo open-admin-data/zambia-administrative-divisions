@@ -1,0 +1,380 @@
+[
+  {
+    "id": "ZM102004024029",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chamboli",
+      "en": "Chamboli",
+      "slug": "chamboli"
+    },
+    "code": {
+      "id": "ZM102004024029",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102004024",
+      "level": 3,
+      "name": {
+        "local": "Wusakile",
+        "en": "Wusakile",
+        "slug": "wusakile-zm102004024"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102004",
+        "level": 2,
+        "name": {
+          "local": "Kitwe",
+          "en": "Kitwe",
+          "slug": "kitwe-zm102004"
+        }
+      },
+      {
+        "id": "ZM102004024",
+        "level": 3,
+        "name": {
+          "local": "Wusakile",
+          "en": "Wusakile",
+          "slug": "wusakile-zm102004024"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.88",
+      "lon": "28.207"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102004024028",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chibote",
+      "en": "Chibote",
+      "slug": "chibote"
+    },
+    "code": {
+      "id": "ZM102004024028",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102004024",
+      "level": 3,
+      "name": {
+        "local": "Wusakile",
+        "en": "Wusakile",
+        "slug": "wusakile-zm102004024"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102004",
+        "level": 2,
+        "name": {
+          "local": "Kitwe",
+          "en": "Kitwe",
+          "slug": "kitwe-zm102004"
+        }
+      },
+      {
+        "id": "ZM102004024",
+        "level": 3,
+        "name": {
+          "local": "Wusakile",
+          "en": "Wusakile",
+          "slug": "wusakile-zm102004024"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.854",
+      "lon": "28.223"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102004024032",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Limaposa",
+      "en": "Limaposa",
+      "slug": "limaposa"
+    },
+    "code": {
+      "id": "ZM102004024032",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102004024",
+      "level": 3,
+      "name": {
+        "local": "Wusakile",
+        "en": "Wusakile",
+        "slug": "wusakile-zm102004024"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102004",
+        "level": 2,
+        "name": {
+          "local": "Kitwe",
+          "en": "Kitwe",
+          "slug": "kitwe-zm102004"
+        }
+      },
+      {
+        "id": "ZM102004024",
+        "level": 3,
+        "name": {
+          "local": "Wusakile",
+          "en": "Wusakile",
+          "slug": "wusakile-zm102004024"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.936",
+      "lon": "28.292"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102004024030",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Luangwa",
+      "en": "Luangwa",
+      "slug": "luangwa"
+    },
+    "code": {
+      "id": "ZM102004024030",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102004024",
+      "level": 3,
+      "name": {
+        "local": "Wusakile",
+        "en": "Wusakile",
+        "slug": "wusakile-zm102004024"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102004",
+        "level": 2,
+        "name": {
+          "local": "Kitwe",
+          "en": "Kitwe",
+          "slug": "kitwe-zm102004"
+        }
+      },
+      {
+        "id": "ZM102004024",
+        "level": 3,
+        "name": {
+          "local": "Wusakile",
+          "en": "Wusakile",
+          "slug": "wusakile-zm102004024"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.889",
+      "lon": "28.242"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102004024031",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Luto",
+      "en": "Luto",
+      "slug": "luto"
+    },
+    "code": {
+      "id": "ZM102004024031",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102004024",
+      "level": 3,
+      "name": {
+        "local": "Wusakile",
+        "en": "Wusakile",
+        "slug": "wusakile-zm102004024"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102004",
+        "level": 2,
+        "name": {
+          "local": "Kitwe",
+          "en": "Kitwe",
+          "slug": "kitwe-zm102004"
+        }
+      },
+      {
+        "id": "ZM102004024",
+        "level": 3,
+        "name": {
+          "local": "Wusakile",
+          "en": "Wusakile",
+          "slug": "wusakile-zm102004024"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.949",
+      "lon": "28.19"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102004024027",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Wusakile",
+      "en": "Wusakile",
+      "slug": "wusakile"
+    },
+    "code": {
+      "id": "ZM102004024027",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102004024",
+      "level": 3,
+      "name": {
+        "local": "Wusakile",
+        "en": "Wusakile",
+        "slug": "wusakile-zm102004024"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102004",
+        "level": 2,
+        "name": {
+          "local": "Kitwe",
+          "en": "Kitwe",
+          "slug": "kitwe-zm102004"
+        }
+      },
+      {
+        "id": "ZM102004024",
+        "level": 3,
+        "name": {
+          "local": "Wusakile",
+          "en": "Wusakile",
+          "slug": "wusakile-zm102004024"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.849",
+      "lon": "28.213"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,386 @@
+[
+  {
+    "id": "ZM106002",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chinsali",
+      "en": "Chinsali",
+      "slug": "chinsali-zm106002"
+    },
+    "code": {
+      "id": "ZM106002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106",
+      "level": 1,
+      "name": {
+        "local": "Muchinga",
+        "en": "Muchinga",
+        "slug": "muchinga-zm106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 17
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.298",
+      "lon": "32.215"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106003",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Isoka",
+      "en": "Isoka",
+      "slug": "isoka-zm106003"
+    },
+    "code": {
+      "id": "ZM106003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106",
+      "level": 1,
+      "name": {
+        "local": "Muchinga",
+        "en": "Muchinga",
+        "slug": "muchinga-zm106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 14
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.022",
+      "lon": "32.773"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106008",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kanchibiya",
+      "en": "Kanchibiya",
+      "slug": "kanchibiya-zm106008"
+    },
+    "code": {
+      "id": "ZM106008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106",
+      "level": 1,
+      "name": {
+        "local": "Muchinga",
+        "en": "Muchinga",
+        "slug": "muchinga-zm106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.535",
+      "lon": "30.863"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106009",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lavushimanda",
+      "en": "Lavushimanda",
+      "slug": "lavushimanda-zm106009"
+    },
+    "code": {
+      "id": "ZM106009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106",
+      "level": 1,
+      "name": {
+        "local": "Muchinga",
+        "en": "Muchinga",
+        "slug": "muchinga-zm106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.593",
+      "lon": "31.023"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106004",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mafinga",
+      "en": "Mafinga",
+      "slug": "mafinga-zm106004"
+    },
+    "code": {
+      "id": "ZM106004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106",
+      "level": 1,
+      "name": {
+        "local": "Muchinga",
+        "en": "Muchinga",
+        "slug": "muchinga-zm106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 13
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.323",
+      "lon": "33.263"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106005",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mpika",
+      "en": "Mpika",
+      "slug": "mpika-zm106005"
+    },
+    "code": {
+      "id": "ZM106005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106",
+      "level": 1,
+      "name": {
+        "local": "Muchinga",
+        "en": "Muchinga",
+        "slug": "muchinga-zm106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.05",
+      "lon": "31.764"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106006",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nakonde",
+      "en": "Nakonde",
+      "slug": "nakonde-zm106006"
+    },
+    "code": {
+      "id": "ZM106006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106",
+      "level": 1,
+      "name": {
+        "local": "Muchinga",
+        "en": "Muchinga",
+        "slug": "muchinga-zm106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 15
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.465",
+      "lon": "32.609"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106007",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shiwang'andu",
+      "en": "Shiwang'andu",
+      "slug": "shiwangandu-zm106007"
+    },
+    "code": {
+      "id": "ZM106007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106",
+      "level": 1,
+      "name": {
+        "local": "Muchinga",
+        "en": "Muchinga",
+        "slug": "muchinga-zm106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 17
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.088",
+      "lon": "31.835"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

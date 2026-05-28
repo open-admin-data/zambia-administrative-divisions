@@ -1,0 +1,58 @@
+[
+  {
+    "id": "ZM104007064",
+    "level": 3,
+    "level_name": {
+      "local": "Constituency",
+      "en": "Constituency"
+    },
+    "name": {
+      "local": "Milenge",
+      "en": "Milenge",
+      "slug": "milenge-zm104007064"
+    },
+    "code": {
+      "id": "ZM104007064",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104007",
+      "level": 2,
+      "name": {
+        "local": "Milenge",
+        "en": "Milenge",
+        "slug": "milenge-zm104007"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104007",
+        "level": 2,
+        "name": {
+          "local": "Milenge",
+          "en": "Milenge",
+          "slug": "milenge-zm104007"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 15
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.938",
+      "lon": "29.212"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

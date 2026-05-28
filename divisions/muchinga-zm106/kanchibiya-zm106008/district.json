@@ -1,0 +1,48 @@
+{
+  "id": "ZM106008",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kanchibiya",
+    "en": "Kanchibiya",
+    "slug": "kanchibiya-zm106008"
+  },
+  "code": {
+    "id": "ZM106008",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM106",
+    "level": 1,
+    "name": {
+      "local": "Muchinga",
+      "en": "Muchinga",
+      "slug": "muchinga-zm106"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM106",
+      "level": 1,
+      "name": {
+        "local": "Muchinga",
+        "en": "Muchinga",
+        "slug": "muchinga-zm106"
+      }
+    }
+  ],
+  "children_count": {
+    "constituency": 1,
+    "ward": 10
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-11.535",
+    "lon": "30.863"
+  },
+  "metadata": {},
+  "source": {}
+}

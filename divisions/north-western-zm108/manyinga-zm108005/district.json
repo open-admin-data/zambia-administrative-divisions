@@ -1,0 +1,48 @@
+{
+  "id": "ZM108005",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Manyinga",
+    "en": "Manyinga",
+    "slug": "manyinga-zm108005"
+  },
+  "code": {
+    "id": "ZM108005",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM108",
+    "level": 1,
+    "name": {
+      "local": "North-Western",
+      "en": "North-Western",
+      "slug": "north-western-zm108"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM108",
+      "level": 1,
+      "name": {
+        "local": "North-Western",
+        "en": "North-Western",
+        "slug": "north-western-zm108"
+      }
+    }
+  ],
+  "children_count": {
+    "constituency": 1,
+    "ward": 14
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-13.081",
+    "lon": "24.312"
+  },
+  "metadata": {},
+  "source": {}
+}

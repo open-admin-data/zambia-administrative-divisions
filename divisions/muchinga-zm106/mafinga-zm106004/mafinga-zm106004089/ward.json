@@ -1,0 +1,821 @@
+[
+  {
+    "id": "ZM106004089007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bemba",
+      "en": "Bemba",
+      "slug": "bemba"
+    },
+    "code": {
+      "id": "ZM106004089007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106004089",
+      "level": 3,
+      "name": {
+        "local": "Mafinga",
+        "en": "Mafinga",
+        "slug": "mafinga-zm106004089"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106004",
+        "level": 2,
+        "name": {
+          "local": "Mafinga",
+          "en": "Mafinga",
+          "slug": "mafinga-zm106004"
+        }
+      },
+      {
+        "id": "ZM106004089",
+        "level": 3,
+        "name": {
+          "local": "Mafinga",
+          "en": "Mafinga",
+          "slug": "mafinga-zm106004089"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.358",
+      "lon": "33.496"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106004089008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kakoma",
+      "en": "Kakoma",
+      "slug": "kakoma"
+    },
+    "code": {
+      "id": "ZM106004089008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106004089",
+      "level": 3,
+      "name": {
+        "local": "Mafinga",
+        "en": "Mafinga",
+        "slug": "mafinga-zm106004089"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106004",
+        "level": 2,
+        "name": {
+          "local": "Mafinga",
+          "en": "Mafinga",
+          "slug": "mafinga-zm106004"
+        }
+      },
+      {
+        "id": "ZM106004089",
+        "level": 3,
+        "name": {
+          "local": "Mafinga",
+          "en": "Mafinga",
+          "slug": "mafinga-zm106004089"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.411",
+      "lon": "33.384"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106004089010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kalanga",
+      "en": "Kalanga",
+      "slug": "kalanga"
+    },
+    "code": {
+      "id": "ZM106004089010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106004089",
+      "level": 3,
+      "name": {
+        "local": "Mafinga",
+        "en": "Mafinga",
+        "slug": "mafinga-zm106004089"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106004",
+        "level": 2,
+        "name": {
+          "local": "Mafinga",
+          "en": "Mafinga",
+          "slug": "mafinga-zm106004"
+        }
+      },
+      {
+        "id": "ZM106004089",
+        "level": 3,
+        "name": {
+          "local": "Mafinga",
+          "en": "Mafinga",
+          "slug": "mafinga-zm106004089"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.648",
+      "lon": "33.494"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106004089012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Luhoka",
+      "en": "Luhoka",
+      "slug": "luhoka"
+    },
+    "code": {
+      "id": "ZM106004089012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106004089",
+      "level": 3,
+      "name": {
+        "local": "Mafinga",
+        "en": "Mafinga",
+        "slug": "mafinga-zm106004089"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106004",
+        "level": 2,
+        "name": {
+          "local": "Mafinga",
+          "en": "Mafinga",
+          "slug": "mafinga-zm106004"
+        }
+      },
+      {
+        "id": "ZM106004089",
+        "level": 3,
+        "name": {
+          "local": "Mafinga",
+          "en": "Mafinga",
+          "slug": "mafinga-zm106004089"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.512",
+      "lon": "33.277"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106004089001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mafinga",
+      "en": "Mafinga",
+      "slug": "mafinga"
+    },
+    "code": {
+      "id": "ZM106004089001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106004089",
+      "level": 3,
+      "name": {
+        "local": "Mafinga",
+        "en": "Mafinga",
+        "slug": "mafinga-zm106004089"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106004",
+        "level": 2,
+        "name": {
+          "local": "Mafinga",
+          "en": "Mafinga",
+          "slug": "mafinga-zm106004"
+        }
+      },
+      {
+        "id": "ZM106004089",
+        "level": 3,
+        "name": {
+          "local": "Mafinga",
+          "en": "Mafinga",
+          "slug": "mafinga-zm106004089"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.212",
+      "lon": "33.087"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106004089009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mahobe",
+      "en": "Mahobe",
+      "slug": "mahobe"
+    },
+    "code": {
+      "id": "ZM106004089009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106004089",
+      "level": 3,
+      "name": {
+        "local": "Mafinga",
+        "en": "Mafinga",
+        "slug": "mafinga-zm106004089"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106004",
+        "level": 2,
+        "name": {
+          "local": "Mafinga",
+          "en": "Mafinga",
+          "slug": "mafinga-zm106004"
+        }
+      },
+      {
+        "id": "ZM106004089",
+        "level": 3,
+        "name": {
+          "local": "Mafinga",
+          "en": "Mafinga",
+          "slug": "mafinga-zm106004089"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.453",
+      "lon": "33.545"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106004089013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mukutu",
+      "en": "Mukutu",
+      "slug": "mukutu"
+    },
+    "code": {
+      "id": "ZM106004089013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106004089",
+      "level": 3,
+      "name": {
+        "local": "Mafinga",
+        "en": "Mafinga",
+        "slug": "mafinga-zm106004089"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106004",
+        "level": 2,
+        "name": {
+          "local": "Mafinga",
+          "en": "Mafinga",
+          "slug": "mafinga-zm106004"
+        }
+      },
+      {
+        "id": "ZM106004089",
+        "level": 3,
+        "name": {
+          "local": "Mafinga",
+          "en": "Mafinga",
+          "slug": "mafinga-zm106004089"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.331",
+      "lon": "33.23"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106004089006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mululu",
+      "en": "Mululu",
+      "slug": "mululu"
+    },
+    "code": {
+      "id": "ZM106004089006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106004089",
+      "level": 3,
+      "name": {
+        "local": "Mafinga",
+        "en": "Mafinga",
+        "slug": "mafinga-zm106004089"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106004",
+        "level": 2,
+        "name": {
+          "local": "Mafinga",
+          "en": "Mafinga",
+          "slug": "mafinga-zm106004"
+        }
+      },
+      {
+        "id": "ZM106004089",
+        "level": 3,
+        "name": {
+          "local": "Mafinga",
+          "en": "Mafinga",
+          "slug": "mafinga-zm106004089"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.235",
+      "lon": "33.481"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106004089002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Musipizi",
+      "en": "Musipizi",
+      "slug": "musipizi"
+    },
+    "code": {
+      "id": "ZM106004089002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106004089",
+      "level": 3,
+      "name": {
+        "local": "Mafinga",
+        "en": "Mafinga",
+        "slug": "mafinga-zm106004089"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106004",
+        "level": 2,
+        "name": {
+          "local": "Mafinga",
+          "en": "Mafinga",
+          "slug": "mafinga-zm106004"
+        }
+      },
+      {
+        "id": "ZM106004089",
+        "level": 3,
+        "name": {
+          "local": "Mafinga",
+          "en": "Mafinga",
+          "slug": "mafinga-zm106004089"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.959",
+      "lon": "33.193"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106004089004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ntonga",
+      "en": "Ntonga",
+      "slug": "ntonga"
+    },
+    "code": {
+      "id": "ZM106004089004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106004089",
+      "level": 3,
+      "name": {
+        "local": "Mafinga",
+        "en": "Mafinga",
+        "slug": "mafinga-zm106004089"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106004",
+        "level": 2,
+        "name": {
+          "local": "Mafinga",
+          "en": "Mafinga",
+          "slug": "mafinga-zm106004"
+        }
+      },
+      {
+        "id": "ZM106004089",
+        "level": 3,
+        "name": {
+          "local": "Mafinga",
+          "en": "Mafinga",
+          "slug": "mafinga-zm106004089"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.168",
+      "lon": "33.342"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106004089003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Senje",
+      "en": "Senje",
+      "slug": "senje"
+    },
+    "code": {
+      "id": "ZM106004089003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106004089",
+      "level": 3,
+      "name": {
+        "local": "Mafinga",
+        "en": "Mafinga",
+        "slug": "mafinga-zm106004089"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106004",
+        "level": 2,
+        "name": {
+          "local": "Mafinga",
+          "en": "Mafinga",
+          "slug": "mafinga-zm106004"
+        }
+      },
+      {
+        "id": "ZM106004089",
+        "level": 3,
+        "name": {
+          "local": "Mafinga",
+          "en": "Mafinga",
+          "slug": "mafinga-zm106004089"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.087",
+      "lon": "33.258"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106004089005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Thendere",
+      "en": "Thendere",
+      "slug": "thendere"
+    },
+    "code": {
+      "id": "ZM106004089005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106004089",
+      "level": 3,
+      "name": {
+        "local": "Mafinga",
+        "en": "Mafinga",
+        "slug": "mafinga-zm106004089"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106004",
+        "level": 2,
+        "name": {
+          "local": "Mafinga",
+          "en": "Mafinga",
+          "slug": "mafinga-zm106004"
+        }
+      },
+      {
+        "id": "ZM106004089",
+        "level": 3,
+        "name": {
+          "local": "Mafinga",
+          "en": "Mafinga",
+          "slug": "mafinga-zm106004089"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.297",
+      "lon": "33.369"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106004089011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Vumbo",
+      "en": "Vumbo",
+      "slug": "vumbo"
+    },
+    "code": {
+      "id": "ZM106004089011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106004089",
+      "level": 3,
+      "name": {
+        "local": "Mafinga",
+        "en": "Mafinga",
+        "slug": "mafinga-zm106004089"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106004",
+        "level": 2,
+        "name": {
+          "local": "Mafinga",
+          "en": "Mafinga",
+          "slug": "mafinga-zm106004"
+        }
+      },
+      {
+        "id": "ZM106004089",
+        "level": 3,
+        "name": {
+          "local": "Mafinga",
+          "en": "Mafinga",
+          "slug": "mafinga-zm106004089"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.636",
+      "lon": "33.361"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

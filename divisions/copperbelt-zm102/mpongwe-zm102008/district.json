@@ -1,0 +1,48 @@
+{
+  "id": "ZM102008",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Mpongwe",
+    "en": "Mpongwe",
+    "slug": "mpongwe-zm102008"
+  },
+  "code": {
+    "id": "ZM102008",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM102",
+    "level": 1,
+    "name": {
+      "local": "Copperbelt",
+      "en": "Copperbelt",
+      "slug": "copperbelt-zm102"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM102",
+      "level": 1,
+      "name": {
+        "local": "Copperbelt",
+        "en": "Copperbelt",
+        "slug": "copperbelt-zm102"
+      }
+    }
+  ],
+  "children_count": {
+    "constituency": 1,
+    "ward": 15
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-13.574",
+    "lon": "27.635"
+  },
+  "metadata": {},
+  "source": {}
+}

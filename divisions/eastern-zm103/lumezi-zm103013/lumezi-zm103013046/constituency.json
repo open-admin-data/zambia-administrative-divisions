@@ -1,0 +1,56 @@
+{
+  "id": "ZM103013046",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Lumezi",
+    "en": "Lumezi",
+    "slug": "lumezi-zm103013046"
+  },
+  "code": {
+    "id": "ZM103013046",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM103013",
+    "level": 2,
+    "name": {
+      "local": "Lumezi",
+      "en": "Lumezi",
+      "slug": "lumezi-zm103013"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM103",
+      "level": 1,
+      "name": {
+        "local": "Eastern",
+        "en": "Eastern",
+        "slug": "eastern-zm103"
+      }
+    },
+    {
+      "id": "ZM103013",
+      "level": 2,
+      "name": {
+        "local": "Lumezi",
+        "en": "Lumezi",
+        "slug": "lumezi-zm103013"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 11
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-12.696",
+    "lon": "32.539"
+  },
+  "metadata": {},
+  "source": {}
+}

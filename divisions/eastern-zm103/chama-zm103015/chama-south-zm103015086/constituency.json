@@ -1,0 +1,56 @@
+{
+  "id": "ZM103015086",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Chama South",
+    "en": "Chama South",
+    "slug": "chama-south-zm103015086"
+  },
+  "code": {
+    "id": "ZM103015086",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM103015",
+    "level": 2,
+    "name": {
+      "local": "Chama",
+      "en": "Chama",
+      "slug": "chama-zm103015"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM103",
+      "level": 1,
+      "name": {
+        "local": "Eastern",
+        "en": "Eastern",
+        "slug": "eastern-zm103"
+      }
+    },
+    {
+      "id": "ZM103015",
+      "level": 2,
+      "name": {
+        "local": "Chama",
+        "en": "Chama",
+        "slug": "chama-zm103015"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 11
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-11.726",
+    "lon": "32.832"
+  },
+  "metadata": {},
+  "source": {}
+}

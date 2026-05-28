@@ -1,0 +1,254 @@
+[
+  {
+    "id": "ZM105006079017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Independence",
+      "en": "Independence",
+      "slug": "independence"
+    },
+    "code": {
+      "id": "ZM105006079017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105006079",
+      "level": 3,
+      "name": {
+        "local": "Lusaka Central",
+        "en": "Lusaka Central",
+        "slug": "lusaka-central-zm105006079"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105006",
+        "level": 2,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105006"
+        }
+      },
+      {
+        "id": "ZM105006079",
+        "level": 3,
+        "name": {
+          "local": "Lusaka Central",
+          "en": "Lusaka Central",
+          "slug": "lusaka-central-zm105006079"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.419",
+      "lon": "28.29"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105006079019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kabulonga",
+      "en": "Kabulonga",
+      "slug": "kabulonga"
+    },
+    "code": {
+      "id": "ZM105006079019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105006079",
+      "level": 3,
+      "name": {
+        "local": "Lusaka Central",
+        "en": "Lusaka Central",
+        "slug": "lusaka-central-zm105006079"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105006",
+        "level": 2,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105006"
+        }
+      },
+      {
+        "id": "ZM105006079",
+        "level": 3,
+        "name": {
+          "local": "Lusaka Central",
+          "en": "Lusaka Central",
+          "slug": "lusaka-central-zm105006079"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.444",
+      "lon": "28.397"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105006079018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lubwa",
+      "en": "Lubwa",
+      "slug": "lubwa"
+    },
+    "code": {
+      "id": "ZM105006079018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105006079",
+      "level": 3,
+      "name": {
+        "local": "Lusaka Central",
+        "en": "Lusaka Central",
+        "slug": "lusaka-central-zm105006079"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105006",
+        "level": 2,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105006"
+        }
+      },
+      {
+        "id": "ZM105006079",
+        "level": 3,
+        "name": {
+          "local": "Lusaka Central",
+          "en": "Lusaka Central",
+          "slug": "lusaka-central-zm105006079"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.444",
+      "lon": "28.357"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105006079016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Silwizya",
+      "en": "Silwizya",
+      "slug": "silwizya"
+    },
+    "code": {
+      "id": "ZM105006079016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105006079",
+      "level": 3,
+      "name": {
+        "local": "Lusaka Central",
+        "en": "Lusaka Central",
+        "slug": "lusaka-central-zm105006079"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105006",
+        "level": 2,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105006"
+        }
+      },
+      {
+        "id": "ZM105006079",
+        "level": 3,
+        "name": {
+          "local": "Lusaka Central",
+          "en": "Lusaka Central",
+          "slug": "lusaka-central-zm105006079"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.403",
+      "lon": "28.292"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,380 @@
+[
+  {
+    "id": "ZM103014051002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chikowa",
+      "en": "Chikowa",
+      "slug": "chikowa"
+    },
+    "code": {
+      "id": "ZM103014051002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103014051",
+      "level": 3,
+      "name": {
+        "local": "Msanzala",
+        "en": "Msanzala",
+        "slug": "msanzala-zm103014051"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103014",
+        "level": 2,
+        "name": {
+          "local": "Lusangazi",
+          "en": "Lusangazi",
+          "slug": "lusangazi-zm103014"
+        }
+      },
+      {
+        "id": "ZM103014051",
+        "level": 3,
+        "name": {
+          "local": "Msanzala",
+          "en": "Msanzala",
+          "slug": "msanzala-zm103014051"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.736",
+      "lon": "31.232"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103014051005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chisangu",
+      "en": "Chisangu",
+      "slug": "chisangu"
+    },
+    "code": {
+      "id": "ZM103014051005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103014051",
+      "level": 3,
+      "name": {
+        "local": "Msanzala",
+        "en": "Msanzala",
+        "slug": "msanzala-zm103014051"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103014",
+        "level": 2,
+        "name": {
+          "local": "Lusangazi",
+          "en": "Lusangazi",
+          "slug": "lusangazi-zm103014"
+        }
+      },
+      {
+        "id": "ZM103014051",
+        "level": 3,
+        "name": {
+          "local": "Msanzala",
+          "en": "Msanzala",
+          "slug": "msanzala-zm103014051"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.922",
+      "lon": "31.777"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103014051003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lusangazi",
+      "en": "Lusangazi",
+      "slug": "lusangazi"
+    },
+    "code": {
+      "id": "ZM103014051003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103014051",
+      "level": 3,
+      "name": {
+        "local": "Msanzala",
+        "en": "Msanzala",
+        "slug": "msanzala-zm103014051"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103014",
+        "level": 2,
+        "name": {
+          "local": "Lusangazi",
+          "en": "Lusangazi",
+          "slug": "lusangazi-zm103014"
+        }
+      },
+      {
+        "id": "ZM103014051",
+        "level": 3,
+        "name": {
+          "local": "Msanzala",
+          "en": "Msanzala",
+          "slug": "msanzala-zm103014051"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.673",
+      "lon": "31.558"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103014051001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mawanda",
+      "en": "Mawanda",
+      "slug": "mawanda"
+    },
+    "code": {
+      "id": "ZM103014051001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103014051",
+      "level": 3,
+      "name": {
+        "local": "Msanzala",
+        "en": "Msanzala",
+        "slug": "msanzala-zm103014051"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103014",
+        "level": 2,
+        "name": {
+          "local": "Lusangazi",
+          "en": "Lusangazi",
+          "slug": "lusangazi-zm103014"
+        }
+      },
+      {
+        "id": "ZM103014051",
+        "level": 3,
+        "name": {
+          "local": "Msanzala",
+          "en": "Msanzala",
+          "slug": "msanzala-zm103014051"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.002",
+      "lon": "31.505"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103014051004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mudonsa",
+      "en": "Mudonsa",
+      "slug": "mudonsa"
+    },
+    "code": {
+      "id": "ZM103014051004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103014051",
+      "level": 3,
+      "name": {
+        "local": "Msanzala",
+        "en": "Msanzala",
+        "slug": "msanzala-zm103014051"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103014",
+        "level": 2,
+        "name": {
+          "local": "Lusangazi",
+          "en": "Lusangazi",
+          "slug": "lusangazi-zm103014"
+        }
+      },
+      {
+        "id": "ZM103014051",
+        "level": 3,
+        "name": {
+          "local": "Msanzala",
+          "en": "Msanzala",
+          "slug": "msanzala-zm103014051"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.794",
+      "lon": "31.693"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103014051006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ukwimi",
+      "en": "Ukwimi",
+      "slug": "ukwimi"
+    },
+    "code": {
+      "id": "ZM103014051006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103014051",
+      "level": 3,
+      "name": {
+        "local": "Msanzala",
+        "en": "Msanzala",
+        "slug": "msanzala-zm103014051"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103014",
+        "level": 2,
+        "name": {
+          "local": "Lusangazi",
+          "en": "Lusangazi",
+          "slug": "lusangazi-zm103014"
+        }
+      },
+      {
+        "id": "ZM103014051",
+        "level": 3,
+        "name": {
+          "local": "Msanzala",
+          "en": "Msanzala",
+          "slug": "msanzala-zm103014051"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.923",
+      "lon": "31.634"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

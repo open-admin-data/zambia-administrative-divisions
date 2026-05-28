@@ -1,0 +1,56 @@
+{
+  "id": "ZM105004074",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Kafue",
+    "en": "Kafue",
+    "slug": "kafue-zm105004074"
+  },
+  "code": {
+    "id": "ZM105004074",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM105004",
+    "level": 2,
+    "name": {
+      "local": "Kafue",
+      "en": "Kafue",
+      "slug": "kafue-zm105004"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM105",
+      "level": 1,
+      "name": {
+        "local": "Lusaka",
+        "en": "Lusaka",
+        "slug": "lusaka-zm105"
+      }
+    },
+    {
+      "id": "ZM105004",
+      "level": 2,
+      "name": {
+        "local": "Kafue",
+        "en": "Kafue",
+        "slug": "kafue-zm105004"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 18
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-15.723",
+    "lon": "28.677"
+  },
+  "metadata": {},
+  "source": {}
+}

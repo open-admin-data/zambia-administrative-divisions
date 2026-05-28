@@ -1,0 +1,821 @@
+[
+  {
+    "id": "ZM103015085005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chisunga",
+      "en": "Chisunga",
+      "slug": "chisunga"
+    },
+    "code": {
+      "id": "ZM103015085005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103015085",
+      "level": 3,
+      "name": {
+        "local": "Chama North",
+        "en": "Chama North",
+        "slug": "chama-north-zm103015085"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103015",
+        "level": 2,
+        "name": {
+          "local": "Chama",
+          "en": "Chama",
+          "slug": "chama-zm103015"
+        }
+      },
+      {
+        "id": "ZM103015085",
+        "level": 3,
+        "name": {
+          "local": "Chama North",
+          "en": "Chama North",
+          "slug": "chama-north-zm103015085"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.581",
+      "lon": "33.05"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103015085010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kalinkhu",
+      "en": "Kalinkhu",
+      "slug": "kalinkhu"
+    },
+    "code": {
+      "id": "ZM103015085010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103015085",
+      "level": 3,
+      "name": {
+        "local": "Chama North",
+        "en": "Chama North",
+        "slug": "chama-north-zm103015085"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103015",
+        "level": 2,
+        "name": {
+          "local": "Chama",
+          "en": "Chama",
+          "slug": "chama-zm103015"
+        }
+      },
+      {
+        "id": "ZM103015085",
+        "level": 3,
+        "name": {
+          "local": "Chama North",
+          "en": "Chama North",
+          "slug": "chama-north-zm103015085"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.03",
+      "lon": "33.139"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103015085013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kamphemba",
+      "en": "Kamphemba",
+      "slug": "kamphemba"
+    },
+    "code": {
+      "id": "ZM103015085013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103015085",
+      "level": 3,
+      "name": {
+        "local": "Chama North",
+        "en": "Chama North",
+        "slug": "chama-north-zm103015085"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103015",
+        "level": 2,
+        "name": {
+          "local": "Chama",
+          "en": "Chama",
+          "slug": "chama-zm103015"
+        }
+      },
+      {
+        "id": "ZM103015085",
+        "level": 3,
+        "name": {
+          "local": "Chama North",
+          "en": "Chama North",
+          "slug": "chama-north-zm103015085"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.219",
+      "lon": "33.107"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103015085011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kaozi",
+      "en": "Kaozi",
+      "slug": "kaozi"
+    },
+    "code": {
+      "id": "ZM103015085011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103015085",
+      "level": 3,
+      "name": {
+        "local": "Chama North",
+        "en": "Chama North",
+        "slug": "chama-north-zm103015085"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103015",
+        "level": 2,
+        "name": {
+          "local": "Chama",
+          "en": "Chama",
+          "slug": "chama-zm103015"
+        }
+      },
+      {
+        "id": "ZM103015085",
+        "level": 3,
+        "name": {
+          "local": "Chama North",
+          "en": "Chama North",
+          "slug": "chama-north-zm103015085"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.166",
+      "lon": "33.084"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103015085004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Luangwa",
+      "en": "Luangwa",
+      "slug": "luangwa"
+    },
+    "code": {
+      "id": "ZM103015085004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103015085",
+      "level": 3,
+      "name": {
+        "local": "Chama North",
+        "en": "Chama North",
+        "slug": "chama-north-zm103015085"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103015",
+        "level": 2,
+        "name": {
+          "local": "Chama",
+          "en": "Chama",
+          "slug": "chama-zm103015"
+        }
+      },
+      {
+        "id": "ZM103015085",
+        "level": 3,
+        "name": {
+          "local": "Chama North",
+          "en": "Chama North",
+          "slug": "chama-north-zm103015085"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.607",
+      "lon": "32.809"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103015085009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Manthepa",
+      "en": "Manthepa",
+      "slug": "manthepa"
+    },
+    "code": {
+      "id": "ZM103015085009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103015085",
+      "level": 3,
+      "name": {
+        "local": "Chama North",
+        "en": "Chama North",
+        "slug": "chama-north-zm103015085"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103015",
+        "level": 2,
+        "name": {
+          "local": "Chama",
+          "en": "Chama",
+          "slug": "chama-zm103015"
+        }
+      },
+      {
+        "id": "ZM103015085",
+        "level": 3,
+        "name": {
+          "local": "Chama North",
+          "en": "Chama North",
+          "slug": "chama-north-zm103015085"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.913",
+      "lon": "33.2"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103015085002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mazonde",
+      "en": "Mazonde",
+      "slug": "mazonde"
+    },
+    "code": {
+      "id": "ZM103015085002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103015085",
+      "level": 3,
+      "name": {
+        "local": "Chama North",
+        "en": "Chama North",
+        "slug": "chama-north-zm103015085"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103015",
+        "level": 2,
+        "name": {
+          "local": "Chama",
+          "en": "Chama",
+          "slug": "chama-zm103015"
+        }
+      },
+      {
+        "id": "ZM103015085",
+        "level": 3,
+        "name": {
+          "local": "Chama North",
+          "en": "Chama North",
+          "slug": "chama-north-zm103015085"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.635",
+      "lon": "32.463"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103015085008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbazi",
+      "en": "Mbazi",
+      "slug": "mbazi"
+    },
+    "code": {
+      "id": "ZM103015085008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103015085",
+      "level": 3,
+      "name": {
+        "local": "Chama North",
+        "en": "Chama North",
+        "slug": "chama-north-zm103015085"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103015",
+        "level": 2,
+        "name": {
+          "local": "Chama",
+          "en": "Chama",
+          "slug": "chama-zm103015"
+        }
+      },
+      {
+        "id": "ZM103015085",
+        "level": 3,
+        "name": {
+          "local": "Chama North",
+          "en": "Chama North",
+          "slug": "chama-north-zm103015085"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.696",
+      "lon": "33.556"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103015085012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mphalausenga",
+      "en": "Mphalausenga",
+      "slug": "mphalausenga"
+    },
+    "code": {
+      "id": "ZM103015085012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103015085",
+      "level": 3,
+      "name": {
+        "local": "Chama North",
+        "en": "Chama North",
+        "slug": "chama-north-zm103015085"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103015",
+        "level": 2,
+        "name": {
+          "local": "Chama",
+          "en": "Chama",
+          "slug": "chama-zm103015"
+        }
+      },
+      {
+        "id": "ZM103015085",
+        "level": 3,
+        "name": {
+          "local": "Chama North",
+          "en": "Chama North",
+          "slug": "chama-north-zm103015085"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.181",
+      "lon": "33.287"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103015085001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Muchinga",
+      "en": "Muchinga",
+      "slug": "muchinga"
+    },
+    "code": {
+      "id": "ZM103015085001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103015085",
+      "level": 3,
+      "name": {
+        "local": "Chama North",
+        "en": "Chama North",
+        "slug": "chama-north-zm103015085"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103015",
+        "level": 2,
+        "name": {
+          "local": "Chama",
+          "en": "Chama",
+          "slug": "chama-zm103015"
+        }
+      },
+      {
+        "id": "ZM103015085",
+        "level": 3,
+        "name": {
+          "local": "Chama North",
+          "en": "Chama North",
+          "slug": "chama-north-zm103015085"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.21",
+      "lon": "32.562"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103015085006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwalala",
+      "en": "Mwalala",
+      "slug": "mwalala"
+    },
+    "code": {
+      "id": "ZM103015085006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103015085",
+      "level": 3,
+      "name": {
+        "local": "Chama North",
+        "en": "Chama North",
+        "slug": "chama-north-zm103015085"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103015",
+        "level": 2,
+        "name": {
+          "local": "Chama",
+          "en": "Chama",
+          "slug": "chama-zm103015"
+        }
+      },
+      {
+        "id": "ZM103015085",
+        "level": 3,
+        "name": {
+          "local": "Chama North",
+          "en": "Chama North",
+          "slug": "chama-north-zm103015085"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.033",
+      "lon": "32.941"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103015085007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ndunda",
+      "en": "Ndunda",
+      "slug": "ndunda"
+    },
+    "code": {
+      "id": "ZM103015085007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103015085",
+      "level": 3,
+      "name": {
+        "local": "Chama North",
+        "en": "Chama North",
+        "slug": "chama-north-zm103015085"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103015",
+        "level": 2,
+        "name": {
+          "local": "Chama",
+          "en": "Chama",
+          "slug": "chama-zm103015"
+        }
+      },
+      {
+        "id": "ZM103015085",
+        "level": 3,
+        "name": {
+          "local": "Chama North",
+          "en": "Chama North",
+          "slug": "chama-north-zm103015085"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.817",
+      "lon": "33.236"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103015085003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nkhankha",
+      "en": "Nkhankha",
+      "slug": "nkhankha"
+    },
+    "code": {
+      "id": "ZM103015085003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103015085",
+      "level": 3,
+      "name": {
+        "local": "Chama North",
+        "en": "Chama North",
+        "slug": "chama-north-zm103015085"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103015",
+        "level": 2,
+        "name": {
+          "local": "Chama",
+          "en": "Chama",
+          "slug": "chama-zm103015"
+        }
+      },
+      {
+        "id": "ZM103015085",
+        "level": 3,
+        "name": {
+          "local": "Chama North",
+          "en": "Chama North",
+          "slug": "chama-north-zm103015085"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.52",
+      "lon": "32.742"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

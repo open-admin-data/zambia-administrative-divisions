@@ -1,0 +1,252 @@
+# Lusaka — Zambia Administrative Divisions
+
+> 7 districts, 13 constituencys, 130 wards
+> Code: ZM105
+> Coordinates: -15.477, 29.18
+> Last updated: 2026-05-28. License: CC-BY-4.0.
+
+## Districts
+
+### Chilanga
+
+Code: ZM105001, Coordinates: -15.451, 28.088
+Constituencys: 1, Wards: 12
+
+#### Chilanga
+
+Code: ZM105001071, Coordinates: -15.451, 28.088
+
+Wards:
+- Chilanga [ZM105001071008]
+- Chilongolo [ZM105001071010]
+- Chinyanja [ZM105001071002]
+- Kalundu [ZM105001071012]
+- Kasupe [ZM105001071005]
+- Mondengwa [ZM105001071003]
+- Mount Makulu [ZM105001071009]
+- Mwembeshi [ZM105001071001]
+- Nakachenje [ZM105001071011]
+- Namalombwe [ZM105001071006]
+- New Farms [ZM105001071007]
+- Nyemba [ZM105001071004]
+
+### Chirundu
+
+Code: ZM105002, Coordinates: -16.104, 28.642
+Constituencys: 1, Wards: 12
+
+#### Chirundu
+
+Code: ZM105002072, Coordinates: -16.104, 28.642
+
+Wards:
+- Chirundu [ZM105002072003]
+- Chirundu West [ZM105002072004]
+- Ibbwemunyama [ZM105002072012]
+- Kanyanga [ZM105002072010]
+- Kapululira [ZM105002072002]
+- Lusitu [ZM105002072009]
+- Musaya [ZM105002072001]
+- Mushungu [ZM105002072005]
+- Ng&#39;ombe Ilede [ZM105002072007]
+- Njame [ZM105002072006]
+- Nkandabwe [ZM105002072008]
+- Sikoongo [ZM105002072011]
+
+### Chongwe
+
+Code: ZM105003, Coordinates: -15.39, 28.62
+Constituencys: 1, Wards: 21
+
+#### Chongwe
+
+Code: ZM105003073, Coordinates: -15.39, 28.62
+
+Wards:
+- Chainda [ZM105003073014]
+- Chalimbana [ZM105003073012]
+- Chinkuli [ZM105003073003]
+- Chongwe [ZM105003073013]
+- Kanakantapa [ZM105003073009]
+- Kapete [ZM105003073010]
+- Kapwayambale [ZM105003073008]
+- Kasenga [ZM105003073001]
+- Kasisi [ZM105003073002]
+- Katoba [ZM105003073018]
+- Lwimba [ZM105003073017]
+- Madido [ZM105003073006]
+- Manyika [ZM105003073015]
+- Mulenje [ZM105003073011]
+- Mwalumina [ZM105003073016]
+- Nakatindi [ZM105003073020]
+- Nchute [ZM105003073021]
+- Ngwerere [ZM105003073007]
+- Njolwe [ZM105003073019]
+- Ntandabale [ZM105003073004]
+- Palabana [ZM105003073005]
+
+### Kafue
+
+Code: ZM105004, Coordinates: -15.723, 28.677
+Constituencys: 1, Wards: 18
+
+#### Kafue
+
+Code: ZM105004074, Coordinates: -15.723, 28.677
+
+Wards:
+- Chifwema [ZM105004074014]
+- Chikupi [ZM105004074002]
+- Chisakila [ZM105004074015]
+- Chisankane [ZM105004074013]
+- Chitende [ZM105004074017]
+- Chiyaba [ZM105004074018]
+- Kabweza [ZM105004074004]
+- Kafue [ZM105004074009]
+- Kambale [ZM105004074016]
+- Kasenje [ZM105004074005]
+- Lukolongo [ZM105004074010]
+- Magoba [ZM105004074001]
+- Malundu [ZM105004074012]
+- Matanda [ZM105004074008]
+- Mungu [ZM105004074003]
+- Shabusale [ZM105004074007]
+- Shikoswe [ZM105004074006]
+- Shimabala [ZM105004074011]
+
+### Luangwa
+
+Code: ZM105005, Coordinates: -15.353, 30.068
+Constituencys: 1, Wards: 17
+
+#### Feira
+
+Code: ZM105005075, Coordinates: -15.353, 30.068
+
+Wards:
+- Chikoma [ZM105005075004]
+- Chiriwe [ZM105005075009]
+- Dzalo [ZM105005075014]
+- Kabowo [ZM105005075017]
+- Kaluluzi [ZM105005075002]
+- Kapoche [ZM105005075010]
+- Katondwe [ZM105005075006]
+- Kaunga [ZM105005075008]
+- Kavuula [ZM105005075015]
+- Lunya [ZM105005075005]
+- M&#39;kaliva [ZM105005075016]
+- Mandombe [ZM105005075013]
+- Mankhokwe [ZM105005075001]
+- Mburuma [ZM105005075007]
+- Mphuka [ZM105005075011]
+- Mwalilia [ZM105005075003]
+- Phwazi [ZM105005075012]
+
+### Lusaka
+
+Code: ZM105006, Coordinates: -15.426, 28.313
+Constituencys: 7, Wards: 38
+
+#### Chawama
+
+Code: ZM105006076, Coordinates: -15.487, 28.274
+
+Wards:
+- Chawama [ZM105006076002]
+- John Howard [ZM105006076003]
+- Lilayi [ZM105006076004]
+- Nkoloma [ZM105006076001]
+
+#### Kabwata
+
+Code: ZM105006077, Coordinates: -15.481, 28.302
+
+Wards:
+- Chilenje [ZM105006077008]
+- Kabwata [ZM105006077006]
+- Kamulanga [ZM105006077009]
+- Kamwala [ZM105006077005]
+- Libala [ZM105006077007]
+
+#### Kanyama
+
+Code: ZM105006078, Coordinates: -15.464, 28.243
+
+Wards:
+- Chinika [ZM105006078011]
+- Garden Park [ZM105006078010]
+- Harry Mwaanga Nkumbula [ZM105006078012]
+- Kanyama [ZM105006078013]
+- Makeni Villa [ZM105006078014]
+- Munkolo [ZM105006078015]
+
+#### Lusaka Central
+
+Code: ZM105006079, Coordinates: -15.444, 28.385
+
+Wards:
+- Independence [ZM105006079017]
+- Kabulonga [ZM105006079019]
+- Lubwa [ZM105006079018]
+- Silwizya [ZM105006079016]
+
+#### Mandevu
+
+Code: ZM105006080, Coordinates: -15.353, 28.307
+
+Wards:
+- Chaisa [ZM105006080023]
+- Justine Kabwe [ZM105006080024]
+- Kabanana [ZM105006080027]
+- Mpulungu [ZM105006080026]
+- Mulungushi [ZM105006080021]
+- Ngwerere [ZM105006080022]
+- Raphael Chota [ZM105006080025]
+- Roma [ZM105006080020]
+
+#### Matero
+
+Code: ZM105006081, Coordinates: -15.372, 28.243
+
+Wards:
+- Kapwepwe [ZM105006081029]
+- Lima [ZM105006081030]
+- Matero [ZM105006081032]
+- Muchinga [ZM105006081028]
+- Mwembeshi [ZM105006081031]
+
+#### Munali
+
+Code: ZM105006082, Coordinates: -15.369, 28.367
+
+Wards:
+- Chainda [ZM105006082036]
+- Chakunkula [ZM105006082035]
+- Kalikiliki [ZM105006082037]
+- Kalingalinga [ZM105006082033]
+- Mtendere [ZM105006082038]
+- Munali [ZM105006082034]
+
+### Rufunsa
+
+Code: ZM105007, Coordinates: -15.164, 29.465
+Constituencys: 1, Wards: 12
+
+#### Rufunsa
+
+Code: ZM105007083, Coordinates: -15.164, 29.465
+
+Wards:
+- Bundabunda [ZM105007083002]
+- Chamulimba [ZM105007083005]
+- Chintimbwi [ZM105007083012]
+- Kabuyu [ZM105007083001]
+- Kankumba [ZM105007083007]
+- Mankhanda [ZM105007083011]
+- Mulamba [ZM105007083008]
+- Mwachilele [ZM105007083004]
+- Nyamanongo [ZM105007083003]
+- Nyangwena [ZM105007083006]
+- Rufunsa [ZM105007083009]
+- Shikabeta [ZM105007083010]
+

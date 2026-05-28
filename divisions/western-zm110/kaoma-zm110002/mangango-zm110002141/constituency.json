@@ -1,0 +1,56 @@
+{
+  "id": "ZM110002141",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Mangango",
+    "en": "Mangango",
+    "slug": "mangango-zm110002141"
+  },
+  "code": {
+    "id": "ZM110002141",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM110002",
+    "level": 2,
+    "name": {
+      "local": "Kaoma",
+      "en": "Kaoma",
+      "slug": "kaoma-zm110002"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM110",
+      "level": 1,
+      "name": {
+        "local": "Western",
+        "en": "Western",
+        "slug": "western-zm110"
+      }
+    },
+    {
+      "id": "ZM110002",
+      "level": 2,
+      "name": {
+        "local": "Kaoma",
+        "en": "Kaoma",
+        "slug": "kaoma-zm110002"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 9
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-14.635",
+    "lon": "24.237"
+  },
+  "metadata": {},
+  "source": {}
+}

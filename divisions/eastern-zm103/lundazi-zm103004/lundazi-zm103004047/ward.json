@@ -1,0 +1,632 @@
+[
+  {
+    "id": "ZM103004047006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chilola",
+      "en": "Chilola",
+      "slug": "chilola"
+    },
+    "code": {
+      "id": "ZM103004047006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103004047",
+      "level": 3,
+      "name": {
+        "local": "Lundazi",
+        "en": "Lundazi",
+        "slug": "lundazi-zm103004047"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103004",
+        "level": 2,
+        "name": {
+          "local": "Lundazi",
+          "en": "Lundazi",
+          "slug": "lundazi-zm103004"
+        }
+      },
+      {
+        "id": "ZM103004047",
+        "level": 3,
+        "name": {
+          "local": "Lundazi",
+          "en": "Lundazi",
+          "slug": "lundazi-zm103004047"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.368",
+      "lon": "33.443"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103004047007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chimaliro",
+      "en": "Chimaliro",
+      "slug": "chimaliro"
+    },
+    "code": {
+      "id": "ZM103004047007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103004047",
+      "level": 3,
+      "name": {
+        "local": "Lundazi",
+        "en": "Lundazi",
+        "slug": "lundazi-zm103004047"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103004",
+        "level": 2,
+        "name": {
+          "local": "Lundazi",
+          "en": "Lundazi",
+          "slug": "lundazi-zm103004"
+        }
+      },
+      {
+        "id": "ZM103004047",
+        "level": 3,
+        "name": {
+          "local": "Lundazi",
+          "en": "Lundazi",
+          "slug": "lundazi-zm103004047"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.423",
+      "lon": "33.387"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103004047008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lunevwa",
+      "en": "Lunevwa",
+      "slug": "lunevwa"
+    },
+    "code": {
+      "id": "ZM103004047008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103004047",
+      "level": 3,
+      "name": {
+        "local": "Lundazi",
+        "en": "Lundazi",
+        "slug": "lundazi-zm103004047"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103004",
+        "level": 2,
+        "name": {
+          "local": "Lundazi",
+          "en": "Lundazi",
+          "slug": "lundazi-zm103004"
+        }
+      },
+      {
+        "id": "ZM103004047",
+        "level": 3,
+        "name": {
+          "local": "Lundazi",
+          "en": "Lundazi",
+          "slug": "lundazi-zm103004047"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.47",
+      "lon": "33.356"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103004047009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mkomba",
+      "en": "Mkomba",
+      "slug": "mkomba"
+    },
+    "code": {
+      "id": "ZM103004047009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103004047",
+      "level": 3,
+      "name": {
+        "local": "Lundazi",
+        "en": "Lundazi",
+        "slug": "lundazi-zm103004047"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103004",
+        "level": 2,
+        "name": {
+          "local": "Lundazi",
+          "en": "Lundazi",
+          "slug": "lundazi-zm103004"
+        }
+      },
+      {
+        "id": "ZM103004047",
+        "level": 3,
+        "name": {
+          "local": "Lundazi",
+          "en": "Lundazi",
+          "slug": "lundazi-zm103004047"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.465",
+      "lon": "33.225"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103004047003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mnyamazi",
+      "en": "Mnyamazi",
+      "slug": "mnyamazi"
+    },
+    "code": {
+      "id": "ZM103004047003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103004047",
+      "level": 3,
+      "name": {
+        "local": "Lundazi",
+        "en": "Lundazi",
+        "slug": "lundazi-zm103004047"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103004",
+        "level": 2,
+        "name": {
+          "local": "Lundazi",
+          "en": "Lundazi",
+          "slug": "lundazi-zm103004"
+        }
+      },
+      {
+        "id": "ZM103004047",
+        "level": 3,
+        "name": {
+          "local": "Lundazi",
+          "en": "Lundazi",
+          "slug": "lundazi-zm103004047"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.298",
+      "lon": "33.203"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103004047002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mphamba",
+      "en": "Mphamba",
+      "slug": "mphamba"
+    },
+    "code": {
+      "id": "ZM103004047002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103004047",
+      "level": 3,
+      "name": {
+        "local": "Lundazi",
+        "en": "Lundazi",
+        "slug": "lundazi-zm103004047"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103004",
+        "level": 2,
+        "name": {
+          "local": "Lundazi",
+          "en": "Lundazi",
+          "slug": "lundazi-zm103004"
+        }
+      },
+      {
+        "id": "ZM103004047",
+        "level": 3,
+        "name": {
+          "local": "Lundazi",
+          "en": "Lundazi",
+          "slug": "lundazi-zm103004047"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.3",
+      "lon": "33.13"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103004047004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Msuzi",
+      "en": "Msuzi",
+      "slug": "msuzi"
+    },
+    "code": {
+      "id": "ZM103004047004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103004047",
+      "level": 3,
+      "name": {
+        "local": "Lundazi",
+        "en": "Lundazi",
+        "slug": "lundazi-zm103004047"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103004",
+        "level": 2,
+        "name": {
+          "local": "Lundazi",
+          "en": "Lundazi",
+          "slug": "lundazi-zm103004"
+        }
+      },
+      {
+        "id": "ZM103004047",
+        "level": 3,
+        "name": {
+          "local": "Lundazi",
+          "en": "Lundazi",
+          "slug": "lundazi-zm103004047"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.391",
+      "lon": "33.17"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103004047005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ndonda",
+      "en": "Ndonda",
+      "slug": "ndonda"
+    },
+    "code": {
+      "id": "ZM103004047005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103004047",
+      "level": 3,
+      "name": {
+        "local": "Lundazi",
+        "en": "Lundazi",
+        "slug": "lundazi-zm103004047"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103004",
+        "level": 2,
+        "name": {
+          "local": "Lundazi",
+          "en": "Lundazi",
+          "slug": "lundazi-zm103004"
+        }
+      },
+      {
+        "id": "ZM103004047",
+        "level": 3,
+        "name": {
+          "local": "Lundazi",
+          "en": "Lundazi",
+          "slug": "lundazi-zm103004047"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.322",
+      "lon": "33.307"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103004047010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nthitimila",
+      "en": "Nthitimila",
+      "slug": "nthitimila"
+    },
+    "code": {
+      "id": "ZM103004047010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103004047",
+      "level": 3,
+      "name": {
+        "local": "Lundazi",
+        "en": "Lundazi",
+        "slug": "lundazi-zm103004047"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103004",
+        "level": 2,
+        "name": {
+          "local": "Lundazi",
+          "en": "Lundazi",
+          "slug": "lundazi-zm103004"
+        }
+      },
+      {
+        "id": "ZM103004047",
+        "level": 3,
+        "name": {
+          "local": "Lundazi",
+          "en": "Lundazi",
+          "slug": "lundazi-zm103004047"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.54",
+      "lon": "33.231"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103004047001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Vuu",
+      "en": "Vuu",
+      "slug": "vuu"
+    },
+    "code": {
+      "id": "ZM103004047001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103004047",
+      "level": 3,
+      "name": {
+        "local": "Lundazi",
+        "en": "Lundazi",
+        "slug": "lundazi-zm103004047"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103004",
+        "level": 2,
+        "name": {
+          "local": "Lundazi",
+          "en": "Lundazi",
+          "slug": "lundazi-zm103004"
+        }
+      },
+      {
+        "id": "ZM103004047",
+        "level": 3,
+        "name": {
+          "local": "Lundazi",
+          "en": "Lundazi",
+          "slug": "lundazi-zm103004047"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.275",
+      "lon": "33.038"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

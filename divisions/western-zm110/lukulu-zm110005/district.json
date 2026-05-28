@@ -1,0 +1,48 @@
+{
+  "id": "ZM110005",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Lukulu",
+    "en": "Lukulu",
+    "slug": "lukulu-zm110005"
+  },
+  "code": {
+    "id": "ZM110005",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM110",
+    "level": 1,
+    "name": {
+      "local": "Western",
+      "en": "Western",
+      "slug": "western-zm110"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM110",
+      "level": 1,
+      "name": {
+        "local": "Western",
+        "en": "Western",
+        "slug": "western-zm110"
+      }
+    }
+  ],
+  "children_count": {
+    "constituency": 1,
+    "ward": 17
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-14.375",
+    "lon": "23.847"
+  },
+  "metadata": {},
+  "source": {}
+}

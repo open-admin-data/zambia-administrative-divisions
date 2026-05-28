@@ -1,0 +1,56 @@
+{
+  "id": "ZM103007052",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Petauke",
+    "en": "Petauke",
+    "slug": "petauke-zm103007052"
+  },
+  "code": {
+    "id": "ZM103007052",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM103007",
+    "level": 2,
+    "name": {
+      "local": "Petauke",
+      "en": "Petauke",
+      "slug": "petauke-zm103007"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM103",
+      "level": 1,
+      "name": {
+        "local": "Eastern",
+        "en": "Eastern",
+        "slug": "eastern-zm103"
+      }
+    },
+    {
+      "id": "ZM103007",
+      "level": 2,
+      "name": {
+        "local": "Petauke",
+        "en": "Petauke",
+        "slug": "petauke-zm103007"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 13
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-14.245",
+    "lon": "31.3"
+  },
+  "metadata": {},
+  "source": {}
+}

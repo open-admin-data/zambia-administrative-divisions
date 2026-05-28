@@ -1,0 +1,821 @@
+[
+  {
+    "id": "ZM110006145009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chinonwe",
+      "en": "Chinonwe",
+      "slug": "chinonwe"
+    },
+    "code": {
+      "id": "ZM110006145009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110006145",
+      "level": 3,
+      "name": {
+        "local": "Mitete",
+        "en": "Mitete",
+        "slug": "mitete-zm110006145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110006",
+        "level": 2,
+        "name": {
+          "local": "Mitete",
+          "en": "Mitete",
+          "slug": "mitete-zm110006"
+        }
+      },
+      {
+        "id": "ZM110006145",
+        "level": 3,
+        "name": {
+          "local": "Mitete",
+          "en": "Mitete",
+          "slug": "mitete-zm110006145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.005",
+      "lon": "22.96"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110006145010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kakulunda",
+      "en": "Kakulunda",
+      "slug": "kakulunda"
+    },
+    "code": {
+      "id": "ZM110006145010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110006145",
+      "level": 3,
+      "name": {
+        "local": "Mitete",
+        "en": "Mitete",
+        "slug": "mitete-zm110006145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110006",
+        "level": 2,
+        "name": {
+          "local": "Mitete",
+          "en": "Mitete",
+          "slug": "mitete-zm110006"
+        }
+      },
+      {
+        "id": "ZM110006145",
+        "level": 3,
+        "name": {
+          "local": "Mitete",
+          "en": "Mitete",
+          "slug": "mitete-zm110006145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.161",
+      "lon": "23.159"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110006145004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kakwacha",
+      "en": "Kakwacha",
+      "slug": "kakwacha"
+    },
+    "code": {
+      "id": "ZM110006145004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110006145",
+      "level": 3,
+      "name": {
+        "local": "Mitete",
+        "en": "Mitete",
+        "slug": "mitete-zm110006145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110006",
+        "level": 2,
+        "name": {
+          "local": "Mitete",
+          "en": "Mitete",
+          "slug": "mitete-zm110006"
+        }
+      },
+      {
+        "id": "ZM110006145",
+        "level": 3,
+        "name": {
+          "local": "Mitete",
+          "en": "Mitete",
+          "slug": "mitete-zm110006145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.859",
+      "lon": "22.162"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110006145007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kashizhi",
+      "en": "Kashizhi",
+      "slug": "kashizhi"
+    },
+    "code": {
+      "id": "ZM110006145007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110006145",
+      "level": 3,
+      "name": {
+        "local": "Mitete",
+        "en": "Mitete",
+        "slug": "mitete-zm110006145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110006",
+        "level": 2,
+        "name": {
+          "local": "Mitete",
+          "en": "Mitete",
+          "slug": "mitete-zm110006"
+        }
+      },
+      {
+        "id": "ZM110006145",
+        "level": 3,
+        "name": {
+          "local": "Mitete",
+          "en": "Mitete",
+          "slug": "mitete-zm110006145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.224",
+      "lon": "23.085"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110006145008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lungwevungu",
+      "en": "Lungwevungu",
+      "slug": "lungwevungu"
+    },
+    "code": {
+      "id": "ZM110006145008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110006145",
+      "level": 3,
+      "name": {
+        "local": "Mitete",
+        "en": "Mitete",
+        "slug": "mitete-zm110006145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110006",
+        "level": 2,
+        "name": {
+          "local": "Mitete",
+          "en": "Mitete",
+          "slug": "mitete-zm110006"
+        }
+      },
+      {
+        "id": "ZM110006145",
+        "level": 3,
+        "name": {
+          "local": "Mitete",
+          "en": "Mitete",
+          "slug": "mitete-zm110006145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.091",
+      "lon": "22.955"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110006145003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lupui",
+      "en": "Lupui",
+      "slug": "lupui"
+    },
+    "code": {
+      "id": "ZM110006145003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110006145",
+      "level": 3,
+      "name": {
+        "local": "Mitete",
+        "en": "Mitete",
+        "slug": "mitete-zm110006145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110006",
+        "level": 2,
+        "name": {
+          "local": "Mitete",
+          "en": "Mitete",
+          "slug": "mitete-zm110006"
+        }
+      },
+      {
+        "id": "ZM110006145",
+        "level": 3,
+        "name": {
+          "local": "Mitete",
+          "en": "Mitete",
+          "slug": "mitete-zm110006145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.03",
+      "lon": "22.239"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110006145005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lutembwe",
+      "en": "Lutembwe",
+      "slug": "lutembwe"
+    },
+    "code": {
+      "id": "ZM110006145005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110006145",
+      "level": 3,
+      "name": {
+        "local": "Mitete",
+        "en": "Mitete",
+        "slug": "mitete-zm110006145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110006",
+        "level": 2,
+        "name": {
+          "local": "Mitete",
+          "en": "Mitete",
+          "slug": "mitete-zm110006"
+        }
+      },
+      {
+        "id": "ZM110006145",
+        "level": 3,
+        "name": {
+          "local": "Mitete",
+          "en": "Mitete",
+          "slug": "mitete-zm110006145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.009",
+      "lon": "22.574"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110006145002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lwambimba",
+      "en": "Lwambimba",
+      "slug": "lwambimba"
+    },
+    "code": {
+      "id": "ZM110006145002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110006145",
+      "level": 3,
+      "name": {
+        "local": "Mitete",
+        "en": "Mitete",
+        "slug": "mitete-zm110006145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110006",
+        "level": 2,
+        "name": {
+          "local": "Mitete",
+          "en": "Mitete",
+          "slug": "mitete-zm110006"
+        }
+      },
+      {
+        "id": "ZM110006145",
+        "level": 3,
+        "name": {
+          "local": "Mitete",
+          "en": "Mitete",
+          "slug": "mitete-zm110006145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.191",
+      "lon": "22.5"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110006145001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mataba",
+      "en": "Mataba",
+      "slug": "mataba"
+    },
+    "code": {
+      "id": "ZM110006145001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110006145",
+      "level": 3,
+      "name": {
+        "local": "Mitete",
+        "en": "Mitete",
+        "slug": "mitete-zm110006145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110006",
+        "level": 2,
+        "name": {
+          "local": "Mitete",
+          "en": "Mitete",
+          "slug": "mitete-zm110006"
+        }
+      },
+      {
+        "id": "ZM110006145",
+        "level": 3,
+        "name": {
+          "local": "Mitete",
+          "en": "Mitete",
+          "slug": "mitete-zm110006145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.418",
+      "lon": "23.003"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110006145006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mitete",
+      "en": "Mitete",
+      "slug": "mitete"
+    },
+    "code": {
+      "id": "ZM110006145006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110006145",
+      "level": 3,
+      "name": {
+        "local": "Mitete",
+        "en": "Mitete",
+        "slug": "mitete-zm110006145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110006",
+        "level": 2,
+        "name": {
+          "local": "Mitete",
+          "en": "Mitete",
+          "slug": "mitete-zm110006"
+        }
+      },
+      {
+        "id": "ZM110006145",
+        "level": 3,
+        "name": {
+          "local": "Mitete",
+          "en": "Mitete",
+          "slug": "mitete-zm110006145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.132",
+      "lon": "22.889"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110006145011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mumbumbu",
+      "en": "Mumbumbu",
+      "slug": "mumbumbu"
+    },
+    "code": {
+      "id": "ZM110006145011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110006145",
+      "level": 3,
+      "name": {
+        "local": "Mitete",
+        "en": "Mitete",
+        "slug": "mitete-zm110006145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110006",
+        "level": 2,
+        "name": {
+          "local": "Mitete",
+          "en": "Mitete",
+          "slug": "mitete-zm110006"
+        }
+      },
+      {
+        "id": "ZM110006145",
+        "level": 3,
+        "name": {
+          "local": "Mitete",
+          "en": "Mitete",
+          "slug": "mitete-zm110006145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.401",
+      "lon": "23.176"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110006145012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Muyondoti",
+      "en": "Muyondoti",
+      "slug": "muyondoti"
+    },
+    "code": {
+      "id": "ZM110006145012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110006145",
+      "level": 3,
+      "name": {
+        "local": "Mitete",
+        "en": "Mitete",
+        "slug": "mitete-zm110006145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110006",
+        "level": 2,
+        "name": {
+          "local": "Mitete",
+          "en": "Mitete",
+          "slug": "mitete-zm110006"
+        }
+      },
+      {
+        "id": "ZM110006145",
+        "level": 3,
+        "name": {
+          "local": "Mitete",
+          "en": "Mitete",
+          "slug": "mitete-zm110006145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.56",
+      "lon": "23.04"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110006145013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyaala",
+      "en": "Nyaala",
+      "slug": "nyaala"
+    },
+    "code": {
+      "id": "ZM110006145013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110006145",
+      "level": 3,
+      "name": {
+        "local": "Mitete",
+        "en": "Mitete",
+        "slug": "mitete-zm110006145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110006",
+        "level": 2,
+        "name": {
+          "local": "Mitete",
+          "en": "Mitete",
+          "slug": "mitete-zm110006"
+        }
+      },
+      {
+        "id": "ZM110006145",
+        "level": 3,
+        "name": {
+          "local": "Mitete",
+          "en": "Mitete",
+          "slug": "mitete-zm110006145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.712",
+      "lon": "22.964"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

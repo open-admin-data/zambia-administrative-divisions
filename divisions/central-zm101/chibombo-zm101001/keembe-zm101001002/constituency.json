@@ -1,0 +1,56 @@
+{
+  "id": "ZM101001002",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Keembe",
+    "en": "Keembe",
+    "slug": "keembe-zm101001002"
+  },
+  "code": {
+    "id": "ZM101001002",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM101001",
+    "level": 2,
+    "name": {
+      "local": "Chibombo",
+      "en": "Chibombo",
+      "slug": "chibombo-zm101001"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM101",
+      "level": 1,
+      "name": {
+        "local": "Central",
+        "en": "Central",
+        "slug": "central-zm101"
+      }
+    },
+    {
+      "id": "ZM101001",
+      "level": 2,
+      "name": {
+        "local": "Chibombo",
+        "en": "Chibombo",
+        "slug": "chibombo-zm101001"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 13
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-14.758",
+    "lon": "27.633"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,16 @@
+id,name.local,name.en,name.slug,code.id,children_count.constituency,children_count.ward,geo.lat,geo.lon
+ZM103001,Chadiza,Chadiza,chadiza-zm103001,ZM103001,1,20,-14.113,32.476
+ZM103015,Chama,Chama,chama-zm103015,ZM103015,2,24,-11.274,32.798
+ZM103010,Chasefu,Chasefu,chasefu-zm103010,ZM103010,1,10,-11.922,33.154
+ZM103011,Chipangali,Chipangali,chipangali-zm103011,ZM103011,1,8,-13.319,32.68
+ZM103002,Chipata,Chipata,chipata-zm103002,ZM103002,2,11,-13.742,32.637
+ZM103012,Kasenengwa,Kasenengwa,kasenengwa-zm103012,ZM103012,1,8,-13.666,32.265
+ZM103003,Katete,Katete,katete-zm103003,ZM103003,2,22,-14.048,32.022
+ZM103013,Lumezi,Lumezi,lumezi-zm103013,ZM103013,1,11,-12.696,32.539
+ZM103004,Lundazi,Lundazi,lundazi-zm103004,ZM103004,1,10,-12.415,33.337
+ZM103014,Lusangazi,Lusangazi,lusangazi-zm103014,ZM103014,1,6,-13.775,31.409
+ZM103005,Mambwe,Mambwe,mambwe-zm103005,ZM103005,1,15,-13.357,32.024
+ZM103006,Nyimba,Nyimba,nyimba-zm103006,ZM103006,1,15,-14.393,30.582
+ZM103007,Petauke,Petauke,petauke-zm103007,ZM103007,2,18,-14.377,31.283
+ZM103008,Sinda,Sinda,sinda-zm103008,ZM103008,2,19,-14.258,31.778
+ZM103009,Vubwi,Vubwi,vubwi-zm103009,ZM103009,1,9,-13.994,32.906

@@ -1,0 +1,48 @@
+{
+  "id": "ZM107002",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kaputa",
+    "en": "Kaputa",
+    "slug": "kaputa-zm107002"
+  },
+  "code": {
+    "id": "ZM107002",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM107",
+    "level": 1,
+    "name": {
+      "local": "Northern",
+      "en": "Northern",
+      "slug": "northern-zm107"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM107",
+      "level": 1,
+      "name": {
+        "local": "Northern",
+        "en": "Northern",
+        "slug": "northern-zm107"
+      }
+    }
+  ],
+  "children_count": {
+    "constituency": 1,
+    "ward": 17
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-8.814",
+    "lon": "29.464"
+  },
+  "metadata": {},
+  "source": {}
+}

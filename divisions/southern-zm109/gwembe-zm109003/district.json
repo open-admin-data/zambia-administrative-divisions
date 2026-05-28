@@ -1,0 +1,48 @@
+{
+  "id": "ZM109003",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Gwembe",
+    "en": "Gwembe",
+    "slug": "gwembe-zm109003"
+  },
+  "code": {
+    "id": "ZM109003",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM109",
+    "level": 1,
+    "name": {
+      "local": "Southern",
+      "en": "Southern",
+      "slug": "southern-zm109"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM109",
+      "level": 1,
+      "name": {
+        "local": "Southern",
+        "en": "Southern",
+        "slug": "southern-zm109"
+      }
+    }
+  ],
+  "children_count": {
+    "constituency": 1,
+    "ward": 16
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-16.661",
+    "lon": "28.005"
+  },
+  "metadata": {},
+  "source": {}
+}

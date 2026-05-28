@@ -1,0 +1,758 @@
+[
+  {
+    "id": "ZM110014154010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Beshe",
+      "en": "Beshe",
+      "slug": "beshe"
+    },
+    "code": {
+      "id": "ZM110014154010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110014154",
+      "level": 3,
+      "name": {
+        "local": "Shangombo",
+        "en": "Shangombo",
+        "slug": "shangombo-zm110014154"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110014",
+        "level": 2,
+        "name": {
+          "local": "Shangombo",
+          "en": "Shangombo",
+          "slug": "shangombo-zm110014"
+        }
+      },
+      {
+        "id": "ZM110014154",
+        "level": 3,
+        "name": {
+          "local": "Shangombo",
+          "en": "Shangombo",
+          "slug": "shangombo-zm110014154"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.589",
+      "lon": "22.87"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110014154012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kaunga Mashi",
+      "en": "Kaunga Mashi",
+      "slug": "kaunga-mashi"
+    },
+    "code": {
+      "id": "ZM110014154012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110014154",
+      "level": 3,
+      "name": {
+        "local": "Shangombo",
+        "en": "Shangombo",
+        "slug": "shangombo-zm110014154"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110014",
+        "level": 2,
+        "name": {
+          "local": "Shangombo",
+          "en": "Shangombo",
+          "slug": "shangombo-zm110014"
+        }
+      },
+      {
+        "id": "ZM110014154",
+        "level": 3,
+        "name": {
+          "local": "Shangombo",
+          "en": "Shangombo",
+          "slug": "shangombo-zm110014154"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.971",
+      "lon": "22.702"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110014154006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Keyana",
+      "en": "Keyana",
+      "slug": "keyana"
+    },
+    "code": {
+      "id": "ZM110014154006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110014154",
+      "level": 3,
+      "name": {
+        "local": "Shangombo",
+        "en": "Shangombo",
+        "slug": "shangombo-zm110014154"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110014",
+        "level": 2,
+        "name": {
+          "local": "Shangombo",
+          "en": "Shangombo",
+          "slug": "shangombo-zm110014"
+        }
+      },
+      {
+        "id": "ZM110014154",
+        "level": 3,
+        "name": {
+          "local": "Shangombo",
+          "en": "Shangombo",
+          "slug": "shangombo-zm110014154"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.011",
+      "lon": "22.544"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110014154002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lilondo",
+      "en": "Lilondo",
+      "slug": "lilondo"
+    },
+    "code": {
+      "id": "ZM110014154002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110014154",
+      "level": 3,
+      "name": {
+        "local": "Shangombo",
+        "en": "Shangombo",
+        "slug": "shangombo-zm110014154"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110014",
+        "level": 2,
+        "name": {
+          "local": "Shangombo",
+          "en": "Shangombo",
+          "slug": "shangombo-zm110014"
+        }
+      },
+      {
+        "id": "ZM110014154",
+        "level": 3,
+        "name": {
+          "local": "Shangombo",
+          "en": "Shangombo",
+          "slug": "shangombo-zm110014154"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.425",
+      "lon": "22.25"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110014154004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mambolomoka",
+      "en": "Mambolomoka",
+      "slug": "mambolomoka"
+    },
+    "code": {
+      "id": "ZM110014154004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110014154",
+      "level": 3,
+      "name": {
+        "local": "Shangombo",
+        "en": "Shangombo",
+        "slug": "shangombo-zm110014154"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110014",
+        "level": 2,
+        "name": {
+          "local": "Shangombo",
+          "en": "Shangombo",
+          "slug": "shangombo-zm110014"
+        }
+      },
+      {
+        "id": "ZM110014154",
+        "level": 3,
+        "name": {
+          "local": "Shangombo",
+          "en": "Shangombo",
+          "slug": "shangombo-zm110014154"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.084",
+      "lon": "22.252"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110014154005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mulangu",
+      "en": "Mulangu",
+      "slug": "mulangu"
+    },
+    "code": {
+      "id": "ZM110014154005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110014154",
+      "level": 3,
+      "name": {
+        "local": "Shangombo",
+        "en": "Shangombo",
+        "slug": "shangombo-zm110014154"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110014",
+        "level": 2,
+        "name": {
+          "local": "Shangombo",
+          "en": "Shangombo",
+          "slug": "shangombo-zm110014"
+        }
+      },
+      {
+        "id": "ZM110014154",
+        "level": 3,
+        "name": {
+          "local": "Shangombo",
+          "en": "Shangombo",
+          "slug": "shangombo-zm110014154"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.299",
+      "lon": "22.441"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110014154009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mulonga",
+      "en": "Mulonga",
+      "slug": "mulonga"
+    },
+    "code": {
+      "id": "ZM110014154009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110014154",
+      "level": 3,
+      "name": {
+        "local": "Shangombo",
+        "en": "Shangombo",
+        "slug": "shangombo-zm110014154"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110014",
+        "level": 2,
+        "name": {
+          "local": "Shangombo",
+          "en": "Shangombo",
+          "slug": "shangombo-zm110014"
+        }
+      },
+      {
+        "id": "ZM110014154",
+        "level": 3,
+        "name": {
+          "local": "Shangombo",
+          "en": "Shangombo",
+          "slug": "shangombo-zm110014154"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.377",
+      "lon": "22.608"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110014154008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nalitengeya",
+      "en": "Nalitengeya",
+      "slug": "nalitengeya"
+    },
+    "code": {
+      "id": "ZM110014154008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110014154",
+      "level": 3,
+      "name": {
+        "local": "Shangombo",
+        "en": "Shangombo",
+        "slug": "shangombo-zm110014154"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110014",
+        "level": 2,
+        "name": {
+          "local": "Shangombo",
+          "en": "Shangombo",
+          "slug": "shangombo-zm110014"
+        }
+      },
+      {
+        "id": "ZM110014154",
+        "level": 3,
+        "name": {
+          "local": "Shangombo",
+          "en": "Shangombo",
+          "slug": "shangombo-zm110014154"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.176",
+      "lon": "22.924"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110014154007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Namono",
+      "en": "Namono",
+      "slug": "namono"
+    },
+    "code": {
+      "id": "ZM110014154007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110014154",
+      "level": 3,
+      "name": {
+        "local": "Shangombo",
+        "en": "Shangombo",
+        "slug": "shangombo-zm110014154"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110014",
+        "level": 2,
+        "name": {
+          "local": "Shangombo",
+          "en": "Shangombo",
+          "slug": "shangombo-zm110014"
+        }
+      },
+      {
+        "id": "ZM110014154",
+        "level": 3,
+        "name": {
+          "local": "Shangombo",
+          "en": "Shangombo",
+          "slug": "shangombo-zm110014154"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.111",
+      "lon": "22.732"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110014154003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Simu",
+      "en": "Simu",
+      "slug": "simu"
+    },
+    "code": {
+      "id": "ZM110014154003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110014154",
+      "level": 3,
+      "name": {
+        "local": "Shangombo",
+        "en": "Shangombo",
+        "slug": "shangombo-zm110014154"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110014",
+        "level": 2,
+        "name": {
+          "local": "Shangombo",
+          "en": "Shangombo",
+          "slug": "shangombo-zm110014"
+        }
+      },
+      {
+        "id": "ZM110014154",
+        "level": 3,
+        "name": {
+          "local": "Shangombo",
+          "en": "Shangombo",
+          "slug": "shangombo-zm110014154"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.26",
+      "lon": "22.244"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110014154001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sipuma",
+      "en": "Sipuma",
+      "slug": "sipuma"
+    },
+    "code": {
+      "id": "ZM110014154001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110014154",
+      "level": 3,
+      "name": {
+        "local": "Shangombo",
+        "en": "Shangombo",
+        "slug": "shangombo-zm110014154"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110014",
+        "level": 2,
+        "name": {
+          "local": "Shangombo",
+          "en": "Shangombo",
+          "slug": "shangombo-zm110014"
+        }
+      },
+      {
+        "id": "ZM110014154",
+        "level": 3,
+        "name": {
+          "local": "Shangombo",
+          "en": "Shangombo",
+          "slug": "shangombo-zm110014154"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.586",
+      "lon": "22.305"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110014154011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "State Ranch",
+      "en": "State Ranch",
+      "slug": "state-ranch"
+    },
+    "code": {
+      "id": "ZM110014154011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110014154",
+      "level": 3,
+      "name": {
+        "local": "Shangombo",
+        "en": "Shangombo",
+        "slug": "shangombo-zm110014154"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110014",
+        "level": 2,
+        "name": {
+          "local": "Shangombo",
+          "en": "Shangombo",
+          "slug": "shangombo-zm110014"
+        }
+      },
+      {
+        "id": "ZM110014154",
+        "level": 3,
+        "name": {
+          "local": "Shangombo",
+          "en": "Shangombo",
+          "slug": "shangombo-zm110014154"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.619",
+      "lon": "22.593"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "id": "ZM104008065",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Mwansabombwe",
+    "en": "Mwansabombwe",
+    "slug": "mwansabombwe-zm104008065"
+  },
+  "code": {
+    "id": "ZM104008065",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM104008",
+    "level": 2,
+    "name": {
+      "local": "Mwansabombwe",
+      "en": "Mwansabombwe",
+      "slug": "mwansabombwe-zm104008"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM104",
+      "level": 1,
+      "name": {
+        "local": "Luapula",
+        "en": "Luapula",
+        "slug": "luapula-zm104"
+      }
+    },
+    {
+      "id": "ZM104008",
+      "level": 2,
+      "name": {
+        "local": "Mwansabombwe",
+        "en": "Mwansabombwe",
+        "slug": "mwansabombwe-zm104008"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 12
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-9.955",
+    "lon": "28.778"
+  },
+  "metadata": {},
+  "source": {}
+}

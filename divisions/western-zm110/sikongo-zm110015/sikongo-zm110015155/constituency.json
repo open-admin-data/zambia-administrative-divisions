@@ -1,0 +1,56 @@
+{
+  "id": "ZM110015155",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Sikongo",
+    "en": "Sikongo",
+    "slug": "sikongo-zm110015155"
+  },
+  "code": {
+    "id": "ZM110015155",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM110015",
+    "level": 2,
+    "name": {
+      "local": "Sikongo",
+      "en": "Sikongo",
+      "slug": "sikongo-zm110015"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM110",
+      "level": 1,
+      "name": {
+        "local": "Western",
+        "en": "Western",
+        "slug": "western-zm110"
+      }
+    },
+    {
+      "id": "ZM110015",
+      "level": 2,
+      "name": {
+        "local": "Sikongo",
+        "en": "Sikongo",
+        "slug": "sikongo-zm110015"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 14
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-15.323",
+    "lon": "22.247"
+  },
+  "metadata": {},
+  "source": {}
+}

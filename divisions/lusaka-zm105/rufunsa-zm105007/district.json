@@ -1,0 +1,48 @@
+{
+  "id": "ZM105007",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Rufunsa",
+    "en": "Rufunsa",
+    "slug": "rufunsa-zm105007"
+  },
+  "code": {
+    "id": "ZM105007",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM105",
+    "level": 1,
+    "name": {
+      "local": "Lusaka",
+      "en": "Lusaka",
+      "slug": "lusaka-zm105"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM105",
+      "level": 1,
+      "name": {
+        "local": "Lusaka",
+        "en": "Lusaka",
+        "slug": "lusaka-zm105"
+      }
+    }
+  ],
+  "children_count": {
+    "constituency": 1,
+    "ward": 12
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-15.164",
+    "lon": "29.465"
+  },
+  "metadata": {},
+  "source": {}
+}

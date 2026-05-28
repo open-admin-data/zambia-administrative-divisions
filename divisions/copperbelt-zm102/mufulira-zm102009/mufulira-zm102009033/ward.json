@@ -1,0 +1,632 @@
+[
+  {
+    "id": "ZM102009033029",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bwananyina",
+      "en": "Bwananyina",
+      "slug": "bwananyina"
+    },
+    "code": {
+      "id": "ZM102009033029",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102009033",
+      "level": 3,
+      "name": {
+        "local": "Mufulira",
+        "en": "Mufulira",
+        "slug": "mufulira-zm102009033"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102009",
+        "level": 2,
+        "name": {
+          "local": "Mufulira",
+          "en": "Mufulira",
+          "slug": "mufulira-zm102009"
+        }
+      },
+      {
+        "id": "ZM102009033",
+        "level": 3,
+        "name": {
+          "local": "Mufulira",
+          "en": "Mufulira",
+          "slug": "mufulira-zm102009033"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.631",
+      "lon": "28.276"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102009033027",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chachacha",
+      "en": "Chachacha",
+      "slug": "chachacha"
+    },
+    "code": {
+      "id": "ZM102009033027",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102009033",
+      "level": 3,
+      "name": {
+        "local": "Mufulira",
+        "en": "Mufulira",
+        "slug": "mufulira-zm102009033"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102009",
+        "level": 2,
+        "name": {
+          "local": "Mufulira",
+          "en": "Mufulira",
+          "slug": "mufulira-zm102009"
+        }
+      },
+      {
+        "id": "ZM102009033",
+        "level": 3,
+        "name": {
+          "local": "Mufulira",
+          "en": "Mufulira",
+          "slug": "mufulira-zm102009033"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.572",
+      "lon": "28.254"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102009033028",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "David Lunda",
+      "en": "David Lunda",
+      "slug": "david-lunda"
+    },
+    "code": {
+      "id": "ZM102009033028",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102009033",
+      "level": 3,
+      "name": {
+        "local": "Mufulira",
+        "en": "Mufulira",
+        "slug": "mufulira-zm102009033"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102009",
+        "level": 2,
+        "name": {
+          "local": "Mufulira",
+          "en": "Mufulira",
+          "slug": "mufulira-zm102009"
+        }
+      },
+      {
+        "id": "ZM102009033",
+        "level": 3,
+        "name": {
+          "local": "Mufulira",
+          "en": "Mufulira",
+          "slug": "mufulira-zm102009033"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.57",
+      "lon": "28.279"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102009033024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Hanky Kalanga",
+      "en": "Hanky Kalanga",
+      "slug": "hanky-kalanga"
+    },
+    "code": {
+      "id": "ZM102009033024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102009033",
+      "level": 3,
+      "name": {
+        "local": "Mufulira",
+        "en": "Mufulira",
+        "slug": "mufulira-zm102009033"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102009",
+        "level": 2,
+        "name": {
+          "local": "Mufulira",
+          "en": "Mufulira",
+          "slug": "mufulira-zm102009"
+        }
+      },
+      {
+        "id": "ZM102009033",
+        "level": 3,
+        "name": {
+          "local": "Mufulira",
+          "en": "Mufulira",
+          "slug": "mufulira-zm102009033"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.572",
+      "lon": "28.236"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102009033021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kafue",
+      "en": "Kafue",
+      "slug": "kafue"
+    },
+    "code": {
+      "id": "ZM102009033021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102009033",
+      "level": 3,
+      "name": {
+        "local": "Mufulira",
+        "en": "Mufulira",
+        "slug": "mufulira-zm102009033"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102009",
+        "level": 2,
+        "name": {
+          "local": "Mufulira",
+          "en": "Mufulira",
+          "slug": "mufulira-zm102009"
+        }
+      },
+      {
+        "id": "ZM102009033",
+        "level": 3,
+        "name": {
+          "local": "Mufulira",
+          "en": "Mufulira",
+          "slug": "mufulira-zm102009033"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.598",
+      "lon": "28.128"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102009033026",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kamuchanga",
+      "en": "Kamuchanga",
+      "slug": "kamuchanga"
+    },
+    "code": {
+      "id": "ZM102009033026",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102009033",
+      "level": 3,
+      "name": {
+        "local": "Mufulira",
+        "en": "Mufulira",
+        "slug": "mufulira-zm102009033"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102009",
+        "level": 2,
+        "name": {
+          "local": "Mufulira",
+          "en": "Mufulira",
+          "slug": "mufulira-zm102009"
+        }
+      },
+      {
+        "id": "ZM102009033",
+        "level": 3,
+        "name": {
+          "local": "Mufulira",
+          "en": "Mufulira",
+          "slug": "mufulira-zm102009033"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.58",
+      "lon": "28.246"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102009033022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kansuswa",
+      "en": "Kansuswa",
+      "slug": "kansuswa"
+    },
+    "code": {
+      "id": "ZM102009033022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102009033",
+      "level": 3,
+      "name": {
+        "local": "Mufulira",
+        "en": "Mufulira",
+        "slug": "mufulira-zm102009033"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102009",
+        "level": 2,
+        "name": {
+          "local": "Mufulira",
+          "en": "Mufulira",
+          "slug": "mufulira-zm102009"
+        }
+      },
+      {
+        "id": "ZM102009033",
+        "level": 3,
+        "name": {
+          "local": "Mufulira",
+          "en": "Mufulira",
+          "slug": "mufulira-zm102009033"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.6",
+      "lon": "28.22"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102009033025",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kasempa",
+      "en": "Kasempa",
+      "slug": "kasempa"
+    },
+    "code": {
+      "id": "ZM102009033025",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102009033",
+      "level": 3,
+      "name": {
+        "local": "Mufulira",
+        "en": "Mufulira",
+        "slug": "mufulira-zm102009033"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102009",
+        "level": 2,
+        "name": {
+          "local": "Mufulira",
+          "en": "Mufulira",
+          "slug": "mufulira-zm102009"
+        }
+      },
+      {
+        "id": "ZM102009033",
+        "level": 3,
+        "name": {
+          "local": "Mufulira",
+          "en": "Mufulira",
+          "slug": "mufulira-zm102009033"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.582",
+      "lon": "28.239"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102009033023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kawama",
+      "en": "Kawama",
+      "slug": "kawama"
+    },
+    "code": {
+      "id": "ZM102009033023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102009033",
+      "level": 3,
+      "name": {
+        "local": "Mufulira",
+        "en": "Mufulira",
+        "slug": "mufulira-zm102009033"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102009",
+        "level": 2,
+        "name": {
+          "local": "Mufulira",
+          "en": "Mufulira",
+          "slug": "mufulira-zm102009"
+        }
+      },
+      {
+        "id": "ZM102009033",
+        "level": 3,
+        "name": {
+          "local": "Mufulira",
+          "en": "Mufulira",
+          "slug": "mufulira-zm102009033"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.584",
+      "lon": "28.222"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102009033030",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mutundu",
+      "en": "Mutundu",
+      "slug": "mutundu"
+    },
+    "code": {
+      "id": "ZM102009033030",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102009033",
+      "level": 3,
+      "name": {
+        "local": "Mufulira",
+        "en": "Mufulira",
+        "slug": "mufulira-zm102009033"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102009",
+        "level": 2,
+        "name": {
+          "local": "Mufulira",
+          "en": "Mufulira",
+          "slug": "mufulira-zm102009"
+        }
+      },
+      {
+        "id": "ZM102009033",
+        "level": 3,
+        "name": {
+          "local": "Mufulira",
+          "en": "Mufulira",
+          "slug": "mufulira-zm102009033"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.651",
+      "lon": "28.412"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

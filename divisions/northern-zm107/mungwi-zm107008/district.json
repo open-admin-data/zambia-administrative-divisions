@@ -1,0 +1,48 @@
+{
+  "id": "ZM107008",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Mungwi",
+    "en": "Mungwi",
+    "slug": "mungwi-zm107008"
+  },
+  "code": {
+    "id": "ZM107008",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM107",
+    "level": 1,
+    "name": {
+      "local": "Northern",
+      "en": "Northern",
+      "slug": "northern-zm107"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM107",
+      "level": 1,
+      "name": {
+        "local": "Northern",
+        "en": "Northern",
+        "slug": "northern-zm107"
+      }
+    }
+  ],
+  "children_count": {
+    "constituency": 1,
+    "ward": 15
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-9.992",
+    "lon": "31.684"
+  },
+  "metadata": {},
+  "source": {}
+}

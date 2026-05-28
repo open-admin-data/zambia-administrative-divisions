@@ -1,0 +1,48 @@
+{
+  "id": "ZM106004",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Mafinga",
+    "en": "Mafinga",
+    "slug": "mafinga-zm106004"
+  },
+  "code": {
+    "id": "ZM106004",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM106",
+    "level": 1,
+    "name": {
+      "local": "Muchinga",
+      "en": "Muchinga",
+      "slug": "muchinga-zm106"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM106",
+      "level": 1,
+      "name": {
+        "local": "Muchinga",
+        "en": "Muchinga",
+        "slug": "muchinga-zm106"
+      }
+    }
+  ],
+  "children_count": {
+    "constituency": 1,
+    "ward": 13
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-10.323",
+    "lon": "33.263"
+  },
+  "metadata": {},
+  "source": {}
+}

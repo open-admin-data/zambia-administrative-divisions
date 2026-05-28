@@ -1,0 +1,758 @@
+[
+  {
+    "id": "ZM109002122023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chilalantambo",
+      "en": "Chilalantambo",
+      "slug": "chilalantambo"
+    },
+    "code": {
+      "id": "ZM109002122023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109002122",
+      "level": 3,
+      "name": {
+        "local": "Mbabala",
+        "en": "Mbabala",
+        "slug": "mbabala-zm109002122"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109002",
+        "level": 2,
+        "name": {
+          "local": "Choma",
+          "en": "Choma",
+          "slug": "choma-zm109002"
+        }
+      },
+      {
+        "id": "ZM109002122",
+        "level": 3,
+        "name": {
+          "local": "Mbabala",
+          "en": "Mbabala",
+          "slug": "mbabala-zm109002122"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.363",
+      "lon": "26.912"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109002122021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kabanze-Mayobo",
+      "en": "Kabanze-Mayobo",
+      "slug": "kabanze-mayobo"
+    },
+    "code": {
+      "id": "ZM109002122021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109002122",
+      "level": 3,
+      "name": {
+        "local": "Mbabala",
+        "en": "Mbabala",
+        "slug": "mbabala-zm109002122"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109002",
+        "level": 2,
+        "name": {
+          "local": "Choma",
+          "en": "Choma",
+          "slug": "choma-zm109002"
+        }
+      },
+      {
+        "id": "ZM109002122",
+        "level": 3,
+        "name": {
+          "local": "Mbabala",
+          "en": "Mbabala",
+          "slug": "mbabala-zm109002122"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.301",
+      "lon": "26.745"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109002122018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kabimba",
+      "en": "Kabimba",
+      "slug": "kabimba"
+    },
+    "code": {
+      "id": "ZM109002122018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109002122",
+      "level": 3,
+      "name": {
+        "local": "Mbabala",
+        "en": "Mbabala",
+        "slug": "mbabala-zm109002122"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109002",
+        "level": 2,
+        "name": {
+          "local": "Choma",
+          "en": "Choma",
+          "slug": "choma-zm109002"
+        }
+      },
+      {
+        "id": "ZM109002122",
+        "level": 3,
+        "name": {
+          "local": "Mbabala",
+          "en": "Mbabala",
+          "slug": "mbabala-zm109002122"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.564",
+      "lon": "26.757"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109002122025",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kalundu",
+      "en": "Kalundu",
+      "slug": "kalundu"
+    },
+    "code": {
+      "id": "ZM109002122025",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109002122",
+      "level": 3,
+      "name": {
+        "local": "Mbabala",
+        "en": "Mbabala",
+        "slug": "mbabala-zm109002122"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109002",
+        "level": 2,
+        "name": {
+          "local": "Choma",
+          "en": "Choma",
+          "slug": "choma-zm109002"
+        }
+      },
+      {
+        "id": "ZM109002122",
+        "level": 3,
+        "name": {
+          "local": "Mbabala",
+          "en": "Mbabala",
+          "slug": "mbabala-zm109002122"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.256",
+      "lon": "26.962"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109002122020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Macha",
+      "en": "Macha",
+      "slug": "macha"
+    },
+    "code": {
+      "id": "ZM109002122020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109002122",
+      "level": 3,
+      "name": {
+        "local": "Mbabala",
+        "en": "Mbabala",
+        "slug": "mbabala-zm109002122"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109002",
+        "level": 2,
+        "name": {
+          "local": "Choma",
+          "en": "Choma",
+          "slug": "choma-zm109002"
+        }
+      },
+      {
+        "id": "ZM109002122",
+        "level": 3,
+        "name": {
+          "local": "Mbabala",
+          "en": "Mbabala",
+          "slug": "mbabala-zm109002122"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.396",
+      "lon": "26.772"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109002122027",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mang'unza",
+      "en": "Mang'unza",
+      "slug": "mangunza"
+    },
+    "code": {
+      "id": "ZM109002122027",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109002122",
+      "level": 3,
+      "name": {
+        "local": "Mbabala",
+        "en": "Mbabala",
+        "slug": "mbabala-zm109002122"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109002",
+        "level": 2,
+        "name": {
+          "local": "Choma",
+          "en": "Choma",
+          "slug": "choma-zm109002"
+        }
+      },
+      {
+        "id": "ZM109002122",
+        "level": 3,
+        "name": {
+          "local": "Mbabala",
+          "en": "Mbabala",
+          "slug": "mbabala-zm109002122"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.412",
+      "lon": "27.063"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109002122024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mapanza",
+      "en": "Mapanza",
+      "slug": "mapanza"
+    },
+    "code": {
+      "id": "ZM109002122024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109002122",
+      "level": 3,
+      "name": {
+        "local": "Mbabala",
+        "en": "Mbabala",
+        "slug": "mbabala-zm109002122"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109002",
+        "level": 2,
+        "name": {
+          "local": "Choma",
+          "en": "Choma",
+          "slug": "choma-zm109002"
+        }
+      },
+      {
+        "id": "ZM109002122",
+        "level": 3,
+        "name": {
+          "local": "Mbabala",
+          "en": "Mbabala",
+          "slug": "mbabala-zm109002122"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.242",
+      "lon": "26.887"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109002122028",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbabala",
+      "en": "Mbabala",
+      "slug": "mbabala"
+    },
+    "code": {
+      "id": "ZM109002122028",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109002122",
+      "level": 3,
+      "name": {
+        "local": "Mbabala",
+        "en": "Mbabala",
+        "slug": "mbabala-zm109002122"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109002",
+        "level": 2,
+        "name": {
+          "local": "Choma",
+          "en": "Choma",
+          "slug": "choma-zm109002"
+        }
+      },
+      {
+        "id": "ZM109002122",
+        "level": 3,
+        "name": {
+          "local": "Mbabala",
+          "en": "Mbabala",
+          "slug": "mbabala-zm109002122"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.493",
+      "lon": "27.02"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109002122019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mutanga",
+      "en": "Mutanga",
+      "slug": "mutanga"
+    },
+    "code": {
+      "id": "ZM109002122019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109002122",
+      "level": 3,
+      "name": {
+        "local": "Mbabala",
+        "en": "Mbabala",
+        "slug": "mbabala-zm109002122"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109002",
+        "level": 2,
+        "name": {
+          "local": "Choma",
+          "en": "Choma",
+          "slug": "choma-zm109002"
+        }
+      },
+      {
+        "id": "ZM109002122",
+        "level": 3,
+        "name": {
+          "local": "Mbabala",
+          "en": "Mbabala",
+          "slug": "mbabala-zm109002122"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.534",
+      "lon": "26.823"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109002122026",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nchembe",
+      "en": "Nchembe",
+      "slug": "nchembe"
+    },
+    "code": {
+      "id": "ZM109002122026",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109002122",
+      "level": 3,
+      "name": {
+        "local": "Mbabala",
+        "en": "Mbabala",
+        "slug": "mbabala-zm109002122"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109002",
+        "level": 2,
+        "name": {
+          "local": "Choma",
+          "en": "Choma",
+          "slug": "choma-zm109002"
+        }
+      },
+      {
+        "id": "ZM109002122",
+        "level": 3,
+        "name": {
+          "local": "Mbabala",
+          "en": "Mbabala",
+          "slug": "mbabala-zm109002122"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.326",
+      "lon": "27.006"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109002122017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ng'onga",
+      "en": "Ng'onga",
+      "slug": "ngonga"
+    },
+    "code": {
+      "id": "ZM109002122017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109002122",
+      "level": 3,
+      "name": {
+        "local": "Mbabala",
+        "en": "Mbabala",
+        "slug": "mbabala-zm109002122"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109002",
+        "level": 2,
+        "name": {
+          "local": "Choma",
+          "en": "Choma",
+          "slug": "choma-zm109002"
+        }
+      },
+      {
+        "id": "ZM109002122",
+        "level": 3,
+        "name": {
+          "local": "Mbabala",
+          "en": "Mbabala",
+          "slug": "mbabala-zm109002122"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.546",
+      "lon": "26.891"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109002122022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Simaubi",
+      "en": "Simaubi",
+      "slug": "simaubi"
+    },
+    "code": {
+      "id": "ZM109002122022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109002122",
+      "level": 3,
+      "name": {
+        "local": "Mbabala",
+        "en": "Mbabala",
+        "slug": "mbabala-zm109002122"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109002",
+        "level": 2,
+        "name": {
+          "local": "Choma",
+          "en": "Choma",
+          "slug": "choma-zm109002"
+        }
+      },
+      {
+        "id": "ZM109002122",
+        "level": 3,
+        "name": {
+          "local": "Mbabala",
+          "en": "Mbabala",
+          "slug": "mbabala-zm109002122"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.266",
+      "lon": "26.845"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

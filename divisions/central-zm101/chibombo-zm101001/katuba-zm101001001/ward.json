@@ -1,0 +1,506 @@
+[
+  {
+    "id": "ZM101001001007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chilochabalenje",
+      "en": "Chilochabalenje",
+      "slug": "chilochabalenje"
+    },
+    "code": {
+      "id": "ZM101001001007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101001001",
+      "level": 3,
+      "name": {
+        "local": "Katuba",
+        "en": "Katuba",
+        "slug": "katuba-zm101001001"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101001",
+        "level": 2,
+        "name": {
+          "local": "Chibombo",
+          "en": "Chibombo",
+          "slug": "chibombo-zm101001"
+        }
+      },
+      {
+        "id": "ZM101001001",
+        "level": 3,
+        "name": {
+          "local": "Katuba",
+          "en": "Katuba",
+          "slug": "katuba-zm101001001"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.195",
+      "lon": "27.866"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101001001005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Cholokelo",
+      "en": "Cholokelo",
+      "slug": "cholokelo"
+    },
+    "code": {
+      "id": "ZM101001001005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101001001",
+      "level": 3,
+      "name": {
+        "local": "Katuba",
+        "en": "Katuba",
+        "slug": "katuba-zm101001001"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101001",
+        "level": 2,
+        "name": {
+          "local": "Chibombo",
+          "en": "Chibombo",
+          "slug": "chibombo-zm101001"
+        }
+      },
+      {
+        "id": "ZM101001001",
+        "level": 3,
+        "name": {
+          "local": "Katuba",
+          "en": "Katuba",
+          "slug": "katuba-zm101001001"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.127",
+      "lon": "28.169"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101001001003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chunga",
+      "en": "Chunga",
+      "slug": "chunga"
+    },
+    "code": {
+      "id": "ZM101001001003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101001001",
+      "level": 3,
+      "name": {
+        "local": "Katuba",
+        "en": "Katuba",
+        "slug": "katuba-zm101001001"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101001",
+        "level": 2,
+        "name": {
+          "local": "Chibombo",
+          "en": "Chibombo",
+          "slug": "chibombo-zm101001"
+        }
+      },
+      {
+        "id": "ZM101001001",
+        "level": 3,
+        "name": {
+          "local": "Katuba",
+          "en": "Katuba",
+          "slug": "katuba-zm101001001"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.306",
+      "lon": "28.224"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101001001008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kabile",
+      "en": "Kabile",
+      "slug": "kabile"
+    },
+    "code": {
+      "id": "ZM101001001008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101001001",
+      "level": 3,
+      "name": {
+        "local": "Katuba",
+        "en": "Katuba",
+        "slug": "katuba-zm101001001"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101001",
+        "level": 2,
+        "name": {
+          "local": "Chibombo",
+          "en": "Chibombo",
+          "slug": "chibombo-zm101001"
+        }
+      },
+      {
+        "id": "ZM101001001",
+        "level": 3,
+        "name": {
+          "local": "Katuba",
+          "en": "Katuba",
+          "slug": "katuba-zm101001001"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.149",
+      "lon": "27.727"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101001001001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kamaila",
+      "en": "Kamaila",
+      "slug": "kamaila"
+    },
+    "code": {
+      "id": "ZM101001001001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101001001",
+      "level": 3,
+      "name": {
+        "local": "Katuba",
+        "en": "Katuba",
+        "slug": "katuba-zm101001001"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101001",
+        "level": 2,
+        "name": {
+          "local": "Chibombo",
+          "en": "Chibombo",
+          "slug": "chibombo-zm101001"
+        }
+      },
+      {
+        "id": "ZM101001001",
+        "level": 3,
+        "name": {
+          "local": "Katuba",
+          "en": "Katuba",
+          "slug": "katuba-zm101001001"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.157",
+      "lon": "28.301"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101001001002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Katuba",
+      "en": "Katuba",
+      "slug": "katuba"
+    },
+    "code": {
+      "id": "ZM101001001002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101001001",
+      "level": 3,
+      "name": {
+        "local": "Katuba",
+        "en": "Katuba",
+        "slug": "katuba-zm101001001"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101001",
+        "level": 2,
+        "name": {
+          "local": "Chibombo",
+          "en": "Chibombo",
+          "slug": "chibombo-zm101001"
+        }
+      },
+      {
+        "id": "ZM101001001",
+        "level": 3,
+        "name": {
+          "local": "Katuba",
+          "en": "Katuba",
+          "slug": "katuba-zm101001001"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.24",
+      "lon": "28.296"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101001001006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Muchenje",
+      "en": "Muchenje",
+      "slug": "muchenje"
+    },
+    "code": {
+      "id": "ZM101001001006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101001001",
+      "level": 3,
+      "name": {
+        "local": "Katuba",
+        "en": "Katuba",
+        "slug": "katuba-zm101001001"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101001",
+        "level": 2,
+        "name": {
+          "local": "Chibombo",
+          "en": "Chibombo",
+          "slug": "chibombo-zm101001"
+        }
+      },
+      {
+        "id": "ZM101001001",
+        "level": 3,
+        "name": {
+          "local": "Katuba",
+          "en": "Katuba",
+          "slug": "katuba-zm101001001"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.175",
+      "lon": "28.023"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101001001004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mungule",
+      "en": "Mungule",
+      "slug": "mungule"
+    },
+    "code": {
+      "id": "ZM101001001004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101001001",
+      "level": 3,
+      "name": {
+        "local": "Katuba",
+        "en": "Katuba",
+        "slug": "katuba-zm101001001"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101001",
+        "level": 2,
+        "name": {
+          "local": "Chibombo",
+          "en": "Chibombo",
+          "slug": "chibombo-zm101001"
+        }
+      },
+      {
+        "id": "ZM101001001",
+        "level": 3,
+        "name": {
+          "local": "Katuba",
+          "en": "Katuba",
+          "slug": "katuba-zm101001001"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.244",
+      "lon": "28.197"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

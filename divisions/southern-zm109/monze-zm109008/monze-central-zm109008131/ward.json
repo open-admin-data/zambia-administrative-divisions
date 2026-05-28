@@ -1,0 +1,758 @@
+[
+  {
+    "id": "ZM109008131011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bbombo",
+      "en": "Bbombo",
+      "slug": "bbombo"
+    },
+    "code": {
+      "id": "ZM109008131011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109008131",
+      "level": 3,
+      "name": {
+        "local": "Monze Central",
+        "en": "Monze Central",
+        "slug": "monze-central-zm109008131"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109008",
+        "level": 2,
+        "name": {
+          "local": "Monze",
+          "en": "Monze",
+          "slug": "monze-zm109008"
+        }
+      },
+      {
+        "id": "ZM109008131",
+        "level": 3,
+        "name": {
+          "local": "Monze Central",
+          "en": "Monze Central",
+          "slug": "monze-central-zm109008131"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.43",
+      "lon": "27.15"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109008131018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chipembele",
+      "en": "Chipembele",
+      "slug": "chipembele"
+    },
+    "code": {
+      "id": "ZM109008131018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109008131",
+      "level": 3,
+      "name": {
+        "local": "Monze Central",
+        "en": "Monze Central",
+        "slug": "monze-central-zm109008131"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109008",
+        "level": 2,
+        "name": {
+          "local": "Monze",
+          "en": "Monze",
+          "slug": "monze-zm109008"
+        }
+      },
+      {
+        "id": "ZM109008131",
+        "level": 3,
+        "name": {
+          "local": "Monze Central",
+          "en": "Monze Central",
+          "slug": "monze-central-zm109008131"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.36",
+      "lon": "27.629"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109008131015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chisekese",
+      "en": "Chisekese",
+      "slug": "chisekese"
+    },
+    "code": {
+      "id": "ZM109008131015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109008131",
+      "level": 3,
+      "name": {
+        "local": "Monze Central",
+        "en": "Monze Central",
+        "slug": "monze-central-zm109008131"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109008",
+        "level": 2,
+        "name": {
+          "local": "Monze",
+          "en": "Monze",
+          "slug": "monze-zm109008"
+        }
+      },
+      {
+        "id": "ZM109008131",
+        "level": 3,
+        "name": {
+          "local": "Monze Central",
+          "en": "Monze Central",
+          "slug": "monze-central-zm109008131"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.438",
+      "lon": "27.432"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109008131009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Hamamvwa",
+      "en": "Hamamvwa",
+      "slug": "hamamvwa"
+    },
+    "code": {
+      "id": "ZM109008131009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109008131",
+      "level": 3,
+      "name": {
+        "local": "Monze Central",
+        "en": "Monze Central",
+        "slug": "monze-central-zm109008131"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109008",
+        "level": 2,
+        "name": {
+          "local": "Monze",
+          "en": "Monze",
+          "slug": "monze-zm109008"
+        }
+      },
+      {
+        "id": "ZM109008131",
+        "level": 3,
+        "name": {
+          "local": "Monze Central",
+          "en": "Monze Central",
+          "slug": "monze-central-zm109008131"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.254",
+      "lon": "27.263"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109008131012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Hatontola",
+      "en": "Hatontola",
+      "slug": "hatontola"
+    },
+    "code": {
+      "id": "ZM109008131012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109008131",
+      "level": 3,
+      "name": {
+        "local": "Monze Central",
+        "en": "Monze Central",
+        "slug": "monze-central-zm109008131"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109008",
+        "level": 2,
+        "name": {
+          "local": "Monze",
+          "en": "Monze",
+          "slug": "monze-zm109008"
+        }
+      },
+      {
+        "id": "ZM109008131",
+        "level": 3,
+        "name": {
+          "local": "Monze Central",
+          "en": "Monze Central",
+          "slug": "monze-central-zm109008131"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.415",
+      "lon": "27.281"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109008131013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Hufwa-Hamapande",
+      "en": "Hufwa-Hamapande",
+      "slug": "hufwa-hamapande"
+    },
+    "code": {
+      "id": "ZM109008131013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109008131",
+      "level": 3,
+      "name": {
+        "local": "Monze Central",
+        "en": "Monze Central",
+        "slug": "monze-central-zm109008131"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109008",
+        "level": 2,
+        "name": {
+          "local": "Monze",
+          "en": "Monze",
+          "slug": "monze-zm109008"
+        }
+      },
+      {
+        "id": "ZM109008131",
+        "level": 3,
+        "name": {
+          "local": "Monze Central",
+          "en": "Monze Central",
+          "slug": "monze-central-zm109008131"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.269",
+      "lon": "27.339"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109008131010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Katimba",
+      "en": "Katimba",
+      "slug": "katimba"
+    },
+    "code": {
+      "id": "ZM109008131010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109008131",
+      "level": 3,
+      "name": {
+        "local": "Monze Central",
+        "en": "Monze Central",
+        "slug": "monze-central-zm109008131"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109008",
+        "level": 2,
+        "name": {
+          "local": "Monze",
+          "en": "Monze",
+          "slug": "monze-zm109008"
+        }
+      },
+      {
+        "id": "ZM109008131",
+        "level": 3,
+        "name": {
+          "local": "Monze Central",
+          "en": "Monze Central",
+          "slug": "monze-central-zm109008131"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.346",
+      "lon": "27.182"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109008131019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Manungu",
+      "en": "Manungu",
+      "slug": "manungu"
+    },
+    "code": {
+      "id": "ZM109008131019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109008131",
+      "level": 3,
+      "name": {
+        "local": "Monze Central",
+        "en": "Monze Central",
+        "slug": "monze-central-zm109008131"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109008",
+        "level": 2,
+        "name": {
+          "local": "Monze",
+          "en": "Monze",
+          "slug": "monze-zm109008"
+        }
+      },
+      {
+        "id": "ZM109008131",
+        "level": 3,
+        "name": {
+          "local": "Monze Central",
+          "en": "Monze Central",
+          "slug": "monze-central-zm109008131"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.32",
+      "lon": "27.497"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109008131014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mayaba",
+      "en": "Mayaba",
+      "slug": "mayaba"
+    },
+    "code": {
+      "id": "ZM109008131014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109008131",
+      "level": 3,
+      "name": {
+        "local": "Monze Central",
+        "en": "Monze Central",
+        "slug": "monze-central-zm109008131"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109008",
+        "level": 2,
+        "name": {
+          "local": "Monze",
+          "en": "Monze",
+          "slug": "monze-zm109008"
+        }
+      },
+      {
+        "id": "ZM109008131",
+        "level": 3,
+        "name": {
+          "local": "Monze Central",
+          "en": "Monze Central",
+          "slug": "monze-central-zm109008131"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.314",
+      "lon": "27.403"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109008131020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Monze Urban",
+      "en": "Monze Urban",
+      "slug": "monze-urban"
+    },
+    "code": {
+      "id": "ZM109008131020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109008131",
+      "level": 3,
+      "name": {
+        "local": "Monze Central",
+        "en": "Monze Central",
+        "slug": "monze-central-zm109008131"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109008",
+        "level": 2,
+        "name": {
+          "local": "Monze",
+          "en": "Monze",
+          "slug": "monze-zm109008"
+        }
+      },
+      {
+        "id": "ZM109008131",
+        "level": 3,
+        "name": {
+          "local": "Monze Central",
+          "en": "Monze Central",
+          "slug": "monze-central-zm109008131"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.242",
+      "lon": "27.527"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109008131017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Singonya",
+      "en": "Singonya",
+      "slug": "singonya"
+    },
+    "code": {
+      "id": "ZM109008131017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109008131",
+      "level": 3,
+      "name": {
+        "local": "Monze Central",
+        "en": "Monze Central",
+        "slug": "monze-central-zm109008131"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109008",
+        "level": 2,
+        "name": {
+          "local": "Monze",
+          "en": "Monze",
+          "slug": "monze-zm109008"
+        }
+      },
+      {
+        "id": "ZM109008131",
+        "level": 3,
+        "name": {
+          "local": "Monze Central",
+          "en": "Monze Central",
+          "slug": "monze-central-zm109008131"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.443",
+      "lon": "27.683"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109008131016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ufwenuka",
+      "en": "Ufwenuka",
+      "slug": "ufwenuka"
+    },
+    "code": {
+      "id": "ZM109008131016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109008131",
+      "level": 3,
+      "name": {
+        "local": "Monze Central",
+        "en": "Monze Central",
+        "slug": "monze-central-zm109008131"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109008",
+        "level": 2,
+        "name": {
+          "local": "Monze",
+          "en": "Monze",
+          "slug": "monze-zm109008"
+        }
+      },
+      {
+        "id": "ZM109008131",
+        "level": 3,
+        "name": {
+          "local": "Monze Central",
+          "en": "Monze Central",
+          "slug": "monze-central-zm109008131"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.442",
+      "lon": "27.545"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

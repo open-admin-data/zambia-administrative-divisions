@@ -1,0 +1,1136 @@
+[
+  {
+    "id": "ZM108006113006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chizela",
+      "en": "Chizela",
+      "slug": "chizela"
+    },
+    "code": {
+      "id": "ZM108006113006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108006113",
+      "level": 3,
+      "name": {
+        "local": "Mufumbwe",
+        "en": "Mufumbwe",
+        "slug": "mufumbwe-zm108006113"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108006",
+        "level": 2,
+        "name": {
+          "local": "Mufumbwe",
+          "en": "Mufumbwe",
+          "slug": "mufumbwe-zm108006"
+        }
+      },
+      {
+        "id": "ZM108006113",
+        "level": 3,
+        "name": {
+          "local": "Mufumbwe",
+          "en": "Mufumbwe",
+          "slug": "mufumbwe-zm108006113"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.124",
+      "lon": "25.053"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108006113011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kabipupu",
+      "en": "Kabipupu",
+      "slug": "kabipupu"
+    },
+    "code": {
+      "id": "ZM108006113011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108006113",
+      "level": 3,
+      "name": {
+        "local": "Mufumbwe",
+        "en": "Mufumbwe",
+        "slug": "mufumbwe-zm108006113"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108006",
+        "level": 2,
+        "name": {
+          "local": "Mufumbwe",
+          "en": "Mufumbwe",
+          "slug": "mufumbwe-zm108006"
+        }
+      },
+      {
+        "id": "ZM108006113",
+        "level": 3,
+        "name": {
+          "local": "Mufumbwe",
+          "en": "Mufumbwe",
+          "slug": "mufumbwe-zm108006113"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.756",
+      "lon": "24.703"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108006113005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kalambu",
+      "en": "Kalambu",
+      "slug": "kalambu"
+    },
+    "code": {
+      "id": "ZM108006113005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108006113",
+      "level": 3,
+      "name": {
+        "local": "Mufumbwe",
+        "en": "Mufumbwe",
+        "slug": "mufumbwe-zm108006113"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108006",
+        "level": 2,
+        "name": {
+          "local": "Mufumbwe",
+          "en": "Mufumbwe",
+          "slug": "mufumbwe-zm108006"
+        }
+      },
+      {
+        "id": "ZM108006113",
+        "level": 3,
+        "name": {
+          "local": "Mufumbwe",
+          "en": "Mufumbwe",
+          "slug": "mufumbwe-zm108006113"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.095",
+      "lon": "25.001"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108006113009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kalengwa",
+      "en": "Kalengwa",
+      "slug": "kalengwa"
+    },
+    "code": {
+      "id": "ZM108006113009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108006113",
+      "level": 3,
+      "name": {
+        "local": "Mufumbwe",
+        "en": "Mufumbwe",
+        "slug": "mufumbwe-zm108006113"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108006",
+        "level": 2,
+        "name": {
+          "local": "Mufumbwe",
+          "en": "Mufumbwe",
+          "slug": "mufumbwe-zm108006"
+        }
+      },
+      {
+        "id": "ZM108006113",
+        "level": 3,
+        "name": {
+          "local": "Mufumbwe",
+          "en": "Mufumbwe",
+          "slug": "mufumbwe-zm108006113"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.433",
+      "lon": "25.031"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108006113004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kamabuta",
+      "en": "Kamabuta",
+      "slug": "kamabuta"
+    },
+    "code": {
+      "id": "ZM108006113004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108006113",
+      "level": 3,
+      "name": {
+        "local": "Mufumbwe",
+        "en": "Mufumbwe",
+        "slug": "mufumbwe-zm108006113"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108006",
+        "level": 2,
+        "name": {
+          "local": "Mufumbwe",
+          "en": "Mufumbwe",
+          "slug": "mufumbwe-zm108006"
+        }
+      },
+      {
+        "id": "ZM108006113",
+        "level": 3,
+        "name": {
+          "local": "Mufumbwe",
+          "en": "Mufumbwe",
+          "slug": "mufumbwe-zm108006113"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.166",
+      "lon": "24.925"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108006113015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kaminzekenzeke",
+      "en": "Kaminzekenzeke",
+      "slug": "kaminzekenzeke"
+    },
+    "code": {
+      "id": "ZM108006113015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108006113",
+      "level": 3,
+      "name": {
+        "local": "Mufumbwe",
+        "en": "Mufumbwe",
+        "slug": "mufumbwe-zm108006113"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108006",
+        "level": 2,
+        "name": {
+          "local": "Mufumbwe",
+          "en": "Mufumbwe",
+          "slug": "mufumbwe-zm108006"
+        }
+      },
+      {
+        "id": "ZM108006113",
+        "level": 3,
+        "name": {
+          "local": "Mufumbwe",
+          "en": "Mufumbwe",
+          "slug": "mufumbwe-zm108006113"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.837",
+      "lon": "25.445"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108006113002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kashima East",
+      "en": "Kashima East",
+      "slug": "kashima-east"
+    },
+    "code": {
+      "id": "ZM108006113002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108006113",
+      "level": 3,
+      "name": {
+        "local": "Mufumbwe",
+        "en": "Mufumbwe",
+        "slug": "mufumbwe-zm108006113"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108006",
+        "level": 2,
+        "name": {
+          "local": "Mufumbwe",
+          "en": "Mufumbwe",
+          "slug": "mufumbwe-zm108006"
+        }
+      },
+      {
+        "id": "ZM108006113",
+        "level": 3,
+        "name": {
+          "local": "Mufumbwe",
+          "en": "Mufumbwe",
+          "slug": "mufumbwe-zm108006113"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.206",
+      "lon": "24.628"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108006113001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kashima West",
+      "en": "Kashima West",
+      "slug": "kashima-west"
+    },
+    "code": {
+      "id": "ZM108006113001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108006113",
+      "level": 3,
+      "name": {
+        "local": "Mufumbwe",
+        "en": "Mufumbwe",
+        "slug": "mufumbwe-zm108006113"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108006",
+        "level": 2,
+        "name": {
+          "local": "Mufumbwe",
+          "en": "Mufumbwe",
+          "slug": "mufumbwe-zm108006"
+        }
+      },
+      {
+        "id": "ZM108006113",
+        "level": 3,
+        "name": {
+          "local": "Mufumbwe",
+          "en": "Mufumbwe",
+          "slug": "mufumbwe-zm108006113"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.226",
+      "lon": "24.563"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108006113008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kikonge",
+      "en": "Kikonge",
+      "slug": "kikonge"
+    },
+    "code": {
+      "id": "ZM108006113008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108006113",
+      "level": 3,
+      "name": {
+        "local": "Mufumbwe",
+        "en": "Mufumbwe",
+        "slug": "mufumbwe-zm108006113"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108006",
+        "level": 2,
+        "name": {
+          "local": "Mufumbwe",
+          "en": "Mufumbwe",
+          "slug": "mufumbwe-zm108006"
+        }
+      },
+      {
+        "id": "ZM108006113",
+        "level": 3,
+        "name": {
+          "local": "Mufumbwe",
+          "en": "Mufumbwe",
+          "slug": "mufumbwe-zm108006113"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.059",
+      "lon": "25.404"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108006113013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kilale",
+      "en": "Kilale",
+      "slug": "kilale"
+    },
+    "code": {
+      "id": "ZM108006113013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108006113",
+      "level": 3,
+      "name": {
+        "local": "Mufumbwe",
+        "en": "Mufumbwe",
+        "slug": "mufumbwe-zm108006113"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108006",
+        "level": 2,
+        "name": {
+          "local": "Mufumbwe",
+          "en": "Mufumbwe",
+          "slug": "mufumbwe-zm108006"
+        }
+      },
+      {
+        "id": "ZM108006113",
+        "level": 3,
+        "name": {
+          "local": "Mufumbwe",
+          "en": "Mufumbwe",
+          "slug": "mufumbwe-zm108006113"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.6",
+      "lon": "25.263"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108006113016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lalafuta",
+      "en": "Lalafuta",
+      "slug": "lalafuta"
+    },
+    "code": {
+      "id": "ZM108006113016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108006113",
+      "level": 3,
+      "name": {
+        "local": "Mufumbwe",
+        "en": "Mufumbwe",
+        "slug": "mufumbwe-zm108006113"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108006",
+        "level": 2,
+        "name": {
+          "local": "Mufumbwe",
+          "en": "Mufumbwe",
+          "slug": "mufumbwe-zm108006"
+        }
+      },
+      {
+        "id": "ZM108006113",
+        "level": 3,
+        "name": {
+          "local": "Mufumbwe",
+          "en": "Mufumbwe",
+          "slug": "mufumbwe-zm108006113"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.092",
+      "lon": "25.274"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108006113003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Matushi",
+      "en": "Matushi",
+      "slug": "matushi"
+    },
+    "code": {
+      "id": "ZM108006113003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108006113",
+      "level": 3,
+      "name": {
+        "local": "Mufumbwe",
+        "en": "Mufumbwe",
+        "slug": "mufumbwe-zm108006113"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108006",
+        "level": 2,
+        "name": {
+          "local": "Mufumbwe",
+          "en": "Mufumbwe",
+          "slug": "mufumbwe-zm108006"
+        }
+      },
+      {
+        "id": "ZM108006113",
+        "level": 3,
+        "name": {
+          "local": "Mufumbwe",
+          "en": "Mufumbwe",
+          "slug": "mufumbwe-zm108006113"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.203",
+      "lon": "24.766"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108006113018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Miluji",
+      "en": "Miluji",
+      "slug": "miluji"
+    },
+    "code": {
+      "id": "ZM108006113018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108006113",
+      "level": 3,
+      "name": {
+        "local": "Mufumbwe",
+        "en": "Mufumbwe",
+        "slug": "mufumbwe-zm108006113"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108006",
+        "level": 2,
+        "name": {
+          "local": "Mufumbwe",
+          "en": "Mufumbwe",
+          "slug": "mufumbwe-zm108006"
+        }
+      },
+      {
+        "id": "ZM108006113",
+        "level": 3,
+        "name": {
+          "local": "Mufumbwe",
+          "en": "Mufumbwe",
+          "slug": "mufumbwe-zm108006113"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.415",
+      "lon": "25.152"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108006113010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Munyambala",
+      "en": "Munyambala",
+      "slug": "munyambala"
+    },
+    "code": {
+      "id": "ZM108006113010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108006113",
+      "level": 3,
+      "name": {
+        "local": "Mufumbwe",
+        "en": "Mufumbwe",
+        "slug": "mufumbwe-zm108006113"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108006",
+        "level": 2,
+        "name": {
+          "local": "Mufumbwe",
+          "en": "Mufumbwe",
+          "slug": "mufumbwe-zm108006"
+        }
+      },
+      {
+        "id": "ZM108006113",
+        "level": 3,
+        "name": {
+          "local": "Mufumbwe",
+          "en": "Mufumbwe",
+          "slug": "mufumbwe-zm108006113"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.394",
+      "lon": "24.805"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108006113014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mushima",
+      "en": "Mushima",
+      "slug": "mushima"
+    },
+    "code": {
+      "id": "ZM108006113014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108006113",
+      "level": 3,
+      "name": {
+        "local": "Mufumbwe",
+        "en": "Mufumbwe",
+        "slug": "mufumbwe-zm108006113"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108006",
+        "level": 2,
+        "name": {
+          "local": "Mufumbwe",
+          "en": "Mufumbwe",
+          "slug": "mufumbwe-zm108006"
+        }
+      },
+      {
+        "id": "ZM108006113",
+        "level": 3,
+        "name": {
+          "local": "Mufumbwe",
+          "en": "Mufumbwe",
+          "slug": "mufumbwe-zm108006113"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.568",
+      "lon": "25.574"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108006113012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Musonweji",
+      "en": "Musonweji",
+      "slug": "musonweji"
+    },
+    "code": {
+      "id": "ZM108006113012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108006113",
+      "level": 3,
+      "name": {
+        "local": "Mufumbwe",
+        "en": "Mufumbwe",
+        "slug": "mufumbwe-zm108006113"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108006",
+        "level": 2,
+        "name": {
+          "local": "Mufumbwe",
+          "en": "Mufumbwe",
+          "slug": "mufumbwe-zm108006"
+        }
+      },
+      {
+        "id": "ZM108006113",
+        "level": 3,
+        "name": {
+          "local": "Mufumbwe",
+          "en": "Mufumbwe",
+          "slug": "mufumbwe-zm108006113"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.809",
+      "lon": "24.965"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108006113017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Shimpandanga",
+      "en": "Shimpandanga",
+      "slug": "shimpandanga"
+    },
+    "code": {
+      "id": "ZM108006113017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108006113",
+      "level": 3,
+      "name": {
+        "local": "Mufumbwe",
+        "en": "Mufumbwe",
+        "slug": "mufumbwe-zm108006113"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108006",
+        "level": 2,
+        "name": {
+          "local": "Mufumbwe",
+          "en": "Mufumbwe",
+          "slug": "mufumbwe-zm108006"
+        }
+      },
+      {
+        "id": "ZM108006113",
+        "level": 3,
+        "name": {
+          "local": "Mufumbwe",
+          "en": "Mufumbwe",
+          "slug": "mufumbwe-zm108006113"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.395",
+      "lon": "25.64"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108006113007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Shukwe",
+      "en": "Shukwe",
+      "slug": "shukwe"
+    },
+    "code": {
+      "id": "ZM108006113007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108006113",
+      "level": 3,
+      "name": {
+        "local": "Mufumbwe",
+        "en": "Mufumbwe",
+        "slug": "mufumbwe-zm108006113"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108006",
+        "level": 2,
+        "name": {
+          "local": "Mufumbwe",
+          "en": "Mufumbwe",
+          "slug": "mufumbwe-zm108006"
+        }
+      },
+      {
+        "id": "ZM108006113",
+        "level": 3,
+        "name": {
+          "local": "Mufumbwe",
+          "en": "Mufumbwe",
+          "slug": "mufumbwe-zm108006113"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.155",
+      "lon": "25.158"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,758 @@
+[
+  {
+    "id": "ZM101011014019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chibale",
+      "en": "Chibale",
+      "slug": "chibale"
+    },
+    "code": {
+      "id": "ZM101011014019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101011014",
+      "level": 3,
+      "name": {
+        "local": "Muchinga",
+        "en": "Muchinga",
+        "slug": "muchinga-zm101011014"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101011",
+        "level": 2,
+        "name": {
+          "local": "Serenje",
+          "en": "Serenje",
+          "slug": "serenje-zm101011"
+        }
+      },
+      {
+        "id": "ZM101011014",
+        "level": 3,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm101011014"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.694",
+      "lon": "30.143"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101011014016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chisomo",
+      "en": "Chisomo",
+      "slug": "chisomo"
+    },
+    "code": {
+      "id": "ZM101011014016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101011014",
+      "level": 3,
+      "name": {
+        "local": "Muchinga",
+        "en": "Muchinga",
+        "slug": "muchinga-zm101011014"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101011",
+        "level": 2,
+        "name": {
+          "local": "Serenje",
+          "en": "Serenje",
+          "slug": "serenje-zm101011"
+        }
+      },
+      {
+        "id": "ZM101011014",
+        "level": 3,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm101011014"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.66",
+      "lon": "30.635"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101011014015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kabansa",
+      "en": "Kabansa",
+      "slug": "kabansa"
+    },
+    "code": {
+      "id": "ZM101011014015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101011014",
+      "level": 3,
+      "name": {
+        "local": "Muchinga",
+        "en": "Muchinga",
+        "slug": "muchinga-zm101011014"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101011",
+        "level": 2,
+        "name": {
+          "local": "Serenje",
+          "en": "Serenje",
+          "slug": "serenje-zm101011"
+        }
+      },
+      {
+        "id": "ZM101011014",
+        "level": 3,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm101011014"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.557",
+      "lon": "30.972"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101011014020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kabwe Kupela",
+      "en": "Kabwe Kupela",
+      "slug": "kabwe-kupela"
+    },
+    "code": {
+      "id": "ZM101011014020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101011014",
+      "level": 3,
+      "name": {
+        "local": "Muchinga",
+        "en": "Muchinga",
+        "slug": "muchinga-zm101011014"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101011",
+        "level": 2,
+        "name": {
+          "local": "Serenje",
+          "en": "Serenje",
+          "slug": "serenje-zm101011"
+        }
+      },
+      {
+        "id": "ZM101011014",
+        "level": 3,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm101011014"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.496",
+      "lon": "30.085"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101011014011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kanona",
+      "en": "Kanona",
+      "slug": "kanona"
+    },
+    "code": {
+      "id": "ZM101011014011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101011014",
+      "level": 3,
+      "name": {
+        "local": "Muchinga",
+        "en": "Muchinga",
+        "slug": "muchinga-zm101011014"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101011",
+        "level": 2,
+        "name": {
+          "local": "Serenje",
+          "en": "Serenje",
+          "slug": "serenje-zm101011"
+        }
+      },
+      {
+        "id": "ZM101011014",
+        "level": 3,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm101011014"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.179",
+      "lon": "30.717"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101011014017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lukusashi",
+      "en": "Lukusashi",
+      "slug": "lukusashi"
+    },
+    "code": {
+      "id": "ZM101011014017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101011014",
+      "level": 3,
+      "name": {
+        "local": "Muchinga",
+        "en": "Muchinga",
+        "slug": "muchinga-zm101011014"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101011",
+        "level": 2,
+        "name": {
+          "local": "Serenje",
+          "en": "Serenje",
+          "slug": "serenje-zm101011"
+        }
+      },
+      {
+        "id": "ZM101011014",
+        "level": 3,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm101011014"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.398",
+      "lon": "30.469"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101011014013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lushibashi",
+      "en": "Lushibashi",
+      "slug": "lushibashi"
+    },
+    "code": {
+      "id": "ZM101011014013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101011014",
+      "level": 3,
+      "name": {
+        "local": "Muchinga",
+        "en": "Muchinga",
+        "slug": "muchinga-zm101011014"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101011",
+        "level": 2,
+        "name": {
+          "local": "Serenje",
+          "en": "Serenje",
+          "slug": "serenje-zm101011"
+        }
+      },
+      {
+        "id": "ZM101011014",
+        "level": 3,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm101011014"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.011",
+      "lon": "30.982"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101011014012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mailo",
+      "en": "Mailo",
+      "slug": "mailo"
+    },
+    "code": {
+      "id": "ZM101011014012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101011014",
+      "level": 3,
+      "name": {
+        "local": "Muchinga",
+        "en": "Muchinga",
+        "slug": "muchinga-zm101011014"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101011",
+        "level": 2,
+        "name": {
+          "local": "Serenje",
+          "en": "Serenje",
+          "slug": "serenje-zm101011"
+        }
+      },
+      {
+        "id": "ZM101011014",
+        "level": 3,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm101011014"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.078",
+      "lon": "30.842"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101011014021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Masaninga",
+      "en": "Masaninga",
+      "slug": "masaninga"
+    },
+    "code": {
+      "id": "ZM101011014021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101011014",
+      "level": 3,
+      "name": {
+        "local": "Muchinga",
+        "en": "Muchinga",
+        "slug": "muchinga-zm101011014"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101011",
+        "level": 2,
+        "name": {
+          "local": "Serenje",
+          "en": "Serenje",
+          "slug": "serenje-zm101011"
+        }
+      },
+      {
+        "id": "ZM101011014",
+        "level": 3,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm101011014"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.498",
+      "lon": "29.935"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101011014010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mweshe",
+      "en": "Mweshe",
+      "slug": "mweshe"
+    },
+    "code": {
+      "id": "ZM101011014010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101011014",
+      "level": 3,
+      "name": {
+        "local": "Muchinga",
+        "en": "Muchinga",
+        "slug": "muchinga-zm101011014"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101011",
+        "level": 2,
+        "name": {
+          "local": "Serenje",
+          "en": "Serenje",
+          "slug": "serenje-zm101011"
+        }
+      },
+      {
+        "id": "ZM101011014",
+        "level": 3,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm101011014"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.331",
+      "lon": "30.654"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101011014018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sancha",
+      "en": "Sancha",
+      "slug": "sancha"
+    },
+    "code": {
+      "id": "ZM101011014018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101011014",
+      "level": 3,
+      "name": {
+        "local": "Muchinga",
+        "en": "Muchinga",
+        "slug": "muchinga-zm101011014"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101011",
+        "level": 2,
+        "name": {
+          "local": "Serenje",
+          "en": "Serenje",
+          "slug": "serenje-zm101011"
+        }
+      },
+      {
+        "id": "ZM101011014",
+        "level": 3,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm101011014"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.537",
+      "lon": "30.317"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101011014014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Serenje",
+      "en": "Serenje",
+      "slug": "serenje"
+    },
+    "code": {
+      "id": "ZM101011014014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101011014",
+      "level": 3,
+      "name": {
+        "local": "Muchinga",
+        "en": "Muchinga",
+        "slug": "muchinga-zm101011014"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101011",
+        "level": 2,
+        "name": {
+          "local": "Serenje",
+          "en": "Serenje",
+          "slug": "serenje-zm101011"
+        }
+      },
+      {
+        "id": "ZM101011014",
+        "level": 3,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm101011014"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.362",
+      "lon": "31.263"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

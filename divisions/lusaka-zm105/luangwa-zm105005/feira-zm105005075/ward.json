@@ -1,0 +1,1073 @@
+[
+  {
+    "id": "ZM105005075004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chikoma",
+      "en": "Chikoma",
+      "slug": "chikoma"
+    },
+    "code": {
+      "id": "ZM105005075004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105005075",
+      "level": 3,
+      "name": {
+        "local": "Feira",
+        "en": "Feira",
+        "slug": "feira-zm105005075"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105005",
+        "level": 2,
+        "name": {
+          "local": "Luangwa",
+          "en": "Luangwa",
+          "slug": "luangwa-zm105005"
+        }
+      },
+      {
+        "id": "ZM105005075",
+        "level": 3,
+        "name": {
+          "local": "Feira",
+          "en": "Feira",
+          "slug": "feira-zm105005075"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.181",
+      "lon": "30.233"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105005075009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chiriwe",
+      "en": "Chiriwe",
+      "slug": "chiriwe"
+    },
+    "code": {
+      "id": "ZM105005075009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105005075",
+      "level": 3,
+      "name": {
+        "local": "Feira",
+        "en": "Feira",
+        "slug": "feira-zm105005075"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105005",
+        "level": 2,
+        "name": {
+          "local": "Luangwa",
+          "en": "Luangwa",
+          "slug": "luangwa-zm105005"
+        }
+      },
+      {
+        "id": "ZM105005075",
+        "level": 3,
+        "name": {
+          "local": "Feira",
+          "en": "Feira",
+          "slug": "feira-zm105005075"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.322",
+      "lon": "30.317"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105005075014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Dzalo",
+      "en": "Dzalo",
+      "slug": "dzalo"
+    },
+    "code": {
+      "id": "ZM105005075014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105005075",
+      "level": 3,
+      "name": {
+        "local": "Feira",
+        "en": "Feira",
+        "slug": "feira-zm105005075"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105005",
+        "level": 2,
+        "name": {
+          "local": "Luangwa",
+          "en": "Luangwa",
+          "slug": "luangwa-zm105005"
+        }
+      },
+      {
+        "id": "ZM105005075",
+        "level": 3,
+        "name": {
+          "local": "Feira",
+          "en": "Feira",
+          "slug": "feira-zm105005075"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.623",
+      "lon": "30.405"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105005075017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kabowo",
+      "en": "Kabowo",
+      "slug": "kabowo"
+    },
+    "code": {
+      "id": "ZM105005075017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105005075",
+      "level": 3,
+      "name": {
+        "local": "Feira",
+        "en": "Feira",
+        "slug": "feira-zm105005075"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105005",
+        "level": 2,
+        "name": {
+          "local": "Luangwa",
+          "en": "Luangwa",
+          "slug": "luangwa-zm105005"
+        }
+      },
+      {
+        "id": "ZM105005075",
+        "level": 3,
+        "name": {
+          "local": "Feira",
+          "en": "Feira",
+          "slug": "feira-zm105005075"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.395",
+      "lon": "30.142"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105005075002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kaluluzi",
+      "en": "Kaluluzi",
+      "slug": "kaluluzi"
+    },
+    "code": {
+      "id": "ZM105005075002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105005075",
+      "level": 3,
+      "name": {
+        "local": "Feira",
+        "en": "Feira",
+        "slug": "feira-zm105005075"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105005",
+        "level": 2,
+        "name": {
+          "local": "Luangwa",
+          "en": "Luangwa",
+          "slug": "luangwa-zm105005"
+        }
+      },
+      {
+        "id": "ZM105005075",
+        "level": 3,
+        "name": {
+          "local": "Feira",
+          "en": "Feira",
+          "slug": "feira-zm105005075"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.071",
+      "lon": "30.153"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105005075010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kapoche",
+      "en": "Kapoche",
+      "slug": "kapoche"
+    },
+    "code": {
+      "id": "ZM105005075010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105005075",
+      "level": 3,
+      "name": {
+        "local": "Feira",
+        "en": "Feira",
+        "slug": "feira-zm105005075"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105005",
+        "level": 2,
+        "name": {
+          "local": "Luangwa",
+          "en": "Luangwa",
+          "slug": "luangwa-zm105005"
+        }
+      },
+      {
+        "id": "ZM105005075",
+        "level": 3,
+        "name": {
+          "local": "Feira",
+          "en": "Feira",
+          "slug": "feira-zm105005075"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.389",
+      "lon": "30.35"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105005075006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Katondwe",
+      "en": "Katondwe",
+      "slug": "katondwe"
+    },
+    "code": {
+      "id": "ZM105005075006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105005075",
+      "level": 3,
+      "name": {
+        "local": "Feira",
+        "en": "Feira",
+        "slug": "feira-zm105005075"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105005",
+        "level": 2,
+        "name": {
+          "local": "Luangwa",
+          "en": "Luangwa",
+          "slug": "luangwa-zm105005"
+        }
+      },
+      {
+        "id": "ZM105005075",
+        "level": 3,
+        "name": {
+          "local": "Feira",
+          "en": "Feira",
+          "slug": "feira-zm105005075"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.234",
+      "lon": "30.063"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105005075008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kaunga",
+      "en": "Kaunga",
+      "slug": "kaunga"
+    },
+    "code": {
+      "id": "ZM105005075008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105005075",
+      "level": 3,
+      "name": {
+        "local": "Feira",
+        "en": "Feira",
+        "slug": "feira-zm105005075"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105005",
+        "level": 2,
+        "name": {
+          "local": "Luangwa",
+          "en": "Luangwa",
+          "slug": "luangwa-zm105005"
+        }
+      },
+      {
+        "id": "ZM105005075",
+        "level": 3,
+        "name": {
+          "local": "Feira",
+          "en": "Feira",
+          "slug": "feira-zm105005075"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.113",
+      "lon": "30.152"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105005075015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kavuula",
+      "en": "Kavuula",
+      "slug": "kavuula"
+    },
+    "code": {
+      "id": "ZM105005075015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105005075",
+      "level": 3,
+      "name": {
+        "local": "Feira",
+        "en": "Feira",
+        "slug": "feira-zm105005075"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105005",
+        "level": 2,
+        "name": {
+          "local": "Luangwa",
+          "en": "Luangwa",
+          "slug": "luangwa-zm105005"
+        }
+      },
+      {
+        "id": "ZM105005075",
+        "level": 3,
+        "name": {
+          "local": "Feira",
+          "en": "Feira",
+          "slug": "feira-zm105005075"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.616",
+      "lon": "30.359"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105005075005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lunya",
+      "en": "Lunya",
+      "slug": "lunya"
+    },
+    "code": {
+      "id": "ZM105005075005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105005075",
+      "level": 3,
+      "name": {
+        "local": "Feira",
+        "en": "Feira",
+        "slug": "feira-zm105005075"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105005",
+        "level": 2,
+        "name": {
+          "local": "Luangwa",
+          "en": "Luangwa",
+          "slug": "luangwa-zm105005"
+        }
+      },
+      {
+        "id": "ZM105005075",
+        "level": 3,
+        "name": {
+          "local": "Feira",
+          "en": "Feira",
+          "slug": "feira-zm105005075"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.294",
+      "lon": "30.263"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105005075016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "M'kaliva",
+      "en": "M'kaliva",
+      "slug": "mkaliva"
+    },
+    "code": {
+      "id": "ZM105005075016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105005075",
+      "level": 3,
+      "name": {
+        "local": "Feira",
+        "en": "Feira",
+        "slug": "feira-zm105005075"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105005",
+        "level": 2,
+        "name": {
+          "local": "Luangwa",
+          "en": "Luangwa",
+          "slug": "luangwa-zm105005"
+        }
+      },
+      {
+        "id": "ZM105005075",
+        "level": 3,
+        "name": {
+          "local": "Feira",
+          "en": "Feira",
+          "slug": "feira-zm105005075"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.507",
+      "lon": "29.834"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105005075013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mandombe",
+      "en": "Mandombe",
+      "slug": "mandombe"
+    },
+    "code": {
+      "id": "ZM105005075013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105005075",
+      "level": 3,
+      "name": {
+        "local": "Feira",
+        "en": "Feira",
+        "slug": "feira-zm105005075"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105005",
+        "level": 2,
+        "name": {
+          "local": "Luangwa",
+          "en": "Luangwa",
+          "slug": "luangwa-zm105005"
+        }
+      },
+      {
+        "id": "ZM105005075",
+        "level": 3,
+        "name": {
+          "local": "Feira",
+          "en": "Feira",
+          "slug": "feira-zm105005075"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.59",
+      "lon": "30.387"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105005075001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mankhokwe",
+      "en": "Mankhokwe",
+      "slug": "mankhokwe"
+    },
+    "code": {
+      "id": "ZM105005075001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105005075",
+      "level": 3,
+      "name": {
+        "local": "Feira",
+        "en": "Feira",
+        "slug": "feira-zm105005075"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105005",
+        "level": 2,
+        "name": {
+          "local": "Luangwa",
+          "en": "Luangwa",
+          "slug": "luangwa-zm105005"
+        }
+      },
+      {
+        "id": "ZM105005075",
+        "level": 3,
+        "name": {
+          "local": "Feira",
+          "en": "Feira",
+          "slug": "feira-zm105005075"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.026",
+      "lon": "30.175"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105005075007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mburuma",
+      "en": "Mburuma",
+      "slug": "mburuma"
+    },
+    "code": {
+      "id": "ZM105005075007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105005075",
+      "level": 3,
+      "name": {
+        "local": "Feira",
+        "en": "Feira",
+        "slug": "feira-zm105005075"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105005",
+        "level": 2,
+        "name": {
+          "local": "Luangwa",
+          "en": "Luangwa",
+          "slug": "luangwa-zm105005"
+        }
+      },
+      {
+        "id": "ZM105005075",
+        "level": 3,
+        "name": {
+          "local": "Feira",
+          "en": "Feira",
+          "slug": "feira-zm105005075"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.175",
+      "lon": "30.156"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105005075011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mphuka",
+      "en": "Mphuka",
+      "slug": "mphuka"
+    },
+    "code": {
+      "id": "ZM105005075011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105005075",
+      "level": 3,
+      "name": {
+        "local": "Feira",
+        "en": "Feira",
+        "slug": "feira-zm105005075"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105005",
+        "level": 2,
+        "name": {
+          "local": "Luangwa",
+          "en": "Luangwa",
+          "slug": "luangwa-zm105005"
+        }
+      },
+      {
+        "id": "ZM105005075",
+        "level": 3,
+        "name": {
+          "local": "Feira",
+          "en": "Feira",
+          "slug": "feira-zm105005075"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.48",
+      "lon": "30.36"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105005075003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwalilia",
+      "en": "Mwalilia",
+      "slug": "mwalilia"
+    },
+    "code": {
+      "id": "ZM105005075003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105005075",
+      "level": 3,
+      "name": {
+        "local": "Feira",
+        "en": "Feira",
+        "slug": "feira-zm105005075"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105005",
+        "level": 2,
+        "name": {
+          "local": "Luangwa",
+          "en": "Luangwa",
+          "slug": "luangwa-zm105005"
+        }
+      },
+      {
+        "id": "ZM105005075",
+        "level": 3,
+        "name": {
+          "local": "Feira",
+          "en": "Feira",
+          "slug": "feira-zm105005075"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.121",
+      "lon": "30.204"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105005075012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Phwazi",
+      "en": "Phwazi",
+      "slug": "phwazi"
+    },
+    "code": {
+      "id": "ZM105005075012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105005075",
+      "level": 3,
+      "name": {
+        "local": "Feira",
+        "en": "Feira",
+        "slug": "feira-zm105005075"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105005",
+        "level": 2,
+        "name": {
+          "local": "Luangwa",
+          "en": "Luangwa",
+          "slug": "luangwa-zm105005"
+        }
+      },
+      {
+        "id": "ZM105005075",
+        "level": 3,
+        "name": {
+          "local": "Feira",
+          "en": "Feira",
+          "slug": "feira-zm105005075"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.528",
+      "lon": "30.256"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

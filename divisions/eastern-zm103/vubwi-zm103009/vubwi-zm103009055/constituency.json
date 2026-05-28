@@ -1,0 +1,56 @@
+{
+  "id": "ZM103009055",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Vubwi",
+    "en": "Vubwi",
+    "slug": "vubwi-zm103009055"
+  },
+  "code": {
+    "id": "ZM103009055",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM103009",
+    "level": 2,
+    "name": {
+      "local": "Vubwi",
+      "en": "Vubwi",
+      "slug": "vubwi-zm103009"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM103",
+      "level": 1,
+      "name": {
+        "local": "Eastern",
+        "en": "Eastern",
+        "slug": "eastern-zm103"
+      }
+    },
+    {
+      "id": "ZM103009",
+      "level": 2,
+      "name": {
+        "local": "Vubwi",
+        "en": "Vubwi",
+        "slug": "vubwi-zm103009"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 9
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-13.994",
+    "lon": "32.906"
+  },
+  "metadata": {},
+  "source": {}
+}

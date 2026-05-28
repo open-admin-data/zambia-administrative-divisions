@@ -1,0 +1,1010 @@
+[
+  {
+    "id": "ZM109003123005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bbondo",
+      "en": "Bbondo",
+      "slug": "bbondo"
+    },
+    "code": {
+      "id": "ZM109003123005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109003123",
+      "level": 3,
+      "name": {
+        "local": "Gwembe",
+        "en": "Gwembe",
+        "slug": "gwembe-zm109003123"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109003",
+        "level": 2,
+        "name": {
+          "local": "Gwembe",
+          "en": "Gwembe",
+          "slug": "gwembe-zm109003"
+        }
+      },
+      {
+        "id": "ZM109003123",
+        "level": 3,
+        "name": {
+          "local": "Gwembe",
+          "en": "Gwembe",
+          "slug": "gwembe-zm109003123"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.481",
+      "lon": "27.949"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109003123006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chaamwe",
+      "en": "Chaamwe",
+      "slug": "chaamwe"
+    },
+    "code": {
+      "id": "ZM109003123006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109003123",
+      "level": 3,
+      "name": {
+        "local": "Gwembe",
+        "en": "Gwembe",
+        "slug": "gwembe-zm109003123"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109003",
+        "level": 2,
+        "name": {
+          "local": "Gwembe",
+          "en": "Gwembe",
+          "slug": "gwembe-zm109003"
+        }
+      },
+      {
+        "id": "ZM109003123",
+        "level": 3,
+        "name": {
+          "local": "Gwembe",
+          "en": "Gwembe",
+          "slug": "gwembe-zm109003123"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.438",
+      "lon": "28.066"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109003123011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chibuwe",
+      "en": "Chibuwe",
+      "slug": "chibuwe"
+    },
+    "code": {
+      "id": "ZM109003123011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109003123",
+      "level": 3,
+      "name": {
+        "local": "Gwembe",
+        "en": "Gwembe",
+        "slug": "gwembe-zm109003123"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109003",
+        "level": 2,
+        "name": {
+          "local": "Gwembe",
+          "en": "Gwembe",
+          "slug": "gwembe-zm109003"
+        }
+      },
+      {
+        "id": "ZM109003123",
+        "level": 3,
+        "name": {
+          "local": "Gwembe",
+          "en": "Gwembe",
+          "slug": "gwembe-zm109003123"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.838",
+      "lon": "27.888"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109003123015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chisanga",
+      "en": "Chisanga",
+      "slug": "chisanga"
+    },
+    "code": {
+      "id": "ZM109003123015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109003123",
+      "level": 3,
+      "name": {
+        "local": "Gwembe",
+        "en": "Gwembe",
+        "slug": "gwembe-zm109003123"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109003",
+        "level": 2,
+        "name": {
+          "local": "Gwembe",
+          "en": "Gwembe",
+          "slug": "gwembe-zm109003"
+        }
+      },
+      {
+        "id": "ZM109003123",
+        "level": 3,
+        "name": {
+          "local": "Gwembe",
+          "en": "Gwembe",
+          "slug": "gwembe-zm109003123"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.9",
+      "lon": "27.605"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109003123002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Fumbo",
+      "en": "Fumbo",
+      "slug": "fumbo"
+    },
+    "code": {
+      "id": "ZM109003123002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109003123",
+      "level": 3,
+      "name": {
+        "local": "Gwembe",
+        "en": "Gwembe",
+        "slug": "gwembe-zm109003123"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109003",
+        "level": 2,
+        "name": {
+          "local": "Gwembe",
+          "en": "Gwembe",
+          "slug": "gwembe-zm109003"
+        }
+      },
+      {
+        "id": "ZM109003123",
+        "level": 3,
+        "name": {
+          "local": "Gwembe",
+          "en": "Gwembe",
+          "slug": "gwembe-zm109003123"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.654",
+      "lon": "27.78"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109003123001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Jongola",
+      "en": "Jongola",
+      "slug": "jongola"
+    },
+    "code": {
+      "id": "ZM109003123001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109003123",
+      "level": 3,
+      "name": {
+        "local": "Gwembe",
+        "en": "Gwembe",
+        "slug": "gwembe-zm109003123"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109003",
+        "level": 2,
+        "name": {
+          "local": "Gwembe",
+          "en": "Gwembe",
+          "slug": "gwembe-zm109003"
+        }
+      },
+      {
+        "id": "ZM109003123",
+        "level": 3,
+        "name": {
+          "local": "Gwembe",
+          "en": "Gwembe",
+          "slug": "gwembe-zm109003123"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.641",
+      "lon": "27.694"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109003123016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Jumbo Sompani",
+      "en": "Jumbo Sompani",
+      "slug": "jumbo-sompani"
+    },
+    "code": {
+      "id": "ZM109003123016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109003123",
+      "level": 3,
+      "name": {
+        "local": "Gwembe",
+        "en": "Gwembe",
+        "slug": "gwembe-zm109003123"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109003",
+        "level": 2,
+        "name": {
+          "local": "Gwembe",
+          "en": "Gwembe",
+          "slug": "gwembe-zm109003"
+        }
+      },
+      {
+        "id": "ZM109003123",
+        "level": 3,
+        "name": {
+          "local": "Gwembe",
+          "en": "Gwembe",
+          "slug": "gwembe-zm109003123"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.801",
+      "lon": "27.572"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109003123008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kkole",
+      "en": "Kkole",
+      "slug": "kkole"
+    },
+    "code": {
+      "id": "ZM109003123008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109003123",
+      "level": 3,
+      "name": {
+        "local": "Gwembe",
+        "en": "Gwembe",
+        "slug": "gwembe-zm109003123"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109003",
+        "level": 2,
+        "name": {
+          "local": "Gwembe",
+          "en": "Gwembe",
+          "slug": "gwembe-zm109003"
+        }
+      },
+      {
+        "id": "ZM109003123",
+        "level": 3,
+        "name": {
+          "local": "Gwembe",
+          "en": "Gwembe",
+          "slug": "gwembe-zm109003123"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.64",
+      "lon": "28.245"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109003123013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kkoma",
+      "en": "Kkoma",
+      "slug": "kkoma"
+    },
+    "code": {
+      "id": "ZM109003123013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109003123",
+      "level": 3,
+      "name": {
+        "local": "Gwembe",
+        "en": "Gwembe",
+        "slug": "gwembe-zm109003123"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109003",
+        "level": 2,
+        "name": {
+          "local": "Gwembe",
+          "en": "Gwembe",
+          "slug": "gwembe-zm109003"
+        }
+      },
+      {
+        "id": "ZM109003123",
+        "level": 3,
+        "name": {
+          "local": "Gwembe",
+          "en": "Gwembe",
+          "slug": "gwembe-zm109003123"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.78",
+      "lon": "27.764"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109003123010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kkota Kkota",
+      "en": "Kkota Kkota",
+      "slug": "kkota-kkota"
+    },
+    "code": {
+      "id": "ZM109003123010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109003123",
+      "level": 3,
+      "name": {
+        "local": "Gwembe",
+        "en": "Gwembe",
+        "slug": "gwembe-zm109003123"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109003",
+        "level": 2,
+        "name": {
+          "local": "Gwembe",
+          "en": "Gwembe",
+          "slug": "gwembe-zm109003"
+        }
+      },
+      {
+        "id": "ZM109003123",
+        "level": 3,
+        "name": {
+          "local": "Gwembe",
+          "en": "Gwembe",
+          "slug": "gwembe-zm109003123"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.781",
+      "lon": "28.06"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109003123004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lukonde",
+      "en": "Lukonde",
+      "slug": "lukonde"
+    },
+    "code": {
+      "id": "ZM109003123004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109003123",
+      "level": 3,
+      "name": {
+        "local": "Gwembe",
+        "en": "Gwembe",
+        "slug": "gwembe-zm109003123"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109003",
+        "level": 2,
+        "name": {
+          "local": "Gwembe",
+          "en": "Gwembe",
+          "slug": "gwembe-zm109003"
+        }
+      },
+      {
+        "id": "ZM109003123",
+        "level": 3,
+        "name": {
+          "local": "Gwembe",
+          "en": "Gwembe",
+          "slug": "gwembe-zm109003123"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.523",
+      "lon": "27.744"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109003123007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Luumbo",
+      "en": "Luumbo",
+      "slug": "luumbo"
+    },
+    "code": {
+      "id": "ZM109003123007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109003123",
+      "level": 3,
+      "name": {
+        "local": "Gwembe",
+        "en": "Gwembe",
+        "slug": "gwembe-zm109003123"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109003",
+        "level": 2,
+        "name": {
+          "local": "Gwembe",
+          "en": "Gwembe",
+          "slug": "gwembe-zm109003"
+        }
+      },
+      {
+        "id": "ZM109003123",
+        "level": 3,
+        "name": {
+          "local": "Gwembe",
+          "en": "Gwembe",
+          "slug": "gwembe-zm109003123"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.596",
+      "lon": "28.044"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109003123003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Makuyu",
+      "en": "Makuyu",
+      "slug": "makuyu"
+    },
+    "code": {
+      "id": "ZM109003123003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109003123",
+      "level": 3,
+      "name": {
+        "local": "Gwembe",
+        "en": "Gwembe",
+        "slug": "gwembe-zm109003123"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109003",
+        "level": 2,
+        "name": {
+          "local": "Gwembe",
+          "en": "Gwembe",
+          "slug": "gwembe-zm109003"
+        }
+      },
+      {
+        "id": "ZM109003123",
+        "level": 3,
+        "name": {
+          "local": "Gwembe",
+          "en": "Gwembe",
+          "slug": "gwembe-zm109003123"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.602",
+      "lon": "27.889"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109003123009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Siampande",
+      "en": "Siampande",
+      "slug": "siampande"
+    },
+    "code": {
+      "id": "ZM109003123009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109003123",
+      "level": 3,
+      "name": {
+        "local": "Gwembe",
+        "en": "Gwembe",
+        "slug": "gwembe-zm109003123"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109003",
+        "level": 2,
+        "name": {
+          "local": "Gwembe",
+          "en": "Gwembe",
+          "slug": "gwembe-zm109003"
+        }
+      },
+      {
+        "id": "ZM109003123",
+        "level": 3,
+        "name": {
+          "local": "Gwembe",
+          "en": "Gwembe",
+          "slug": "gwembe-zm109003123"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.709",
+      "lon": "28.007"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109003123014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sinafala",
+      "en": "Sinafala",
+      "slug": "sinafala"
+    },
+    "code": {
+      "id": "ZM109003123014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109003123",
+      "level": 3,
+      "name": {
+        "local": "Gwembe",
+        "en": "Gwembe",
+        "slug": "gwembe-zm109003123"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109003",
+        "level": 2,
+        "name": {
+          "local": "Gwembe",
+          "en": "Gwembe",
+          "slug": "gwembe-zm109003"
+        }
+      },
+      {
+        "id": "ZM109003123",
+        "level": 3,
+        "name": {
+          "local": "Gwembe",
+          "en": "Gwembe",
+          "slug": "gwembe-zm109003123"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.878",
+      "lon": "27.79"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109003123012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Syambabala",
+      "en": "Syambabala",
+      "slug": "syambabala"
+    },
+    "code": {
+      "id": "ZM109003123012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109003123",
+      "level": 3,
+      "name": {
+        "local": "Gwembe",
+        "en": "Gwembe",
+        "slug": "gwembe-zm109003123"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109003",
+        "level": 2,
+        "name": {
+          "local": "Gwembe",
+          "en": "Gwembe",
+          "slug": "gwembe-zm109003"
+        }
+      },
+      {
+        "id": "ZM109003123",
+        "level": 3,
+        "name": {
+          "local": "Gwembe",
+          "en": "Gwembe",
+          "slug": "gwembe-zm109003123"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.741",
+      "lon": "27.851"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

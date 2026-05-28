@@ -1,0 +1,48 @@
+{
+  "id": "ZM109008",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Monze",
+    "en": "Monze",
+    "slug": "monze-zm109008"
+  },
+  "code": {
+    "id": "ZM109008",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM109",
+    "level": 1,
+    "name": {
+      "local": "Southern",
+      "en": "Southern",
+      "slug": "southern-zm109"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM109",
+      "level": 1,
+      "name": {
+        "local": "Southern",
+        "en": "Southern",
+        "slug": "southern-zm109"
+      }
+    }
+  ],
+  "children_count": {
+    "constituency": 3,
+    "ward": 25
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-16.129",
+    "lon": "27.342"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,947 @@
+[
+  {
+    "id": "ZM107008106015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chambeshi",
+      "en": "Chambeshi",
+      "slug": "chambeshi"
+    },
+    "code": {
+      "id": "ZM107008106015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107008106",
+      "level": 3,
+      "name": {
+        "local": "Malole",
+        "en": "Malole",
+        "slug": "malole-zm107008106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107008",
+        "level": 2,
+        "name": {
+          "local": "Mungwi",
+          "en": "Mungwi",
+          "slug": "mungwi-zm107008"
+        }
+      },
+      {
+        "id": "ZM107008106",
+        "level": 3,
+        "name": {
+          "local": "Malole",
+          "en": "Malole",
+          "slug": "malole-zm107008106"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.277",
+      "lon": "31.801"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107008106009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chamfubu",
+      "en": "Chamfubu",
+      "slug": "chamfubu"
+    },
+    "code": {
+      "id": "ZM107008106009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107008106",
+      "level": 3,
+      "name": {
+        "local": "Malole",
+        "en": "Malole",
+        "slug": "malole-zm107008106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107008",
+        "level": 2,
+        "name": {
+          "local": "Mungwi",
+          "en": "Mungwi",
+          "slug": "mungwi-zm107008"
+        }
+      },
+      {
+        "id": "ZM107008106",
+        "level": 3,
+        "name": {
+          "local": "Malole",
+          "en": "Malole",
+          "slug": "malole-zm107008106"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.761",
+      "lon": "31.295"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107008106001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Fibwe",
+      "en": "Fibwe",
+      "slug": "fibwe"
+    },
+    "code": {
+      "id": "ZM107008106001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107008106",
+      "level": 3,
+      "name": {
+        "local": "Malole",
+        "en": "Malole",
+        "slug": "malole-zm107008106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107008",
+        "level": 2,
+        "name": {
+          "local": "Mungwi",
+          "en": "Mungwi",
+          "slug": "mungwi-zm107008"
+        }
+      },
+      {
+        "id": "ZM107008106",
+        "level": 3,
+        "name": {
+          "local": "Malole",
+          "en": "Malole",
+          "slug": "malole-zm107008106"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.684",
+      "lon": "31.48"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107008106008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Fube",
+      "en": "Fube",
+      "slug": "fube"
+    },
+    "code": {
+      "id": "ZM107008106008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107008106",
+      "level": 3,
+      "name": {
+        "local": "Malole",
+        "en": "Malole",
+        "slug": "malole-zm107008106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107008",
+        "level": 2,
+        "name": {
+          "local": "Mungwi",
+          "en": "Mungwi",
+          "slug": "mungwi-zm107008"
+        }
+      },
+      {
+        "id": "ZM107008106",
+        "level": 3,
+        "name": {
+          "local": "Malole",
+          "en": "Malole",
+          "slug": "malole-zm107008106"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.031",
+      "lon": "31.595"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107008106007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Iyaya",
+      "en": "Iyaya",
+      "slug": "iyaya"
+    },
+    "code": {
+      "id": "ZM107008106007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107008106",
+      "level": 3,
+      "name": {
+        "local": "Malole",
+        "en": "Malole",
+        "slug": "malole-zm107008106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107008",
+        "level": 2,
+        "name": {
+          "local": "Mungwi",
+          "en": "Mungwi",
+          "slug": "mungwi-zm107008"
+        }
+      },
+      {
+        "id": "ZM107008106",
+        "level": 3,
+        "name": {
+          "local": "Malole",
+          "en": "Malole",
+          "slug": "malole-zm107008106"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.882",
+      "lon": "31.858"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107008106002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kabisha",
+      "en": "Kabisha",
+      "slug": "kabisha"
+    },
+    "code": {
+      "id": "ZM107008106002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107008106",
+      "level": 3,
+      "name": {
+        "local": "Malole",
+        "en": "Malole",
+        "slug": "malole-zm107008106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107008",
+        "level": 2,
+        "name": {
+          "local": "Mungwi",
+          "en": "Mungwi",
+          "slug": "mungwi-zm107008"
+        }
+      },
+      {
+        "id": "ZM107008106",
+        "level": 3,
+        "name": {
+          "local": "Malole",
+          "en": "Malole",
+          "slug": "malole-zm107008106"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.661",
+      "lon": "31.692"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107008106006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kalungu",
+      "en": "Kalungu",
+      "slug": "kalungu"
+    },
+    "code": {
+      "id": "ZM107008106006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107008106",
+      "level": 3,
+      "name": {
+        "local": "Malole",
+        "en": "Malole",
+        "slug": "malole-zm107008106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107008",
+        "level": 2,
+        "name": {
+          "local": "Mungwi",
+          "en": "Mungwi",
+          "slug": "mungwi-zm107008"
+        }
+      },
+      {
+        "id": "ZM107008106",
+        "level": 3,
+        "name": {
+          "local": "Malole",
+          "en": "Malole",
+          "slug": "malole-zm107008106"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.046",
+      "lon": "31.876"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107008106010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Katumba",
+      "en": "Katumba",
+      "slug": "katumba"
+    },
+    "code": {
+      "id": "ZM107008106010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107008106",
+      "level": 3,
+      "name": {
+        "local": "Malole",
+        "en": "Malole",
+        "slug": "malole-zm107008106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107008",
+        "level": 2,
+        "name": {
+          "local": "Mungwi",
+          "en": "Mungwi",
+          "slug": "mungwi-zm107008"
+        }
+      },
+      {
+        "id": "ZM107008106",
+        "level": 3,
+        "name": {
+          "local": "Malole",
+          "en": "Malole",
+          "slug": "malole-zm107008106"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.914",
+      "lon": "31.376"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107008106004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lubala",
+      "en": "Lubala",
+      "slug": "lubala"
+    },
+    "code": {
+      "id": "ZM107008106004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107008106",
+      "level": 3,
+      "name": {
+        "local": "Malole",
+        "en": "Malole",
+        "slug": "malole-zm107008106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107008",
+        "level": 2,
+        "name": {
+          "local": "Mungwi",
+          "en": "Mungwi",
+          "slug": "mungwi-zm107008"
+        }
+      },
+      {
+        "id": "ZM107008106",
+        "level": 3,
+        "name": {
+          "local": "Malole",
+          "en": "Malole",
+          "slug": "malole-zm107008106"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.661",
+      "lon": "32.193"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107008106003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Luchewe",
+      "en": "Luchewe",
+      "slug": "luchewe"
+    },
+    "code": {
+      "id": "ZM107008106003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107008106",
+      "level": 3,
+      "name": {
+        "local": "Malole",
+        "en": "Malole",
+        "slug": "malole-zm107008106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107008",
+        "level": 2,
+        "name": {
+          "local": "Mungwi",
+          "en": "Mungwi",
+          "slug": "mungwi-zm107008"
+        }
+      },
+      {
+        "id": "ZM107008106",
+        "level": 3,
+        "name": {
+          "local": "Malole",
+          "en": "Malole",
+          "slug": "malole-zm107008106"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.481",
+      "lon": "32.159"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107008106013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mabula",
+      "en": "Mabula",
+      "slug": "mabula"
+    },
+    "code": {
+      "id": "ZM107008106013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107008106",
+      "level": 3,
+      "name": {
+        "local": "Malole",
+        "en": "Malole",
+        "slug": "malole-zm107008106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107008",
+        "level": 2,
+        "name": {
+          "local": "Mungwi",
+          "en": "Mungwi",
+          "slug": "mungwi-zm107008"
+        }
+      },
+      {
+        "id": "ZM107008106",
+        "level": 3,
+        "name": {
+          "local": "Malole",
+          "en": "Malole",
+          "slug": "malole-zm107008106"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.184",
+      "lon": "31.439"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107008106014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mfinshe",
+      "en": "Mfinshe",
+      "slug": "mfinshe"
+    },
+    "code": {
+      "id": "ZM107008106014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107008106",
+      "level": 3,
+      "name": {
+        "local": "Malole",
+        "en": "Malole",
+        "slug": "malole-zm107008106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107008",
+        "level": 2,
+        "name": {
+          "local": "Mungwi",
+          "en": "Mungwi",
+          "slug": "mungwi-zm107008"
+        }
+      },
+      {
+        "id": "ZM107008106",
+        "level": 3,
+        "name": {
+          "local": "Malole",
+          "en": "Malole",
+          "slug": "malole-zm107008106"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.383",
+      "lon": "31.617"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107008106005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mpanda",
+      "en": "Mpanda",
+      "slug": "mpanda"
+    },
+    "code": {
+      "id": "ZM107008106005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107008106",
+      "level": 3,
+      "name": {
+        "local": "Malole",
+        "en": "Malole",
+        "slug": "malole-zm107008106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107008",
+        "level": 2,
+        "name": {
+          "local": "Mungwi",
+          "en": "Mungwi",
+          "slug": "mungwi-zm107008"
+        }
+      },
+      {
+        "id": "ZM107008106",
+        "level": 3,
+        "name": {
+          "local": "Malole",
+          "en": "Malole",
+          "slug": "malole-zm107008106"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.771",
+      "lon": "31.977"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107008106012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mungwi",
+      "en": "Mungwi",
+      "slug": "mungwi"
+    },
+    "code": {
+      "id": "ZM107008106012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107008106",
+      "level": 3,
+      "name": {
+        "local": "Malole",
+        "en": "Malole",
+        "slug": "malole-zm107008106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107008",
+        "level": 2,
+        "name": {
+          "local": "Mungwi",
+          "en": "Mungwi",
+          "slug": "mungwi-zm107008"
+        }
+      },
+      {
+        "id": "ZM107008106",
+        "level": 3,
+        "name": {
+          "local": "Malole",
+          "en": "Malole",
+          "slug": "malole-zm107008106"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.138",
+      "lon": "31.397"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107008106011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ngulula",
+      "en": "Ngulula",
+      "slug": "ngulula"
+    },
+    "code": {
+      "id": "ZM107008106011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107008106",
+      "level": 3,
+      "name": {
+        "local": "Malole",
+        "en": "Malole",
+        "slug": "malole-zm107008106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107008",
+        "level": 2,
+        "name": {
+          "local": "Mungwi",
+          "en": "Mungwi",
+          "slug": "mungwi-zm107008"
+        }
+      },
+      {
+        "id": "ZM107008106",
+        "level": 3,
+        "name": {
+          "local": "Malole",
+          "en": "Malole",
+          "slug": "malole-zm107008106"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.069",
+      "lon": "31.367"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

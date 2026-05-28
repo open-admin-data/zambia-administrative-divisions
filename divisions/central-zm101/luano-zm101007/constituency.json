@@ -1,0 +1,58 @@
+[
+  {
+    "id": "ZM101007009",
+    "level": 3,
+    "level_name": {
+      "local": "Constituency",
+      "en": "Constituency"
+    },
+    "name": {
+      "local": "Mkushi South",
+      "en": "Mkushi South",
+      "slug": "mkushi-south-zm101007009"
+    },
+    "code": {
+      "id": "ZM101007009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101007",
+      "level": 2,
+      "name": {
+        "local": "Luano",
+        "en": "Luano",
+        "slug": "luano-zm101007"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101007",
+        "level": 2,
+        "name": {
+          "local": "Luano",
+          "en": "Luano",
+          "slug": "luano-zm101007"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.461",
+      "lon": "29.568"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

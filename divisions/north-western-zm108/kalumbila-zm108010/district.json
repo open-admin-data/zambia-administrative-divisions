@@ -1,0 +1,48 @@
+{
+  "id": "ZM108010",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kalumbila",
+    "en": "Kalumbila",
+    "slug": "kalumbila-zm108010"
+  },
+  "code": {
+    "id": "ZM108010",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM108",
+    "level": 1,
+    "name": {
+      "local": "North-Western",
+      "en": "North-Western",
+      "slug": "north-western-zm108"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM108",
+      "level": 1,
+      "name": {
+        "local": "North-Western",
+        "en": "North-Western",
+        "slug": "north-western-zm108"
+      }
+    }
+  ],
+  "children_count": {
+    "constituency": 1,
+    "ward": 12
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-12.362",
+    "lon": "25.671"
+  },
+  "metadata": {},
+  "source": {}
+}

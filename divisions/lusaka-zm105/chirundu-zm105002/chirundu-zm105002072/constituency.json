@@ -1,0 +1,56 @@
+{
+  "id": "ZM105002072",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Chirundu",
+    "en": "Chirundu",
+    "slug": "chirundu-zm105002072"
+  },
+  "code": {
+    "id": "ZM105002072",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM105002",
+    "level": 2,
+    "name": {
+      "local": "Chirundu",
+      "en": "Chirundu",
+      "slug": "chirundu-zm105002"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM105",
+      "level": 1,
+      "name": {
+        "local": "Lusaka",
+        "en": "Lusaka",
+        "slug": "lusaka-zm105"
+      }
+    },
+    {
+      "id": "ZM105002",
+      "level": 2,
+      "name": {
+        "local": "Chirundu",
+        "en": "Chirundu",
+        "slug": "chirundu-zm105002"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 12
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-16.104",
+    "lon": "28.642"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,443 @@
+[
+  {
+    "id": "ZM102010035015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chifubu",
+      "en": "Chifubu",
+      "slug": "chifubu"
+    },
+    "code": {
+      "id": "ZM102010035015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102010035",
+      "level": 3,
+      "name": {
+        "local": "Chifubu",
+        "en": "Chifubu",
+        "slug": "chifubu-zm102010035"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102010",
+        "level": 2,
+        "name": {
+          "local": "Ndola",
+          "en": "Ndola",
+          "slug": "ndola-zm102010"
+        }
+      },
+      {
+        "id": "ZM102010035",
+        "level": 3,
+        "name": {
+          "local": "Chifubu",
+          "en": "Chifubu",
+          "slug": "chifubu-zm102010035"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.937",
+      "lon": "28.607"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102010035014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Fibobe",
+      "en": "Fibobe",
+      "slug": "fibobe"
+    },
+    "code": {
+      "id": "ZM102010035014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102010035",
+      "level": 3,
+      "name": {
+        "local": "Chifubu",
+        "en": "Chifubu",
+        "slug": "chifubu-zm102010035"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102010",
+        "level": 2,
+        "name": {
+          "local": "Ndola",
+          "en": "Ndola",
+          "slug": "ndola-zm102010"
+        }
+      },
+      {
+        "id": "ZM102010035",
+        "level": 3,
+        "name": {
+          "local": "Chifubu",
+          "en": "Chifubu",
+          "slug": "chifubu-zm102010035"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.937",
+      "lon": "28.615"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102010035010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kamba",
+      "en": "Kamba",
+      "slug": "kamba"
+    },
+    "code": {
+      "id": "ZM102010035010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102010035",
+      "level": 3,
+      "name": {
+        "local": "Chifubu",
+        "en": "Chifubu",
+        "slug": "chifubu-zm102010035"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102010",
+        "level": 2,
+        "name": {
+          "local": "Ndola",
+          "en": "Ndola",
+          "slug": "ndola-zm102010"
+        }
+      },
+      {
+        "id": "ZM102010035",
+        "level": 3,
+        "name": {
+          "local": "Chifubu",
+          "en": "Chifubu",
+          "slug": "chifubu-zm102010035"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.922",
+      "lon": "28.597"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102010035009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kaniki",
+      "en": "Kaniki",
+      "slug": "kaniki"
+    },
+    "code": {
+      "id": "ZM102010035009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102010035",
+      "level": 3,
+      "name": {
+        "local": "Chifubu",
+        "en": "Chifubu",
+        "slug": "chifubu-zm102010035"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102010",
+        "level": 2,
+        "name": {
+          "local": "Ndola",
+          "en": "Ndola",
+          "slug": "ndola-zm102010"
+        }
+      },
+      {
+        "id": "ZM102010035",
+        "level": 3,
+        "name": {
+          "local": "Chifubu",
+          "en": "Chifubu",
+          "slug": "chifubu-zm102010035"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.897",
+      "lon": "28.554"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102010035012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kanyanje",
+      "en": "Kanyanje",
+      "slug": "kanyanje"
+    },
+    "code": {
+      "id": "ZM102010035012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102010035",
+      "level": 3,
+      "name": {
+        "local": "Chifubu",
+        "en": "Chifubu",
+        "slug": "chifubu-zm102010035"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102010",
+        "level": 2,
+        "name": {
+          "local": "Ndola",
+          "en": "Ndola",
+          "slug": "ndola-zm102010"
+        }
+      },
+      {
+        "id": "ZM102010035",
+        "level": 3,
+        "name": {
+          "local": "Chifubu",
+          "en": "Chifubu",
+          "slug": "chifubu-zm102010035"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.881",
+      "lon": "28.627"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102010035011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kawama",
+      "en": "Kawama",
+      "slug": "kawama"
+    },
+    "code": {
+      "id": "ZM102010035011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102010035",
+      "level": 3,
+      "name": {
+        "local": "Chifubu",
+        "en": "Chifubu",
+        "slug": "chifubu-zm102010035"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102010",
+        "level": 2,
+        "name": {
+          "local": "Ndola",
+          "en": "Ndola",
+          "slug": "ndola-zm102010"
+        }
+      },
+      {
+        "id": "ZM102010035",
+        "level": 3,
+        "name": {
+          "local": "Chifubu",
+          "en": "Chifubu",
+          "slug": "chifubu-zm102010035"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.902",
+      "lon": "28.61"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102010035013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Pamodzi",
+      "en": "Pamodzi",
+      "slug": "pamodzi"
+    },
+    "code": {
+      "id": "ZM102010035013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102010035",
+      "level": 3,
+      "name": {
+        "local": "Chifubu",
+        "en": "Chifubu",
+        "slug": "chifubu-zm102010035"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102010",
+        "level": 2,
+        "name": {
+          "local": "Ndola",
+          "en": "Ndola",
+          "slug": "ndola-zm102010"
+        }
+      },
+      {
+        "id": "ZM102010035",
+        "level": 3,
+        "name": {
+          "local": "Chifubu",
+          "en": "Chifubu",
+          "slug": "chifubu-zm102010035"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.924",
+      "lon": "28.634"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

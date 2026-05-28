@@ -1,0 +1,1010 @@
+[
+  {
+    "id": "ZM109012136001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chiyabi",
+      "en": "Chiyabi",
+      "slug": "chiyabi"
+    },
+    "code": {
+      "id": "ZM109012136001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109012136",
+      "level": 3,
+      "name": {
+        "local": "Sinazongwe",
+        "en": "Sinazongwe",
+        "slug": "sinazongwe-zm109012136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109012",
+        "level": 2,
+        "name": {
+          "local": "Sinazongwe",
+          "en": "Sinazongwe",
+          "slug": "sinazongwe-zm109012"
+        }
+      },
+      {
+        "id": "ZM109012136",
+        "level": 3,
+        "name": {
+          "local": "Sinazongwe",
+          "en": "Sinazongwe",
+          "slug": "sinazongwe-zm109012136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.994",
+      "lon": "27.693"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109012136008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Maamba",
+      "en": "Maamba",
+      "slug": "maamba"
+    },
+    "code": {
+      "id": "ZM109012136008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109012136",
+      "level": 3,
+      "name": {
+        "local": "Sinazongwe",
+        "en": "Sinazongwe",
+        "slug": "sinazongwe-zm109012136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109012",
+        "level": 2,
+        "name": {
+          "local": "Sinazongwe",
+          "en": "Sinazongwe",
+          "slug": "sinazongwe-zm109012"
+        }
+      },
+      {
+        "id": "ZM109012136",
+        "level": 3,
+        "name": {
+          "local": "Sinazongwe",
+          "en": "Sinazongwe",
+          "slug": "sinazongwe-zm109012136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.325",
+      "lon": "27.217"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109012136016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mabinga",
+      "en": "Mabinga",
+      "slug": "mabinga"
+    },
+    "code": {
+      "id": "ZM109012136016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109012136",
+      "level": 3,
+      "name": {
+        "local": "Sinazongwe",
+        "en": "Sinazongwe",
+        "slug": "sinazongwe-zm109012136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109012",
+        "level": 2,
+        "name": {
+          "local": "Sinazongwe",
+          "en": "Sinazongwe",
+          "slug": "sinazongwe-zm109012"
+        }
+      },
+      {
+        "id": "ZM109012136",
+        "level": 3,
+        "name": {
+          "local": "Sinazongwe",
+          "en": "Sinazongwe",
+          "slug": "sinazongwe-zm109012136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.873",
+      "lon": "26.818"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109012136002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Malima",
+      "en": "Malima",
+      "slug": "malima"
+    },
+    "code": {
+      "id": "ZM109012136002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109012136",
+      "level": 3,
+      "name": {
+        "local": "Sinazongwe",
+        "en": "Sinazongwe",
+        "slug": "sinazongwe-zm109012136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109012",
+        "level": 2,
+        "name": {
+          "local": "Sinazongwe",
+          "en": "Sinazongwe",
+          "slug": "sinazongwe-zm109012"
+        }
+      },
+      {
+        "id": "ZM109012136",
+        "level": 3,
+        "name": {
+          "local": "Sinazongwe",
+          "en": "Sinazongwe",
+          "slug": "sinazongwe-zm109012136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.029",
+      "lon": "27.564"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109012136009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Muchekwa",
+      "en": "Muchekwa",
+      "slug": "muchekwa"
+    },
+    "code": {
+      "id": "ZM109012136009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109012136",
+      "level": 3,
+      "name": {
+        "local": "Sinazongwe",
+        "en": "Sinazongwe",
+        "slug": "sinazongwe-zm109012136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109012",
+        "level": 2,
+        "name": {
+          "local": "Sinazongwe",
+          "en": "Sinazongwe",
+          "slug": "sinazongwe-zm109012"
+        }
+      },
+      {
+        "id": "ZM109012136",
+        "level": 3,
+        "name": {
+          "local": "Sinazongwe",
+          "en": "Sinazongwe",
+          "slug": "sinazongwe-zm109012136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.387",
+      "lon": "27.366"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109012136011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Muuka",
+      "en": "Muuka",
+      "slug": "muuka"
+    },
+    "code": {
+      "id": "ZM109012136011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109012136",
+      "level": 3,
+      "name": {
+        "local": "Sinazongwe",
+        "en": "Sinazongwe",
+        "slug": "sinazongwe-zm109012136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109012",
+        "level": 2,
+        "name": {
+          "local": "Sinazongwe",
+          "en": "Sinazongwe",
+          "slug": "sinazongwe-zm109012"
+        }
+      },
+      {
+        "id": "ZM109012136",
+        "level": 3,
+        "name": {
+          "local": "Sinazongwe",
+          "en": "Sinazongwe",
+          "slug": "sinazongwe-zm109012136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.531",
+      "lon": "27.174"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109012136010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mweemba",
+      "en": "Mweemba",
+      "slug": "mweemba"
+    },
+    "code": {
+      "id": "ZM109012136010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109012136",
+      "level": 3,
+      "name": {
+        "local": "Sinazongwe",
+        "en": "Sinazongwe",
+        "slug": "sinazongwe-zm109012136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109012",
+        "level": 2,
+        "name": {
+          "local": "Sinazongwe",
+          "en": "Sinazongwe",
+          "slug": "sinazongwe-zm109012"
+        }
+      },
+      {
+        "id": "ZM109012136",
+        "level": 3,
+        "name": {
+          "local": "Sinazongwe",
+          "en": "Sinazongwe",
+          "slug": "sinazongwe-zm109012136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.5",
+      "lon": "27.31"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109012136013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mweenda",
+      "en": "Mweenda",
+      "slug": "mweenda"
+    },
+    "code": {
+      "id": "ZM109012136013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109012136",
+      "level": 3,
+      "name": {
+        "local": "Sinazongwe",
+        "en": "Sinazongwe",
+        "slug": "sinazongwe-zm109012136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109012",
+        "level": 2,
+        "name": {
+          "local": "Sinazongwe",
+          "en": "Sinazongwe",
+          "slug": "sinazongwe-zm109012"
+        }
+      },
+      {
+        "id": "ZM109012136",
+        "level": 3,
+        "name": {
+          "local": "Sinazongwe",
+          "en": "Sinazongwe",
+          "slug": "sinazongwe-zm109012136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.688",
+      "lon": "27.145"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109012136007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mweezya",
+      "en": "Mweezya",
+      "slug": "mweezya"
+    },
+    "code": {
+      "id": "ZM109012136007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109012136",
+      "level": 3,
+      "name": {
+        "local": "Sinazongwe",
+        "en": "Sinazongwe",
+        "slug": "sinazongwe-zm109012136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109012",
+        "level": 2,
+        "name": {
+          "local": "Sinazongwe",
+          "en": "Sinazongwe",
+          "slug": "sinazongwe-zm109012"
+        }
+      },
+      {
+        "id": "ZM109012136",
+        "level": 3,
+        "name": {
+          "local": "Sinazongwe",
+          "en": "Sinazongwe",
+          "slug": "sinazongwe-zm109012136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.265",
+      "lon": "27.27"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109012136015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Namazambwe",
+      "en": "Namazambwe",
+      "slug": "namazambwe"
+    },
+    "code": {
+      "id": "ZM109012136015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109012136",
+      "level": 3,
+      "name": {
+        "local": "Sinazongwe",
+        "en": "Sinazongwe",
+        "slug": "sinazongwe-zm109012136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109012",
+        "level": 2,
+        "name": {
+          "local": "Sinazongwe",
+          "en": "Sinazongwe",
+          "slug": "sinazongwe-zm109012"
+        }
+      },
+      {
+        "id": "ZM109012136",
+        "level": 3,
+        "name": {
+          "local": "Sinazongwe",
+          "en": "Sinazongwe",
+          "slug": "sinazongwe-zm109012136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.858",
+      "lon": "27.011"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109012136004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nang'ombe",
+      "en": "Nang'ombe",
+      "slug": "nangombe"
+    },
+    "code": {
+      "id": "ZM109012136004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109012136",
+      "level": 3,
+      "name": {
+        "local": "Sinazongwe",
+        "en": "Sinazongwe",
+        "slug": "sinazongwe-zm109012136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109012",
+        "level": 2,
+        "name": {
+          "local": "Sinazongwe",
+          "en": "Sinazongwe",
+          "slug": "sinazongwe-zm109012"
+        }
+      },
+      {
+        "id": "ZM109012136",
+        "level": 3,
+        "name": {
+          "local": "Sinazongwe",
+          "en": "Sinazongwe",
+          "slug": "sinazongwe-zm109012136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.143",
+      "lon": "27.515"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109012136005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nkandabbwe",
+      "en": "Nkandabbwe",
+      "slug": "nkandabbwe"
+    },
+    "code": {
+      "id": "ZM109012136005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109012136",
+      "level": 3,
+      "name": {
+        "local": "Sinazongwe",
+        "en": "Sinazongwe",
+        "slug": "sinazongwe-zm109012136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109012",
+        "level": 2,
+        "name": {
+          "local": "Sinazongwe",
+          "en": "Sinazongwe",
+          "slug": "sinazongwe-zm109012"
+        }
+      },
+      {
+        "id": "ZM109012136",
+        "level": 3,
+        "name": {
+          "local": "Sinazongwe",
+          "en": "Sinazongwe",
+          "slug": "sinazongwe-zm109012136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.093",
+      "lon": "27.354"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109012136014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Siameja",
+      "en": "Siameja",
+      "slug": "siameja"
+    },
+    "code": {
+      "id": "ZM109012136014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109012136",
+      "level": 3,
+      "name": {
+        "local": "Sinazongwe",
+        "en": "Sinazongwe",
+        "slug": "sinazongwe-zm109012136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109012",
+        "level": 2,
+        "name": {
+          "local": "Sinazongwe",
+          "en": "Sinazongwe",
+          "slug": "sinazongwe-zm109012"
+        }
+      },
+      {
+        "id": "ZM109012136",
+        "level": 3,
+        "name": {
+          "local": "Sinazongwe",
+          "en": "Sinazongwe",
+          "slug": "sinazongwe-zm109012136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.706",
+      "lon": "27.016"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109012136006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sinazongwe",
+      "en": "Sinazongwe",
+      "slug": "sinazongwe"
+    },
+    "code": {
+      "id": "ZM109012136006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109012136",
+      "level": 3,
+      "name": {
+        "local": "Sinazongwe",
+        "en": "Sinazongwe",
+        "slug": "sinazongwe-zm109012136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109012",
+        "level": 2,
+        "name": {
+          "local": "Sinazongwe",
+          "en": "Sinazongwe",
+          "slug": "sinazongwe-zm109012"
+        }
+      },
+      {
+        "id": "ZM109012136",
+        "level": 3,
+        "name": {
+          "local": "Sinazongwe",
+          "en": "Sinazongwe",
+          "slug": "sinazongwe-zm109012136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.282",
+      "lon": "27.521"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109012136003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sinenge",
+      "en": "Sinenge",
+      "slug": "sinenge"
+    },
+    "code": {
+      "id": "ZM109012136003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109012136",
+      "level": 3,
+      "name": {
+        "local": "Sinazongwe",
+        "en": "Sinazongwe",
+        "slug": "sinazongwe-zm109012136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109012",
+        "level": 2,
+        "name": {
+          "local": "Sinazongwe",
+          "en": "Sinazongwe",
+          "slug": "sinazongwe-zm109012"
+        }
+      },
+      {
+        "id": "ZM109012136",
+        "level": 3,
+        "name": {
+          "local": "Sinazongwe",
+          "en": "Sinazongwe",
+          "slug": "sinazongwe-zm109012136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.065",
+      "lon": "27.489"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109012136012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Tekelo",
+      "en": "Tekelo",
+      "slug": "tekelo"
+    },
+    "code": {
+      "id": "ZM109012136012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109012136",
+      "level": 3,
+      "name": {
+        "local": "Sinazongwe",
+        "en": "Sinazongwe",
+        "slug": "sinazongwe-zm109012136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109012",
+        "level": 2,
+        "name": {
+          "local": "Sinazongwe",
+          "en": "Sinazongwe",
+          "slug": "sinazongwe-zm109012"
+        }
+      },
+      {
+        "id": "ZM109012136",
+        "level": 3,
+        "name": {
+          "local": "Sinazongwe",
+          "en": "Sinazongwe",
+          "slug": "sinazongwe-zm109012136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.458",
+      "lon": "27.11"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

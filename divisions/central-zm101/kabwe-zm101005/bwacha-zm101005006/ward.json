@@ -1,0 +1,947 @@
+[
+  {
+    "id": "ZM101005006009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ben Kapufi",
+      "en": "Ben Kapufi",
+      "slug": "ben-kapufi"
+    },
+    "code": {
+      "id": "ZM101005006009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101005006",
+      "level": 3,
+      "name": {
+        "local": "Bwacha",
+        "en": "Bwacha",
+        "slug": "bwacha-zm101005006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101005",
+        "level": 2,
+        "name": {
+          "local": "Kabwe",
+          "en": "Kabwe",
+          "slug": "kabwe-zm101005"
+        }
+      },
+      {
+        "id": "ZM101005006",
+        "level": 3,
+        "name": {
+          "local": "Bwacha",
+          "en": "Bwacha",
+          "slug": "bwacha-zm101005006"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.415",
+      "lon": "28.396"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101005006014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bwacha",
+      "en": "Bwacha",
+      "slug": "bwacha"
+    },
+    "code": {
+      "id": "ZM101005006014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101005006",
+      "level": 3,
+      "name": {
+        "local": "Bwacha",
+        "en": "Bwacha",
+        "slug": "bwacha-zm101005006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101005",
+        "level": 2,
+        "name": {
+          "local": "Kabwe",
+          "en": "Kabwe",
+          "slug": "kabwe-zm101005"
+        }
+      },
+      {
+        "id": "ZM101005006",
+        "level": 3,
+        "name": {
+          "local": "Bwacha",
+          "en": "Bwacha",
+          "slug": "bwacha-zm101005006"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.409",
+      "lon": "28.44"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101005006005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chililalila",
+      "en": "Chililalila",
+      "slug": "chililalila"
+    },
+    "code": {
+      "id": "ZM101005006005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101005006",
+      "level": 3,
+      "name": {
+        "local": "Bwacha",
+        "en": "Bwacha",
+        "slug": "bwacha-zm101005006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101005",
+        "level": 2,
+        "name": {
+          "local": "Kabwe",
+          "en": "Kabwe",
+          "slug": "kabwe-zm101005"
+        }
+      },
+      {
+        "id": "ZM101005006",
+        "level": 3,
+        "name": {
+          "local": "Bwacha",
+          "en": "Bwacha",
+          "slug": "bwacha-zm101005006"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.471",
+      "lon": "28.371"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101005006013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chimanimani",
+      "en": "Chimanimani",
+      "slug": "chimanimani"
+    },
+    "code": {
+      "id": "ZM101005006013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101005006",
+      "level": 3,
+      "name": {
+        "local": "Bwacha",
+        "en": "Bwacha",
+        "slug": "bwacha-zm101005006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101005",
+        "level": 2,
+        "name": {
+          "local": "Kabwe",
+          "en": "Kabwe",
+          "slug": "kabwe-zm101005"
+        }
+      },
+      {
+        "id": "ZM101005006",
+        "level": 3,
+        "name": {
+          "local": "Bwacha",
+          "en": "Bwacha",
+          "slug": "bwacha-zm101005006"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.397",
+      "lon": "28.44"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101005006002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chinyanja",
+      "en": "Chinyanja",
+      "slug": "chinyanja"
+    },
+    "code": {
+      "id": "ZM101005006002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101005006",
+      "level": 3,
+      "name": {
+        "local": "Bwacha",
+        "en": "Bwacha",
+        "slug": "bwacha-zm101005006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101005",
+        "level": 2,
+        "name": {
+          "local": "Kabwe",
+          "en": "Kabwe",
+          "slug": "kabwe-zm101005"
+        }
+      },
+      {
+        "id": "ZM101005006",
+        "level": 3,
+        "name": {
+          "local": "Bwacha",
+          "en": "Bwacha",
+          "slug": "bwacha-zm101005006"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.645",
+      "lon": "28.317"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101005006001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kang'omba",
+      "en": "Kang'omba",
+      "slug": "kangomba"
+    },
+    "code": {
+      "id": "ZM101005006001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101005006",
+      "level": 3,
+      "name": {
+        "local": "Bwacha",
+        "en": "Bwacha",
+        "slug": "bwacha-zm101005006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101005",
+        "level": 2,
+        "name": {
+          "local": "Kabwe",
+          "en": "Kabwe",
+          "slug": "kabwe-zm101005"
+        }
+      },
+      {
+        "id": "ZM101005006",
+        "level": 3,
+        "name": {
+          "local": "Bwacha",
+          "en": "Bwacha",
+          "slug": "bwacha-zm101005006"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.576",
+      "lon": "28.446"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101005006015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kawama",
+      "en": "Kawama",
+      "slug": "kawama"
+    },
+    "code": {
+      "id": "ZM101005006015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101005006",
+      "level": 3,
+      "name": {
+        "local": "Bwacha",
+        "en": "Bwacha",
+        "slug": "bwacha-zm101005006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101005",
+        "level": 2,
+        "name": {
+          "local": "Kabwe",
+          "en": "Kabwe",
+          "slug": "kabwe-zm101005"
+        }
+      },
+      {
+        "id": "ZM101005006",
+        "level": 3,
+        "name": {
+          "local": "Bwacha",
+          "en": "Bwacha",
+          "slug": "bwacha-zm101005006"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.415",
+      "lon": "28.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101005006008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Makululu",
+      "en": "Makululu",
+      "slug": "makululu"
+    },
+    "code": {
+      "id": "ZM101005006008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101005006",
+      "level": 3,
+      "name": {
+        "local": "Bwacha",
+        "en": "Bwacha",
+        "slug": "bwacha-zm101005006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101005",
+        "level": 2,
+        "name": {
+          "local": "Kabwe",
+          "en": "Kabwe",
+          "slug": "kabwe-zm101005"
+        }
+      },
+      {
+        "id": "ZM101005006",
+        "level": 3,
+        "name": {
+          "local": "Bwacha",
+          "en": "Bwacha",
+          "slug": "bwacha-zm101005006"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.445",
+      "lon": "28.418"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101005006006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Moomba",
+      "en": "Moomba",
+      "slug": "moomba"
+    },
+    "code": {
+      "id": "ZM101005006006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101005006",
+      "level": 3,
+      "name": {
+        "local": "Bwacha",
+        "en": "Bwacha",
+        "slug": "bwacha-zm101005006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101005",
+        "level": 2,
+        "name": {
+          "local": "Kabwe",
+          "en": "Kabwe",
+          "slug": "kabwe-zm101005"
+        }
+      },
+      {
+        "id": "ZM101005006",
+        "level": 3,
+        "name": {
+          "local": "Bwacha",
+          "en": "Bwacha",
+          "slug": "bwacha-zm101005006"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.451",
+      "lon": "28.413"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101005006004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Munga",
+      "en": "Munga",
+      "slug": "munga"
+    },
+    "code": {
+      "id": "ZM101005006004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101005006",
+      "level": 3,
+      "name": {
+        "local": "Bwacha",
+        "en": "Bwacha",
+        "slug": "bwacha-zm101005006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101005",
+        "level": 2,
+        "name": {
+          "local": "Kabwe",
+          "en": "Kabwe",
+          "slug": "kabwe-zm101005"
+        }
+      },
+      {
+        "id": "ZM101005006",
+        "level": 3,
+        "name": {
+          "local": "Bwacha",
+          "en": "Bwacha",
+          "slug": "bwacha-zm101005006"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.561",
+      "lon": "28.264"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101005006003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Munyama",
+      "en": "Munyama",
+      "slug": "munyama"
+    },
+    "code": {
+      "id": "ZM101005006003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101005006",
+      "level": 3,
+      "name": {
+        "local": "Bwacha",
+        "en": "Bwacha",
+        "slug": "bwacha-zm101005006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101005",
+        "level": 2,
+        "name": {
+          "local": "Kabwe",
+          "en": "Kabwe",
+          "slug": "kabwe-zm101005"
+        }
+      },
+      {
+        "id": "ZM101005006",
+        "level": 3,
+        "name": {
+          "local": "Bwacha",
+          "en": "Bwacha",
+          "slug": "bwacha-zm101005006"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.582",
+      "lon": "28.335"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101005006011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Muwowo East",
+      "en": "Muwowo East",
+      "slug": "muwowo-east"
+    },
+    "code": {
+      "id": "ZM101005006011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101005006",
+      "level": 3,
+      "name": {
+        "local": "Bwacha",
+        "en": "Bwacha",
+        "slug": "bwacha-zm101005006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101005",
+        "level": 2,
+        "name": {
+          "local": "Kabwe",
+          "en": "Kabwe",
+          "slug": "kabwe-zm101005"
+        }
+      },
+      {
+        "id": "ZM101005006",
+        "level": 3,
+        "name": {
+          "local": "Bwacha",
+          "en": "Bwacha",
+          "slug": "bwacha-zm101005006"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.316",
+      "lon": "28.393"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101005006010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Muwowo West",
+      "en": "Muwowo West",
+      "slug": "muwowo-west"
+    },
+    "code": {
+      "id": "ZM101005006010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101005006",
+      "level": 3,
+      "name": {
+        "local": "Bwacha",
+        "en": "Bwacha",
+        "slug": "bwacha-zm101005006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101005",
+        "level": 2,
+        "name": {
+          "local": "Kabwe",
+          "en": "Kabwe",
+          "slug": "kabwe-zm101005"
+        }
+      },
+      {
+        "id": "ZM101005006",
+        "level": 3,
+        "name": {
+          "local": "Bwacha",
+          "en": "Bwacha",
+          "slug": "bwacha-zm101005006"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.366",
+      "lon": "28.291"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101005006012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ngungu",
+      "en": "Ngungu",
+      "slug": "ngungu"
+    },
+    "code": {
+      "id": "ZM101005006012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101005006",
+      "level": 3,
+      "name": {
+        "local": "Bwacha",
+        "en": "Bwacha",
+        "slug": "bwacha-zm101005006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101005",
+        "level": 2,
+        "name": {
+          "local": "Kabwe",
+          "en": "Kabwe",
+          "slug": "kabwe-zm101005"
+        }
+      },
+      {
+        "id": "ZM101005006",
+        "level": 3,
+        "name": {
+          "local": "Bwacha",
+          "en": "Bwacha",
+          "slug": "bwacha-zm101005006"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.384",
+      "lon": "28.442"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101005006007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Zambezi",
+      "en": "Zambezi",
+      "slug": "zambezi"
+    },
+    "code": {
+      "id": "ZM101005006007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101005006",
+      "level": 3,
+      "name": {
+        "local": "Bwacha",
+        "en": "Bwacha",
+        "slug": "bwacha-zm101005006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101005",
+        "level": 2,
+        "name": {
+          "local": "Kabwe",
+          "en": "Kabwe",
+          "slug": "kabwe-zm101005"
+        }
+      },
+      {
+        "id": "ZM101005006",
+        "level": 3,
+        "name": {
+          "local": "Bwacha",
+          "en": "Bwacha",
+          "slug": "bwacha-zm101005006"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.447",
+      "lon": "28.411"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

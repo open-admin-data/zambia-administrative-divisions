@@ -1,0 +1,530 @@
+[
+  {
+    "id": "ZM101001",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chibombo",
+      "en": "Chibombo",
+      "slug": "chibombo-zm101001"
+    },
+    "code": {
+      "id": "ZM101001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101",
+      "level": 1,
+      "name": {
+        "local": "Central",
+        "en": "Central",
+        "slug": "central-zm101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 2,
+      "ward": 21
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.857",
+      "lon": "27.64"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101002",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chisamba",
+      "en": "Chisamba",
+      "slug": "chisamba-zm101002"
+    },
+    "code": {
+      "id": "ZM101002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101",
+      "level": 1,
+      "name": {
+        "local": "Central",
+        "en": "Central",
+        "slug": "central-zm101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.772",
+      "lon": "28.459"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101003",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chitambo",
+      "en": "Chitambo",
+      "slug": "chitambo-zm101003"
+    },
+    "code": {
+      "id": "ZM101003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101",
+      "level": 1,
+      "name": {
+        "local": "Central",
+        "en": "Central",
+        "slug": "central-zm101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.543",
+      "lon": "30.4"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101005",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kabwe",
+      "en": "Kabwe",
+      "slug": "kabwe-zm101005"
+    },
+    "code": {
+      "id": "ZM101005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101",
+      "level": 1,
+      "name": {
+        "local": "Central",
+        "en": "Central",
+        "slug": "central-zm101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 2,
+      "ward": 29
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.458",
+      "lon": "28.4"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101006",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kapiri Mposhi",
+      "en": "Kapiri Mposhi",
+      "slug": "kapiri-mposhi-zm101006"
+    },
+    "code": {
+      "id": "ZM101006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101",
+      "level": 1,
+      "name": {
+        "local": "Central",
+        "en": "Central",
+        "slug": "central-zm101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 18
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.196",
+      "lon": "28.487"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101007",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Luano",
+      "en": "Luano",
+      "slug": "luano-zm101007"
+    },
+    "code": {
+      "id": "ZM101007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101",
+      "level": 1,
+      "name": {
+        "local": "Central",
+        "en": "Central",
+        "slug": "central-zm101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.461",
+      "lon": "29.568"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101008",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mkushi",
+      "en": "Mkushi",
+      "slug": "mkushi-zm101008"
+    },
+    "code": {
+      "id": "ZM101008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101",
+      "level": 1,
+      "name": {
+        "local": "Central",
+        "en": "Central",
+        "slug": "central-zm101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 16
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.765",
+      "lon": "29.483"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101009",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mumbwa",
+      "en": "Mumbwa",
+      "slug": "mumbwa-zm101009"
+    },
+    "code": {
+      "id": "ZM101009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101",
+      "level": 1,
+      "name": {
+        "local": "Central",
+        "en": "Central",
+        "slug": "central-zm101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 2,
+      "ward": 21
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.957",
+      "lon": "26.469"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101010",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ngabwe",
+      "en": "Ngabwe",
+      "slug": "ngabwe-zm101010"
+    },
+    "code": {
+      "id": "ZM101010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101",
+      "level": 1,
+      "name": {
+        "local": "Central",
+        "en": "Central",
+        "slug": "central-zm101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.095",
+      "lon": "27.378"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101011",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Serenje",
+      "en": "Serenje",
+      "slug": "serenje-zm101011"
+    },
+    "code": {
+      "id": "ZM101011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101",
+      "level": 1,
+      "name": {
+        "local": "Central",
+        "en": "Central",
+        "slug": "central-zm101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 2,
+      "ward": 21
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.189",
+      "lon": "30.598"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101012",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shibuyunji",
+      "en": "Shibuyunji",
+      "slug": "shibuyunji-zm101012"
+    },
+    "code": {
+      "id": "ZM101012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101",
+      "level": 1,
+      "name": {
+        "local": "Central",
+        "en": "Central",
+        "slug": "central-zm101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.332",
+      "lon": "27.683"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,569 @@
+[
+  {
+    "id": "ZM104004059003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Fisaka",
+      "en": "Fisaka",
+      "slug": "fisaka"
+    },
+    "code": {
+      "id": "ZM104004059003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104004059",
+      "level": 3,
+      "name": {
+        "local": "Kawambwa",
+        "en": "Kawambwa",
+        "slug": "kawambwa-zm104004059"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104004",
+        "level": 2,
+        "name": {
+          "local": "Kawambwa",
+          "en": "Kawambwa",
+          "slug": "kawambwa-zm104004"
+        }
+      },
+      {
+        "id": "ZM104004059",
+        "level": 3,
+        "name": {
+          "local": "Kawambwa",
+          "en": "Kawambwa",
+          "slug": "kawambwa-zm104004059"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.795",
+      "lon": "29.247"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104004059001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Iyanga",
+      "en": "Iyanga",
+      "slug": "iyanga"
+    },
+    "code": {
+      "id": "ZM104004059001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104004059",
+      "level": 3,
+      "name": {
+        "local": "Kawambwa",
+        "en": "Kawambwa",
+        "slug": "kawambwa-zm104004059"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104004",
+        "level": 2,
+        "name": {
+          "local": "Kawambwa",
+          "en": "Kawambwa",
+          "slug": "kawambwa-zm104004"
+        }
+      },
+      {
+        "id": "ZM104004059",
+        "level": 3,
+        "name": {
+          "local": "Kawambwa",
+          "en": "Kawambwa",
+          "slug": "kawambwa-zm104004059"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.014",
+      "lon": "29.086"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104004059008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kala",
+      "en": "Kala",
+      "slug": "kala"
+    },
+    "code": {
+      "id": "ZM104004059008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104004059",
+      "level": 3,
+      "name": {
+        "local": "Kawambwa",
+        "en": "Kawambwa",
+        "slug": "kawambwa-zm104004059"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104004",
+        "level": 2,
+        "name": {
+          "local": "Kawambwa",
+          "en": "Kawambwa",
+          "slug": "kawambwa-zm104004"
+        }
+      },
+      {
+        "id": "ZM104004059",
+        "level": 3,
+        "name": {
+          "local": "Kawambwa",
+          "en": "Kawambwa",
+          "slug": "kawambwa-zm104004059"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.685",
+      "lon": "29.061"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104004059005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kawambwa",
+      "en": "Kawambwa",
+      "slug": "kawambwa"
+    },
+    "code": {
+      "id": "ZM104004059005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104004059",
+      "level": 3,
+      "name": {
+        "local": "Kawambwa",
+        "en": "Kawambwa",
+        "slug": "kawambwa-zm104004059"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104004",
+        "level": 2,
+        "name": {
+          "local": "Kawambwa",
+          "en": "Kawambwa",
+          "slug": "kawambwa-zm104004"
+        }
+      },
+      {
+        "id": "ZM104004059",
+        "level": 3,
+        "name": {
+          "local": "Kawambwa",
+          "en": "Kawambwa",
+          "slug": "kawambwa-zm104004059"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.845",
+      "lon": "29.041"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104004059009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Luena",
+      "en": "Luena",
+      "slug": "luena"
+    },
+    "code": {
+      "id": "ZM104004059009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104004059",
+      "level": 3,
+      "name": {
+        "local": "Kawambwa",
+        "en": "Kawambwa",
+        "slug": "kawambwa-zm104004059"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104004",
+        "level": 2,
+        "name": {
+          "local": "Kawambwa",
+          "en": "Kawambwa",
+          "slug": "kawambwa-zm104004"
+        }
+      },
+      {
+        "id": "ZM104004059",
+        "level": 3,
+        "name": {
+          "local": "Kawambwa",
+          "en": "Kawambwa",
+          "slug": "kawambwa-zm104004059"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.707",
+      "lon": "29.289"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104004059002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lushiba",
+      "en": "Lushiba",
+      "slug": "lushiba"
+    },
+    "code": {
+      "id": "ZM104004059002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104004059",
+      "level": 3,
+      "name": {
+        "local": "Kawambwa",
+        "en": "Kawambwa",
+        "slug": "kawambwa-zm104004059"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104004",
+        "level": 2,
+        "name": {
+          "local": "Kawambwa",
+          "en": "Kawambwa",
+          "slug": "kawambwa-zm104004"
+        }
+      },
+      {
+        "id": "ZM104004059",
+        "level": 3,
+        "name": {
+          "local": "Kawambwa",
+          "en": "Kawambwa",
+          "slug": "kawambwa-zm104004059"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.913",
+      "lon": "29.25"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104004059004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ng'ona",
+      "en": "Ng'ona",
+      "slug": "ngona"
+    },
+    "code": {
+      "id": "ZM104004059004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104004059",
+      "level": 3,
+      "name": {
+        "local": "Kawambwa",
+        "en": "Kawambwa",
+        "slug": "kawambwa-zm104004059"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104004",
+        "level": 2,
+        "name": {
+          "local": "Kawambwa",
+          "en": "Kawambwa",
+          "slug": "kawambwa-zm104004"
+        }
+      },
+      {
+        "id": "ZM104004059",
+        "level": 3,
+        "name": {
+          "local": "Kawambwa",
+          "en": "Kawambwa",
+          "slug": "kawambwa-zm104004059"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.82",
+      "lon": "29.106"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104004059006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ntumbachushi",
+      "en": "Ntumbachushi",
+      "slug": "ntumbachushi"
+    },
+    "code": {
+      "id": "ZM104004059006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104004059",
+      "level": 3,
+      "name": {
+        "local": "Kawambwa",
+        "en": "Kawambwa",
+        "slug": "kawambwa-zm104004059"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104004",
+        "level": 2,
+        "name": {
+          "local": "Kawambwa",
+          "en": "Kawambwa",
+          "slug": "kawambwa-zm104004"
+        }
+      },
+      {
+        "id": "ZM104004059",
+        "level": 3,
+        "name": {
+          "local": "Kawambwa",
+          "en": "Kawambwa",
+          "slug": "kawambwa-zm104004059"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.819",
+      "lon": "28.979"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104004059007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Senga",
+      "en": "Senga",
+      "slug": "senga"
+    },
+    "code": {
+      "id": "ZM104004059007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104004059",
+      "level": 3,
+      "name": {
+        "local": "Kawambwa",
+        "en": "Kawambwa",
+        "slug": "kawambwa-zm104004059"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104004",
+        "level": 2,
+        "name": {
+          "local": "Kawambwa",
+          "en": "Kawambwa",
+          "slug": "kawambwa-zm104004"
+        }
+      },
+      {
+        "id": "ZM104004059",
+        "level": 3,
+        "name": {
+          "local": "Kawambwa",
+          "en": "Kawambwa",
+          "slug": "kawambwa-zm104004059"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.444",
+      "lon": "29.127"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

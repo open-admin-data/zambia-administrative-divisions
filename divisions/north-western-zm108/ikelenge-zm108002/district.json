@@ -1,0 +1,48 @@
+{
+  "id": "ZM108002",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ikelenge",
+    "en": "Ikelenge",
+    "slug": "ikelenge-zm108002"
+  },
+  "code": {
+    "id": "ZM108002",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM108",
+    "level": 1,
+    "name": {
+      "local": "North-Western",
+      "en": "North-Western",
+      "slug": "north-western-zm108"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM108",
+      "level": 1,
+      "name": {
+        "local": "North-Western",
+        "en": "North-Western",
+        "slug": "north-western-zm108"
+      }
+    }
+  ],
+  "children_count": {
+    "constituency": 1,
+    "ward": 10
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-11.254",
+    "lon": "24.215"
+  },
+  "metadata": {},
+  "source": {}
+}

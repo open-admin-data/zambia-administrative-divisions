@@ -1,0 +1,758 @@
+[
+  {
+    "id": "ZM110004143012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Inkunikila",
+      "en": "Inkunikila",
+      "slug": "inkunikila"
+    },
+    "code": {
+      "id": "ZM110004143012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110004143",
+      "level": 3,
+      "name": {
+        "local": "Luampa",
+        "en": "Luampa",
+        "slug": "luampa-zm110004143"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110004",
+        "level": 2,
+        "name": {
+          "local": "Luampa",
+          "en": "Luampa",
+          "slug": "luampa-zm110004"
+        }
+      },
+      {
+        "id": "ZM110004143",
+        "level": 3,
+        "name": {
+          "local": "Luampa",
+          "en": "Luampa",
+          "slug": "luampa-zm110004143"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.799",
+      "lon": "25.167"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110004143007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kahumbu",
+      "en": "Kahumbu",
+      "slug": "kahumbu"
+    },
+    "code": {
+      "id": "ZM110004143007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110004143",
+      "level": 3,
+      "name": {
+        "local": "Luampa",
+        "en": "Luampa",
+        "slug": "luampa-zm110004143"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110004",
+        "level": 2,
+        "name": {
+          "local": "Luampa",
+          "en": "Luampa",
+          "slug": "luampa-zm110004"
+        }
+      },
+      {
+        "id": "ZM110004143",
+        "level": 3,
+        "name": {
+          "local": "Luampa",
+          "en": "Luampa",
+          "slug": "luampa-zm110004143"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.981",
+      "lon": "24.46"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110004143008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Luampa",
+      "en": "Luampa",
+      "slug": "luampa"
+    },
+    "code": {
+      "id": "ZM110004143008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110004143",
+      "level": 3,
+      "name": {
+        "local": "Luampa",
+        "en": "Luampa",
+        "slug": "luampa-zm110004143"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110004",
+        "level": 2,
+        "name": {
+          "local": "Luampa",
+          "en": "Luampa",
+          "slug": "luampa-zm110004"
+        }
+      },
+      {
+        "id": "ZM110004143",
+        "level": 3,
+        "name": {
+          "local": "Luampa",
+          "en": "Luampa",
+          "slug": "luampa-zm110004143"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.064",
+      "lon": "24.404"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110004143001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lububa",
+      "en": "Lububa",
+      "slug": "lububa"
+    },
+    "code": {
+      "id": "ZM110004143001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110004143",
+      "level": 3,
+      "name": {
+        "local": "Luampa",
+        "en": "Luampa",
+        "slug": "luampa-zm110004143"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110004",
+        "level": 2,
+        "name": {
+          "local": "Luampa",
+          "en": "Luampa",
+          "slug": "luampa-zm110004"
+        }
+      },
+      {
+        "id": "ZM110004143",
+        "level": 3,
+        "name": {
+          "local": "Luampa",
+          "en": "Luampa",
+          "slug": "luampa-zm110004143"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.103",
+      "lon": "24.037"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110004143002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lui",
+      "en": "Lui",
+      "slug": "lui"
+    },
+    "code": {
+      "id": "ZM110004143002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110004143",
+      "level": 3,
+      "name": {
+        "local": "Luampa",
+        "en": "Luampa",
+        "slug": "luampa-zm110004143"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110004",
+        "level": 2,
+        "name": {
+          "local": "Luampa",
+          "en": "Luampa",
+          "slug": "luampa-zm110004"
+        }
+      },
+      {
+        "id": "ZM110004143",
+        "level": 3,
+        "name": {
+          "local": "Luampa",
+          "en": "Luampa",
+          "slug": "luampa-zm110004143"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.066",
+      "lon": "24.168"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110004143003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbanyutu",
+      "en": "Mbanyutu",
+      "slug": "mbanyutu"
+    },
+    "code": {
+      "id": "ZM110004143003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110004143",
+      "level": 3,
+      "name": {
+        "local": "Luampa",
+        "en": "Luampa",
+        "slug": "luampa-zm110004143"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110004",
+        "level": 2,
+        "name": {
+          "local": "Luampa",
+          "en": "Luampa",
+          "slug": "luampa-zm110004"
+        }
+      },
+      {
+        "id": "ZM110004143",
+        "level": 3,
+        "name": {
+          "local": "Luampa",
+          "en": "Luampa",
+          "slug": "luampa-zm110004143"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.926",
+      "lon": "24.369"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110004143009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mulwa",
+      "en": "Mulwa",
+      "slug": "mulwa"
+    },
+    "code": {
+      "id": "ZM110004143009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110004143",
+      "level": 3,
+      "name": {
+        "local": "Luampa",
+        "en": "Luampa",
+        "slug": "luampa-zm110004143"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110004",
+        "level": 2,
+        "name": {
+          "local": "Luampa",
+          "en": "Luampa",
+          "slug": "luampa-zm110004"
+        }
+      },
+      {
+        "id": "ZM110004143",
+        "level": 3,
+        "name": {
+          "local": "Luampa",
+          "en": "Luampa",
+          "slug": "luampa-zm110004143"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.153",
+      "lon": "24.205"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110004143005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwanawasa",
+      "en": "Mwanawasa",
+      "slug": "mwanawasa"
+    },
+    "code": {
+      "id": "ZM110004143005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110004143",
+      "level": 3,
+      "name": {
+        "local": "Luampa",
+        "en": "Luampa",
+        "slug": "luampa-zm110004143"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110004",
+        "level": 2,
+        "name": {
+          "local": "Luampa",
+          "en": "Luampa",
+          "slug": "luampa-zm110004"
+        }
+      },
+      {
+        "id": "ZM110004143",
+        "level": 3,
+        "name": {
+          "local": "Luampa",
+          "en": "Luampa",
+          "slug": "luampa-zm110004143"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.847",
+      "lon": "24.59"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110004143010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nakayembe",
+      "en": "Nakayembe",
+      "slug": "nakayembe"
+    },
+    "code": {
+      "id": "ZM110004143010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110004143",
+      "level": 3,
+      "name": {
+        "local": "Luampa",
+        "en": "Luampa",
+        "slug": "luampa-zm110004143"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110004",
+        "level": 2,
+        "name": {
+          "local": "Luampa",
+          "en": "Luampa",
+          "slug": "luampa-zm110004"
+        }
+      },
+      {
+        "id": "ZM110004143",
+        "level": 3,
+        "name": {
+          "local": "Luampa",
+          "en": "Luampa",
+          "slug": "luampa-zm110004143"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.298",
+      "lon": "24.364"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110004143006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Namando",
+      "en": "Namando",
+      "slug": "namando"
+    },
+    "code": {
+      "id": "ZM110004143006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110004143",
+      "level": 3,
+      "name": {
+        "local": "Luampa",
+        "en": "Luampa",
+        "slug": "luampa-zm110004143"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110004",
+        "level": 2,
+        "name": {
+          "local": "Luampa",
+          "en": "Luampa",
+          "slug": "luampa-zm110004"
+        }
+      },
+      {
+        "id": "ZM110004143",
+        "level": 3,
+        "name": {
+          "local": "Luampa",
+          "en": "Luampa",
+          "slug": "luampa-zm110004143"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.109",
+      "lon": "24.694"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110004143004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nkenga",
+      "en": "Nkenga",
+      "slug": "nkenga"
+    },
+    "code": {
+      "id": "ZM110004143004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110004143",
+      "level": 3,
+      "name": {
+        "local": "Luampa",
+        "en": "Luampa",
+        "slug": "luampa-zm110004143"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110004",
+        "level": 2,
+        "name": {
+          "local": "Luampa",
+          "en": "Luampa",
+          "slug": "luampa-zm110004"
+        }
+      },
+      {
+        "id": "ZM110004143",
+        "level": 3,
+        "name": {
+          "local": "Luampa",
+          "en": "Luampa",
+          "slug": "luampa-zm110004143"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.914",
+      "lon": "24.298"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110004143011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyambi",
+      "en": "Nyambi",
+      "slug": "nyambi"
+    },
+    "code": {
+      "id": "ZM110004143011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110004143",
+      "level": 3,
+      "name": {
+        "local": "Luampa",
+        "en": "Luampa",
+        "slug": "luampa-zm110004143"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110004",
+        "level": 2,
+        "name": {
+          "local": "Luampa",
+          "en": "Luampa",
+          "slug": "luampa-zm110004"
+        }
+      },
+      {
+        "id": "ZM110004143",
+        "level": 3,
+        "name": {
+          "local": "Luampa",
+          "en": "Luampa",
+          "slug": "luampa-zm110004143"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.423",
+      "lon": "24.979"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

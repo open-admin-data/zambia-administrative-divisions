@@ -1,0 +1,410 @@
+# Eastern — Zambia Administrative Divisions
+
+> 15 districts, 20 constituencys, 206 wards
+> Code: ZM103
+> Coordinates: -12.659, 32.557
+> Last updated: 2026-05-28. License: CC-BY-4.0.
+
+## Districts
+
+### Chadiza
+
+Code: ZM103001, Coordinates: -14.113, 32.476
+Constituencys: 1, Wards: 20
+
+#### Chadiza
+
+Code: ZM103001038, Coordinates: -14.113, 32.476
+
+Wards:
+- Ambidzi [ZM103001038020]
+- Bwanunkha [ZM103001038008]
+- Chadiza [ZM103001038005]
+- Chamandala [ZM103001038017]
+- Chanjowe [ZM103001038004]
+- Chilenga [ZM103001038015]
+- Kabvumo [ZM103001038013]
+- Kaluma [ZM103001038009]
+- Kampini [ZM103001038018]
+- Kandabwako [ZM103001038014]
+- Kapachi [ZM103001038006]
+- Khumba [ZM103001038010]
+- Mangwe [ZM103001038002]
+- Manje [ZM103001038007]
+- Mwangazi [ZM103001038012]
+- Naviluri [ZM103001038016]
+- Ngala [ZM103001038011]
+- Nsadzu [ZM103001038003]
+- Taferansoni [ZM103001038019]
+- Tikondane [ZM103001038001]
+
+### Chama
+
+Code: ZM103015, Coordinates: -11.274, 32.798
+Constituencys: 2, Wards: 24
+
+#### Chama North
+
+Code: ZM103015085, Coordinates: -10.954, 32.82
+
+Wards:
+- Chisunga [ZM103015085005]
+- Kalinkhu [ZM103015085010]
+- Kamphemba [ZM103015085013]
+- Kaozi [ZM103015085011]
+- Luangwa [ZM103015085004]
+- Manthepa [ZM103015085009]
+- Mazonde [ZM103015085002]
+- Mbazi [ZM103015085008]
+- Mphalausenga [ZM103015085012]
+- Muchinga [ZM103015085001]
+- Mwalala [ZM103015085006]
+- Ndunda [ZM103015085007]
+- Nkhankha [ZM103015085003]
+
+#### Chama South
+
+Code: ZM103015086, Coordinates: -11.726, 32.832
+
+Wards:
+- Bazimu [ZM103015086014]
+- Chibungwe [ZM103015086017]
+- Chilenje [ZM103015086023]
+- Chilubaluba [ZM103015086018]
+- Chipala [ZM103015086021]
+- Lumezi [ZM103015086019]
+- Lunzi [ZM103015086020]
+- Lupamazi [ZM103015086016]
+- Mabinga [ZM103015086015]
+- Mapamba [ZM103015086024]
+- Vilimukulu [ZM103015086022]
+
+### Chasefu
+
+Code: ZM103010, Coordinates: -11.922, 33.154
+Constituencys: 1, Wards: 10
+
+#### Chasefu
+
+Code: ZM103010045, Coordinates: -11.922, 33.154
+
+Wards:
+- Chaboli [ZM103010045008]
+- Chizingizi [ZM103010045010]
+- Kajilime [ZM103010045004]
+- Kapilisanga [ZM103010045006]
+- Luwerezi [ZM103010045005]
+- Magodi [ZM103010045003]
+- Manda Hill [ZM103010045001]
+- Membe [ZM103010045007]
+- Nkhanga [ZM103010045009]
+- Susa [ZM103010045002]
+
+### Chipangali
+
+Code: ZM103011, Coordinates: -13.319, 32.68
+Constituencys: 1, Wards: 8
+
+#### Chipangali
+
+Code: ZM103011039, Coordinates: -13.319, 32.68
+
+Wards:
+- Chipangali [ZM103011039005]
+- Kasenga [ZM103011039007]
+- Lunkhuswe [ZM103011039002]
+- Madziatuba [ZM103011039004]
+- Msandile [ZM103011039008]
+- Nthope [ZM103011039003]
+- Rukuzye [ZM103011039006]
+- Sisinje [ZM103011039001]
+
+### Chipata
+
+Code: ZM103002, Coordinates: -13.742, 32.637
+Constituencys: 2, Wards: 11
+
+#### Chipata Central
+
+Code: ZM103002040, Coordinates: -13.61, 32.612
+
+Wards:
+- Dilika [ZM103002040005]
+- Kanjala [ZM103002040001]
+- Kapata [ZM103002040004]
+- Masupe [ZM103002040002]
+- Msanga [ZM103002040003]
+
+#### Luangeni
+
+Code: ZM103002042, Coordinates: -13.836, 32.595
+
+Wards:
+- Chikando [ZM103002042010]
+- Kazimule [ZM103002042011]
+- Khova [ZM103002042008]
+- Makangila [ZM103002042009]
+- Mwami [ZM103002042007]
+- Nsingo [ZM103002042006]
+
+### Kasenengwa
+
+Code: ZM103012, Coordinates: -13.666, 32.265
+Constituencys: 1, Wards: 8
+
+#### Kasenengwa
+
+Code: ZM103012041, Coordinates: -13.666, 32.265
+
+Wards:
+- Chingazi [ZM103012041004]
+- Chiparamba [ZM103012041008]
+- Kwenje [ZM103012041001]
+- Makungwa [ZM103012041005]
+- Mboza [ZM103012041006]
+- Mkowe [ZM103012041007]
+- Mpunza [ZM103012041002]
+- Ng&#39;ongwe [ZM103012041003]
+
+### Katete
+
+Code: ZM103003, Coordinates: -14.048, 32.022
+Constituencys: 2, Wards: 22
+
+#### Milanzi
+
+Code: ZM103003043, Coordinates: -14.149, 32.168
+
+Wards:
+- Chindwale [ZM103003043019]
+- Dole [ZM103003043022]
+- Kafumbwe [ZM103003043016]
+- Kamphambe [ZM103003043012]
+- Kapangulula [ZM103003043020]
+- Kapoche [ZM103003043018]
+- Kasambandola [ZM103003043021]
+- Katiula [ZM103003043013]
+- Kazakaluba [ZM103003043011]
+- Kazala [ZM103003043014]
+- Milanzi [ZM103003043017]
+- Yowoyani [ZM103003043015]
+
+#### Mkaika
+
+Code: ZM103003044, Coordinates: -13.961, 31.987
+
+Wards:
+- Chavuka [ZM103003044003]
+- Chilongamabwe [ZM103003044006]
+- Chimtende [ZM103003044004]
+- Kadula [ZM103003044002]
+- Kamiza [ZM103003044008]
+- Lukweta [ZM103003044005]
+- Matunga [ZM103003044009]
+- Mkaika [ZM103003044007]
+- Mphangwe [ZM103003044010]
+- Vulamkoko [ZM103003044001]
+
+### Lumezi
+
+Code: ZM103013, Coordinates: -12.696, 32.539
+Constituencys: 1, Wards: 11
+
+#### Lumezi
+
+Code: ZM103013046, Coordinates: -12.696, 32.539
+
+Wards:
+- Chamtowa [ZM103013046008]
+- Chibande [ZM103013046001]
+- Diwa [ZM103013046011]
+- Kachama [ZM103013046009]
+- Kaikumbe [ZM103013046006]
+- Kamimba [ZM103013046010]
+- Kapangala [ZM103013046005]
+- Kazembe [ZM103013046004]
+- Lukusuzi [ZM103013046002]
+- Lumimba [ZM103013046003]
+- Wachitangachi [ZM103013046007]
+
+### Lundazi
+
+Code: ZM103004, Coordinates: -12.415, 33.337
+Constituencys: 1, Wards: 10
+
+#### Lundazi
+
+Code: ZM103004047, Coordinates: -12.415, 33.337
+
+Wards:
+- Chilola [ZM103004047006]
+- Chimaliro [ZM103004047007]
+- Lunevwa [ZM103004047008]
+- Mkomba [ZM103004047009]
+- Mnyamazi [ZM103004047003]
+- Mphamba [ZM103004047002]
+- Msuzi [ZM103004047004]
+- Ndonda [ZM103004047005]
+- Nthitimila [ZM103004047010]
+- Vuu [ZM103004047001]
+
+### Lusangazi
+
+Code: ZM103014, Coordinates: -13.775, 31.409
+Constituencys: 1, Wards: 6
+
+#### Msanzala
+
+Code: ZM103014051, Coordinates: -13.775, 31.409
+
+Wards:
+- Chikowa [ZM103014051002]
+- Chisangu [ZM103014051005]
+- Lusangazi [ZM103014051003]
+- Mawanda [ZM103014051001]
+- Mudonsa [ZM103014051004]
+- Ukwimi [ZM103014051006]
+
+### Mambwe
+
+Code: ZM103005, Coordinates: -13.357, 32.024
+Constituencys: 1, Wards: 15
+
+#### Malambo
+
+Code: ZM103005048, Coordinates: -13.357, 32.024
+
+Wards:
+- Chikowa [ZM103005048011]
+- Chipako [ZM103005048004]
+- Chipapa [ZM103005048008]
+- Chisengu [ZM103005048009]
+- Jumbe [ZM103005048007]
+- Kakumbi [ZM103005048006]
+- Kasamanda [ZM103005048014]
+- Malama [ZM103005048005]
+- Mdima [ZM103005048015]
+- Mnkhanya [ZM103005048002]
+- Mphomwa [ZM103005048010]
+- Msoro [ZM103005048012]
+- Ncheka [ZM103005048003]
+- Nsefu [ZM103005048001]
+- Nyakatokoli [ZM103005048013]
+
+### Nyimba
+
+Code: ZM103006, Coordinates: -14.393, 30.582
+Constituencys: 1, Wards: 15
+
+#### Nyimba
+
+Code: ZM103006049, Coordinates: -14.393, 30.582
+
+Wards:
+- Chamilala [ZM103006049008]
+- Chinambi [ZM103006049002]
+- Chinsimbwe [ZM103006049009]
+- Chiweza [ZM103006049006]
+- Kaliwe [ZM103006049004]
+- Katipa [ZM103006049010]
+- Luangwa [ZM103006049001]
+- Lwezi [ZM103006049014]
+- Mombe [ZM103006049007]
+- Mphundwe [ZM103006049011]
+- Msima [ZM103006049005]
+- Mtilizi [ZM103006049015]
+- Ngozi [ZM103006049013]
+- Nyimba [ZM103006049003]
+- Vizimumba [ZM103006049012]
+
+### Petauke
+
+Code: ZM103007, Coordinates: -14.377, 31.283
+Constituencys: 2, Wards: 18
+
+#### Kaumbwe
+
+Code: ZM103007050, Coordinates: -14.604, 31.268
+
+Wards:
+- Kanyanga [ZM103007050017]
+- Kaumbwe [ZM103007050015]
+- Lusinde [ZM103007050014]
+- Manjazi [ZM103007050016]
+- Manyane [ZM103007050018]
+
+#### Petauke
+
+Code: ZM103007052, Coordinates: -14.245, 31.3
+
+Wards:
+- Chilimanyama [ZM103007052008]
+- Chingolo [ZM103007052001]
+- Kovyane [ZM103007052009]
+- Lutwazi [ZM103007052003]
+- Mateyo Mzeka [ZM103007052002]
+- Mbala [ZM103007052010]
+- Minga [ZM103007052012]
+- Msumbazi [ZM103007052011]
+- Nsimbo [ZM103007052006]
+- Nyakawise [ZM103007052005]
+- Nyika [ZM103007052007]
+- Ongolwe [ZM103007052013]
+- Singozi [ZM103007052004]
+
+### Sinda
+
+Code: ZM103008, Coordinates: -14.258, 31.778
+Constituencys: 2, Wards: 19
+
+#### Kapoche
+
+Code: ZM103008053, Coordinates: -14.369, 31.768
+
+Wards:
+- Chamakuwi [ZM103008053010]
+- Ching&#39;ombe [ZM103008053013]
+- Kamwaza [ZM103008053012]
+- Kapoche [ZM103008053015]
+- Kapungwe [ZM103008053019]
+- Luandazi [ZM103008053009]
+- Matambazi [ZM103008053018]
+- Mwangaila [ZM103008053016]
+- Nchembwe [ZM103008053017]
+- Nchingilizya [ZM103008053011]
+- Siwva [ZM103008053014]
+
+#### Sinda
+
+Code: ZM103008054, Coordinates: -14.132, 31.66
+
+Wards:
+- Chilongozi [ZM103008054002]
+- Chitawe [ZM103008054004]
+- Chiwuyu [ZM103008054008]
+- Kasangazi [ZM103008054006]
+- Mng&#39;omba [ZM103008054003]
+- Mnyamanzi [ZM103008054005]
+- Nyamasonkho [ZM103008054001]
+- Sinda [ZM103008054007]
+
+### Vubwi
+
+Code: ZM103009, Coordinates: -13.994, 32.906
+Constituencys: 1, Wards: 9
+
+#### Vubwi
+
+Code: ZM103009055, Coordinates: -13.994, 32.906
+
+Wards:
+- Chimphanje [ZM103009055006]
+- Chisiya [ZM103009055005]
+- Matemba [ZM103009055004]
+- Mbande [ZM103009055003]
+- Mbozi [ZM103009055001]
+- Mlawe [ZM103009055007]
+- Sindemisale [ZM103009055009]
+- Vubwi [ZM103009055002]
+- Zozwe [ZM103009055008]
+

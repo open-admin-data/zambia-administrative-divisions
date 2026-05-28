@@ -1,0 +1,569 @@
+[
+  {
+    "id": "ZM103009055006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chimphanje",
+      "en": "Chimphanje",
+      "slug": "chimphanje"
+    },
+    "code": {
+      "id": "ZM103009055006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103009055",
+      "level": 3,
+      "name": {
+        "local": "Vubwi",
+        "en": "Vubwi",
+        "slug": "vubwi-zm103009055"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103009",
+        "level": 2,
+        "name": {
+          "local": "Vubwi",
+          "en": "Vubwi",
+          "slug": "vubwi-zm103009"
+        }
+      },
+      {
+        "id": "ZM103009055",
+        "level": 3,
+        "name": {
+          "local": "Vubwi",
+          "en": "Vubwi",
+          "slug": "vubwi-zm103009055"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.931",
+      "lon": "32.917"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103009055005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chisiya",
+      "en": "Chisiya",
+      "slug": "chisiya"
+    },
+    "code": {
+      "id": "ZM103009055005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103009055",
+      "level": 3,
+      "name": {
+        "local": "Vubwi",
+        "en": "Vubwi",
+        "slug": "vubwi-zm103009055"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103009",
+        "level": 2,
+        "name": {
+          "local": "Vubwi",
+          "en": "Vubwi",
+          "slug": "vubwi-zm103009"
+        }
+      },
+      {
+        "id": "ZM103009055",
+        "level": 3,
+        "name": {
+          "local": "Vubwi",
+          "en": "Vubwi",
+          "slug": "vubwi-zm103009055"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.889",
+      "lon": "32.897"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103009055004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Matemba",
+      "en": "Matemba",
+      "slug": "matemba"
+    },
+    "code": {
+      "id": "ZM103009055004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103009055",
+      "level": 3,
+      "name": {
+        "local": "Vubwi",
+        "en": "Vubwi",
+        "slug": "vubwi-zm103009055"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103009",
+        "level": 2,
+        "name": {
+          "local": "Vubwi",
+          "en": "Vubwi",
+          "slug": "vubwi-zm103009"
+        }
+      },
+      {
+        "id": "ZM103009055",
+        "level": 3,
+        "name": {
+          "local": "Vubwi",
+          "en": "Vubwi",
+          "slug": "vubwi-zm103009055"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.865",
+      "lon": "32.863"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103009055003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbande",
+      "en": "Mbande",
+      "slug": "mbande"
+    },
+    "code": {
+      "id": "ZM103009055003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103009055",
+      "level": 3,
+      "name": {
+        "local": "Vubwi",
+        "en": "Vubwi",
+        "slug": "vubwi-zm103009055"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103009",
+        "level": 2,
+        "name": {
+          "local": "Vubwi",
+          "en": "Vubwi",
+          "slug": "vubwi-zm103009"
+        }
+      },
+      {
+        "id": "ZM103009055",
+        "level": 3,
+        "name": {
+          "local": "Vubwi",
+          "en": "Vubwi",
+          "slug": "vubwi-zm103009055"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.895",
+      "lon": "32.838"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103009055001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbozi",
+      "en": "Mbozi",
+      "slug": "mbozi"
+    },
+    "code": {
+      "id": "ZM103009055001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103009055",
+      "level": 3,
+      "name": {
+        "local": "Vubwi",
+        "en": "Vubwi",
+        "slug": "vubwi-zm103009055"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103009",
+        "level": 2,
+        "name": {
+          "local": "Vubwi",
+          "en": "Vubwi",
+          "slug": "vubwi-zm103009"
+        }
+      },
+      {
+        "id": "ZM103009055",
+        "level": 3,
+        "name": {
+          "local": "Vubwi",
+          "en": "Vubwi",
+          "slug": "vubwi-zm103009055"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.09",
+      "lon": "32.785"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103009055007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mlawe",
+      "en": "Mlawe",
+      "slug": "mlawe"
+    },
+    "code": {
+      "id": "ZM103009055007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103009055",
+      "level": 3,
+      "name": {
+        "local": "Vubwi",
+        "en": "Vubwi",
+        "slug": "vubwi-zm103009055"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103009",
+        "level": 2,
+        "name": {
+          "local": "Vubwi",
+          "en": "Vubwi",
+          "slug": "vubwi-zm103009"
+        }
+      },
+      {
+        "id": "ZM103009055",
+        "level": 3,
+        "name": {
+          "local": "Vubwi",
+          "en": "Vubwi",
+          "slug": "vubwi-zm103009055"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.028",
+      "lon": "32.97"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103009055009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sindemisale",
+      "en": "Sindemisale",
+      "slug": "sindemisale"
+    },
+    "code": {
+      "id": "ZM103009055009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103009055",
+      "level": 3,
+      "name": {
+        "local": "Vubwi",
+        "en": "Vubwi",
+        "slug": "vubwi-zm103009055"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103009",
+        "level": 2,
+        "name": {
+          "local": "Vubwi",
+          "en": "Vubwi",
+          "slug": "vubwi-zm103009"
+        }
+      },
+      {
+        "id": "ZM103009055",
+        "level": 3,
+        "name": {
+          "local": "Vubwi",
+          "en": "Vubwi",
+          "slug": "vubwi-zm103009055"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.986",
+      "lon": "33.145"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103009055002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Vubwi",
+      "en": "Vubwi",
+      "slug": "vubwi"
+    },
+    "code": {
+      "id": "ZM103009055002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103009055",
+      "level": 3,
+      "name": {
+        "local": "Vubwi",
+        "en": "Vubwi",
+        "slug": "vubwi-zm103009055"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103009",
+        "level": 2,
+        "name": {
+          "local": "Vubwi",
+          "en": "Vubwi",
+          "slug": "vubwi-zm103009"
+        }
+      },
+      {
+        "id": "ZM103009055",
+        "level": 3,
+        "name": {
+          "local": "Vubwi",
+          "en": "Vubwi",
+          "slug": "vubwi-zm103009055"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.064",
+      "lon": "32.898"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103009055008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Zozwe",
+      "en": "Zozwe",
+      "slug": "zozwe"
+    },
+    "code": {
+      "id": "ZM103009055008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103009055",
+      "level": 3,
+      "name": {
+        "local": "Vubwi",
+        "en": "Vubwi",
+        "slug": "vubwi-zm103009055"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103009",
+        "level": 2,
+        "name": {
+          "local": "Vubwi",
+          "en": "Vubwi",
+          "slug": "vubwi-zm103009"
+        }
+      },
+      {
+        "id": "ZM103009055",
+        "level": 3,
+        "name": {
+          "local": "Vubwi",
+          "en": "Vubwi",
+          "slug": "vubwi-zm103009055"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.014",
+      "lon": "33.097"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

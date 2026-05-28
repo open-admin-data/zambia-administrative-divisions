@@ -1,0 +1,56 @@
+{
+  "id": "ZM101008010",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Mkushi North",
+    "en": "Mkushi North",
+    "slug": "mkushi-north-zm101008010"
+  },
+  "code": {
+    "id": "ZM101008010",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM101008",
+    "level": 2,
+    "name": {
+      "local": "Mkushi",
+      "en": "Mkushi",
+      "slug": "mkushi-zm101008"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM101",
+      "level": 1,
+      "name": {
+        "local": "Central",
+        "en": "Central",
+        "slug": "central-zm101"
+      }
+    },
+    {
+      "id": "ZM101008",
+      "level": 2,
+      "name": {
+        "local": "Mkushi",
+        "en": "Mkushi",
+        "slug": "mkushi-zm101008"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 16
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-13.765",
+    "lon": "29.483"
+  },
+  "metadata": {},
+  "source": {}
+}

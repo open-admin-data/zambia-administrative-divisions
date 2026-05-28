@@ -1,0 +1,443 @@
+[
+  {
+    "id": "ZM102004020005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Buntungwa",
+      "en": "Buntungwa",
+      "slug": "buntungwa"
+    },
+    "code": {
+      "id": "ZM102004020005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102004020",
+      "level": 3,
+      "name": {
+        "local": "Chimwemwe",
+        "en": "Chimwemwe",
+        "slug": "chimwemwe-zm102004020"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102004",
+        "level": 2,
+        "name": {
+          "local": "Kitwe",
+          "en": "Kitwe",
+          "slug": "kitwe-zm102004"
+        }
+      },
+      {
+        "id": "ZM102004020",
+        "level": 3,
+        "name": {
+          "local": "Chimwemwe",
+          "en": "Chimwemwe",
+          "slug": "chimwemwe-zm102004020"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.768",
+      "lon": "28.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102004020007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chimwemwe",
+      "en": "Chimwemwe",
+      "slug": "chimwemwe"
+    },
+    "code": {
+      "id": "ZM102004020007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102004020",
+      "level": 3,
+      "name": {
+        "local": "Chimwemwe",
+        "en": "Chimwemwe",
+        "slug": "chimwemwe-zm102004020"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102004",
+        "level": 2,
+        "name": {
+          "local": "Kitwe",
+          "en": "Kitwe",
+          "slug": "kitwe-zm102004"
+        }
+      },
+      {
+        "id": "ZM102004020",
+        "level": 3,
+        "name": {
+          "local": "Chimwemwe",
+          "en": "Chimwemwe",
+          "slug": "chimwemwe-zm102004020"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.773",
+      "lon": "28.209"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102004020001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Itimpi",
+      "en": "Itimpi",
+      "slug": "itimpi"
+    },
+    "code": {
+      "id": "ZM102004020001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102004020",
+      "level": 3,
+      "name": {
+        "local": "Chimwemwe",
+        "en": "Chimwemwe",
+        "slug": "chimwemwe-zm102004020"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102004",
+        "level": 2,
+        "name": {
+          "local": "Kitwe",
+          "en": "Kitwe",
+          "slug": "kitwe-zm102004"
+        }
+      },
+      {
+        "id": "ZM102004020",
+        "level": 3,
+        "name": {
+          "local": "Chimwemwe",
+          "en": "Chimwemwe",
+          "slug": "chimwemwe-zm102004020"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.703",
+      "lon": "28.17"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102004020004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kamatipa",
+      "en": "Kamatipa",
+      "slug": "kamatipa"
+    },
+    "code": {
+      "id": "ZM102004020004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102004020",
+      "level": 3,
+      "name": {
+        "local": "Chimwemwe",
+        "en": "Chimwemwe",
+        "slug": "chimwemwe-zm102004020"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102004",
+        "level": 2,
+        "name": {
+          "local": "Kitwe",
+          "en": "Kitwe",
+          "slug": "kitwe-zm102004"
+        }
+      },
+      {
+        "id": "ZM102004020",
+        "level": 3,
+        "name": {
+          "local": "Chimwemwe",
+          "en": "Chimwemwe",
+          "slug": "chimwemwe-zm102004020"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.751",
+      "lon": "28.221"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102004020003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kawama",
+      "en": "Kawama",
+      "slug": "kawama"
+    },
+    "code": {
+      "id": "ZM102004020003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102004020",
+      "level": 3,
+      "name": {
+        "local": "Chimwemwe",
+        "en": "Chimwemwe",
+        "slug": "chimwemwe-zm102004020"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102004",
+        "level": 2,
+        "name": {
+          "local": "Kitwe",
+          "en": "Kitwe",
+          "slug": "kitwe-zm102004"
+        }
+      },
+      {
+        "id": "ZM102004020",
+        "level": 3,
+        "name": {
+          "local": "Chimwemwe",
+          "en": "Chimwemwe",
+          "slug": "chimwemwe-zm102004020"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.727",
+      "lon": "28.205"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102004020006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lubuto",
+      "en": "Lubuto",
+      "slug": "lubuto"
+    },
+    "code": {
+      "id": "ZM102004020006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102004020",
+      "level": 3,
+      "name": {
+        "local": "Chimwemwe",
+        "en": "Chimwemwe",
+        "slug": "chimwemwe-zm102004020"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102004",
+        "level": 2,
+        "name": {
+          "local": "Kitwe",
+          "en": "Kitwe",
+          "slug": "kitwe-zm102004"
+        }
+      },
+      {
+        "id": "ZM102004020",
+        "level": 3,
+        "name": {
+          "local": "Chimwemwe",
+          "en": "Chimwemwe",
+          "slug": "chimwemwe-zm102004020"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.778",
+      "lon": "28.2"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102004020002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Twatasha",
+      "en": "Twatasha",
+      "slug": "twatasha"
+    },
+    "code": {
+      "id": "ZM102004020002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102004020",
+      "level": 3,
+      "name": {
+        "local": "Chimwemwe",
+        "en": "Chimwemwe",
+        "slug": "chimwemwe-zm102004020"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102004",
+        "level": 2,
+        "name": {
+          "local": "Kitwe",
+          "en": "Kitwe",
+          "slug": "kitwe-zm102004"
+        }
+      },
+      {
+        "id": "ZM102004020",
+        "level": 3,
+        "name": {
+          "local": "Chimwemwe",
+          "en": "Chimwemwe",
+          "slug": "chimwemwe-zm102004020"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.758",
+      "lon": "28.186"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

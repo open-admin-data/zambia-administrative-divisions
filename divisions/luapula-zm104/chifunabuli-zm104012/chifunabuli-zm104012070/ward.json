@@ -1,0 +1,821 @@
+[
+  {
+    "id": "ZM104012070005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chifunabuli",
+      "en": "Chifunabuli",
+      "slug": "chifunabuli"
+    },
+    "code": {
+      "id": "ZM104012070005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104012070",
+      "level": 3,
+      "name": {
+        "local": "Chifunabuli",
+        "en": "Chifunabuli",
+        "slug": "chifunabuli-zm104012070"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104012",
+        "level": 2,
+        "name": {
+          "local": "Chifunabuli",
+          "en": "Chifunabuli",
+          "slug": "chifunabuli-zm104012"
+        }
+      },
+      {
+        "id": "ZM104012070",
+        "level": 3,
+        "name": {
+          "local": "Chifunabuli",
+          "en": "Chifunabuli",
+          "slug": "chifunabuli-zm104012070"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.175",
+      "lon": "29.636"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104012070009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chinkutila",
+      "en": "Chinkutila",
+      "slug": "chinkutila"
+    },
+    "code": {
+      "id": "ZM104012070009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104012070",
+      "level": 3,
+      "name": {
+        "local": "Chifunabuli",
+        "en": "Chifunabuli",
+        "slug": "chifunabuli-zm104012070"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104012",
+        "level": 2,
+        "name": {
+          "local": "Chifunabuli",
+          "en": "Chifunabuli",
+          "slug": "chifunabuli-zm104012"
+        }
+      },
+      {
+        "id": "ZM104012070",
+        "level": 3,
+        "name": {
+          "local": "Chifunabuli",
+          "en": "Chifunabuli",
+          "slug": "chifunabuli-zm104012070"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.915",
+      "lon": "29.587"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104012070002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chishi",
+      "en": "Chishi",
+      "slug": "chishi"
+    },
+    "code": {
+      "id": "ZM104012070002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104012070",
+      "level": 3,
+      "name": {
+        "local": "Chifunabuli",
+        "en": "Chifunabuli",
+        "slug": "chifunabuli-zm104012070"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104012",
+        "level": 2,
+        "name": {
+          "local": "Chifunabuli",
+          "en": "Chifunabuli",
+          "slug": "chifunabuli-zm104012"
+        }
+      },
+      {
+        "id": "ZM104012070",
+        "level": 3,
+        "name": {
+          "local": "Chifunabuli",
+          "en": "Chifunabuli",
+          "slug": "chifunabuli-zm104012070"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.072",
+      "lon": "29.837"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104012070003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kafumbo",
+      "en": "Kafumbo",
+      "slug": "kafumbo"
+    },
+    "code": {
+      "id": "ZM104012070003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104012070",
+      "level": 3,
+      "name": {
+        "local": "Chifunabuli",
+        "en": "Chifunabuli",
+        "slug": "chifunabuli-zm104012070"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104012",
+        "level": 2,
+        "name": {
+          "local": "Chifunabuli",
+          "en": "Chifunabuli",
+          "slug": "chifunabuli-zm104012"
+        }
+      },
+      {
+        "id": "ZM104012070",
+        "level": 3,
+        "name": {
+          "local": "Chifunabuli",
+          "en": "Chifunabuli",
+          "slug": "chifunabuli-zm104012070"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.036",
+      "lon": "29.68"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104012070012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kapamba",
+      "en": "Kapamba",
+      "slug": "kapamba"
+    },
+    "code": {
+      "id": "ZM104012070012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104012070",
+      "level": 3,
+      "name": {
+        "local": "Chifunabuli",
+        "en": "Chifunabuli",
+        "slug": "chifunabuli-zm104012070"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104012",
+        "level": 2,
+        "name": {
+          "local": "Chifunabuli",
+          "en": "Chifunabuli",
+          "slug": "chifunabuli-zm104012"
+        }
+      },
+      {
+        "id": "ZM104012070",
+        "level": 3,
+        "name": {
+          "local": "Chifunabuli",
+          "en": "Chifunabuli",
+          "slug": "chifunabuli-zm104012070"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.844",
+      "lon": "29.766"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104012070013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kapeshi",
+      "en": "Kapeshi",
+      "slug": "kapeshi"
+    },
+    "code": {
+      "id": "ZM104012070013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104012070",
+      "level": 3,
+      "name": {
+        "local": "Chifunabuli",
+        "en": "Chifunabuli",
+        "slug": "chifunabuli-zm104012070"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104012",
+        "level": 2,
+        "name": {
+          "local": "Chifunabuli",
+          "en": "Chifunabuli",
+          "slug": "chifunabuli-zm104012"
+        }
+      },
+      {
+        "id": "ZM104012070",
+        "level": 3,
+        "name": {
+          "local": "Chifunabuli",
+          "en": "Chifunabuli",
+          "slug": "chifunabuli-zm104012070"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.913",
+      "lon": "29.75"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104012070011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kasaba",
+      "en": "Kasaba",
+      "slug": "kasaba"
+    },
+    "code": {
+      "id": "ZM104012070011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104012070",
+      "level": 3,
+      "name": {
+        "local": "Chifunabuli",
+        "en": "Chifunabuli",
+        "slug": "chifunabuli-zm104012070"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104012",
+        "level": 2,
+        "name": {
+          "local": "Chifunabuli",
+          "en": "Chifunabuli",
+          "slug": "chifunabuli-zm104012"
+        }
+      },
+      {
+        "id": "ZM104012070",
+        "level": 3,
+        "name": {
+          "local": "Chifunabuli",
+          "en": "Chifunabuli",
+          "slug": "chifunabuli-zm104012070"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.826",
+      "lon": "29.676"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104012070010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kasansa",
+      "en": "Kasansa",
+      "slug": "kasansa"
+    },
+    "code": {
+      "id": "ZM104012070010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104012070",
+      "level": 3,
+      "name": {
+        "local": "Chifunabuli",
+        "en": "Chifunabuli",
+        "slug": "chifunabuli-zm104012070"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104012",
+        "level": 2,
+        "name": {
+          "local": "Chifunabuli",
+          "en": "Chifunabuli",
+          "slug": "chifunabuli-zm104012"
+        }
+      },
+      {
+        "id": "ZM104012070",
+        "level": 3,
+        "name": {
+          "local": "Chifunabuli",
+          "en": "Chifunabuli",
+          "slug": "chifunabuli-zm104012070"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.799",
+      "lon": "29.619"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104012070006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kasongole",
+      "en": "Kasongole",
+      "slug": "kasongole"
+    },
+    "code": {
+      "id": "ZM104012070006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104012070",
+      "level": 3,
+      "name": {
+        "local": "Chifunabuli",
+        "en": "Chifunabuli",
+        "slug": "chifunabuli-zm104012070"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104012",
+        "level": 2,
+        "name": {
+          "local": "Chifunabuli",
+          "en": "Chifunabuli",
+          "slug": "chifunabuli-zm104012"
+        }
+      },
+      {
+        "id": "ZM104012070",
+        "level": 3,
+        "name": {
+          "local": "Chifunabuli",
+          "en": "Chifunabuli",
+          "slug": "chifunabuli-zm104012070"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.167",
+      "lon": "29.51"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104012070004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lubwe",
+      "en": "Lubwe",
+      "slug": "lubwe"
+    },
+    "code": {
+      "id": "ZM104012070004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104012070",
+      "level": 3,
+      "name": {
+        "local": "Chifunabuli",
+        "en": "Chifunabuli",
+        "slug": "chifunabuli-zm104012070"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104012",
+        "level": 2,
+        "name": {
+          "local": "Chifunabuli",
+          "en": "Chifunabuli",
+          "slug": "chifunabuli-zm104012"
+        }
+      },
+      {
+        "id": "ZM104012070",
+        "level": 3,
+        "name": {
+          "local": "Chifunabuli",
+          "en": "Chifunabuli",
+          "slug": "chifunabuli-zm104012070"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.104",
+      "lon": "29.67"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104012070008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Masonde",
+      "en": "Masonde",
+      "slug": "masonde"
+    },
+    "code": {
+      "id": "ZM104012070008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104012070",
+      "level": 3,
+      "name": {
+        "local": "Chifunabuli",
+        "en": "Chifunabuli",
+        "slug": "chifunabuli-zm104012070"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104012",
+        "level": 2,
+        "name": {
+          "local": "Chifunabuli",
+          "en": "Chifunabuli",
+          "slug": "chifunabuli-zm104012"
+        }
+      },
+      {
+        "id": "ZM104012070",
+        "level": 3,
+        "name": {
+          "local": "Chifunabuli",
+          "en": "Chifunabuli",
+          "slug": "chifunabuli-zm104012070"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.901",
+      "lon": "29.51"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104012070001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbabala",
+      "en": "Mbabala",
+      "slug": "mbabala"
+    },
+    "code": {
+      "id": "ZM104012070001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104012070",
+      "level": 3,
+      "name": {
+        "local": "Chifunabuli",
+        "en": "Chifunabuli",
+        "slug": "chifunabuli-zm104012070"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104012",
+        "level": 2,
+        "name": {
+          "local": "Chifunabuli",
+          "en": "Chifunabuli",
+          "slug": "chifunabuli-zm104012"
+        }
+      },
+      {
+        "id": "ZM104012070",
+        "level": 3,
+        "name": {
+          "local": "Chifunabuli",
+          "en": "Chifunabuli",
+          "slug": "chifunabuli-zm104012070"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.292",
+      "lon": "29.759"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104012070007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mubansenshi",
+      "en": "Mubansenshi",
+      "slug": "mubansenshi"
+    },
+    "code": {
+      "id": "ZM104012070007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104012070",
+      "level": 3,
+      "name": {
+        "local": "Chifunabuli",
+        "en": "Chifunabuli",
+        "slug": "chifunabuli-zm104012070"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104012",
+        "level": 2,
+        "name": {
+          "local": "Chifunabuli",
+          "en": "Chifunabuli",
+          "slug": "chifunabuli-zm104012"
+        }
+      },
+      {
+        "id": "ZM104012070",
+        "level": 3,
+        "name": {
+          "local": "Chifunabuli",
+          "en": "Chifunabuli",
+          "slug": "chifunabuli-zm104012070"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.973",
+      "lon": "29.467"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "id": "ZM109012136",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Sinazongwe",
+    "en": "Sinazongwe",
+    "slug": "sinazongwe-zm109012136"
+  },
+  "code": {
+    "id": "ZM109012136",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM109012",
+    "level": 2,
+    "name": {
+      "local": "Sinazongwe",
+      "en": "Sinazongwe",
+      "slug": "sinazongwe-zm109012"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM109",
+      "level": 1,
+      "name": {
+        "local": "Southern",
+        "en": "Southern",
+        "slug": "southern-zm109"
+      }
+    },
+    {
+      "id": "ZM109012",
+      "level": 2,
+      "name": {
+        "local": "Sinazongwe",
+        "en": "Sinazongwe",
+        "slug": "sinazongwe-zm109012"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 16
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-17.457",
+    "lon": "27.282"
+  },
+  "metadata": {},
+  "source": {}
+}

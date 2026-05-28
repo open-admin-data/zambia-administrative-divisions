@@ -1,0 +1,56 @@
+{
+  "id": "ZM110013153",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Sesheke",
+    "en": "Sesheke",
+    "slug": "sesheke-zm110013153"
+  },
+  "code": {
+    "id": "ZM110013153",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM110013",
+    "level": 2,
+    "name": {
+      "local": "Sesheke",
+      "en": "Sesheke",
+      "slug": "sesheke-zm110013"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM110",
+      "level": 1,
+      "name": {
+        "local": "Western",
+        "en": "Western",
+        "slug": "western-zm110"
+      }
+    },
+    {
+      "id": "ZM110013",
+      "level": 2,
+      "name": {
+        "local": "Sesheke",
+        "en": "Sesheke",
+        "slug": "sesheke-zm110013"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 10
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-16.931",
+    "lon": "23.864"
+  },
+  "metadata": {},
+  "source": {}
+}

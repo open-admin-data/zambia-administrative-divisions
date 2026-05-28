@@ -1,0 +1,56 @@
+{
+  "id": "ZM102010034",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Bwana Mkubwa",
+    "en": "Bwana Mkubwa",
+    "slug": "bwana-mkubwa-zm102010034"
+  },
+  "code": {
+    "id": "ZM102010034",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM102010",
+    "level": 2,
+    "name": {
+      "local": "Ndola",
+      "en": "Ndola",
+      "slug": "ndola-zm102010"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM102",
+      "level": 1,
+      "name": {
+        "local": "Copperbelt",
+        "en": "Copperbelt",
+        "slug": "copperbelt-zm102"
+      }
+    },
+    {
+      "id": "ZM102010",
+      "level": 2,
+      "name": {
+        "local": "Ndola",
+        "en": "Ndola",
+        "slug": "ndola-zm102010"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-13.07",
+    "lon": "28.649"
+  },
+  "metadata": {},
+  "source": {}
+}

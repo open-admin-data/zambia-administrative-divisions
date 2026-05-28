@@ -1,0 +1,884 @@
+[
+  {
+    "id": "ZM108005112008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chifuwe North",
+      "en": "Chifuwe North",
+      "slug": "chifuwe-north"
+    },
+    "code": {
+      "id": "ZM108005112008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108005112",
+      "level": 3,
+      "name": {
+        "local": "Manyinga",
+        "en": "Manyinga",
+        "slug": "manyinga-zm108005112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108005",
+        "level": 2,
+        "name": {
+          "local": "Manyinga",
+          "en": "Manyinga",
+          "slug": "manyinga-zm108005"
+        }
+      },
+      {
+        "id": "ZM108005112",
+        "level": 3,
+        "name": {
+          "local": "Manyinga",
+          "en": "Manyinga",
+          "slug": "manyinga-zm108005112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.569",
+      "lon": "24.363"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108005112001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chiteve",
+      "en": "Chiteve",
+      "slug": "chiteve"
+    },
+    "code": {
+      "id": "ZM108005112001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108005112",
+      "level": 3,
+      "name": {
+        "local": "Manyinga",
+        "en": "Manyinga",
+        "slug": "manyinga-zm108005112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108005",
+        "level": 2,
+        "name": {
+          "local": "Manyinga",
+          "en": "Manyinga",
+          "slug": "manyinga-zm108005"
+        }
+      },
+      {
+        "id": "ZM108005112",
+        "level": 3,
+        "name": {
+          "local": "Manyinga",
+          "en": "Manyinga",
+          "slug": "manyinga-zm108005112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.176",
+      "lon": "24.429"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108005112007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chongo",
+      "en": "Chongo",
+      "slug": "chongo"
+    },
+    "code": {
+      "id": "ZM108005112007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108005112",
+      "level": 3,
+      "name": {
+        "local": "Manyinga",
+        "en": "Manyinga",
+        "slug": "manyinga-zm108005112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108005",
+        "level": 2,
+        "name": {
+          "local": "Manyinga",
+          "en": "Manyinga",
+          "slug": "manyinga-zm108005"
+        }
+      },
+      {
+        "id": "ZM108005112",
+        "level": 3,
+        "name": {
+          "local": "Manyinga",
+          "en": "Manyinga",
+          "slug": "manyinga-zm108005112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.506",
+      "lon": "24.55"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108005112012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Dihamba",
+      "en": "Dihamba",
+      "slug": "dihamba"
+    },
+    "code": {
+      "id": "ZM108005112012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108005112",
+      "level": 3,
+      "name": {
+        "local": "Manyinga",
+        "en": "Manyinga",
+        "slug": "manyinga-zm108005112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108005",
+        "level": 2,
+        "name": {
+          "local": "Manyinga",
+          "en": "Manyinga",
+          "slug": "manyinga-zm108005"
+        }
+      },
+      {
+        "id": "ZM108005112",
+        "level": 3,
+        "name": {
+          "local": "Manyinga",
+          "en": "Manyinga",
+          "slug": "manyinga-zm108005112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.034",
+      "lon": "24.022"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108005112011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kachikenge",
+      "en": "Kachikenge",
+      "slug": "kachikenge"
+    },
+    "code": {
+      "id": "ZM108005112011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108005112",
+      "level": 3,
+      "name": {
+        "local": "Manyinga",
+        "en": "Manyinga",
+        "slug": "manyinga-zm108005112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108005",
+        "level": 2,
+        "name": {
+          "local": "Manyinga",
+          "en": "Manyinga",
+          "slug": "manyinga-zm108005"
+        }
+      },
+      {
+        "id": "ZM108005112",
+        "level": 3,
+        "name": {
+          "local": "Manyinga",
+          "en": "Manyinga",
+          "slug": "manyinga-zm108005112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.275",
+      "lon": "24.277"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108005112006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kasamba",
+      "en": "Kasamba",
+      "slug": "kasamba"
+    },
+    "code": {
+      "id": "ZM108005112006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108005112",
+      "level": 3,
+      "name": {
+        "local": "Manyinga",
+        "en": "Manyinga",
+        "slug": "manyinga-zm108005112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108005",
+        "level": 2,
+        "name": {
+          "local": "Manyinga",
+          "en": "Manyinga",
+          "slug": "manyinga-zm108005"
+        }
+      },
+      {
+        "id": "ZM108005112",
+        "level": 3,
+        "name": {
+          "local": "Manyinga",
+          "en": "Manyinga",
+          "slug": "manyinga-zm108005112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.306",
+      "lon": "24.539"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108005112014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kashinakaji",
+      "en": "Kashinakaji",
+      "slug": "kashinakaji"
+    },
+    "code": {
+      "id": "ZM108005112014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108005112",
+      "level": 3,
+      "name": {
+        "local": "Manyinga",
+        "en": "Manyinga",
+        "slug": "manyinga-zm108005112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108005",
+        "level": 2,
+        "name": {
+          "local": "Manyinga",
+          "en": "Manyinga",
+          "slug": "manyinga-zm108005"
+        }
+      },
+      {
+        "id": "ZM108005112",
+        "level": 3,
+        "name": {
+          "local": "Manyinga",
+          "en": "Manyinga",
+          "slug": "manyinga-zm108005112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.761",
+      "lon": "24.269"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108005112004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kaula",
+      "en": "Kaula",
+      "slug": "kaula"
+    },
+    "code": {
+      "id": "ZM108005112004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108005112",
+      "level": 3,
+      "name": {
+        "local": "Manyinga",
+        "en": "Manyinga",
+        "slug": "manyinga-zm108005112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108005",
+        "level": 2,
+        "name": {
+          "local": "Manyinga",
+          "en": "Manyinga",
+          "slug": "manyinga-zm108005"
+        }
+      },
+      {
+        "id": "ZM108005112",
+        "level": 3,
+        "name": {
+          "local": "Manyinga",
+          "en": "Manyinga",
+          "slug": "manyinga-zm108005112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.389",
+      "lon": "24.419"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108005112005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kawanda",
+      "en": "Kawanda",
+      "slug": "kawanda"
+    },
+    "code": {
+      "id": "ZM108005112005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108005112",
+      "level": 3,
+      "name": {
+        "local": "Manyinga",
+        "en": "Manyinga",
+        "slug": "manyinga-zm108005112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108005",
+        "level": 2,
+        "name": {
+          "local": "Manyinga",
+          "en": "Manyinga",
+          "slug": "manyinga-zm108005"
+        }
+      },
+      {
+        "id": "ZM108005112",
+        "level": 3,
+        "name": {
+          "local": "Manyinga",
+          "en": "Manyinga",
+          "slug": "manyinga-zm108005112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.33",
+      "lon": "24.449"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108005112002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Loloma",
+      "en": "Loloma",
+      "slug": "loloma"
+    },
+    "code": {
+      "id": "ZM108005112002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108005112",
+      "level": 3,
+      "name": {
+        "local": "Manyinga",
+        "en": "Manyinga",
+        "slug": "manyinga-zm108005112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108005",
+        "level": 2,
+        "name": {
+          "local": "Manyinga",
+          "en": "Manyinga",
+          "slug": "manyinga-zm108005"
+        }
+      },
+      {
+        "id": "ZM108005112",
+        "level": 3,
+        "name": {
+          "local": "Manyinga",
+          "en": "Manyinga",
+          "slug": "manyinga-zm108005112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.381",
+      "lon": "24.346"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108005112013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lunsong'wa",
+      "en": "Lunsong'wa",
+      "slug": "lunsongwa"
+    },
+    "code": {
+      "id": "ZM108005112013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108005112",
+      "level": 3,
+      "name": {
+        "local": "Manyinga",
+        "en": "Manyinga",
+        "slug": "manyinga-zm108005112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108005",
+        "level": 2,
+        "name": {
+          "local": "Manyinga",
+          "en": "Manyinga",
+          "slug": "manyinga-zm108005"
+        }
+      },
+      {
+        "id": "ZM108005112",
+        "level": 3,
+        "name": {
+          "local": "Manyinga",
+          "en": "Manyinga",
+          "slug": "manyinga-zm108005112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.984",
+      "lon": "24.221"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108005112009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Manyinga",
+      "en": "Manyinga",
+      "slug": "manyinga"
+    },
+    "code": {
+      "id": "ZM108005112009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108005112",
+      "level": 3,
+      "name": {
+        "local": "Manyinga",
+        "en": "Manyinga",
+        "slug": "manyinga-zm108005112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108005",
+        "level": 2,
+        "name": {
+          "local": "Manyinga",
+          "en": "Manyinga",
+          "slug": "manyinga-zm108005"
+        }
+      },
+      {
+        "id": "ZM108005112",
+        "level": 3,
+        "name": {
+          "local": "Manyinga",
+          "en": "Manyinga",
+          "slug": "manyinga-zm108005112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.451",
+      "lon": "24.336"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108005112010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mukosho",
+      "en": "Mukosho",
+      "slug": "mukosho"
+    },
+    "code": {
+      "id": "ZM108005112010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108005112",
+      "level": 3,
+      "name": {
+        "local": "Manyinga",
+        "en": "Manyinga",
+        "slug": "manyinga-zm108005112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108005",
+        "level": 2,
+        "name": {
+          "local": "Manyinga",
+          "en": "Manyinga",
+          "slug": "manyinga-zm108005"
+        }
+      },
+      {
+        "id": "ZM108005112",
+        "level": 3,
+        "name": {
+          "local": "Manyinga",
+          "en": "Manyinga",
+          "slug": "manyinga-zm108005112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.295",
+      "lon": "24.206"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108005112003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sikufele",
+      "en": "Sikufele",
+      "slug": "sikufele"
+    },
+    "code": {
+      "id": "ZM108005112003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108005112",
+      "level": 3,
+      "name": {
+        "local": "Manyinga",
+        "en": "Manyinga",
+        "slug": "manyinga-zm108005112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108005",
+        "level": 2,
+        "name": {
+          "local": "Manyinga",
+          "en": "Manyinga",
+          "slug": "manyinga-zm108005"
+        }
+      },
+      {
+        "id": "ZM108005112",
+        "level": 3,
+        "name": {
+          "local": "Manyinga",
+          "en": "Manyinga",
+          "slug": "manyinga-zm108005112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.391",
+      "lon": "24.352"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

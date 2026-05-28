@@ -1,0 +1,632 @@
+[
+  {
+    "id": "ZM107010102002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chela",
+      "en": "Chela",
+      "slug": "chela"
+    },
+    "code": {
+      "id": "ZM107010102002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107010102",
+      "level": 3,
+      "name": {
+        "local": "Senga Hill",
+        "en": "Senga Hill",
+        "slug": "senga-hill-zm107010102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107010",
+        "level": 2,
+        "name": {
+          "local": "Senga Hill",
+          "en": "Senga Hill",
+          "slug": "senga-hill-zm107010"
+        }
+      },
+      {
+        "id": "ZM107010102",
+        "level": 3,
+        "name": {
+          "local": "Senga Hill",
+          "en": "Senga Hill",
+          "slug": "senga-hill-zm107010102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.384",
+      "lon": "31.264"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107010102003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chimbili",
+      "en": "Chimbili",
+      "slug": "chimbili"
+    },
+    "code": {
+      "id": "ZM107010102003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107010102",
+      "level": 3,
+      "name": {
+        "local": "Senga Hill",
+        "en": "Senga Hill",
+        "slug": "senga-hill-zm107010102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107010",
+        "level": 2,
+        "name": {
+          "local": "Senga Hill",
+          "en": "Senga Hill",
+          "slug": "senga-hill-zm107010"
+        }
+      },
+      {
+        "id": "ZM107010102",
+        "level": 3,
+        "name": {
+          "local": "Senga Hill",
+          "en": "Senga Hill",
+          "slug": "senga-hill-zm107010102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.264",
+      "lon": "31.517"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107010102005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chinyika",
+      "en": "Chinyika",
+      "slug": "chinyika"
+    },
+    "code": {
+      "id": "ZM107010102005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107010102",
+      "level": 3,
+      "name": {
+        "local": "Senga Hill",
+        "en": "Senga Hill",
+        "slug": "senga-hill-zm107010102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107010",
+        "level": 2,
+        "name": {
+          "local": "Senga Hill",
+          "en": "Senga Hill",
+          "slug": "senga-hill-zm107010"
+        }
+      },
+      {
+        "id": "ZM107010102",
+        "level": 3,
+        "name": {
+          "local": "Senga Hill",
+          "en": "Senga Hill",
+          "slug": "senga-hill-zm107010102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.424",
+      "lon": "31.703"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107010102010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chozi",
+      "en": "Chozi",
+      "slug": "chozi"
+    },
+    "code": {
+      "id": "ZM107010102010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107010102",
+      "level": 3,
+      "name": {
+        "local": "Senga Hill",
+        "en": "Senga Hill",
+        "slug": "senga-hill-zm107010102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107010",
+        "level": 2,
+        "name": {
+          "local": "Senga Hill",
+          "en": "Senga Hill",
+          "slug": "senga-hill-zm107010"
+        }
+      },
+      {
+        "id": "ZM107010102",
+        "level": 3,
+        "name": {
+          "local": "Senga Hill",
+          "en": "Senga Hill",
+          "slug": "senga-hill-zm107010102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.37",
+      "lon": "32.142"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107010102009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ipembe",
+      "en": "Ipembe",
+      "slug": "ipembe"
+    },
+    "code": {
+      "id": "ZM107010102009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107010102",
+      "level": 3,
+      "name": {
+        "local": "Senga Hill",
+        "en": "Senga Hill",
+        "slug": "senga-hill-zm107010102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107010",
+        "level": 2,
+        "name": {
+          "local": "Senga Hill",
+          "en": "Senga Hill",
+          "slug": "senga-hill-zm107010"
+        }
+      },
+      {
+        "id": "ZM107010102",
+        "level": 3,
+        "name": {
+          "local": "Senga Hill",
+          "en": "Senga Hill",
+          "slug": "senga-hill-zm107010102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.333",
+      "lon": "31.943"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107010102007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lapisha",
+      "en": "Lapisha",
+      "slug": "lapisha"
+    },
+    "code": {
+      "id": "ZM107010102007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107010102",
+      "level": 3,
+      "name": {
+        "local": "Senga Hill",
+        "en": "Senga Hill",
+        "slug": "senga-hill-zm107010102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107010",
+        "level": 2,
+        "name": {
+          "local": "Senga Hill",
+          "en": "Senga Hill",
+          "slug": "senga-hill-zm107010"
+        }
+      },
+      {
+        "id": "ZM107010102",
+        "level": 3,
+        "name": {
+          "local": "Senga Hill",
+          "en": "Senga Hill",
+          "slug": "senga-hill-zm107010102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.172",
+      "lon": "31.801"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107010102004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Luombe",
+      "en": "Luombe",
+      "slug": "luombe"
+    },
+    "code": {
+      "id": "ZM107010102004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107010102",
+      "level": 3,
+      "name": {
+        "local": "Senga Hill",
+        "en": "Senga Hill",
+        "slug": "senga-hill-zm107010102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107010",
+        "level": 2,
+        "name": {
+          "local": "Senga Hill",
+          "en": "Senga Hill",
+          "slug": "senga-hill-zm107010"
+        }
+      },
+      {
+        "id": "ZM107010102",
+        "level": 3,
+        "name": {
+          "local": "Senga Hill",
+          "en": "Senga Hill",
+          "slug": "senga-hill-zm107010102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.469",
+      "lon": "31.485"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107010102006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Malamba",
+      "en": "Malamba",
+      "slug": "malamba"
+    },
+    "code": {
+      "id": "ZM107010102006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107010102",
+      "level": 3,
+      "name": {
+        "local": "Senga Hill",
+        "en": "Senga Hill",
+        "slug": "senga-hill-zm107010102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107010",
+        "level": 2,
+        "name": {
+          "local": "Senga Hill",
+          "en": "Senga Hill",
+          "slug": "senga-hill-zm107010"
+        }
+      },
+      {
+        "id": "ZM107010102",
+        "level": 3,
+        "name": {
+          "local": "Senga Hill",
+          "en": "Senga Hill",
+          "slug": "senga-hill-zm107010102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.308",
+      "lon": "31.778"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107010102008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mukololo",
+      "en": "Mukololo",
+      "slug": "mukololo"
+    },
+    "code": {
+      "id": "ZM107010102008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107010102",
+      "level": 3,
+      "name": {
+        "local": "Senga Hill",
+        "en": "Senga Hill",
+        "slug": "senga-hill-zm107010102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107010",
+        "level": 2,
+        "name": {
+          "local": "Senga Hill",
+          "en": "Senga Hill",
+          "slug": "senga-hill-zm107010"
+        }
+      },
+      {
+        "id": "ZM107010102",
+        "level": 3,
+        "name": {
+          "local": "Senga Hill",
+          "en": "Senga Hill",
+          "slug": "senga-hill-zm107010102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.067",
+      "lon": "32.09"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107010102001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwiluzi",
+      "en": "Mwiluzi",
+      "slug": "mwiluzi"
+    },
+    "code": {
+      "id": "ZM107010102001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107010102",
+      "level": 3,
+      "name": {
+        "local": "Senga Hill",
+        "en": "Senga Hill",
+        "slug": "senga-hill-zm107010102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107010",
+        "level": 2,
+        "name": {
+          "local": "Senga Hill",
+          "en": "Senga Hill",
+          "slug": "senga-hill-zm107010"
+        }
+      },
+      {
+        "id": "ZM107010102",
+        "level": 3,
+        "name": {
+          "local": "Senga Hill",
+          "en": "Senga Hill",
+          "slug": "senga-hill-zm107010102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.558",
+      "lon": "31.045"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

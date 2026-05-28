@@ -1,0 +1,31 @@
+{
+  "id": "ZM102",
+  "level": 1,
+  "level_name": {
+    "local": "Province",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Copperbelt",
+    "en": "Copperbelt",
+    "slug": "copperbelt-zm102"
+  },
+  "code": {
+    "id": "ZM102",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 10,
+    "ward": 253,
+    "constituency": 22
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-13.079",
+    "lon": "27.956"
+  },
+  "metadata": {},
+  "source": {}
+}

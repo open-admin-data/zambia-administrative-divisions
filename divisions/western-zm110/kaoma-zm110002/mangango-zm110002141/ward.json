@@ -1,0 +1,569 @@
+[
+  {
+    "id": "ZM110002141013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kapili",
+      "en": "Kapili",
+      "slug": "kapili"
+    },
+    "code": {
+      "id": "ZM110002141013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110002141",
+      "level": 3,
+      "name": {
+        "local": "Mangango",
+        "en": "Mangango",
+        "slug": "mangango-zm110002141"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110002",
+        "level": 2,
+        "name": {
+          "local": "Kaoma",
+          "en": "Kaoma",
+          "slug": "kaoma-zm110002"
+        }
+      },
+      {
+        "id": "ZM110002141",
+        "level": 3,
+        "name": {
+          "local": "Mangango",
+          "en": "Mangango",
+          "slug": "mangango-zm110002141"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.537",
+      "lon": "24.247"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110002141014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Luambuwa",
+      "en": "Luambuwa",
+      "slug": "luambuwa"
+    },
+    "code": {
+      "id": "ZM110002141014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110002141",
+      "level": 3,
+      "name": {
+        "local": "Mangango",
+        "en": "Mangango",
+        "slug": "mangango-zm110002141"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110002",
+        "level": 2,
+        "name": {
+          "local": "Kaoma",
+          "en": "Kaoma",
+          "slug": "kaoma-zm110002"
+        }
+      },
+      {
+        "id": "ZM110002141",
+        "level": 3,
+        "name": {
+          "local": "Mangango",
+          "en": "Mangango",
+          "slug": "mangango-zm110002141"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.53",
+      "lon": "23.973"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110002141017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lukute",
+      "en": "Lukute",
+      "slug": "lukute"
+    },
+    "code": {
+      "id": "ZM110002141017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110002141",
+      "level": 3,
+      "name": {
+        "local": "Mangango",
+        "en": "Mangango",
+        "slug": "mangango-zm110002141"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110002",
+        "level": 2,
+        "name": {
+          "local": "Kaoma",
+          "en": "Kaoma",
+          "slug": "kaoma-zm110002"
+        }
+      },
+      {
+        "id": "ZM110002141",
+        "level": 3,
+        "name": {
+          "local": "Mangango",
+          "en": "Mangango",
+          "slug": "mangango-zm110002141"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.848",
+      "lon": "23.807"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110002141011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mangango",
+      "en": "Mangango",
+      "slug": "mangango"
+    },
+    "code": {
+      "id": "ZM110002141011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110002141",
+      "level": 3,
+      "name": {
+        "local": "Mangango",
+        "en": "Mangango",
+        "slug": "mangango-zm110002141"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110002",
+        "level": 2,
+        "name": {
+          "local": "Kaoma",
+          "en": "Kaoma",
+          "slug": "kaoma-zm110002"
+        }
+      },
+      {
+        "id": "ZM110002141",
+        "level": 3,
+        "name": {
+          "local": "Mangango",
+          "en": "Mangango",
+          "slug": "mangango-zm110002141"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.508",
+      "lon": "24.512"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110002141012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mushwala",
+      "en": "Mushwala",
+      "slug": "mushwala"
+    },
+    "code": {
+      "id": "ZM110002141012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110002141",
+      "level": 3,
+      "name": {
+        "local": "Mangango",
+        "en": "Mangango",
+        "slug": "mangango-zm110002141"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110002",
+        "level": 2,
+        "name": {
+          "local": "Kaoma",
+          "en": "Kaoma",
+          "slug": "kaoma-zm110002"
+        }
+      },
+      {
+        "id": "ZM110002141",
+        "level": 3,
+        "name": {
+          "local": "Mangango",
+          "en": "Mangango",
+          "slug": "mangango-zm110002141"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.744",
+      "lon": "24.313"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110002141015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nalulembwe",
+      "en": "Nalulembwe",
+      "slug": "nalulembwe"
+    },
+    "code": {
+      "id": "ZM110002141015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110002141",
+      "level": 3,
+      "name": {
+        "local": "Mangango",
+        "en": "Mangango",
+        "slug": "mangango-zm110002141"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110002",
+        "level": 2,
+        "name": {
+          "local": "Kaoma",
+          "en": "Kaoma",
+          "slug": "kaoma-zm110002"
+        }
+      },
+      {
+        "id": "ZM110002141",
+        "level": 3,
+        "name": {
+          "local": "Mangango",
+          "en": "Mangango",
+          "slug": "mangango-zm110002141"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.756",
+      "lon": "24.1"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110002141016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Namafulo",
+      "en": "Namafulo",
+      "slug": "namafulo"
+    },
+    "code": {
+      "id": "ZM110002141016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110002141",
+      "level": 3,
+      "name": {
+        "local": "Mangango",
+        "en": "Mangango",
+        "slug": "mangango-zm110002141"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110002",
+        "level": 2,
+        "name": {
+          "local": "Kaoma",
+          "en": "Kaoma",
+          "slug": "kaoma-zm110002"
+        }
+      },
+      {
+        "id": "ZM110002141",
+        "level": 3,
+        "name": {
+          "local": "Mangango",
+          "en": "Mangango",
+          "slug": "mangango-zm110002141"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.932",
+      "lon": "24.05"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110002141010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Shikombwe",
+      "en": "Shikombwe",
+      "slug": "shikombwe"
+    },
+    "code": {
+      "id": "ZM110002141010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110002141",
+      "level": 3,
+      "name": {
+        "local": "Mangango",
+        "en": "Mangango",
+        "slug": "mangango-zm110002141"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110002",
+        "level": 2,
+        "name": {
+          "local": "Kaoma",
+          "en": "Kaoma",
+          "slug": "kaoma-zm110002"
+        }
+      },
+      {
+        "id": "ZM110002141",
+        "level": 3,
+        "name": {
+          "local": "Mangango",
+          "en": "Mangango",
+          "slug": "mangango-zm110002141"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.541",
+      "lon": "24.672"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110002141018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Winda",
+      "en": "Winda",
+      "slug": "winda"
+    },
+    "code": {
+      "id": "ZM110002141018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110002141",
+      "level": 3,
+      "name": {
+        "local": "Mangango",
+        "en": "Mangango",
+        "slug": "mangango-zm110002141"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110002",
+        "level": 2,
+        "name": {
+          "local": "Kaoma",
+          "en": "Kaoma",
+          "slug": "kaoma-zm110002"
+        }
+      },
+      {
+        "id": "ZM110002141",
+        "level": 3,
+        "name": {
+          "local": "Mangango",
+          "en": "Mangango",
+          "slug": "mangango-zm110002141"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.636",
+      "lon": "23.836"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

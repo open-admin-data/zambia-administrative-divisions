@@ -1,0 +1,947 @@
+[
+  {
+    "id": "ZM109014005005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Babizhi",
+      "en": "Babizhi",
+      "slug": "babizhi"
+    },
+    "code": {
+      "id": "ZM109014005005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109014005",
+      "level": 3,
+      "name": {
+        "local": "Itezhi-Tezhi",
+        "en": "Itezhi-Tezhi",
+        "slug": "itezhi-tezhi-zm109014005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109014",
+        "level": 2,
+        "name": {
+          "local": "Itezhi-Tezhi",
+          "en": "Itezhi-Tezhi",
+          "slug": "itezhi-tezhi-zm109014"
+        }
+      },
+      {
+        "id": "ZM109014005",
+        "level": 3,
+        "name": {
+          "local": "Itezhi-Tezhi",
+          "en": "Itezhi-Tezhi",
+          "slug": "itezhi-tezhi-zm109014005"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.716",
+      "lon": "26.197"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109014005007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Banamwaze",
+      "en": "Banamwaze",
+      "slug": "banamwaze"
+    },
+    "code": {
+      "id": "ZM109014005007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109014005",
+      "level": 3,
+      "name": {
+        "local": "Itezhi-Tezhi",
+        "en": "Itezhi-Tezhi",
+        "slug": "itezhi-tezhi-zm109014005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109014",
+        "level": 2,
+        "name": {
+          "local": "Itezhi-Tezhi",
+          "en": "Itezhi-Tezhi",
+          "slug": "itezhi-tezhi-zm109014"
+        }
+      },
+      {
+        "id": "ZM109014005",
+        "level": 3,
+        "name": {
+          "local": "Itezhi-Tezhi",
+          "en": "Itezhi-Tezhi",
+          "slug": "itezhi-tezhi-zm109014005"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.517",
+      "lon": "26.616"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109014005011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Basanga",
+      "en": "Basanga",
+      "slug": "basanga"
+    },
+    "code": {
+      "id": "ZM109014005011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109014005",
+      "level": 3,
+      "name": {
+        "local": "Itezhi-Tezhi",
+        "en": "Itezhi-Tezhi",
+        "slug": "itezhi-tezhi-zm109014005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109014",
+        "level": 2,
+        "name": {
+          "local": "Itezhi-Tezhi",
+          "en": "Itezhi-Tezhi",
+          "slug": "itezhi-tezhi-zm109014"
+        }
+      },
+      {
+        "id": "ZM109014005",
+        "level": 3,
+        "name": {
+          "local": "Itezhi-Tezhi",
+          "en": "Itezhi-Tezhi",
+          "slug": "itezhi-tezhi-zm109014005"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.135",
+      "lon": "25.714"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109014005001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Itezhi-Tezhi",
+      "en": "Itezhi-Tezhi",
+      "slug": "itezhi-tezhi"
+    },
+    "code": {
+      "id": "ZM109014005001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109014005",
+      "level": 3,
+      "name": {
+        "local": "Itezhi-Tezhi",
+        "en": "Itezhi-Tezhi",
+        "slug": "itezhi-tezhi-zm109014005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109014",
+        "level": 2,
+        "name": {
+          "local": "Itezhi-Tezhi",
+          "en": "Itezhi-Tezhi",
+          "slug": "itezhi-tezhi-zm109014"
+        }
+      },
+      {
+        "id": "ZM109014005",
+        "level": 3,
+        "name": {
+          "local": "Itezhi-Tezhi",
+          "en": "Itezhi-Tezhi",
+          "slug": "itezhi-tezhi-zm109014005"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.523",
+      "lon": "25.643"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109014005002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Itumbi",
+      "en": "Itumbi",
+      "slug": "itumbi"
+    },
+    "code": {
+      "id": "ZM109014005002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109014005",
+      "level": 3,
+      "name": {
+        "local": "Itezhi-Tezhi",
+        "en": "Itezhi-Tezhi",
+        "slug": "itezhi-tezhi-zm109014005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109014",
+        "level": 2,
+        "name": {
+          "local": "Itezhi-Tezhi",
+          "en": "Itezhi-Tezhi",
+          "slug": "itezhi-tezhi-zm109014"
+        }
+      },
+      {
+        "id": "ZM109014005",
+        "level": 3,
+        "name": {
+          "local": "Itezhi-Tezhi",
+          "en": "Itezhi-Tezhi",
+          "slug": "itezhi-tezhi-zm109014005"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.491",
+      "lon": "26.044"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109014005003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kaanzwa",
+      "en": "Kaanzwa",
+      "slug": "kaanzwa"
+    },
+    "code": {
+      "id": "ZM109014005003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109014005",
+      "level": 3,
+      "name": {
+        "local": "Itezhi-Tezhi",
+        "en": "Itezhi-Tezhi",
+        "slug": "itezhi-tezhi-zm109014005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109014",
+        "level": 2,
+        "name": {
+          "local": "Itezhi-Tezhi",
+          "en": "Itezhi-Tezhi",
+          "slug": "itezhi-tezhi-zm109014"
+        }
+      },
+      {
+        "id": "ZM109014005",
+        "level": 3,
+        "name": {
+          "local": "Itezhi-Tezhi",
+          "en": "Itezhi-Tezhi",
+          "slug": "itezhi-tezhi-zm109014005"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.503",
+      "lon": "26.251"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109014005010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kabulungwe",
+      "en": "Kabulungwe",
+      "slug": "kabulungwe"
+    },
+    "code": {
+      "id": "ZM109014005010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109014005",
+      "level": 3,
+      "name": {
+        "local": "Itezhi-Tezhi",
+        "en": "Itezhi-Tezhi",
+        "slug": "itezhi-tezhi-zm109014005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109014",
+        "level": 2,
+        "name": {
+          "local": "Itezhi-Tezhi",
+          "en": "Itezhi-Tezhi",
+          "slug": "itezhi-tezhi-zm109014"
+        }
+      },
+      {
+        "id": "ZM109014005",
+        "level": 3,
+        "name": {
+          "local": "Itezhi-Tezhi",
+          "en": "Itezhi-Tezhi",
+          "slug": "itezhi-tezhi-zm109014005"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.602",
+      "lon": "27.161"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109014005006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lubanda",
+      "en": "Lubanda",
+      "slug": "lubanda"
+    },
+    "code": {
+      "id": "ZM109014005006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109014005",
+      "level": 3,
+      "name": {
+        "local": "Itezhi-Tezhi",
+        "en": "Itezhi-Tezhi",
+        "slug": "itezhi-tezhi-zm109014005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109014",
+        "level": 2,
+        "name": {
+          "local": "Itezhi-Tezhi",
+          "en": "Itezhi-Tezhi",
+          "slug": "itezhi-tezhi-zm109014"
+        }
+      },
+      {
+        "id": "ZM109014005",
+        "level": 3,
+        "name": {
+          "local": "Itezhi-Tezhi",
+          "en": "Itezhi-Tezhi",
+          "slug": "itezhi-tezhi-zm109014005"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.606",
+      "lon": "26.351"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109014005015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Luchena",
+      "en": "Luchena",
+      "slug": "luchena"
+    },
+    "code": {
+      "id": "ZM109014005015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109014005",
+      "level": 3,
+      "name": {
+        "local": "Itezhi-Tezhi",
+        "en": "Itezhi-Tezhi",
+        "slug": "itezhi-tezhi-zm109014005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109014",
+        "level": 2,
+        "name": {
+          "local": "Itezhi-Tezhi",
+          "en": "Itezhi-Tezhi",
+          "slug": "itezhi-tezhi-zm109014"
+        }
+      },
+      {
+        "id": "ZM109014005",
+        "level": 3,
+        "name": {
+          "local": "Itezhi-Tezhi",
+          "en": "Itezhi-Tezhi",
+          "slug": "itezhi-tezhi-zm109014005"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.205",
+      "lon": "26.072"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109014005012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Luubwe",
+      "en": "Luubwe",
+      "slug": "luubwe"
+    },
+    "code": {
+      "id": "ZM109014005012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109014005",
+      "level": 3,
+      "name": {
+        "local": "Itezhi-Tezhi",
+        "en": "Itezhi-Tezhi",
+        "slug": "itezhi-tezhi-zm109014005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109014",
+        "level": 2,
+        "name": {
+          "local": "Itezhi-Tezhi",
+          "en": "Itezhi-Tezhi",
+          "slug": "itezhi-tezhi-zm109014"
+        }
+      },
+      {
+        "id": "ZM109014005",
+        "level": 3,
+        "name": {
+          "local": "Itezhi-Tezhi",
+          "en": "Itezhi-Tezhi",
+          "slug": "itezhi-tezhi-zm109014005"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.909",
+      "lon": "26.28"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109014005008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Makunku",
+      "en": "Makunku",
+      "slug": "makunku"
+    },
+    "code": {
+      "id": "ZM109014005008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109014005",
+      "level": 3,
+      "name": {
+        "local": "Itezhi-Tezhi",
+        "en": "Itezhi-Tezhi",
+        "slug": "itezhi-tezhi-zm109014005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109014",
+        "level": 2,
+        "name": {
+          "local": "Itezhi-Tezhi",
+          "en": "Itezhi-Tezhi",
+          "slug": "itezhi-tezhi-zm109014"
+        }
+      },
+      {
+        "id": "ZM109014005",
+        "level": 3,
+        "name": {
+          "local": "Itezhi-Tezhi",
+          "en": "Itezhi-Tezhi",
+          "slug": "itezhi-tezhi-zm109014005"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.477",
+      "lon": "26.787"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109014005004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Masemu",
+      "en": "Masemu",
+      "slug": "masemu"
+    },
+    "code": {
+      "id": "ZM109014005004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109014005",
+      "level": 3,
+      "name": {
+        "local": "Itezhi-Tezhi",
+        "en": "Itezhi-Tezhi",
+        "slug": "itezhi-tezhi-zm109014005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109014",
+        "level": 2,
+        "name": {
+          "local": "Itezhi-Tezhi",
+          "en": "Itezhi-Tezhi",
+          "slug": "itezhi-tezhi-zm109014"
+        }
+      },
+      {
+        "id": "ZM109014005",
+        "level": 3,
+        "name": {
+          "local": "Itezhi-Tezhi",
+          "en": "Itezhi-Tezhi",
+          "slug": "itezhi-tezhi-zm109014005"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.728",
+      "lon": "26.069"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109014005013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbila",
+      "en": "Mbila",
+      "slug": "mbila"
+    },
+    "code": {
+      "id": "ZM109014005013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109014005",
+      "level": 3,
+      "name": {
+        "local": "Itezhi-Tezhi",
+        "en": "Itezhi-Tezhi",
+        "slug": "itezhi-tezhi-zm109014005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109014",
+        "level": 2,
+        "name": {
+          "local": "Itezhi-Tezhi",
+          "en": "Itezhi-Tezhi",
+          "slug": "itezhi-tezhi-zm109014"
+        }
+      },
+      {
+        "id": "ZM109014005",
+        "level": 3,
+        "name": {
+          "local": "Itezhi-Tezhi",
+          "en": "Itezhi-Tezhi",
+          "slug": "itezhi-tezhi-zm109014005"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.201",
+      "lon": "26.278"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109014005009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyambo",
+      "en": "Nyambo",
+      "slug": "nyambo"
+    },
+    "code": {
+      "id": "ZM109014005009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109014005",
+      "level": 3,
+      "name": {
+        "local": "Itezhi-Tezhi",
+        "en": "Itezhi-Tezhi",
+        "slug": "itezhi-tezhi-zm109014005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109014",
+        "level": 2,
+        "name": {
+          "local": "Itezhi-Tezhi",
+          "en": "Itezhi-Tezhi",
+          "slug": "itezhi-tezhi-zm109014"
+        }
+      },
+      {
+        "id": "ZM109014005",
+        "level": 3,
+        "name": {
+          "local": "Itezhi-Tezhi",
+          "en": "Itezhi-Tezhi",
+          "slug": "itezhi-tezhi-zm109014005"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.482",
+      "lon": "26.91"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109014005014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Shambala",
+      "en": "Shambala",
+      "slug": "shambala"
+    },
+    "code": {
+      "id": "ZM109014005014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109014005",
+      "level": 3,
+      "name": {
+        "local": "Itezhi-Tezhi",
+        "en": "Itezhi-Tezhi",
+        "slug": "itezhi-tezhi-zm109014005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109014",
+        "level": 2,
+        "name": {
+          "local": "Itezhi-Tezhi",
+          "en": "Itezhi-Tezhi",
+          "slug": "itezhi-tezhi-zm109014"
+        }
+      },
+      {
+        "id": "ZM109014005",
+        "level": 3,
+        "name": {
+          "local": "Itezhi-Tezhi",
+          "en": "Itezhi-Tezhi",
+          "slug": "itezhi-tezhi-zm109014005"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.3",
+      "lon": "26.168"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

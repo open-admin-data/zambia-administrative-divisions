@@ -1,0 +1,758 @@
+[
+  {
+    "id": "ZM106005092004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chifungwe",
+      "en": "Chifungwe",
+      "slug": "chifungwe"
+    },
+    "code": {
+      "id": "ZM106005092004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106005092",
+      "level": 3,
+      "name": {
+        "local": "Mpika",
+        "en": "Mpika",
+        "slug": "mpika-zm106005092"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106005",
+        "level": 2,
+        "name": {
+          "local": "Mpika",
+          "en": "Mpika",
+          "slug": "mpika-zm106005"
+        }
+      },
+      {
+        "id": "ZM106005092",
+        "level": 3,
+        "name": {
+          "local": "Mpika",
+          "en": "Mpika",
+          "slug": "mpika-zm106005092"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.605",
+      "lon": "31.795"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106005092001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chipembele",
+      "en": "Chipembele",
+      "slug": "chipembele"
+    },
+    "code": {
+      "id": "ZM106005092001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106005092",
+      "level": 3,
+      "name": {
+        "local": "Mpika",
+        "en": "Mpika",
+        "slug": "mpika-zm106005092"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106005",
+        "level": 2,
+        "name": {
+          "local": "Mpika",
+          "en": "Mpika",
+          "slug": "mpika-zm106005"
+        }
+      },
+      {
+        "id": "ZM106005092",
+        "level": 3,
+        "name": {
+          "local": "Mpika",
+          "en": "Mpika",
+          "slug": "mpika-zm106005092"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.636",
+      "lon": "31.92"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106005092007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chishibesonde",
+      "en": "Chishibesonde",
+      "slug": "chishibesonde"
+    },
+    "code": {
+      "id": "ZM106005092007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106005092",
+      "level": 3,
+      "name": {
+        "local": "Mpika",
+        "en": "Mpika",
+        "slug": "mpika-zm106005092"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106005",
+        "level": 2,
+        "name": {
+          "local": "Mpika",
+          "en": "Mpika",
+          "slug": "mpika-zm106005"
+        }
+      },
+      {
+        "id": "ZM106005092",
+        "level": 3,
+        "name": {
+          "local": "Mpika",
+          "en": "Mpika",
+          "slug": "mpika-zm106005092"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.961",
+      "lon": "31.434"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106005092003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kapamba",
+      "en": "Kapamba",
+      "slug": "kapamba"
+    },
+    "code": {
+      "id": "ZM106005092003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106005092",
+      "level": 3,
+      "name": {
+        "local": "Mpika",
+        "en": "Mpika",
+        "slug": "mpika-zm106005092"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106005",
+        "level": 2,
+        "name": {
+          "local": "Mpika",
+          "en": "Mpika",
+          "slug": "mpika-zm106005"
+        }
+      },
+      {
+        "id": "ZM106005092",
+        "level": 3,
+        "name": {
+          "local": "Mpika",
+          "en": "Mpika",
+          "slug": "mpika-zm106005092"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.055",
+      "lon": "31.983"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106005092008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lubambala",
+      "en": "Lubambala",
+      "slug": "lubambala"
+    },
+    "code": {
+      "id": "ZM106005092008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106005092",
+      "level": 3,
+      "name": {
+        "local": "Mpika",
+        "en": "Mpika",
+        "slug": "mpika-zm106005092"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106005",
+        "level": 2,
+        "name": {
+          "local": "Mpika",
+          "en": "Mpika",
+          "slug": "mpika-zm106005"
+        }
+      },
+      {
+        "id": "ZM106005092",
+        "level": 3,
+        "name": {
+          "local": "Mpika",
+          "en": "Mpika",
+          "slug": "mpika-zm106005092"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.858",
+      "lon": "31.4"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106005092011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lwitikila",
+      "en": "Lwitikila",
+      "slug": "lwitikila"
+    },
+    "code": {
+      "id": "ZM106005092011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106005092",
+      "level": 3,
+      "name": {
+        "local": "Mpika",
+        "en": "Mpika",
+        "slug": "mpika-zm106005092"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106005",
+        "level": 2,
+        "name": {
+          "local": "Mpika",
+          "en": "Mpika",
+          "slug": "mpika-zm106005"
+        }
+      },
+      {
+        "id": "ZM106005092",
+        "level": 3,
+        "name": {
+          "local": "Mpika",
+          "en": "Mpika",
+          "slug": "mpika-zm106005092"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.715",
+      "lon": "31.512"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106005092005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Muchinga",
+      "en": "Muchinga",
+      "slug": "muchinga"
+    },
+    "code": {
+      "id": "ZM106005092005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106005092",
+      "level": 3,
+      "name": {
+        "local": "Mpika",
+        "en": "Mpika",
+        "slug": "mpika-zm106005092"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106005",
+        "level": 2,
+        "name": {
+          "local": "Mpika",
+          "en": "Mpika",
+          "slug": "mpika-zm106005"
+        }
+      },
+      {
+        "id": "ZM106005092",
+        "level": 3,
+        "name": {
+          "local": "Mpika",
+          "en": "Mpika",
+          "slug": "mpika-zm106005092"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.196",
+      "lon": "31.798"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106005092010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mukungwa",
+      "en": "Mukungwa",
+      "slug": "mukungwa"
+    },
+    "code": {
+      "id": "ZM106005092010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106005092",
+      "level": 3,
+      "name": {
+        "local": "Mpika",
+        "en": "Mpika",
+        "slug": "mpika-zm106005092"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106005",
+        "level": 2,
+        "name": {
+          "local": "Mpika",
+          "en": "Mpika",
+          "slug": "mpika-zm106005"
+        }
+      },
+      {
+        "id": "ZM106005092",
+        "level": 3,
+        "name": {
+          "local": "Mpika",
+          "en": "Mpika",
+          "slug": "mpika-zm106005092"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.741",
+      "lon": "31.369"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106005092009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Musakanya",
+      "en": "Musakanya",
+      "slug": "musakanya"
+    },
+    "code": {
+      "id": "ZM106005092009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106005092",
+      "level": 3,
+      "name": {
+        "local": "Mpika",
+        "en": "Mpika",
+        "slug": "mpika-zm106005092"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106005",
+        "level": 2,
+        "name": {
+          "local": "Mpika",
+          "en": "Mpika",
+          "slug": "mpika-zm106005"
+        }
+      },
+      {
+        "id": "ZM106005092",
+        "level": 3,
+        "name": {
+          "local": "Mpika",
+          "en": "Mpika",
+          "slug": "mpika-zm106005092"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.813",
+      "lon": "31.442"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106005092012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mutamba",
+      "en": "Mutamba",
+      "slug": "mutamba"
+    },
+    "code": {
+      "id": "ZM106005092012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106005092",
+      "level": 3,
+      "name": {
+        "local": "Mpika",
+        "en": "Mpika",
+        "slug": "mpika-zm106005092"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106005",
+        "level": 2,
+        "name": {
+          "local": "Mpika",
+          "en": "Mpika",
+          "slug": "mpika-zm106005"
+        }
+      },
+      {
+        "id": "ZM106005092",
+        "level": 3,
+        "name": {
+          "local": "Mpika",
+          "en": "Mpika",
+          "slug": "mpika-zm106005092"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.465",
+      "lon": "31.401"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106005092002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mutekwe",
+      "en": "Mutekwe",
+      "slug": "mutekwe"
+    },
+    "code": {
+      "id": "ZM106005092002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106005092",
+      "level": 3,
+      "name": {
+        "local": "Mpika",
+        "en": "Mpika",
+        "slug": "mpika-zm106005092"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106005",
+        "level": 2,
+        "name": {
+          "local": "Mpika",
+          "en": "Mpika",
+          "slug": "mpika-zm106005"
+        }
+      },
+      {
+        "id": "ZM106005092",
+        "level": 3,
+        "name": {
+          "local": "Mpika",
+          "en": "Mpika",
+          "slug": "mpika-zm106005092"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.743",
+      "lon": "32.29"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106005092006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nachikufu",
+      "en": "Nachikufu",
+      "slug": "nachikufu"
+    },
+    "code": {
+      "id": "ZM106005092006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106005092",
+      "level": 3,
+      "name": {
+        "local": "Mpika",
+        "en": "Mpika",
+        "slug": "mpika-zm106005092"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106005",
+        "level": 2,
+        "name": {
+          "local": "Mpika",
+          "en": "Mpika",
+          "slug": "mpika-zm106005"
+        }
+      },
+      {
+        "id": "ZM106005092",
+        "level": 3,
+        "name": {
+          "local": "Mpika",
+          "en": "Mpika",
+          "slug": "mpika-zm106005092"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.166",
+      "lon": "31.338"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

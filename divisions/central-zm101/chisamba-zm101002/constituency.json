@@ -1,0 +1,58 @@
+[
+  {
+    "id": "ZM101002003",
+    "level": 3,
+    "level_name": {
+      "local": "Constituency",
+      "en": "Constituency"
+    },
+    "name": {
+      "local": "Chisamba",
+      "en": "Chisamba",
+      "slug": "chisamba-zm101002003"
+    },
+    "code": {
+      "id": "ZM101002003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101002",
+      "level": 2,
+      "name": {
+        "local": "Chisamba",
+        "en": "Chisamba",
+        "slug": "chisamba-zm101002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101002",
+        "level": 2,
+        "name": {
+          "local": "Chisamba",
+          "en": "Chisamba",
+          "slug": "chisamba-zm101002"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.772",
+      "lon": "28.459"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

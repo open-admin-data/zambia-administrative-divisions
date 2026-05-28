@@ -1,0 +1,56 @@
+{
+  "id": "ZM110005144",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Lukulu East",
+    "en": "Lukulu East",
+    "slug": "lukulu-east-zm110005144"
+  },
+  "code": {
+    "id": "ZM110005144",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM110005",
+    "level": 2,
+    "name": {
+      "local": "Lukulu",
+      "en": "Lukulu",
+      "slug": "lukulu-zm110005"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM110",
+      "level": 1,
+      "name": {
+        "local": "Western",
+        "en": "Western",
+        "slug": "western-zm110"
+      }
+    },
+    {
+      "id": "ZM110005",
+      "level": 2,
+      "name": {
+        "local": "Lukulu",
+        "en": "Lukulu",
+        "slug": "lukulu-zm110005"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 17
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-14.375",
+    "lon": "23.847"
+  },
+  "metadata": {},
+  "source": {}
+}

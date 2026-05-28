@@ -1,0 +1,632 @@
+[
+  {
+    "id": "ZM106008090001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chambeshi",
+      "en": "Chambeshi",
+      "slug": "chambeshi"
+    },
+    "code": {
+      "id": "ZM106008090001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106008090",
+      "level": 3,
+      "name": {
+        "local": "Kanchibiya",
+        "en": "Kanchibiya",
+        "slug": "kanchibiya-zm106008090"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106008",
+        "level": 2,
+        "name": {
+          "local": "Kanchibiya",
+          "en": "Kanchibiya",
+          "slug": "kanchibiya-zm106008"
+        }
+      },
+      {
+        "id": "ZM106008090",
+        "level": 3,
+        "name": {
+          "local": "Kanchibiya",
+          "en": "Kanchibiya",
+          "slug": "kanchibiya-zm106008090"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.097",
+      "lon": "30.981"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106008090006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chewe Shimfwamba",
+      "en": "Chewe Shimfwamba",
+      "slug": "chewe-shimfwamba"
+    },
+    "code": {
+      "id": "ZM106008090006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106008090",
+      "level": 3,
+      "name": {
+        "local": "Kanchibiya",
+        "en": "Kanchibiya",
+        "slug": "kanchibiya-zm106008090"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106008",
+        "level": 2,
+        "name": {
+          "local": "Kanchibiya",
+          "en": "Kanchibiya",
+          "slug": "kanchibiya-zm106008"
+        }
+      },
+      {
+        "id": "ZM106008090",
+        "level": 3,
+        "name": {
+          "local": "Kanchibiya",
+          "en": "Kanchibiya",
+          "slug": "kanchibiya-zm106008090"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.007",
+      "lon": "31.059"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106008090005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chibwa",
+      "en": "Chibwa",
+      "slug": "chibwa"
+    },
+    "code": {
+      "id": "ZM106008090005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106008090",
+      "level": 3,
+      "name": {
+        "local": "Kanchibiya",
+        "en": "Kanchibiya",
+        "slug": "kanchibiya-zm106008090"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106008",
+        "level": 2,
+        "name": {
+          "local": "Kanchibiya",
+          "en": "Kanchibiya",
+          "slug": "kanchibiya-zm106008"
+        }
+      },
+      {
+        "id": "ZM106008090",
+        "level": 3,
+        "name": {
+          "local": "Kanchibiya",
+          "en": "Kanchibiya",
+          "slug": "kanchibiya-zm106008090"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.788",
+      "lon": "31.17"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106008090007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chinama",
+      "en": "Chinama",
+      "slug": "chinama"
+    },
+    "code": {
+      "id": "ZM106008090007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106008090",
+      "level": 3,
+      "name": {
+        "local": "Kanchibiya",
+        "en": "Kanchibiya",
+        "slug": "kanchibiya-zm106008090"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106008",
+        "level": 2,
+        "name": {
+          "local": "Kanchibiya",
+          "en": "Kanchibiya",
+          "slug": "kanchibiya-zm106008"
+        }
+      },
+      {
+        "id": "ZM106008090",
+        "level": 3,
+        "name": {
+          "local": "Kanchibiya",
+          "en": "Kanchibiya",
+          "slug": "kanchibiya-zm106008090"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.829",
+      "lon": "30.67"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106008090004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lubaleshi",
+      "en": "Lubaleshi",
+      "slug": "lubaleshi"
+    },
+    "code": {
+      "id": "ZM106008090004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106008090",
+      "level": 3,
+      "name": {
+        "local": "Kanchibiya",
+        "en": "Kanchibiya",
+        "slug": "kanchibiya-zm106008090"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106008",
+        "level": 2,
+        "name": {
+          "local": "Kanchibiya",
+          "en": "Kanchibiya",
+          "slug": "kanchibiya-zm106008"
+        }
+      },
+      {
+        "id": "ZM106008090",
+        "level": 3,
+        "name": {
+          "local": "Kanchibiya",
+          "en": "Kanchibiya",
+          "slug": "kanchibiya-zm106008090"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.465",
+      "lon": "31"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106008090009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lulingila",
+      "en": "Lulingila",
+      "slug": "lulingila"
+    },
+    "code": {
+      "id": "ZM106008090009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106008090",
+      "level": 3,
+      "name": {
+        "local": "Kanchibiya",
+        "en": "Kanchibiya",
+        "slug": "kanchibiya-zm106008090"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106008",
+        "level": 2,
+        "name": {
+          "local": "Kanchibiya",
+          "en": "Kanchibiya",
+          "slug": "kanchibiya-zm106008"
+        }
+      },
+      {
+        "id": "ZM106008090",
+        "level": 3,
+        "name": {
+          "local": "Kanchibiya",
+          "en": "Kanchibiya",
+          "slug": "kanchibiya-zm106008090"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.449",
+      "lon": "30.609"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106008090002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mansha",
+      "en": "Mansha",
+      "slug": "mansha"
+    },
+    "code": {
+      "id": "ZM106008090002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106008090",
+      "level": 3,
+      "name": {
+        "local": "Kanchibiya",
+        "en": "Kanchibiya",
+        "slug": "kanchibiya-zm106008090"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106008",
+        "level": 2,
+        "name": {
+          "local": "Kanchibiya",
+          "en": "Kanchibiya",
+          "slug": "kanchibiya-zm106008"
+        }
+      },
+      {
+        "id": "ZM106008090",
+        "level": 3,
+        "name": {
+          "local": "Kanchibiya",
+          "en": "Kanchibiya",
+          "slug": "kanchibiya-zm106008090"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.098",
+      "lon": "31.241"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106008090010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbati",
+      "en": "Mbati",
+      "slug": "mbati"
+    },
+    "code": {
+      "id": "ZM106008090010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106008090",
+      "level": 3,
+      "name": {
+        "local": "Kanchibiya",
+        "en": "Kanchibiya",
+        "slug": "kanchibiya-zm106008090"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106008",
+        "level": 2,
+        "name": {
+          "local": "Kanchibiya",
+          "en": "Kanchibiya",
+          "slug": "kanchibiya-zm106008"
+        }
+      },
+      {
+        "id": "ZM106008090",
+        "level": 3,
+        "name": {
+          "local": "Kanchibiya",
+          "en": "Kanchibiya",
+          "slug": "kanchibiya-zm106008090"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.26",
+      "lon": "30.783"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106008090003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mumbubu",
+      "en": "Mumbubu",
+      "slug": "mumbubu"
+    },
+    "code": {
+      "id": "ZM106008090003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106008090",
+      "level": 3,
+      "name": {
+        "local": "Kanchibiya",
+        "en": "Kanchibiya",
+        "slug": "kanchibiya-zm106008090"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106008",
+        "level": 2,
+        "name": {
+          "local": "Kanchibiya",
+          "en": "Kanchibiya",
+          "slug": "kanchibiya-zm106008"
+        }
+      },
+      {
+        "id": "ZM106008090",
+        "level": 3,
+        "name": {
+          "local": "Kanchibiya",
+          "en": "Kanchibiya",
+          "slug": "kanchibiya-zm106008090"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.322",
+      "lon": "31.191"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106008090008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Munikashi",
+      "en": "Munikashi",
+      "slug": "munikashi"
+    },
+    "code": {
+      "id": "ZM106008090008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106008090",
+      "level": 3,
+      "name": {
+        "local": "Kanchibiya",
+        "en": "Kanchibiya",
+        "slug": "kanchibiya-zm106008090"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106008",
+        "level": 2,
+        "name": {
+          "local": "Kanchibiya",
+          "en": "Kanchibiya",
+          "slug": "kanchibiya-zm106008"
+        }
+      },
+      {
+        "id": "ZM106008090",
+        "level": 3,
+        "name": {
+          "local": "Kanchibiya",
+          "en": "Kanchibiya",
+          "slug": "kanchibiya-zm106008090"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.577",
+      "lon": "30.668"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

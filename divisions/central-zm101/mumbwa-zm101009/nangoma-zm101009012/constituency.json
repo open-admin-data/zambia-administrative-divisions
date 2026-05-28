@@ -1,0 +1,56 @@
+{
+  "id": "ZM101009012",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Nangoma",
+    "en": "Nangoma",
+    "slug": "nangoma-zm101009012"
+  },
+  "code": {
+    "id": "ZM101009012",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM101009",
+    "level": 2,
+    "name": {
+      "local": "Mumbwa",
+      "en": "Mumbwa",
+      "slug": "mumbwa-zm101009"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM101",
+      "level": 1,
+      "name": {
+        "local": "Central",
+        "en": "Central",
+        "slug": "central-zm101"
+      }
+    },
+    {
+      "id": "ZM101009",
+      "level": 2,
+      "name": {
+        "local": "Mumbwa",
+        "en": "Mumbwa",
+        "slug": "mumbwa-zm101009"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 9
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-15.315",
+    "lon": "27.304"
+  },
+  "metadata": {},
+  "source": {}
+}

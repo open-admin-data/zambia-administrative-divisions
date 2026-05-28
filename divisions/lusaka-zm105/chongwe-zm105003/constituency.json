@@ -1,0 +1,58 @@
+[
+  {
+    "id": "ZM105003073",
+    "level": 3,
+    "level_name": {
+      "local": "Constituency",
+      "en": "Constituency"
+    },
+    "name": {
+      "local": "Chongwe",
+      "en": "Chongwe",
+      "slug": "chongwe-zm105003073"
+    },
+    "code": {
+      "id": "ZM105003073",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105003",
+      "level": 2,
+      "name": {
+        "local": "Chongwe",
+        "en": "Chongwe",
+        "slug": "chongwe-zm105003"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105003",
+        "level": 2,
+        "name": {
+          "local": "Chongwe",
+          "en": "Chongwe",
+          "slug": "chongwe-zm105003"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 21
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.39",
+      "lon": "28.62"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

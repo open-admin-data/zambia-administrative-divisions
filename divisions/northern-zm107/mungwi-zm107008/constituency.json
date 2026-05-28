@@ -1,0 +1,58 @@
+[
+  {
+    "id": "ZM107008106",
+    "level": 3,
+    "level_name": {
+      "local": "Constituency",
+      "en": "Constituency"
+    },
+    "name": {
+      "local": "Malole",
+      "en": "Malole",
+      "slug": "malole-zm107008106"
+    },
+    "code": {
+      "id": "ZM107008106",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107008",
+      "level": 2,
+      "name": {
+        "local": "Mungwi",
+        "en": "Mungwi",
+        "slug": "mungwi-zm107008"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107008",
+        "level": 2,
+        "name": {
+          "local": "Mungwi",
+          "en": "Mungwi",
+          "slug": "mungwi-zm107008"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 15
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.992",
+      "lon": "31.684"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

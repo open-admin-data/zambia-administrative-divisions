@@ -1,0 +1,695 @@
+[
+  {
+    "id": "ZM110007147022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Imalyo",
+      "en": "Imalyo",
+      "slug": "imalyo"
+    },
+    "code": {
+      "id": "ZM110007147022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110007147",
+      "level": 3,
+      "name": {
+        "local": "Nalikwanda",
+        "en": "Nalikwanda",
+        "slug": "nalikwanda-zm110007147"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110007",
+        "level": 2,
+        "name": {
+          "local": "Mongu",
+          "en": "Mongu",
+          "slug": "mongu-zm110007"
+        }
+      },
+      {
+        "id": "ZM110007147",
+        "level": 3,
+        "name": {
+          "local": "Nalikwanda",
+          "en": "Nalikwanda",
+          "slug": "nalikwanda-zm110007147"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.388",
+      "lon": "23.746"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110007147025",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Litawa",
+      "en": "Litawa",
+      "slug": "litawa"
+    },
+    "code": {
+      "id": "ZM110007147025",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110007147",
+      "level": 3,
+      "name": {
+        "local": "Nalikwanda",
+        "en": "Nalikwanda",
+        "slug": "nalikwanda-zm110007147"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110007",
+        "level": 2,
+        "name": {
+          "local": "Mongu",
+          "en": "Mongu",
+          "slug": "mongu-zm110007"
+        }
+      },
+      {
+        "id": "ZM110007147",
+        "level": 3,
+        "name": {
+          "local": "Nalikwanda",
+          "en": "Nalikwanda",
+          "slug": "nalikwanda-zm110007147"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.652",
+      "lon": "23.6"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110007147018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Looma",
+      "en": "Looma",
+      "slug": "looma"
+    },
+    "code": {
+      "id": "ZM110007147018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110007147",
+      "level": 3,
+      "name": {
+        "local": "Nalikwanda",
+        "en": "Nalikwanda",
+        "slug": "nalikwanda-zm110007147"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110007",
+        "level": 2,
+        "name": {
+          "local": "Mongu",
+          "en": "Mongu",
+          "slug": "mongu-zm110007"
+        }
+      },
+      {
+        "id": "ZM110007147",
+        "level": 3,
+        "name": {
+          "local": "Nalikwanda",
+          "en": "Nalikwanda",
+          "slug": "nalikwanda-zm110007147"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.202",
+      "lon": "23.547"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110007147021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lukalanya",
+      "en": "Lukalanya",
+      "slug": "lukalanya"
+    },
+    "code": {
+      "id": "ZM110007147021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110007147",
+      "level": 3,
+      "name": {
+        "local": "Nalikwanda",
+        "en": "Nalikwanda",
+        "slug": "nalikwanda-zm110007147"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110007",
+        "level": 2,
+        "name": {
+          "local": "Mongu",
+          "en": "Mongu",
+          "slug": "mongu-zm110007"
+        }
+      },
+      {
+        "id": "ZM110007147",
+        "level": 3,
+        "name": {
+          "local": "Nalikwanda",
+          "en": "Nalikwanda",
+          "slug": "nalikwanda-zm110007147"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.27",
+      "lon": "23.68"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110007147027",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbekise",
+      "en": "Mbekise",
+      "slug": "mbekise"
+    },
+    "code": {
+      "id": "ZM110007147027",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110007147",
+      "level": 3,
+      "name": {
+        "local": "Nalikwanda",
+        "en": "Nalikwanda",
+        "slug": "nalikwanda-zm110007147"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110007",
+        "level": 2,
+        "name": {
+          "local": "Mongu",
+          "en": "Mongu",
+          "slug": "mongu-zm110007"
+        }
+      },
+      {
+        "id": "ZM110007147",
+        "level": 3,
+        "name": {
+          "local": "Nalikwanda",
+          "en": "Nalikwanda",
+          "slug": "nalikwanda-zm110007147"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.436",
+      "lon": "23.473"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110007147023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mutondo",
+      "en": "Mutondo",
+      "slug": "mutondo"
+    },
+    "code": {
+      "id": "ZM110007147023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110007147",
+      "level": 3,
+      "name": {
+        "local": "Nalikwanda",
+        "en": "Nalikwanda",
+        "slug": "nalikwanda-zm110007147"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110007",
+        "level": 2,
+        "name": {
+          "local": "Mongu",
+          "en": "Mongu",
+          "slug": "mongu-zm110007"
+        }
+      },
+      {
+        "id": "ZM110007147",
+        "level": 3,
+        "name": {
+          "local": "Nalikwanda",
+          "en": "Nalikwanda",
+          "slug": "nalikwanda-zm110007147"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.568",
+      "lon": "23.86"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110007147026",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nakanyaa",
+      "en": "Nakanyaa",
+      "slug": "nakanyaa"
+    },
+    "code": {
+      "id": "ZM110007147026",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110007147",
+      "level": 3,
+      "name": {
+        "local": "Nalikwanda",
+        "en": "Nalikwanda",
+        "slug": "nalikwanda-zm110007147"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110007",
+        "level": 2,
+        "name": {
+          "local": "Mongu",
+          "en": "Mongu",
+          "slug": "mongu-zm110007"
+        }
+      },
+      {
+        "id": "ZM110007147",
+        "level": 3,
+        "name": {
+          "local": "Nalikwanda",
+          "en": "Nalikwanda",
+          "slug": "nalikwanda-zm110007147"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.498",
+      "lon": "23.712"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110007147017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nakato",
+      "en": "Nakato",
+      "slug": "nakato"
+    },
+    "code": {
+      "id": "ZM110007147017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110007147",
+      "level": 3,
+      "name": {
+        "local": "Nalikwanda",
+        "en": "Nalikwanda",
+        "slug": "nalikwanda-zm110007147"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110007",
+        "level": 2,
+        "name": {
+          "local": "Mongu",
+          "en": "Mongu",
+          "slug": "mongu-zm110007"
+        }
+      },
+      {
+        "id": "ZM110007147",
+        "level": 3,
+        "name": {
+          "local": "Nalikwanda",
+          "en": "Nalikwanda",
+          "slug": "nalikwanda-zm110007147"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.307",
+      "lon": "23.375"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110007147019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nalwei",
+      "en": "Nalwei",
+      "slug": "nalwei"
+    },
+    "code": {
+      "id": "ZM110007147019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110007147",
+      "level": 3,
+      "name": {
+        "local": "Nalikwanda",
+        "en": "Nalikwanda",
+        "slug": "nalikwanda-zm110007147"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110007",
+        "level": 2,
+        "name": {
+          "local": "Mongu",
+          "en": "Mongu",
+          "slug": "mongu-zm110007"
+        }
+      },
+      {
+        "id": "ZM110007147",
+        "level": 3,
+        "name": {
+          "local": "Nalikwanda",
+          "en": "Nalikwanda",
+          "slug": "nalikwanda-zm110007147"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.142",
+      "lon": "23.847"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110007147024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Namengo",
+      "en": "Namengo",
+      "slug": "namengo"
+    },
+    "code": {
+      "id": "ZM110007147024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110007147",
+      "level": 3,
+      "name": {
+        "local": "Nalikwanda",
+        "en": "Nalikwanda",
+        "slug": "nalikwanda-zm110007147"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110007",
+        "level": 2,
+        "name": {
+          "local": "Mongu",
+          "en": "Mongu",
+          "slug": "mongu-zm110007"
+        }
+      },
+      {
+        "id": "ZM110007147",
+        "level": 3,
+        "name": {
+          "local": "Nalikwanda",
+          "en": "Nalikwanda",
+          "slug": "nalikwanda-zm110007147"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.725",
+      "lon": "23.757"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110007147020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Siyowe",
+      "en": "Siyowe",
+      "slug": "siyowe"
+    },
+    "code": {
+      "id": "ZM110007147020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110007147",
+      "level": 3,
+      "name": {
+        "local": "Nalikwanda",
+        "en": "Nalikwanda",
+        "slug": "nalikwanda-zm110007147"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110007",
+        "level": 2,
+        "name": {
+          "local": "Mongu",
+          "en": "Mongu",
+          "slug": "mongu-zm110007"
+        }
+      },
+      {
+        "id": "ZM110007147",
+        "level": 3,
+        "name": {
+          "local": "Nalikwanda",
+          "en": "Nalikwanda",
+          "slug": "nalikwanda-zm110007147"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.311",
+      "lon": "23.958"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "ZM107005101",
+    "level": 3,
+    "level_name": {
+      "local": "Constituency",
+      "en": "Constituency"
+    },
+    "name": {
+      "local": "Mbala",
+      "en": "Mbala",
+      "slug": "mbala-zm107005101"
+    },
+    "code": {
+      "id": "ZM107005101",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107005",
+      "level": 2,
+      "name": {
+        "local": "Mbala",
+        "en": "Mbala",
+        "slug": "mbala-zm107005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107005",
+        "level": 2,
+        "name": {
+          "local": "Mbala",
+          "en": "Mbala",
+          "slug": "mbala-zm107005"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.964",
+      "lon": "31.472"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

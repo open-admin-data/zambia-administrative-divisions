@@ -1,0 +1,48 @@
+{
+  "id": "ZM106007",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Shiwang'andu",
+    "en": "Shiwang'andu",
+    "slug": "shiwangandu-zm106007"
+  },
+  "code": {
+    "id": "ZM106007",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM106",
+    "level": 1,
+    "name": {
+      "local": "Muchinga",
+      "en": "Muchinga",
+      "slug": "muchinga-zm106"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM106",
+      "level": 1,
+      "name": {
+        "local": "Muchinga",
+        "en": "Muchinga",
+        "slug": "muchinga-zm106"
+      }
+    }
+  ],
+  "children_count": {
+    "constituency": 1,
+    "ward": 17
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-11.088",
+    "lon": "31.835"
+  },
+  "metadata": {},
+  "source": {}
+}

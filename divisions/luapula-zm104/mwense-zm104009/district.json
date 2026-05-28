@@ -1,0 +1,48 @@
+{
+  "id": "ZM104009",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Mwense",
+    "en": "Mwense",
+    "slug": "mwense-zm104009"
+  },
+  "code": {
+    "id": "ZM104009",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM104",
+    "level": 1,
+    "name": {
+      "local": "Luapula",
+      "en": "Luapula",
+      "slug": "luapula-zm104"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM104",
+      "level": 1,
+      "name": {
+        "local": "Luapula",
+        "en": "Luapula",
+        "slug": "luapula-zm104"
+      }
+    }
+  ],
+  "children_count": {
+    "constituency": 2,
+    "ward": 21
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-10.52",
+    "lon": "28.74"
+  },
+  "metadata": {},
+  "source": {}
+}

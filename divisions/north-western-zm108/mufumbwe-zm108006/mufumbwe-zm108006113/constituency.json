@@ -1,0 +1,56 @@
+{
+  "id": "ZM108006113",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Mufumbwe",
+    "en": "Mufumbwe",
+    "slug": "mufumbwe-zm108006113"
+  },
+  "code": {
+    "id": "ZM108006113",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM108006",
+    "level": 2,
+    "name": {
+      "local": "Mufumbwe",
+      "en": "Mufumbwe",
+      "slug": "mufumbwe-zm108006"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM108",
+      "level": 1,
+      "name": {
+        "local": "North-Western",
+        "en": "North-Western",
+        "slug": "north-western-zm108"
+      }
+    },
+    {
+      "id": "ZM108006",
+      "level": 2,
+      "name": {
+        "local": "Mufumbwe",
+        "en": "Mufumbwe",
+        "slug": "mufumbwe-zm108006"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 18
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-13.766",
+    "lon": "25.035"
+  },
+  "metadata": {},
+  "source": {}
+}

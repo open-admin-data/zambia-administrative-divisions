@@ -1,0 +1,821 @@
+[
+  {
+    "id": "ZM107004099009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chifwile",
+      "en": "Chifwile",
+      "slug": "chifwile"
+    },
+    "code": {
+      "id": "ZM107004099009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107004099",
+      "level": 3,
+      "name": {
+        "local": "Lubansenshi",
+        "en": "Lubansenshi",
+        "slug": "lubansenshi-zm107004099"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107004",
+        "level": 2,
+        "name": {
+          "local": "Luwingu",
+          "en": "Luwingu",
+          "slug": "luwingu-zm107004"
+        }
+      },
+      {
+        "id": "ZM107004099",
+        "level": 3,
+        "name": {
+          "local": "Lubansenshi",
+          "en": "Lubansenshi",
+          "slug": "lubansenshi-zm107004099"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.524",
+      "lon": "30.266"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107004099006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chulungoma",
+      "en": "Chulungoma",
+      "slug": "chulungoma"
+    },
+    "code": {
+      "id": "ZM107004099006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107004099",
+      "level": 3,
+      "name": {
+        "local": "Lubansenshi",
+        "en": "Lubansenshi",
+        "slug": "lubansenshi-zm107004099"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107004",
+        "level": 2,
+        "name": {
+          "local": "Luwingu",
+          "en": "Luwingu",
+          "slug": "luwingu-zm107004"
+        }
+      },
+      {
+        "id": "ZM107004099",
+        "level": 3,
+        "name": {
+          "local": "Lubansenshi",
+          "en": "Lubansenshi",
+          "slug": "lubansenshi-zm107004099"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.164",
+      "lon": "29.991"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107004099003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ipusukilo",
+      "en": "Ipusukilo",
+      "slug": "ipusukilo"
+    },
+    "code": {
+      "id": "ZM107004099003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107004099",
+      "level": 3,
+      "name": {
+        "local": "Lubansenshi",
+        "en": "Lubansenshi",
+        "slug": "lubansenshi-zm107004099"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107004",
+        "level": 2,
+        "name": {
+          "local": "Luwingu",
+          "en": "Luwingu",
+          "slug": "luwingu-zm107004"
+        }
+      },
+      {
+        "id": "ZM107004099",
+        "level": 3,
+        "name": {
+          "local": "Lubansenshi",
+          "en": "Lubansenshi",
+          "slug": "lubansenshi-zm107004099"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.367",
+      "lon": "29.955"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107004099013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Isangano",
+      "en": "Isangano",
+      "slug": "isangano"
+    },
+    "code": {
+      "id": "ZM107004099013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107004099",
+      "level": 3,
+      "name": {
+        "local": "Lubansenshi",
+        "en": "Lubansenshi",
+        "slug": "lubansenshi-zm107004099"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107004",
+        "level": 2,
+        "name": {
+          "local": "Luwingu",
+          "en": "Luwingu",
+          "slug": "luwingu-zm107004"
+        }
+      },
+      {
+        "id": "ZM107004099",
+        "level": 3,
+        "name": {
+          "local": "Lubansenshi",
+          "en": "Lubansenshi",
+          "slug": "lubansenshi-zm107004099"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.895",
+      "lon": "30.677"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107004099010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Isansa",
+      "en": "Isansa",
+      "slug": "isansa"
+    },
+    "code": {
+      "id": "ZM107004099010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107004099",
+      "level": 3,
+      "name": {
+        "local": "Lubansenshi",
+        "en": "Lubansenshi",
+        "slug": "lubansenshi-zm107004099"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107004",
+        "level": 2,
+        "name": {
+          "local": "Luwingu",
+          "en": "Luwingu",
+          "slug": "luwingu-zm107004"
+        }
+      },
+      {
+        "id": "ZM107004099",
+        "level": 3,
+        "name": {
+          "local": "Lubansenshi",
+          "en": "Lubansenshi",
+          "slug": "lubansenshi-zm107004099"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.68",
+      "lon": "30.149"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107004099004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Katopola",
+      "en": "Katopola",
+      "slug": "katopola"
+    },
+    "code": {
+      "id": "ZM107004099004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107004099",
+      "level": 3,
+      "name": {
+        "local": "Lubansenshi",
+        "en": "Lubansenshi",
+        "slug": "lubansenshi-zm107004099"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107004",
+        "level": 2,
+        "name": {
+          "local": "Luwingu",
+          "en": "Luwingu",
+          "slug": "luwingu-zm107004"
+        }
+      },
+      {
+        "id": "ZM107004099",
+        "level": 3,
+        "name": {
+          "local": "Lubansenshi",
+          "en": "Lubansenshi",
+          "slug": "lubansenshi-zm107004099"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.282",
+      "lon": "29.879"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107004099008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lukutu",
+      "en": "Lukutu",
+      "slug": "lukutu"
+    },
+    "code": {
+      "id": "ZM107004099008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107004099",
+      "level": 3,
+      "name": {
+        "local": "Lubansenshi",
+        "en": "Lubansenshi",
+        "slug": "lubansenshi-zm107004099"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107004",
+        "level": 2,
+        "name": {
+          "local": "Luwingu",
+          "en": "Luwingu",
+          "slug": "luwingu-zm107004"
+        }
+      },
+      {
+        "id": "ZM107004099",
+        "level": 3,
+        "name": {
+          "local": "Lubansenshi",
+          "en": "Lubansenshi",
+          "slug": "lubansenshi-zm107004099"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.55",
+      "lon": "30.449"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107004099012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lwata",
+      "en": "Lwata",
+      "slug": "lwata"
+    },
+    "code": {
+      "id": "ZM107004099012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107004099",
+      "level": 3,
+      "name": {
+        "local": "Lubansenshi",
+        "en": "Lubansenshi",
+        "slug": "lubansenshi-zm107004099"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107004",
+        "level": 2,
+        "name": {
+          "local": "Luwingu",
+          "en": "Luwingu",
+          "slug": "luwingu-zm107004"
+        }
+      },
+      {
+        "id": "ZM107004099",
+        "level": 3,
+        "name": {
+          "local": "Lubansenshi",
+          "en": "Lubansenshi",
+          "slug": "lubansenshi-zm107004099"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.707",
+      "lon": "30.505"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107004099007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Masonde",
+      "en": "Masonde",
+      "slug": "masonde"
+    },
+    "code": {
+      "id": "ZM107004099007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107004099",
+      "level": 3,
+      "name": {
+        "local": "Lubansenshi",
+        "en": "Lubansenshi",
+        "slug": "lubansenshi-zm107004099"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107004",
+        "level": 2,
+        "name": {
+          "local": "Luwingu",
+          "en": "Luwingu",
+          "slug": "luwingu-zm107004"
+        }
+      },
+      {
+        "id": "ZM107004099",
+        "level": 3,
+        "name": {
+          "local": "Lubansenshi",
+          "en": "Lubansenshi",
+          "slug": "lubansenshi-zm107004099"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.313",
+      "lon": "30.138"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107004099001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mushishe",
+      "en": "Mushishe",
+      "slug": "mushishe"
+    },
+    "code": {
+      "id": "ZM107004099001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107004099",
+      "level": 3,
+      "name": {
+        "local": "Lubansenshi",
+        "en": "Lubansenshi",
+        "slug": "lubansenshi-zm107004099"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107004",
+        "level": 2,
+        "name": {
+          "local": "Luwingu",
+          "en": "Luwingu",
+          "slug": "luwingu-zm107004"
+        }
+      },
+      {
+        "id": "ZM107004099",
+        "level": 3,
+        "name": {
+          "local": "Lubansenshi",
+          "en": "Lubansenshi",
+          "slug": "lubansenshi-zm107004099"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.487",
+      "lon": "30.07"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107004099011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mushitu-Wamboo",
+      "en": "Mushitu-Wamboo",
+      "slug": "mushitu-wamboo"
+    },
+    "code": {
+      "id": "ZM107004099011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107004099",
+      "level": 3,
+      "name": {
+        "local": "Lubansenshi",
+        "en": "Lubansenshi",
+        "slug": "lubansenshi-zm107004099"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107004",
+        "level": 2,
+        "name": {
+          "local": "Luwingu",
+          "en": "Luwingu",
+          "slug": "luwingu-zm107004"
+        }
+      },
+      {
+        "id": "ZM107004099",
+        "level": 3,
+        "name": {
+          "local": "Lubansenshi",
+          "en": "Lubansenshi",
+          "slug": "lubansenshi-zm107004099"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.701",
+      "lon": "30.301"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107004099002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwela Wamangu",
+      "en": "Mwela Wamangu",
+      "slug": "mwela-wamangu"
+    },
+    "code": {
+      "id": "ZM107004099002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107004099",
+      "level": 3,
+      "name": {
+        "local": "Lubansenshi",
+        "en": "Lubansenshi",
+        "slug": "lubansenshi-zm107004099"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107004",
+        "level": 2,
+        "name": {
+          "local": "Luwingu",
+          "en": "Luwingu",
+          "slug": "luwingu-zm107004"
+        }
+      },
+      {
+        "id": "ZM107004099",
+        "level": 3,
+        "name": {
+          "local": "Lubansenshi",
+          "en": "Lubansenshi",
+          "slug": "lubansenshi-zm107004099"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.533",
+      "lon": "29.898"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107004099005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Namukolo",
+      "en": "Namukolo",
+      "slug": "namukolo"
+    },
+    "code": {
+      "id": "ZM107004099005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107004099",
+      "level": 3,
+      "name": {
+        "local": "Lubansenshi",
+        "en": "Lubansenshi",
+        "slug": "lubansenshi-zm107004099"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107004",
+        "level": 2,
+        "name": {
+          "local": "Luwingu",
+          "en": "Luwingu",
+          "slug": "luwingu-zm107004"
+        }
+      },
+      {
+        "id": "ZM107004099",
+        "level": 3,
+        "name": {
+          "local": "Lubansenshi",
+          "en": "Lubansenshi",
+          "slug": "lubansenshi-zm107004099"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.265",
+      "lon": "29.974"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

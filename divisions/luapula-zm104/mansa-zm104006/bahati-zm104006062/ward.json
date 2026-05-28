@@ -1,0 +1,632 @@
+[
+  {
+    "id": "ZM104006062009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chipoka",
+      "en": "Chipoka",
+      "slug": "chipoka"
+    },
+    "code": {
+      "id": "ZM104006062009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104006062",
+      "level": 3,
+      "name": {
+        "local": "Bahati",
+        "en": "Bahati",
+        "slug": "bahati-zm104006062"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104006",
+        "level": 2,
+        "name": {
+          "local": "Mansa",
+          "en": "Mansa",
+          "slug": "mansa-zm104006"
+        }
+      },
+      {
+        "id": "ZM104006062",
+        "level": 3,
+        "name": {
+          "local": "Bahati",
+          "en": "Bahati",
+          "slug": "bahati-zm104006062"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.14",
+      "lon": "29.342"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104006062005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chofoshi",
+      "en": "Chofoshi",
+      "slug": "chofoshi"
+    },
+    "code": {
+      "id": "ZM104006062005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104006062",
+      "level": 3,
+      "name": {
+        "local": "Bahati",
+        "en": "Bahati",
+        "slug": "bahati-zm104006062"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104006",
+        "level": 2,
+        "name": {
+          "local": "Mansa",
+          "en": "Mansa",
+          "slug": "mansa-zm104006"
+        }
+      },
+      {
+        "id": "ZM104006062",
+        "level": 3,
+        "name": {
+          "local": "Bahati",
+          "en": "Bahati",
+          "slug": "bahati-zm104006062"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.187",
+      "lon": "28.814"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104006062002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kampemba",
+      "en": "Kampemba",
+      "slug": "kampemba"
+    },
+    "code": {
+      "id": "ZM104006062002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104006062",
+      "level": 3,
+      "name": {
+        "local": "Bahati",
+        "en": "Bahati",
+        "slug": "bahati-zm104006062"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104006",
+        "level": 2,
+        "name": {
+          "local": "Mansa",
+          "en": "Mansa",
+          "slug": "mansa-zm104006"
+        }
+      },
+      {
+        "id": "ZM104006062",
+        "level": 3,
+        "name": {
+          "local": "Bahati",
+          "en": "Bahati",
+          "slug": "bahati-zm104006062"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.754",
+      "lon": "28.959"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104006062004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kaole",
+      "en": "Kaole",
+      "slug": "kaole"
+    },
+    "code": {
+      "id": "ZM104006062004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104006062",
+      "level": 3,
+      "name": {
+        "local": "Bahati",
+        "en": "Bahati",
+        "slug": "bahati-zm104006062"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104006",
+        "level": 2,
+        "name": {
+          "local": "Mansa",
+          "en": "Mansa",
+          "slug": "mansa-zm104006"
+        }
+      },
+      {
+        "id": "ZM104006062",
+        "level": 3,
+        "name": {
+          "local": "Bahati",
+          "en": "Bahati",
+          "slug": "bahati-zm104006062"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.054",
+      "lon": "28.804"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104006062010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Katangashi",
+      "en": "Katangashi",
+      "slug": "katangashi"
+    },
+    "code": {
+      "id": "ZM104006062010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104006062",
+      "level": 3,
+      "name": {
+        "local": "Bahati",
+        "en": "Bahati",
+        "slug": "bahati-zm104006062"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104006",
+        "level": 2,
+        "name": {
+          "local": "Mansa",
+          "en": "Mansa",
+          "slug": "mansa-zm104006"
+        }
+      },
+      {
+        "id": "ZM104006062",
+        "level": 3,
+        "name": {
+          "local": "Bahati",
+          "en": "Bahati",
+          "slug": "bahati-zm104006062"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.304",
+      "lon": "29.5"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104006062007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mansa",
+      "en": "Mansa",
+      "slug": "mansa"
+    },
+    "code": {
+      "id": "ZM104006062007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104006062",
+      "level": 3,
+      "name": {
+        "local": "Bahati",
+        "en": "Bahati",
+        "slug": "bahati-zm104006062"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104006",
+        "level": 2,
+        "name": {
+          "local": "Mansa",
+          "en": "Mansa",
+          "slug": "mansa-zm104006"
+        }
+      },
+      {
+        "id": "ZM104006062",
+        "level": 3,
+        "name": {
+          "local": "Bahati",
+          "en": "Bahati",
+          "slug": "bahati-zm104006062"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.097",
+      "lon": "29.003"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104006062006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Misakalala",
+      "en": "Misakalala",
+      "slug": "misakalala"
+    },
+    "code": {
+      "id": "ZM104006062006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104006062",
+      "level": 3,
+      "name": {
+        "local": "Bahati",
+        "en": "Bahati",
+        "slug": "bahati-zm104006062"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104006",
+        "level": 2,
+        "name": {
+          "local": "Mansa",
+          "en": "Mansa",
+          "slug": "mansa-zm104006"
+        }
+      },
+      {
+        "id": "ZM104006062",
+        "level": 3,
+        "name": {
+          "local": "Bahati",
+          "en": "Bahati",
+          "slug": "bahati-zm104006062"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.985",
+      "lon": "29.025"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104006062003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mushipashi",
+      "en": "Mushipashi",
+      "slug": "mushipashi"
+    },
+    "code": {
+      "id": "ZM104006062003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104006062",
+      "level": 3,
+      "name": {
+        "local": "Bahati",
+        "en": "Bahati",
+        "slug": "bahati-zm104006062"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104006",
+        "level": 2,
+        "name": {
+          "local": "Mansa",
+          "en": "Mansa",
+          "slug": "mansa-zm104006"
+        }
+      },
+      {
+        "id": "ZM104006062",
+        "level": 3,
+        "name": {
+          "local": "Bahati",
+          "en": "Bahati",
+          "slug": "bahati-zm104006062"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.077",
+      "lon": "28.631"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104006062001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mutuna",
+      "en": "Mutuna",
+      "slug": "mutuna"
+    },
+    "code": {
+      "id": "ZM104006062001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104006062",
+      "level": 3,
+      "name": {
+        "local": "Bahati",
+        "en": "Bahati",
+        "slug": "bahati-zm104006062"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104006",
+        "level": 2,
+        "name": {
+          "local": "Mansa",
+          "en": "Mansa",
+          "slug": "mansa-zm104006"
+        }
+      },
+      {
+        "id": "ZM104006062",
+        "level": 3,
+        "name": {
+          "local": "Bahati",
+          "en": "Bahati",
+          "slug": "bahati-zm104006062"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.826",
+      "lon": "28.843"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104006062008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Myulu",
+      "en": "Myulu",
+      "slug": "myulu"
+    },
+    "code": {
+      "id": "ZM104006062008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104006062",
+      "level": 3,
+      "name": {
+        "local": "Bahati",
+        "en": "Bahati",
+        "slug": "bahati-zm104006062"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104006",
+        "level": 2,
+        "name": {
+          "local": "Mansa",
+          "en": "Mansa",
+          "slug": "mansa-zm104006"
+        }
+      },
+      {
+        "id": "ZM104006062",
+        "level": 3,
+        "name": {
+          "local": "Bahati",
+          "en": "Bahati",
+          "slug": "bahati-zm104006062"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.104",
+      "lon": "29.152"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

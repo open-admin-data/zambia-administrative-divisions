@@ -1,0 +1,1325 @@
+[
+  {
+    "id": "ZM105003073014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chainda",
+      "en": "Chainda",
+      "slug": "chainda"
+    },
+    "code": {
+      "id": "ZM105003073014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105003073",
+      "level": 3,
+      "name": {
+        "local": "Chongwe",
+        "en": "Chongwe",
+        "slug": "chongwe-zm105003073"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105003",
+        "level": 2,
+        "name": {
+          "local": "Chongwe",
+          "en": "Chongwe",
+          "slug": "chongwe-zm105003"
+        }
+      },
+      {
+        "id": "ZM105003073",
+        "level": 3,
+        "name": {
+          "local": "Chongwe",
+          "en": "Chongwe",
+          "slug": "chongwe-zm105003073"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.339",
+      "lon": "28.577"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105003073012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chalimbana",
+      "en": "Chalimbana",
+      "slug": "chalimbana"
+    },
+    "code": {
+      "id": "ZM105003073012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105003073",
+      "level": 3,
+      "name": {
+        "local": "Chongwe",
+        "en": "Chongwe",
+        "slug": "chongwe-zm105003073"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105003",
+        "level": 2,
+        "name": {
+          "local": "Chongwe",
+          "en": "Chongwe",
+          "slug": "chongwe-zm105003"
+        }
+      },
+      {
+        "id": "ZM105003073",
+        "level": 3,
+        "name": {
+          "local": "Chongwe",
+          "en": "Chongwe",
+          "slug": "chongwe-zm105003073"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.404",
+      "lon": "28.696"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105003073003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chinkuli",
+      "en": "Chinkuli",
+      "slug": "chinkuli"
+    },
+    "code": {
+      "id": "ZM105003073003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105003073",
+      "level": 3,
+      "name": {
+        "local": "Chongwe",
+        "en": "Chongwe",
+        "slug": "chongwe-zm105003073"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105003",
+        "level": 2,
+        "name": {
+          "local": "Chongwe",
+          "en": "Chongwe",
+          "slug": "chongwe-zm105003"
+        }
+      },
+      {
+        "id": "ZM105003073",
+        "level": 3,
+        "name": {
+          "local": "Chongwe",
+          "en": "Chongwe",
+          "slug": "chongwe-zm105003073"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.273",
+      "lon": "28.547"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105003073013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chongwe",
+      "en": "Chongwe",
+      "slug": "chongwe"
+    },
+    "code": {
+      "id": "ZM105003073013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105003073",
+      "level": 3,
+      "name": {
+        "local": "Chongwe",
+        "en": "Chongwe",
+        "slug": "chongwe-zm105003073"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105003",
+        "level": 2,
+        "name": {
+          "local": "Chongwe",
+          "en": "Chongwe",
+          "slug": "chongwe-zm105003"
+        }
+      },
+      {
+        "id": "ZM105003073",
+        "level": 3,
+        "name": {
+          "local": "Chongwe",
+          "en": "Chongwe",
+          "slug": "chongwe-zm105003073"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.338",
+      "lon": "28.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105003073009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kanakantapa",
+      "en": "Kanakantapa",
+      "slug": "kanakantapa"
+    },
+    "code": {
+      "id": "ZM105003073009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105003073",
+      "level": 3,
+      "name": {
+        "local": "Chongwe",
+        "en": "Chongwe",
+        "slug": "chongwe-zm105003073"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105003",
+        "level": 2,
+        "name": {
+          "local": "Chongwe",
+          "en": "Chongwe",
+          "slug": "chongwe-zm105003"
+        }
+      },
+      {
+        "id": "ZM105003073",
+        "level": 3,
+        "name": {
+          "local": "Chongwe",
+          "en": "Chongwe",
+          "slug": "chongwe-zm105003073"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.243",
+      "lon": "28.615"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105003073010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kapete",
+      "en": "Kapete",
+      "slug": "kapete"
+    },
+    "code": {
+      "id": "ZM105003073010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105003073",
+      "level": 3,
+      "name": {
+        "local": "Chongwe",
+        "en": "Chongwe",
+        "slug": "chongwe-zm105003073"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105003",
+        "level": 2,
+        "name": {
+          "local": "Chongwe",
+          "en": "Chongwe",
+          "slug": "chongwe-zm105003"
+        }
+      },
+      {
+        "id": "ZM105003073",
+        "level": 3,
+        "name": {
+          "local": "Chongwe",
+          "en": "Chongwe",
+          "slug": "chongwe-zm105003073"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.246",
+      "lon": "28.733"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105003073008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kapwayambale",
+      "en": "Kapwayambale",
+      "slug": "kapwayambale"
+    },
+    "code": {
+      "id": "ZM105003073008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105003073",
+      "level": 3,
+      "name": {
+        "local": "Chongwe",
+        "en": "Chongwe",
+        "slug": "chongwe-zm105003073"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105003",
+        "level": 2,
+        "name": {
+          "local": "Chongwe",
+          "en": "Chongwe",
+          "slug": "chongwe-zm105003"
+        }
+      },
+      {
+        "id": "ZM105003073",
+        "level": 3,
+        "name": {
+          "local": "Chongwe",
+          "en": "Chongwe",
+          "slug": "chongwe-zm105003073"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.224",
+      "lon": "28.349"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105003073001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kasenga",
+      "en": "Kasenga",
+      "slug": "kasenga"
+    },
+    "code": {
+      "id": "ZM105003073001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105003073",
+      "level": 3,
+      "name": {
+        "local": "Chongwe",
+        "en": "Chongwe",
+        "slug": "chongwe-zm105003073"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105003",
+        "level": 2,
+        "name": {
+          "local": "Chongwe",
+          "en": "Chongwe",
+          "slug": "chongwe-zm105003"
+        }
+      },
+      {
+        "id": "ZM105003073",
+        "level": 3,
+        "name": {
+          "local": "Chongwe",
+          "en": "Chongwe",
+          "slug": "chongwe-zm105003073"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.19",
+      "lon": "28.496"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105003073002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kasisi",
+      "en": "Kasisi",
+      "slug": "kasisi"
+    },
+    "code": {
+      "id": "ZM105003073002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105003073",
+      "level": 3,
+      "name": {
+        "local": "Chongwe",
+        "en": "Chongwe",
+        "slug": "chongwe-zm105003073"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105003",
+        "level": 2,
+        "name": {
+          "local": "Chongwe",
+          "en": "Chongwe",
+          "slug": "chongwe-zm105003"
+        }
+      },
+      {
+        "id": "ZM105003073",
+        "level": 3,
+        "name": {
+          "local": "Chongwe",
+          "en": "Chongwe",
+          "slug": "chongwe-zm105003073"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.277",
+      "lon": "28.471"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105003073018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Katoba",
+      "en": "Katoba",
+      "slug": "katoba"
+    },
+    "code": {
+      "id": "ZM105003073018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105003073",
+      "level": 3,
+      "name": {
+        "local": "Chongwe",
+        "en": "Chongwe",
+        "slug": "chongwe-zm105003073"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105003",
+        "level": 2,
+        "name": {
+          "local": "Chongwe",
+          "en": "Chongwe",
+          "slug": "chongwe-zm105003"
+        }
+      },
+      {
+        "id": "ZM105003073",
+        "level": 3,
+        "name": {
+          "local": "Chongwe",
+          "en": "Chongwe",
+          "slug": "chongwe-zm105003073"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.583",
+      "lon": "28.712"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105003073017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lwimba",
+      "en": "Lwimba",
+      "slug": "lwimba"
+    },
+    "code": {
+      "id": "ZM105003073017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105003073",
+      "level": 3,
+      "name": {
+        "local": "Chongwe",
+        "en": "Chongwe",
+        "slug": "chongwe-zm105003073"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105003",
+        "level": 2,
+        "name": {
+          "local": "Chongwe",
+          "en": "Chongwe",
+          "slug": "chongwe-zm105003"
+        }
+      },
+      {
+        "id": "ZM105003073",
+        "level": 3,
+        "name": {
+          "local": "Chongwe",
+          "en": "Chongwe",
+          "slug": "chongwe-zm105003073"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.554",
+      "lon": "28.824"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105003073006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Madido",
+      "en": "Madido",
+      "slug": "madido"
+    },
+    "code": {
+      "id": "ZM105003073006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105003073",
+      "level": 3,
+      "name": {
+        "local": "Chongwe",
+        "en": "Chongwe",
+        "slug": "chongwe-zm105003073"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105003",
+        "level": 2,
+        "name": {
+          "local": "Chongwe",
+          "en": "Chongwe",
+          "slug": "chongwe-zm105003"
+        }
+      },
+      {
+        "id": "ZM105003073",
+        "level": 3,
+        "name": {
+          "local": "Chongwe",
+          "en": "Chongwe",
+          "slug": "chongwe-zm105003073"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.316",
+      "lon": "28.409"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105003073015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Manyika",
+      "en": "Manyika",
+      "slug": "manyika"
+    },
+    "code": {
+      "id": "ZM105003073015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105003073",
+      "level": 3,
+      "name": {
+        "local": "Chongwe",
+        "en": "Chongwe",
+        "slug": "chongwe-zm105003073"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105003",
+        "level": 2,
+        "name": {
+          "local": "Chongwe",
+          "en": "Chongwe",
+          "slug": "chongwe-zm105003"
+        }
+      },
+      {
+        "id": "ZM105003073",
+        "level": 3,
+        "name": {
+          "local": "Chongwe",
+          "en": "Chongwe",
+          "slug": "chongwe-zm105003073"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.421",
+      "lon": "28.804"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105003073011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mulenje",
+      "en": "Mulenje",
+      "slug": "mulenje"
+    },
+    "code": {
+      "id": "ZM105003073011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105003073",
+      "level": 3,
+      "name": {
+        "local": "Chongwe",
+        "en": "Chongwe",
+        "slug": "chongwe-zm105003073"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105003",
+        "level": 2,
+        "name": {
+          "local": "Chongwe",
+          "en": "Chongwe",
+          "slug": "chongwe-zm105003"
+        }
+      },
+      {
+        "id": "ZM105003073",
+        "level": 3,
+        "name": {
+          "local": "Chongwe",
+          "en": "Chongwe",
+          "slug": "chongwe-zm105003073"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.318",
+      "lon": "28.749"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105003073016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwalumina",
+      "en": "Mwalumina",
+      "slug": "mwalumina"
+    },
+    "code": {
+      "id": "ZM105003073016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105003073",
+      "level": 3,
+      "name": {
+        "local": "Chongwe",
+        "en": "Chongwe",
+        "slug": "chongwe-zm105003073"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105003",
+        "level": 2,
+        "name": {
+          "local": "Chongwe",
+          "en": "Chongwe",
+          "slug": "chongwe-zm105003"
+        }
+      },
+      {
+        "id": "ZM105003073",
+        "level": 3,
+        "name": {
+          "local": "Chongwe",
+          "en": "Chongwe",
+          "slug": "chongwe-zm105003073"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.494",
+      "lon": "28.91"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105003073020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nakatindi",
+      "en": "Nakatindi",
+      "slug": "nakatindi"
+    },
+    "code": {
+      "id": "ZM105003073020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105003073",
+      "level": 3,
+      "name": {
+        "local": "Chongwe",
+        "en": "Chongwe",
+        "slug": "chongwe-zm105003073"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105003",
+        "level": 2,
+        "name": {
+          "local": "Chongwe",
+          "en": "Chongwe",
+          "slug": "chongwe-zm105003"
+        }
+      },
+      {
+        "id": "ZM105003073",
+        "level": 3,
+        "name": {
+          "local": "Chongwe",
+          "en": "Chongwe",
+          "slug": "chongwe-zm105003073"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.483",
+      "lon": "28.636"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105003073021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nchute",
+      "en": "Nchute",
+      "slug": "nchute"
+    },
+    "code": {
+      "id": "ZM105003073021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105003073",
+      "level": 3,
+      "name": {
+        "local": "Chongwe",
+        "en": "Chongwe",
+        "slug": "chongwe-zm105003073"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105003",
+        "level": 2,
+        "name": {
+          "local": "Chongwe",
+          "en": "Chongwe",
+          "slug": "chongwe-zm105003"
+        }
+      },
+      {
+        "id": "ZM105003073",
+        "level": 3,
+        "name": {
+          "local": "Chongwe",
+          "en": "Chongwe",
+          "slug": "chongwe-zm105003073"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.47",
+      "lon": "28.725"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105003073007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ngwerere",
+      "en": "Ngwerere",
+      "slug": "ngwerere"
+    },
+    "code": {
+      "id": "ZM105003073007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105003073",
+      "level": 3,
+      "name": {
+        "local": "Chongwe",
+        "en": "Chongwe",
+        "slug": "chongwe-zm105003073"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105003",
+        "level": 2,
+        "name": {
+          "local": "Chongwe",
+          "en": "Chongwe",
+          "slug": "chongwe-zm105003"
+        }
+      },
+      {
+        "id": "ZM105003073",
+        "level": 3,
+        "name": {
+          "local": "Chongwe",
+          "en": "Chongwe",
+          "slug": "chongwe-zm105003073"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.269",
+      "lon": "28.388"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105003073019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Njolwe",
+      "en": "Njolwe",
+      "slug": "njolwe"
+    },
+    "code": {
+      "id": "ZM105003073019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105003073",
+      "level": 3,
+      "name": {
+        "local": "Chongwe",
+        "en": "Chongwe",
+        "slug": "chongwe-zm105003073"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105003",
+        "level": 2,
+        "name": {
+          "local": "Chongwe",
+          "en": "Chongwe",
+          "slug": "chongwe-zm105003"
+        }
+      },
+      {
+        "id": "ZM105003073",
+        "level": 3,
+        "name": {
+          "local": "Chongwe",
+          "en": "Chongwe",
+          "slug": "chongwe-zm105003073"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.53",
+      "lon": "28.542"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105003073004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ntandabale",
+      "en": "Ntandabale",
+      "slug": "ntandabale"
+    },
+    "code": {
+      "id": "ZM105003073004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105003073",
+      "level": 3,
+      "name": {
+        "local": "Chongwe",
+        "en": "Chongwe",
+        "slug": "chongwe-zm105003073"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105003",
+        "level": 2,
+        "name": {
+          "local": "Chongwe",
+          "en": "Chongwe",
+          "slug": "chongwe-zm105003"
+        }
+      },
+      {
+        "id": "ZM105003073",
+        "level": 3,
+        "name": {
+          "local": "Chongwe",
+          "en": "Chongwe",
+          "slug": "chongwe-zm105003073"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.352",
+      "lon": "28.498"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105003073005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Palabana",
+      "en": "Palabana",
+      "slug": "palabana"
+    },
+    "code": {
+      "id": "ZM105003073005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105003073",
+      "level": 3,
+      "name": {
+        "local": "Chongwe",
+        "en": "Chongwe",
+        "slug": "chongwe-zm105003073"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105003",
+        "level": 2,
+        "name": {
+          "local": "Chongwe",
+          "en": "Chongwe",
+          "slug": "chongwe-zm105003"
+        }
+      },
+      {
+        "id": "ZM105003073",
+        "level": 3,
+        "name": {
+          "local": "Chongwe",
+          "en": "Chongwe",
+          "slug": "chongwe-zm105003073"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.438",
+      "lon": "28.518"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

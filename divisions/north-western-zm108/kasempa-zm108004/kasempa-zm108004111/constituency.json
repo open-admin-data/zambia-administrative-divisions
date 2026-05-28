@@ -1,0 +1,56 @@
+{
+  "id": "ZM108004111",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Kasempa",
+    "en": "Kasempa",
+    "slug": "kasempa-zm108004111"
+  },
+  "code": {
+    "id": "ZM108004111",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM108004",
+    "level": 2,
+    "name": {
+      "local": "Kasempa",
+      "en": "Kasempa",
+      "slug": "kasempa-zm108004"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM108",
+      "level": 1,
+      "name": {
+        "local": "North-Western",
+        "en": "North-Western",
+        "slug": "north-western-zm108"
+      }
+    },
+    {
+      "id": "ZM108004",
+      "level": 2,
+      "name": {
+        "local": "Kasempa",
+        "en": "Kasempa",
+        "slug": "kasempa-zm108004"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 24
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-13.795",
+    "lon": "26.257"
+  },
+  "metadata": {},
+  "source": {}
+}

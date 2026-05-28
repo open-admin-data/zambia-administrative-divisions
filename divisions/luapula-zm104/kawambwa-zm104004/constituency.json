@@ -1,0 +1,114 @@
+[
+  {
+    "id": "ZM104004059",
+    "level": 3,
+    "level_name": {
+      "local": "Constituency",
+      "en": "Constituency"
+    },
+    "name": {
+      "local": "Kawambwa",
+      "en": "Kawambwa",
+      "slug": "kawambwa-zm104004059"
+    },
+    "code": {
+      "id": "ZM104004059",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104004",
+      "level": 2,
+      "name": {
+        "local": "Kawambwa",
+        "en": "Kawambwa",
+        "slug": "kawambwa-zm104004"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104004",
+        "level": 2,
+        "name": {
+          "local": "Kawambwa",
+          "en": "Kawambwa",
+          "slug": "kawambwa-zm104004"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.673",
+      "lon": "29.123"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104004060",
+    "level": 3,
+    "level_name": {
+      "local": "Constituency",
+      "en": "Constituency"
+    },
+    "name": {
+      "local": "Pambashe",
+      "en": "Pambashe",
+      "slug": "pambashe-zm104004060"
+    },
+    "code": {
+      "id": "ZM104004060",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104004",
+      "level": 2,
+      "name": {
+        "local": "Kawambwa",
+        "en": "Kawambwa",
+        "slug": "kawambwa-zm104004"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104004",
+        "level": 2,
+        "name": {
+          "local": "Kawambwa",
+          "en": "Kawambwa",
+          "slug": "kawambwa-zm104004"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.916",
+      "lon": "29.616"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

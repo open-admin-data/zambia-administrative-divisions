@@ -1,0 +1,569 @@
+[
+  {
+    "id": "ZM101009012016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chisalu",
+      "en": "Chisalu",
+      "slug": "chisalu"
+    },
+    "code": {
+      "id": "ZM101009012016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101009012",
+      "level": 3,
+      "name": {
+        "local": "Nangoma",
+        "en": "Nangoma",
+        "slug": "nangoma-zm101009012"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101009",
+        "level": 2,
+        "name": {
+          "local": "Mumbwa",
+          "en": "Mumbwa",
+          "slug": "mumbwa-zm101009"
+        }
+      },
+      {
+        "id": "ZM101009012",
+        "level": 3,
+        "name": {
+          "local": "Nangoma",
+          "en": "Nangoma",
+          "slug": "nangoma-zm101009012"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.256",
+      "lon": "27.469"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101009012018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Choma",
+      "en": "Choma",
+      "slug": "choma"
+    },
+    "code": {
+      "id": "ZM101009012018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101009012",
+      "level": 3,
+      "name": {
+        "local": "Nangoma",
+        "en": "Nangoma",
+        "slug": "nangoma-zm101009012"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101009",
+        "level": 2,
+        "name": {
+          "local": "Mumbwa",
+          "en": "Mumbwa",
+          "slug": "mumbwa-zm101009"
+        }
+      },
+      {
+        "id": "ZM101009012",
+        "level": 3,
+        "name": {
+          "local": "Nangoma",
+          "en": "Nangoma",
+          "slug": "nangoma-zm101009012"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.466",
+      "lon": "27.356"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101009012017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Keezwa",
+      "en": "Keezwa",
+      "slug": "keezwa"
+    },
+    "code": {
+      "id": "ZM101009012017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101009012",
+      "level": 3,
+      "name": {
+        "local": "Nangoma",
+        "en": "Nangoma",
+        "slug": "nangoma-zm101009012"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101009",
+        "level": 2,
+        "name": {
+          "local": "Mumbwa",
+          "en": "Mumbwa",
+          "slug": "mumbwa-zm101009"
+        }
+      },
+      {
+        "id": "ZM101009012",
+        "level": 3,
+        "name": {
+          "local": "Nangoma",
+          "en": "Nangoma",
+          "slug": "nangoma-zm101009012"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.403",
+      "lon": "27.399"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101009012014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Matala",
+      "en": "Matala",
+      "slug": "matala"
+    },
+    "code": {
+      "id": "ZM101009012014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101009012",
+      "level": 3,
+      "name": {
+        "local": "Nangoma",
+        "en": "Nangoma",
+        "slug": "nangoma-zm101009012"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101009",
+        "level": 2,
+        "name": {
+          "local": "Mumbwa",
+          "en": "Mumbwa",
+          "slug": "mumbwa-zm101009"
+        }
+      },
+      {
+        "id": "ZM101009012",
+        "level": 3,
+        "name": {
+          "local": "Nangoma",
+          "en": "Nangoma",
+          "slug": "nangoma-zm101009012"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.088",
+      "lon": "27.263"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101009012021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Myooye",
+      "en": "Myooye",
+      "slug": "myooye"
+    },
+    "code": {
+      "id": "ZM101009012021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101009012",
+      "level": 3,
+      "name": {
+        "local": "Nangoma",
+        "en": "Nangoma",
+        "slug": "nangoma-zm101009012"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101009",
+        "level": 2,
+        "name": {
+          "local": "Mumbwa",
+          "en": "Mumbwa",
+          "slug": "mumbwa-zm101009"
+        }
+      },
+      {
+        "id": "ZM101009012",
+        "level": 3,
+        "name": {
+          "local": "Nangoma",
+          "en": "Nangoma",
+          "slug": "nangoma-zm101009012"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.229",
+      "lon": "27.311"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101009012013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nakasaka",
+      "en": "Nakasaka",
+      "slug": "nakasaka"
+    },
+    "code": {
+      "id": "ZM101009012013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101009012",
+      "level": 3,
+      "name": {
+        "local": "Nangoma",
+        "en": "Nangoma",
+        "slug": "nangoma-zm101009012"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101009",
+        "level": 2,
+        "name": {
+          "local": "Mumbwa",
+          "en": "Mumbwa",
+          "slug": "mumbwa-zm101009"
+        }
+      },
+      {
+        "id": "ZM101009012",
+        "level": 3,
+        "name": {
+          "local": "Nangoma",
+          "en": "Nangoma",
+          "slug": "nangoma-zm101009012"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.016",
+      "lon": "27.215"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101009012019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nalubanda",
+      "en": "Nalubanda",
+      "slug": "nalubanda"
+    },
+    "code": {
+      "id": "ZM101009012019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101009012",
+      "level": 3,
+      "name": {
+        "local": "Nangoma",
+        "en": "Nangoma",
+        "slug": "nangoma-zm101009012"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101009",
+        "level": 2,
+        "name": {
+          "local": "Mumbwa",
+          "en": "Mumbwa",
+          "slug": "mumbwa-zm101009"
+        }
+      },
+      {
+        "id": "ZM101009012",
+        "level": 3,
+        "name": {
+          "local": "Nangoma",
+          "en": "Nangoma",
+          "slug": "nangoma-zm101009012"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.509",
+      "lon": "27.281"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101009012015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nangoma",
+      "en": "Nangoma",
+      "slug": "nangoma"
+    },
+    "code": {
+      "id": "ZM101009012015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101009012",
+      "level": 3,
+      "name": {
+        "local": "Nangoma",
+        "en": "Nangoma",
+        "slug": "nangoma-zm101009012"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101009",
+        "level": 2,
+        "name": {
+          "local": "Mumbwa",
+          "en": "Mumbwa",
+          "slug": "mumbwa-zm101009"
+        }
+      },
+      {
+        "id": "ZM101009012",
+        "level": 3,
+        "name": {
+          "local": "Nangoma",
+          "en": "Nangoma",
+          "slug": "nangoma-zm101009012"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.037",
+      "lon": "27.397"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101009012020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Shichanzu",
+      "en": "Shichanzu",
+      "slug": "shichanzu"
+    },
+    "code": {
+      "id": "ZM101009012020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101009012",
+      "level": 3,
+      "name": {
+        "local": "Nangoma",
+        "en": "Nangoma",
+        "slug": "nangoma-zm101009012"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101009",
+        "level": 2,
+        "name": {
+          "local": "Mumbwa",
+          "en": "Mumbwa",
+          "slug": "mumbwa-zm101009"
+        }
+      },
+      {
+        "id": "ZM101009012",
+        "level": 3,
+        "name": {
+          "local": "Nangoma",
+          "en": "Nangoma",
+          "slug": "nangoma-zm101009012"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.275",
+      "lon": "27.175"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

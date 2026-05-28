@@ -1,0 +1,48 @@
+{
+  "id": "ZM107010",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Senga Hill",
+    "en": "Senga Hill",
+    "slug": "senga-hill-zm107010"
+  },
+  "code": {
+    "id": "ZM107010",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM107",
+    "level": 1,
+    "name": {
+      "local": "Northern",
+      "en": "Northern",
+      "slug": "northern-zm107"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM107",
+      "level": 1,
+      "name": {
+        "local": "Northern",
+        "en": "Northern",
+        "slug": "northern-zm107"
+      }
+    }
+  ],
+  "children_count": {
+    "constituency": 1,
+    "ward": 10
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-9.277",
+    "lon": "31.826"
+  },
+  "metadata": {},
+  "source": {}
+}

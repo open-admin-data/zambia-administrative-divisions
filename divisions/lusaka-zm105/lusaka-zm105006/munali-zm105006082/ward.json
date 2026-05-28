@@ -1,0 +1,380 @@
+[
+  {
+    "id": "ZM105006082036",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chainda",
+      "en": "Chainda",
+      "slug": "chainda"
+    },
+    "code": {
+      "id": "ZM105006082036",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105006082",
+      "level": 3,
+      "name": {
+        "local": "Munali",
+        "en": "Munali",
+        "slug": "munali-zm105006082"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105006",
+        "level": 2,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105006"
+        }
+      },
+      {
+        "id": "ZM105006082",
+        "level": 3,
+        "name": {
+          "local": "Munali",
+          "en": "Munali",
+          "slug": "munali-zm105006082"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.384",
+      "lon": "28.4"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105006082035",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chakunkula",
+      "en": "Chakunkula",
+      "slug": "chakunkula"
+    },
+    "code": {
+      "id": "ZM105006082035",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105006082",
+      "level": 3,
+      "name": {
+        "local": "Munali",
+        "en": "Munali",
+        "slug": "munali-zm105006082"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105006",
+        "level": 2,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105006"
+        }
+      },
+      {
+        "id": "ZM105006082",
+        "level": 3,
+        "name": {
+          "local": "Munali",
+          "en": "Munali",
+          "slug": "munali-zm105006082"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.369",
+      "lon": "28.386"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105006082037",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kalikiliki",
+      "en": "Kalikiliki",
+      "slug": "kalikiliki"
+    },
+    "code": {
+      "id": "ZM105006082037",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105006082",
+      "level": 3,
+      "name": {
+        "local": "Munali",
+        "en": "Munali",
+        "slug": "munali-zm105006082"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105006",
+        "level": 2,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105006"
+        }
+      },
+      {
+        "id": "ZM105006082",
+        "level": 3,
+        "name": {
+          "local": "Munali",
+          "en": "Munali",
+          "slug": "munali-zm105006082"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.394",
+      "lon": "28.381"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105006082033",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kalingalinga",
+      "en": "Kalingalinga",
+      "slug": "kalingalinga"
+    },
+    "code": {
+      "id": "ZM105006082033",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105006082",
+      "level": 3,
+      "name": {
+        "local": "Munali",
+        "en": "Munali",
+        "slug": "munali-zm105006082"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105006",
+        "level": 2,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105006"
+        }
+      },
+      {
+        "id": "ZM105006082",
+        "level": 3,
+        "name": {
+          "local": "Munali",
+          "en": "Munali",
+          "slug": "munali-zm105006082"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.401",
+      "lon": "28.326"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105006082038",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mtendere",
+      "en": "Mtendere",
+      "slug": "mtendere"
+    },
+    "code": {
+      "id": "ZM105006082038",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105006082",
+      "level": 3,
+      "name": {
+        "local": "Munali",
+        "en": "Munali",
+        "slug": "munali-zm105006082"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105006",
+        "level": 2,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105006"
+        }
+      },
+      {
+        "id": "ZM105006082",
+        "level": 3,
+        "name": {
+          "local": "Munali",
+          "en": "Munali",
+          "slug": "munali-zm105006082"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.395",
+      "lon": "28.359"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105006082034",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Munali",
+      "en": "Munali",
+      "slug": "munali"
+    },
+    "code": {
+      "id": "ZM105006082034",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105006082",
+      "level": 3,
+      "name": {
+        "local": "Munali",
+        "en": "Munali",
+        "slug": "munali-zm105006082"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105006",
+        "level": 2,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105006"
+        }
+      },
+      {
+        "id": "ZM105006082",
+        "level": 3,
+        "name": {
+          "local": "Munali",
+          "en": "Munali",
+          "slug": "munali-zm105006082"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.354",
+      "lon": "28.348"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

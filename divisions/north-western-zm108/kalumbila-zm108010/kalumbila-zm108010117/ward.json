@@ -1,0 +1,758 @@
+[
+  {
+    "id": "ZM108010117010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chitung'u",
+      "en": "Chitung'u",
+      "slug": "chitungu"
+    },
+    "code": {
+      "id": "ZM108010117010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108010117",
+      "level": 3,
+      "name": {
+        "local": "Kalumbila",
+        "en": "Kalumbila",
+        "slug": "kalumbila-zm108010117"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108010",
+        "level": 2,
+        "name": {
+          "local": "Kalumbila",
+          "en": "Kalumbila",
+          "slug": "kalumbila-zm108010"
+        }
+      },
+      {
+        "id": "ZM108010117",
+        "level": 3,
+        "name": {
+          "local": "Kalumbila",
+          "en": "Kalumbila",
+          "slug": "kalumbila-zm108010117"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.951",
+      "lon": "25.368"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108010117007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chovwe",
+      "en": "Chovwe",
+      "slug": "chovwe"
+    },
+    "code": {
+      "id": "ZM108010117007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108010117",
+      "level": 3,
+      "name": {
+        "local": "Kalumbila",
+        "en": "Kalumbila",
+        "slug": "kalumbila-zm108010117"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108010",
+        "level": 2,
+        "name": {
+          "local": "Kalumbila",
+          "en": "Kalumbila",
+          "slug": "kalumbila-zm108010"
+        }
+      },
+      {
+        "id": "ZM108010117",
+        "level": 3,
+        "name": {
+          "local": "Kalumbila",
+          "en": "Kalumbila",
+          "slug": "kalumbila-zm108010117"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.634",
+      "lon": "25.117"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108010117001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kibanza",
+      "en": "Kibanza",
+      "slug": "kibanza"
+    },
+    "code": {
+      "id": "ZM108010117001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108010117",
+      "level": 3,
+      "name": {
+        "local": "Kalumbila",
+        "en": "Kalumbila",
+        "slug": "kalumbila-zm108010117"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108010",
+        "level": 2,
+        "name": {
+          "local": "Kalumbila",
+          "en": "Kalumbila",
+          "slug": "kalumbila-zm108010"
+        }
+      },
+      {
+        "id": "ZM108010117",
+        "level": 3,
+        "name": {
+          "local": "Kalumbila",
+          "en": "Kalumbila",
+          "slug": "kalumbila-zm108010117"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.19",
+      "lon": "26.13"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108010117009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kisasa",
+      "en": "Kisasa",
+      "slug": "kisasa"
+    },
+    "code": {
+      "id": "ZM108010117009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108010117",
+      "level": 3,
+      "name": {
+        "local": "Kalumbila",
+        "en": "Kalumbila",
+        "slug": "kalumbila-zm108010117"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108010",
+        "level": 2,
+        "name": {
+          "local": "Kalumbila",
+          "en": "Kalumbila",
+          "slug": "kalumbila-zm108010"
+        }
+      },
+      {
+        "id": "ZM108010117",
+        "level": 3,
+        "name": {
+          "local": "Kalumbila",
+          "en": "Kalumbila",
+          "slug": "kalumbila-zm108010117"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.161",
+      "lon": "25.477"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108010117006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Matebo",
+      "en": "Matebo",
+      "slug": "matebo"
+    },
+    "code": {
+      "id": "ZM108010117006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108010117",
+      "level": 3,
+      "name": {
+        "local": "Kalumbila",
+        "en": "Kalumbila",
+        "slug": "kalumbila-zm108010117"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108010",
+        "level": 2,
+        "name": {
+          "local": "Kalumbila",
+          "en": "Kalumbila",
+          "slug": "kalumbila-zm108010"
+        }
+      },
+      {
+        "id": "ZM108010117",
+        "level": 3,
+        "name": {
+          "local": "Kalumbila",
+          "en": "Kalumbila",
+          "slug": "kalumbila-zm108010117"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.719",
+      "lon": "25.686"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108010117011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mukumbi",
+      "en": "Mukumbi",
+      "slug": "mukumbi"
+    },
+    "code": {
+      "id": "ZM108010117011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108010117",
+      "level": 3,
+      "name": {
+        "local": "Kalumbila",
+        "en": "Kalumbila",
+        "slug": "kalumbila-zm108010117"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108010",
+        "level": 2,
+        "name": {
+          "local": "Kalumbila",
+          "en": "Kalumbila",
+          "slug": "kalumbila-zm108010"
+        }
+      },
+      {
+        "id": "ZM108010117",
+        "level": 3,
+        "name": {
+          "local": "Kalumbila",
+          "en": "Kalumbila",
+          "slug": "kalumbila-zm108010117"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.015",
+      "lon": "25.871"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108010117012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mumbezhi",
+      "en": "Mumbezhi",
+      "slug": "mumbezhi"
+    },
+    "code": {
+      "id": "ZM108010117012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108010117",
+      "level": 3,
+      "name": {
+        "local": "Kalumbila",
+        "en": "Kalumbila",
+        "slug": "kalumbila-zm108010117"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108010",
+        "level": 2,
+        "name": {
+          "local": "Kalumbila",
+          "en": "Kalumbila",
+          "slug": "kalumbila-zm108010"
+        }
+      },
+      {
+        "id": "ZM108010117",
+        "level": 3,
+        "name": {
+          "local": "Kalumbila",
+          "en": "Kalumbila",
+          "slug": "kalumbila-zm108010117"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.14",
+      "lon": "25.625"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108010117005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mumena",
+      "en": "Mumena",
+      "slug": "mumena"
+    },
+    "code": {
+      "id": "ZM108010117005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108010117",
+      "level": 3,
+      "name": {
+        "local": "Kalumbila",
+        "en": "Kalumbila",
+        "slug": "kalumbila-zm108010117"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108010",
+        "level": 2,
+        "name": {
+          "local": "Kalumbila",
+          "en": "Kalumbila",
+          "slug": "kalumbila-zm108010"
+        }
+      },
+      {
+        "id": "ZM108010117",
+        "level": 3,
+        "name": {
+          "local": "Kalumbila",
+          "en": "Kalumbila",
+          "slug": "kalumbila-zm108010117"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.689",
+      "lon": "26.189"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108010117008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Musele",
+      "en": "Musele",
+      "slug": "musele"
+    },
+    "code": {
+      "id": "ZM108010117008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108010117",
+      "level": 3,
+      "name": {
+        "local": "Kalumbila",
+        "en": "Kalumbila",
+        "slug": "kalumbila-zm108010117"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108010",
+        "level": 2,
+        "name": {
+          "local": "Kalumbila",
+          "en": "Kalumbila",
+          "slug": "kalumbila-zm108010"
+        }
+      },
+      {
+        "id": "ZM108010117",
+        "level": 3,
+        "name": {
+          "local": "Kalumbila",
+          "en": "Kalumbila",
+          "slug": "kalumbila-zm108010117"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.226",
+      "lon": "25.27"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108010117002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwajimambwe",
+      "en": "Mwajimambwe",
+      "slug": "mwajimambwe"
+    },
+    "code": {
+      "id": "ZM108010117002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108010117",
+      "level": 3,
+      "name": {
+        "local": "Kalumbila",
+        "en": "Kalumbila",
+        "slug": "kalumbila-zm108010117"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108010",
+        "level": 2,
+        "name": {
+          "local": "Kalumbila",
+          "en": "Kalumbila",
+          "slug": "kalumbila-zm108010"
+        }
+      },
+      {
+        "id": "ZM108010117",
+        "level": 3,
+        "name": {
+          "local": "Kalumbila",
+          "en": "Kalumbila",
+          "slug": "kalumbila-zm108010117"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.38",
+      "lon": "26.067"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108010117004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Shilenda",
+      "en": "Shilenda",
+      "slug": "shilenda"
+    },
+    "code": {
+      "id": "ZM108010117004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108010117",
+      "level": 3,
+      "name": {
+        "local": "Kalumbila",
+        "en": "Kalumbila",
+        "slug": "kalumbila-zm108010117"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108010",
+        "level": 2,
+        "name": {
+          "local": "Kalumbila",
+          "en": "Kalumbila",
+          "slug": "kalumbila-zm108010"
+        }
+      },
+      {
+        "id": "ZM108010117",
+        "level": 3,
+        "name": {
+          "local": "Kalumbila",
+          "en": "Kalumbila",
+          "slug": "kalumbila-zm108010117"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.447",
+      "lon": "25.622"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108010117003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Wabituwo",
+      "en": "Wabituwo",
+      "slug": "wabituwo"
+    },
+    "code": {
+      "id": "ZM108010117003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108010117",
+      "level": 3,
+      "name": {
+        "local": "Kalumbila",
+        "en": "Kalumbila",
+        "slug": "kalumbila-zm108010117"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108010",
+        "level": 2,
+        "name": {
+          "local": "Kalumbila",
+          "en": "Kalumbila",
+          "slug": "kalumbila-zm108010"
+        }
+      },
+      {
+        "id": "ZM108010117",
+        "level": 3,
+        "name": {
+          "local": "Kalumbila",
+          "en": "Kalumbila",
+          "slug": "kalumbila-zm108010117"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.246",
+      "lon": "25.811"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

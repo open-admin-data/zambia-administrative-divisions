@@ -1,0 +1,56 @@
+{
+  "id": "ZM101010013",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Lufubu",
+    "en": "Lufubu",
+    "slug": "lufubu-zm101010013"
+  },
+  "code": {
+    "id": "ZM101010013",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM101010",
+    "level": 2,
+    "name": {
+      "local": "Ngabwe",
+      "en": "Ngabwe",
+      "slug": "ngabwe-zm101010"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM101",
+      "level": 1,
+      "name": {
+        "local": "Central",
+        "en": "Central",
+        "slug": "central-zm101"
+      }
+    },
+    {
+      "id": "ZM101010",
+      "level": 2,
+      "name": {
+        "local": "Ngabwe",
+        "en": "Ngabwe",
+        "slug": "ngabwe-zm101010"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-14.095",
+    "lon": "27.378"
+  },
+  "metadata": {},
+  "source": {}
+}

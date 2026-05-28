@@ -1,0 +1,1010 @@
+[
+  {
+    "id": "ZM110007146015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ilute",
+      "en": "Ilute",
+      "slug": "ilute"
+    },
+    "code": {
+      "id": "ZM110007146015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110007146",
+      "level": 3,
+      "name": {
+        "local": "Mongu Central",
+        "en": "Mongu Central",
+        "slug": "mongu-central-zm110007146"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110007",
+        "level": 2,
+        "name": {
+          "local": "Mongu",
+          "en": "Mongu",
+          "slug": "mongu-zm110007"
+        }
+      },
+      {
+        "id": "ZM110007146",
+        "level": 3,
+        "name": {
+          "local": "Mongu Central",
+          "en": "Mongu Central",
+          "slug": "mongu-central-zm110007146"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.282",
+      "lon": "23.189"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110007146013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Imwiko",
+      "en": "Imwiko",
+      "slug": "imwiko"
+    },
+    "code": {
+      "id": "ZM110007146013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110007146",
+      "level": 3,
+      "name": {
+        "local": "Mongu Central",
+        "en": "Mongu Central",
+        "slug": "mongu-central-zm110007146"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110007",
+        "level": 2,
+        "name": {
+          "local": "Mongu",
+          "en": "Mongu",
+          "slug": "mongu-zm110007"
+        }
+      },
+      {
+        "id": "ZM110007146",
+        "level": 3,
+        "name": {
+          "local": "Mongu Central",
+          "en": "Mongu Central",
+          "slug": "mongu-central-zm110007146"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.277",
+      "lon": "23.146"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110007146016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kaande",
+      "en": "Kaande",
+      "slug": "kaande"
+    },
+    "code": {
+      "id": "ZM110007146016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110007146",
+      "level": 3,
+      "name": {
+        "local": "Mongu Central",
+        "en": "Mongu Central",
+        "slug": "mongu-central-zm110007146"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110007",
+        "level": 2,
+        "name": {
+          "local": "Mongu",
+          "en": "Mongu",
+          "slug": "mongu-zm110007"
+        }
+      },
+      {
+        "id": "ZM110007146",
+        "level": 3,
+        "name": {
+          "local": "Mongu Central",
+          "en": "Mongu Central",
+          "slug": "mongu-central-zm110007146"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.231",
+      "lon": "23.215"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110007146006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kama",
+      "en": "Kama",
+      "slug": "kama"
+    },
+    "code": {
+      "id": "ZM110007146006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110007146",
+      "level": 3,
+      "name": {
+        "local": "Mongu Central",
+        "en": "Mongu Central",
+        "slug": "mongu-central-zm110007146"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110007",
+        "level": 2,
+        "name": {
+          "local": "Mongu",
+          "en": "Mongu",
+          "slug": "mongu-zm110007"
+        }
+      },
+      {
+        "id": "ZM110007146",
+        "level": 3,
+        "name": {
+          "local": "Mongu Central",
+          "en": "Mongu Central",
+          "slug": "mongu-central-zm110007146"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.413",
+      "lon": "22.967"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110007146014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kambule",
+      "en": "Kambule",
+      "slug": "kambule"
+    },
+    "code": {
+      "id": "ZM110007146014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110007146",
+      "level": 3,
+      "name": {
+        "local": "Mongu Central",
+        "en": "Mongu Central",
+        "slug": "mongu-central-zm110007146"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110007",
+        "level": 2,
+        "name": {
+          "local": "Mongu",
+          "en": "Mongu",
+          "slug": "mongu-zm110007"
+        }
+      },
+      {
+        "id": "ZM110007146",
+        "level": 3,
+        "name": {
+          "local": "Mongu Central",
+          "en": "Mongu Central",
+          "slug": "mongu-central-zm110007146"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.261",
+      "lon": "23.186"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110007146011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kanyonyo",
+      "en": "Kanyonyo",
+      "slug": "kanyonyo"
+    },
+    "code": {
+      "id": "ZM110007146011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110007146",
+      "level": 3,
+      "name": {
+        "local": "Mongu Central",
+        "en": "Mongu Central",
+        "slug": "mongu-central-zm110007146"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110007",
+        "level": 2,
+        "name": {
+          "local": "Mongu",
+          "en": "Mongu",
+          "slug": "mongu-zm110007"
+        }
+      },
+      {
+        "id": "ZM110007146",
+        "level": 3,
+        "name": {
+          "local": "Mongu Central",
+          "en": "Mongu Central",
+          "slug": "mongu-central-zm110007146"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.266",
+      "lon": "23.084"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110007146002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Katongo",
+      "en": "Katongo",
+      "slug": "katongo"
+    },
+    "code": {
+      "id": "ZM110007146002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110007146",
+      "level": 3,
+      "name": {
+        "local": "Mongu Central",
+        "en": "Mongu Central",
+        "slug": "mongu-central-zm110007146"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110007",
+        "level": 2,
+        "name": {
+          "local": "Mongu",
+          "en": "Mongu",
+          "slug": "mongu-zm110007"
+        }
+      },
+      {
+        "id": "ZM110007146",
+        "level": 3,
+        "name": {
+          "local": "Mongu Central",
+          "en": "Mongu Central",
+          "slug": "mongu-central-zm110007146"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.324",
+      "lon": "23.137"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110007146008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lealui Lower",
+      "en": "Lealui Lower",
+      "slug": "lealui-lower"
+    },
+    "code": {
+      "id": "ZM110007146008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110007146",
+      "level": 3,
+      "name": {
+        "local": "Mongu Central",
+        "en": "Mongu Central",
+        "slug": "mongu-central-zm110007146"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110007",
+        "level": 2,
+        "name": {
+          "local": "Mongu",
+          "en": "Mongu",
+          "slug": "mongu-zm110007"
+        }
+      },
+      {
+        "id": "ZM110007146",
+        "level": 3,
+        "name": {
+          "local": "Mongu Central",
+          "en": "Mongu Central",
+          "slug": "mongu-central-zm110007146"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.244",
+      "lon": "22.996"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110007146010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lealui Upper",
+      "en": "Lealui Upper",
+      "slug": "lealui-upper"
+    },
+    "code": {
+      "id": "ZM110007146010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110007146",
+      "level": 3,
+      "name": {
+        "local": "Mongu Central",
+        "en": "Mongu Central",
+        "slug": "mongu-central-zm110007146"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110007",
+        "level": 2,
+        "name": {
+          "local": "Mongu",
+          "en": "Mongu",
+          "slug": "mongu-zm110007"
+        }
+      },
+      {
+        "id": "ZM110007146",
+        "level": 3,
+        "name": {
+          "local": "Mongu Central",
+          "en": "Mongu Central",
+          "slug": "mongu-central-zm110007146"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.231",
+      "lon": "23.157"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110007146012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lewanika",
+      "en": "Lewanika",
+      "slug": "lewanika"
+    },
+    "code": {
+      "id": "ZM110007146012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110007146",
+      "level": 3,
+      "name": {
+        "local": "Mongu Central",
+        "en": "Mongu Central",
+        "slug": "mongu-central-zm110007146"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110007",
+        "level": 2,
+        "name": {
+          "local": "Mongu",
+          "en": "Mongu",
+          "slug": "mongu-zm110007"
+        }
+      },
+      {
+        "id": "ZM110007146",
+        "level": 3,
+        "name": {
+          "local": "Mongu Central",
+          "en": "Mongu Central",
+          "slug": "mongu-central-zm110007146"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.27",
+      "lon": "23.118"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110007146007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lumbo",
+      "en": "Lumbo",
+      "slug": "lumbo"
+    },
+    "code": {
+      "id": "ZM110007146007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110007146",
+      "level": 3,
+      "name": {
+        "local": "Mongu Central",
+        "en": "Mongu Central",
+        "slug": "mongu-central-zm110007146"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110007",
+        "level": 2,
+        "name": {
+          "local": "Mongu",
+          "en": "Mongu",
+          "slug": "mongu-zm110007"
+        }
+      },
+      {
+        "id": "ZM110007146",
+        "level": 3,
+        "name": {
+          "local": "Mongu Central",
+          "en": "Mongu Central",
+          "slug": "mongu-central-zm110007146"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.247",
+      "lon": "22.899"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110007146009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mabumbu",
+      "en": "Mabumbu",
+      "slug": "mabumbu"
+    },
+    "code": {
+      "id": "ZM110007146009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110007146",
+      "level": 3,
+      "name": {
+        "local": "Mongu Central",
+        "en": "Mongu Central",
+        "slug": "mongu-central-zm110007146"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110007",
+        "level": 2,
+        "name": {
+          "local": "Mongu",
+          "en": "Mongu",
+          "slug": "mongu-zm110007"
+        }
+      },
+      {
+        "id": "ZM110007146",
+        "level": 3,
+        "name": {
+          "local": "Mongu Central",
+          "en": "Mongu Central",
+          "slug": "mongu-central-zm110007146"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.195",
+      "lon": "23.118"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110007146001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mulambwa",
+      "en": "Mulambwa",
+      "slug": "mulambwa"
+    },
+    "code": {
+      "id": "ZM110007146001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110007146",
+      "level": 3,
+      "name": {
+        "local": "Mongu Central",
+        "en": "Mongu Central",
+        "slug": "mongu-central-zm110007146"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110007",
+        "level": 2,
+        "name": {
+          "local": "Mongu",
+          "en": "Mongu",
+          "slug": "mongu-zm110007"
+        }
+      },
+      {
+        "id": "ZM110007146",
+        "level": 3,
+        "name": {
+          "local": "Mongu Central",
+          "en": "Mongu Central",
+          "slug": "mongu-central-zm110007146"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.278",
+      "lon": "23.129"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110007146005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Namasho",
+      "en": "Namasho",
+      "slug": "namasho"
+    },
+    "code": {
+      "id": "ZM110007146005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110007146",
+      "level": 3,
+      "name": {
+        "local": "Mongu Central",
+        "en": "Mongu Central",
+        "slug": "mongu-central-zm110007146"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110007",
+        "level": 2,
+        "name": {
+          "local": "Mongu",
+          "en": "Mongu",
+          "slug": "mongu-zm110007"
+        }
+      },
+      {
+        "id": "ZM110007146",
+        "level": 3,
+        "name": {
+          "local": "Mongu Central",
+          "en": "Mongu Central",
+          "slug": "mongu-central-zm110007146"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.38",
+      "lon": "23.058"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110007146004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Namushekende",
+      "en": "Namushekende",
+      "slug": "namushekende"
+    },
+    "code": {
+      "id": "ZM110007146004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110007146",
+      "level": 3,
+      "name": {
+        "local": "Mongu Central",
+        "en": "Mongu Central",
+        "slug": "mongu-central-zm110007146"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110007",
+        "level": 2,
+        "name": {
+          "local": "Mongu",
+          "en": "Mongu",
+          "slug": "mongu-zm110007"
+        }
+      },
+      {
+        "id": "ZM110007146",
+        "level": 3,
+        "name": {
+          "local": "Mongu Central",
+          "en": "Mongu Central",
+          "slug": "mongu-central-zm110007146"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.418",
+      "lon": "23.24"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110007146003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Yeta",
+      "en": "Yeta",
+      "slug": "yeta"
+    },
+    "code": {
+      "id": "ZM110007146003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110007146",
+      "level": 3,
+      "name": {
+        "local": "Mongu Central",
+        "en": "Mongu Central",
+        "slug": "mongu-central-zm110007146"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110007",
+        "level": 2,
+        "name": {
+          "local": "Mongu",
+          "en": "Mongu",
+          "slug": "mongu-zm110007"
+        }
+      },
+      {
+        "id": "ZM110007146",
+        "level": 3,
+        "name": {
+          "local": "Mongu Central",
+          "en": "Mongu Central",
+          "slug": "mongu-central-zm110007146"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.347",
+      "lon": "23.261"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

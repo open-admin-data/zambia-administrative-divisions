@@ -1,0 +1,48 @@
+{
+  "id": "ZM103015",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Chama",
+    "en": "Chama",
+    "slug": "chama-zm103015"
+  },
+  "code": {
+    "id": "ZM103015",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM103",
+    "level": 1,
+    "name": {
+      "local": "Eastern",
+      "en": "Eastern",
+      "slug": "eastern-zm103"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM103",
+      "level": 1,
+      "name": {
+        "local": "Eastern",
+        "en": "Eastern",
+        "slug": "eastern-zm103"
+      }
+    }
+  ],
+  "children_count": {
+    "constituency": 2,
+    "ward": 24
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-11.274",
+    "lon": "32.798"
+  },
+  "metadata": {},
+  "source": {}
+}

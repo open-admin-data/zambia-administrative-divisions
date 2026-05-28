@@ -1,0 +1,56 @@
+{
+  "id": "ZM107004099",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Lubansenshi",
+    "en": "Lubansenshi",
+    "slug": "lubansenshi-zm107004099"
+  },
+  "code": {
+    "id": "ZM107004099",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM107004",
+    "level": 2,
+    "name": {
+      "local": "Luwingu",
+      "en": "Luwingu",
+      "slug": "luwingu-zm107004"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM107",
+      "level": 1,
+      "name": {
+        "local": "Northern",
+        "en": "Northern",
+        "slug": "northern-zm107"
+      }
+    },
+    {
+      "id": "ZM107004",
+      "level": 2,
+      "name": {
+        "local": "Luwingu",
+        "en": "Luwingu",
+        "slug": "luwingu-zm107004"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 13
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-10.552",
+    "lon": "30.182"
+  },
+  "metadata": {},
+  "source": {}
+}

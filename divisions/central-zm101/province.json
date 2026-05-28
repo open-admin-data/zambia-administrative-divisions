@@ -1,0 +1,31 @@
+{
+  "id": "ZM101",
+  "level": 1,
+  "level_name": {
+    "local": "Province",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Central",
+    "en": "Central",
+    "slug": "central-zm101"
+  },
+  "code": {
+    "id": "ZM101",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 11,
+    "ward": 180,
+    "constituency": 15
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-13.878",
+    "lon": "29.725"
+  },
+  "metadata": {},
+  "source": {}
+}

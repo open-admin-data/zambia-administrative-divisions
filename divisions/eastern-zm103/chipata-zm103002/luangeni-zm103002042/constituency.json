@@ -1,0 +1,56 @@
+{
+  "id": "ZM103002042",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Luangeni",
+    "en": "Luangeni",
+    "slug": "luangeni-zm103002042"
+  },
+  "code": {
+    "id": "ZM103002042",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM103002",
+    "level": 2,
+    "name": {
+      "local": "Chipata",
+      "en": "Chipata",
+      "slug": "chipata-zm103002"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM103",
+      "level": 1,
+      "name": {
+        "local": "Eastern",
+        "en": "Eastern",
+        "slug": "eastern-zm103"
+      }
+    },
+    {
+      "id": "ZM103002",
+      "level": 2,
+      "name": {
+        "local": "Chipata",
+        "en": "Chipata",
+        "slug": "chipata-zm103002"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 6
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-13.836",
+    "lon": "32.595"
+  },
+  "metadata": {},
+  "source": {}
+}

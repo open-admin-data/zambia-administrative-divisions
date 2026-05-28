@@ -1,0 +1,758 @@
+[
+  {
+    "id": "ZM104008065006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chipita",
+      "en": "Chipita",
+      "slug": "chipita"
+    },
+    "code": {
+      "id": "ZM104008065006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104008065",
+      "level": 3,
+      "name": {
+        "local": "Mwansabombwe",
+        "en": "Mwansabombwe",
+        "slug": "mwansabombwe-zm104008065"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104008",
+        "level": 2,
+        "name": {
+          "local": "Mwansabombwe",
+          "en": "Mwansabombwe",
+          "slug": "mwansabombwe-zm104008"
+        }
+      },
+      {
+        "id": "ZM104008065",
+        "level": 3,
+        "name": {
+          "local": "Mwansabombwe",
+          "en": "Mwansabombwe",
+          "slug": "mwansabombwe-zm104008065"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.792",
+      "lon": "28.726"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104008065003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kabalenge",
+      "en": "Kabalenge",
+      "slug": "kabalenge"
+    },
+    "code": {
+      "id": "ZM104008065003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104008065",
+      "level": 3,
+      "name": {
+        "local": "Mwansabombwe",
+        "en": "Mwansabombwe",
+        "slug": "mwansabombwe-zm104008065"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104008",
+        "level": 2,
+        "name": {
+          "local": "Mwansabombwe",
+          "en": "Mwansabombwe",
+          "slug": "mwansabombwe-zm104008"
+        }
+      },
+      {
+        "id": "ZM104008065",
+        "level": 3,
+        "name": {
+          "local": "Mwansabombwe",
+          "en": "Mwansabombwe",
+          "slug": "mwansabombwe-zm104008065"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.783",
+      "lon": "28.864"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104008065004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kakose",
+      "en": "Kakose",
+      "slug": "kakose"
+    },
+    "code": {
+      "id": "ZM104008065004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104008065",
+      "level": 3,
+      "name": {
+        "local": "Mwansabombwe",
+        "en": "Mwansabombwe",
+        "slug": "mwansabombwe-zm104008065"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104008",
+        "level": 2,
+        "name": {
+          "local": "Mwansabombwe",
+          "en": "Mwansabombwe",
+          "slug": "mwansabombwe-zm104008"
+        }
+      },
+      {
+        "id": "ZM104008065",
+        "level": 3,
+        "name": {
+          "local": "Mwansabombwe",
+          "en": "Mwansabombwe",
+          "slug": "mwansabombwe-zm104008065"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.822",
+      "lon": "28.861"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104008065001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kayo",
+      "en": "Kayo",
+      "slug": "kayo"
+    },
+    "code": {
+      "id": "ZM104008065001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104008065",
+      "level": 3,
+      "name": {
+        "local": "Mwansabombwe",
+        "en": "Mwansabombwe",
+        "slug": "mwansabombwe-zm104008065"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104008",
+        "level": 2,
+        "name": {
+          "local": "Mwansabombwe",
+          "en": "Mwansabombwe",
+          "slug": "mwansabombwe-zm104008"
+        }
+      },
+      {
+        "id": "ZM104008065",
+        "level": 3,
+        "name": {
+          "local": "Mwansabombwe",
+          "en": "Mwansabombwe",
+          "slug": "mwansabombwe-zm104008065"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.739",
+      "lon": "28.731"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104008065005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kazembe",
+      "en": "Kazembe",
+      "slug": "kazembe"
+    },
+    "code": {
+      "id": "ZM104008065005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104008065",
+      "level": 3,
+      "name": {
+        "local": "Mwansabombwe",
+        "en": "Mwansabombwe",
+        "slug": "mwansabombwe-zm104008065"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104008",
+        "level": 2,
+        "name": {
+          "local": "Mwansabombwe",
+          "en": "Mwansabombwe",
+          "slug": "mwansabombwe-zm104008"
+        }
+      },
+      {
+        "id": "ZM104008065",
+        "level": 3,
+        "name": {
+          "local": "Mwansabombwe",
+          "en": "Mwansabombwe",
+          "slug": "mwansabombwe-zm104008065"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.809",
+      "lon": "28.78"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104008065009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lufubu",
+      "en": "Lufubu",
+      "slug": "lufubu"
+    },
+    "code": {
+      "id": "ZM104008065009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104008065",
+      "level": 3,
+      "name": {
+        "local": "Mwansabombwe",
+        "en": "Mwansabombwe",
+        "slug": "mwansabombwe-zm104008065"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104008",
+        "level": 2,
+        "name": {
+          "local": "Mwansabombwe",
+          "en": "Mwansabombwe",
+          "slug": "mwansabombwe-zm104008"
+        }
+      },
+      {
+        "id": "ZM104008065",
+        "level": 3,
+        "name": {
+          "local": "Mwansabombwe",
+          "en": "Mwansabombwe",
+          "slug": "mwansabombwe-zm104008065"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.94",
+      "lon": "28.791"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104008065002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbereshi",
+      "en": "Mbereshi",
+      "slug": "mbereshi"
+    },
+    "code": {
+      "id": "ZM104008065002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104008065",
+      "level": 3,
+      "name": {
+        "local": "Mwansabombwe",
+        "en": "Mwansabombwe",
+        "slug": "mwansabombwe-zm104008065"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104008",
+        "level": 2,
+        "name": {
+          "local": "Mwansabombwe",
+          "en": "Mwansabombwe",
+          "slug": "mwansabombwe-zm104008"
+        }
+      },
+      {
+        "id": "ZM104008065",
+        "level": 3,
+        "name": {
+          "local": "Mwansabombwe",
+          "en": "Mwansabombwe",
+          "slug": "mwansabombwe-zm104008065"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.757",
+      "lon": "28.787"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104008065010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mulele",
+      "en": "Mulele",
+      "slug": "mulele"
+    },
+    "code": {
+      "id": "ZM104008065010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104008065",
+      "level": 3,
+      "name": {
+        "local": "Mwansabombwe",
+        "en": "Mwansabombwe",
+        "slug": "mwansabombwe-zm104008065"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104008",
+        "level": 2,
+        "name": {
+          "local": "Mwansabombwe",
+          "en": "Mwansabombwe",
+          "slug": "mwansabombwe-zm104008"
+        }
+      },
+      {
+        "id": "ZM104008065",
+        "level": 3,
+        "name": {
+          "local": "Mwansabombwe",
+          "en": "Mwansabombwe",
+          "slug": "mwansabombwe-zm104008065"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.98",
+      "lon": "28.774"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104008065012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mununshi",
+      "en": "Mununshi",
+      "slug": "mununshi"
+    },
+    "code": {
+      "id": "ZM104008065012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104008065",
+      "level": 3,
+      "name": {
+        "local": "Mwansabombwe",
+        "en": "Mwansabombwe",
+        "slug": "mwansabombwe-zm104008065"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104008",
+        "level": 2,
+        "name": {
+          "local": "Mwansabombwe",
+          "en": "Mwansabombwe",
+          "slug": "mwansabombwe-zm104008"
+        }
+      },
+      {
+        "id": "ZM104008065",
+        "level": 3,
+        "name": {
+          "local": "Mwansabombwe",
+          "en": "Mwansabombwe",
+          "slug": "mwansabombwe-zm104008065"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.095",
+      "lon": "28.858"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104008065007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwansabombwe",
+      "en": "Mwansabombwe",
+      "slug": "mwansabombwe"
+    },
+    "code": {
+      "id": "ZM104008065007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104008065",
+      "level": 3,
+      "name": {
+        "local": "Mwansabombwe",
+        "en": "Mwansabombwe",
+        "slug": "mwansabombwe-zm104008065"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104008",
+        "level": 2,
+        "name": {
+          "local": "Mwansabombwe",
+          "en": "Mwansabombwe",
+          "slug": "mwansabombwe-zm104008"
+        }
+      },
+      {
+        "id": "ZM104008065",
+        "level": 3,
+        "name": {
+          "local": "Mwansabombwe",
+          "en": "Mwansabombwe",
+          "slug": "mwansabombwe-zm104008065"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.817",
+      "lon": "28.72"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104008065008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Pembe",
+      "en": "Pembe",
+      "slug": "pembe"
+    },
+    "code": {
+      "id": "ZM104008065008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104008065",
+      "level": 3,
+      "name": {
+        "local": "Mwansabombwe",
+        "en": "Mwansabombwe",
+        "slug": "mwansabombwe-zm104008065"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104008",
+        "level": 2,
+        "name": {
+          "local": "Mwansabombwe",
+          "en": "Mwansabombwe",
+          "slug": "mwansabombwe-zm104008"
+        }
+      },
+      {
+        "id": "ZM104008065",
+        "level": 3,
+        "name": {
+          "local": "Mwansabombwe",
+          "en": "Mwansabombwe",
+          "slug": "mwansabombwe-zm104008065"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.904",
+      "lon": "28.862"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104008065011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Salanga",
+      "en": "Salanga",
+      "slug": "salanga"
+    },
+    "code": {
+      "id": "ZM104008065011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104008065",
+      "level": 3,
+      "name": {
+        "local": "Mwansabombwe",
+        "en": "Mwansabombwe",
+        "slug": "mwansabombwe-zm104008065"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104008",
+        "level": 2,
+        "name": {
+          "local": "Mwansabombwe",
+          "en": "Mwansabombwe",
+          "slug": "mwansabombwe-zm104008"
+        }
+      },
+      {
+        "id": "ZM104008065",
+        "level": 3,
+        "name": {
+          "local": "Mwansabombwe",
+          "en": "Mwansabombwe",
+          "slug": "mwansabombwe-zm104008065"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.97",
+      "lon": "28.677"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

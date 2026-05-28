@@ -1,0 +1,48 @@
+{
+  "id": "ZM108007",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Mwinilunga",
+    "en": "Mwinilunga",
+    "slug": "mwinilunga-zm108007"
+  },
+  "code": {
+    "id": "ZM108007",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM108",
+    "level": 1,
+    "name": {
+      "local": "North-Western",
+      "en": "North-Western",
+      "slug": "north-western-zm108"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM108",
+      "level": 1,
+      "name": {
+        "local": "North-Western",
+        "en": "North-Western",
+        "slug": "north-western-zm108"
+      }
+    }
+  ],
+  "children_count": {
+    "constituency": 1,
+    "ward": 21
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-12.156",
+    "lon": "24.586"
+  },
+  "metadata": {},
+  "source": {}
+}

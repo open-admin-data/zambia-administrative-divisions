@@ -1,0 +1,1514 @@
+[
+  {
+    "id": "ZM102001016006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Anoya Zulu",
+      "en": "Anoya Zulu",
+      "slug": "anoya-zulu"
+    },
+    "code": {
+      "id": "ZM102001016006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102001016",
+      "level": 3,
+      "name": {
+        "local": "Chililabombwe",
+        "en": "Chililabombwe",
+        "slug": "chililabombwe-zm102001016"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102001",
+        "level": 2,
+        "name": {
+          "local": "Chililabombwe",
+          "en": "Chililabombwe",
+          "slug": "chililabombwe-zm102001"
+        }
+      },
+      {
+        "id": "ZM102001016",
+        "level": 3,
+        "name": {
+          "local": "Chililabombwe",
+          "en": "Chililabombwe",
+          "slug": "chililabombwe-zm102001016"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.28",
+      "lon": "27.834"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102001016001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chilimina",
+      "en": "Chilimina",
+      "slug": "chilimina"
+    },
+    "code": {
+      "id": "ZM102001016001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102001016",
+      "level": 3,
+      "name": {
+        "local": "Chililabombwe",
+        "en": "Chililabombwe",
+        "slug": "chililabombwe-zm102001016"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102001",
+        "level": 2,
+        "name": {
+          "local": "Chililabombwe",
+          "en": "Chililabombwe",
+          "slug": "chililabombwe-zm102001"
+        }
+      },
+      {
+        "id": "ZM102001016",
+        "level": 3,
+        "name": {
+          "local": "Chililabombwe",
+          "en": "Chililabombwe",
+          "slug": "chililabombwe-zm102001016"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.344",
+      "lon": "27.61"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102001016009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chitambi",
+      "en": "Chitambi",
+      "slug": "chitambi"
+    },
+    "code": {
+      "id": "ZM102001016009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102001016",
+      "level": 3,
+      "name": {
+        "local": "Chililabombwe",
+        "en": "Chililabombwe",
+        "slug": "chililabombwe-zm102001016"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102001",
+        "level": 2,
+        "name": {
+          "local": "Chililabombwe",
+          "en": "Chililabombwe",
+          "slug": "chililabombwe-zm102001"
+        }
+      },
+      {
+        "id": "ZM102001016",
+        "level": 3,
+        "name": {
+          "local": "Chililabombwe",
+          "en": "Chililabombwe",
+          "slug": "chililabombwe-zm102001016"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.416",
+      "lon": "27.976"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102001016016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chitimukulu",
+      "en": "Chitimukulu",
+      "slug": "chitimukulu"
+    },
+    "code": {
+      "id": "ZM102001016016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102001016",
+      "level": 3,
+      "name": {
+        "local": "Chililabombwe",
+        "en": "Chililabombwe",
+        "slug": "chililabombwe-zm102001016"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102001",
+        "level": 2,
+        "name": {
+          "local": "Chililabombwe",
+          "en": "Chililabombwe",
+          "slug": "chililabombwe-zm102001"
+        }
+      },
+      {
+        "id": "ZM102001016",
+        "level": 3,
+        "name": {
+          "local": "Chililabombwe",
+          "en": "Chililabombwe",
+          "slug": "chililabombwe-zm102001016"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.366",
+      "lon": "27.83"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102001016022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Helen Kaunda",
+      "en": "Helen Kaunda",
+      "slug": "helen-kaunda"
+    },
+    "code": {
+      "id": "ZM102001016022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102001016",
+      "level": 3,
+      "name": {
+        "local": "Chililabombwe",
+        "en": "Chililabombwe",
+        "slug": "chililabombwe-zm102001016"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102001",
+        "level": 2,
+        "name": {
+          "local": "Chililabombwe",
+          "en": "Chililabombwe",
+          "slug": "chililabombwe-zm102001"
+        }
+      },
+      {
+        "id": "ZM102001016",
+        "level": 3,
+        "name": {
+          "local": "Chililabombwe",
+          "en": "Chililabombwe",
+          "slug": "chililabombwe-zm102001016"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.356",
+      "lon": "27.819"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102001016017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ilute Yeta",
+      "en": "Ilute Yeta",
+      "slug": "ilute-yeta"
+    },
+    "code": {
+      "id": "ZM102001016017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102001016",
+      "level": 3,
+      "name": {
+        "local": "Chililabombwe",
+        "en": "Chililabombwe",
+        "slug": "chililabombwe-zm102001016"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102001",
+        "level": 2,
+        "name": {
+          "local": "Chililabombwe",
+          "en": "Chililabombwe",
+          "slug": "chililabombwe-zm102001"
+        }
+      },
+      {
+        "id": "ZM102001016",
+        "level": 3,
+        "name": {
+          "local": "Chililabombwe",
+          "en": "Chililabombwe",
+          "slug": "chililabombwe-zm102001016"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.365",
+      "lon": "27.828"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102001016023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "James Phiri",
+      "en": "James Phiri",
+      "slug": "james-phiri"
+    },
+    "code": {
+      "id": "ZM102001016023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102001016",
+      "level": 3,
+      "name": {
+        "local": "Chililabombwe",
+        "en": "Chililabombwe",
+        "slug": "chililabombwe-zm102001016"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102001",
+        "level": 2,
+        "name": {
+          "local": "Chililabombwe",
+          "en": "Chililabombwe",
+          "slug": "chililabombwe-zm102001"
+        }
+      },
+      {
+        "id": "ZM102001016",
+        "level": 3,
+        "name": {
+          "local": "Chililabombwe",
+          "en": "Chililabombwe",
+          "slug": "chililabombwe-zm102001016"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.366",
+      "lon": "27.822"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102001016004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Joseph Mwilwa",
+      "en": "Joseph Mwilwa",
+      "slug": "joseph-mwilwa"
+    },
+    "code": {
+      "id": "ZM102001016004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102001016",
+      "level": 3,
+      "name": {
+        "local": "Chililabombwe",
+        "en": "Chililabombwe",
+        "slug": "chililabombwe-zm102001016"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102001",
+        "level": 2,
+        "name": {
+          "local": "Chililabombwe",
+          "en": "Chililabombwe",
+          "slug": "chililabombwe-zm102001"
+        }
+      },
+      {
+        "id": "ZM102001016",
+        "level": 3,
+        "name": {
+          "local": "Chililabombwe",
+          "en": "Chililabombwe",
+          "slug": "chililabombwe-zm102001016"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.324",
+      "lon": "27.755"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102001016013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kafue",
+      "en": "Kafue",
+      "slug": "kafue"
+    },
+    "code": {
+      "id": "ZM102001016013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102001016",
+      "level": 3,
+      "name": {
+        "local": "Chililabombwe",
+        "en": "Chililabombwe",
+        "slug": "chililabombwe-zm102001016"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102001",
+        "level": 2,
+        "name": {
+          "local": "Chililabombwe",
+          "en": "Chililabombwe",
+          "slug": "chililabombwe-zm102001"
+        }
+      },
+      {
+        "id": "ZM102001016",
+        "level": 3,
+        "name": {
+          "local": "Chililabombwe",
+          "en": "Chililabombwe",
+          "slug": "chililabombwe-zm102001016"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.376",
+      "lon": "27.841"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102001016010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kakoso",
+      "en": "Kakoso",
+      "slug": "kakoso"
+    },
+    "code": {
+      "id": "ZM102001016010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102001016",
+      "level": 3,
+      "name": {
+        "local": "Chililabombwe",
+        "en": "Chililabombwe",
+        "slug": "chililabombwe-zm102001016"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102001",
+        "level": 2,
+        "name": {
+          "local": "Chililabombwe",
+          "en": "Chililabombwe",
+          "slug": "chililabombwe-zm102001"
+        }
+      },
+      {
+        "id": "ZM102001016",
+        "level": 3,
+        "name": {
+          "local": "Chililabombwe",
+          "en": "Chililabombwe",
+          "slug": "chililabombwe-zm102001016"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.396",
+      "lon": "27.878"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102001016011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kamenza East",
+      "en": "Kamenza East",
+      "slug": "kamenza-east"
+    },
+    "code": {
+      "id": "ZM102001016011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102001016",
+      "level": 3,
+      "name": {
+        "local": "Chililabombwe",
+        "en": "Chililabombwe",
+        "slug": "chililabombwe-zm102001016"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102001",
+        "level": 2,
+        "name": {
+          "local": "Chililabombwe",
+          "en": "Chililabombwe",
+          "slug": "chililabombwe-zm102001"
+        }
+      },
+      {
+        "id": "ZM102001016",
+        "level": 3,
+        "name": {
+          "local": "Chililabombwe",
+          "en": "Chililabombwe",
+          "slug": "chililabombwe-zm102001016"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.357",
+      "lon": "27.865"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102001016019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kamima",
+      "en": "Kamima",
+      "slug": "kamima"
+    },
+    "code": {
+      "id": "ZM102001016019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102001016",
+      "level": 3,
+      "name": {
+        "local": "Chililabombwe",
+        "en": "Chililabombwe",
+        "slug": "chililabombwe-zm102001016"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102001",
+        "level": 2,
+        "name": {
+          "local": "Chililabombwe",
+          "en": "Chililabombwe",
+          "slug": "chililabombwe-zm102001"
+        }
+      },
+      {
+        "id": "ZM102001016",
+        "level": 3,
+        "name": {
+          "local": "Chililabombwe",
+          "en": "Chililabombwe",
+          "slug": "chililabombwe-zm102001016"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.359",
+      "lon": "27.829"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102001016005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kasumbalesa",
+      "en": "Kasumbalesa",
+      "slug": "kasumbalesa"
+    },
+    "code": {
+      "id": "ZM102001016005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102001016",
+      "level": 3,
+      "name": {
+        "local": "Chililabombwe",
+        "en": "Chililabombwe",
+        "slug": "chililabombwe-zm102001016"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102001",
+        "level": 2,
+        "name": {
+          "local": "Chililabombwe",
+          "en": "Chililabombwe",
+          "slug": "chililabombwe-zm102001"
+        }
+      },
+      {
+        "id": "ZM102001016",
+        "level": 3,
+        "name": {
+          "local": "Chililabombwe",
+          "en": "Chililabombwe",
+          "slug": "chililabombwe-zm102001016"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.319",
+      "lon": "27.799"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102001016007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kawama",
+      "en": "Kawama",
+      "slug": "kawama"
+    },
+    "code": {
+      "id": "ZM102001016007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102001016",
+      "level": 3,
+      "name": {
+        "local": "Chililabombwe",
+        "en": "Chililabombwe",
+        "slug": "chililabombwe-zm102001016"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102001",
+        "level": 2,
+        "name": {
+          "local": "Chililabombwe",
+          "en": "Chililabombwe",
+          "slug": "chililabombwe-zm102001"
+        }
+      },
+      {
+        "id": "ZM102001016",
+        "level": 3,
+        "name": {
+          "local": "Chililabombwe",
+          "en": "Chililabombwe",
+          "slug": "chililabombwe-zm102001016"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.297",
+      "lon": "27.888"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102001016008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lubansa",
+      "en": "Lubansa",
+      "slug": "lubansa"
+    },
+    "code": {
+      "id": "ZM102001016008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102001016",
+      "level": 3,
+      "name": {
+        "local": "Chililabombwe",
+        "en": "Chililabombwe",
+        "slug": "chililabombwe-zm102001016"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102001",
+        "level": 2,
+        "name": {
+          "local": "Chililabombwe",
+          "en": "Chililabombwe",
+          "slug": "chililabombwe-zm102001"
+        }
+      },
+      {
+        "id": "ZM102001016",
+        "level": 3,
+        "name": {
+          "local": "Chililabombwe",
+          "en": "Chililabombwe",
+          "slug": "chililabombwe-zm102001016"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.32",
+      "lon": "27.925"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102001016024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mathew Nkoloma",
+      "en": "Mathew Nkoloma",
+      "slug": "mathew-nkoloma"
+    },
+    "code": {
+      "id": "ZM102001016024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102001016",
+      "level": 3,
+      "name": {
+        "local": "Chililabombwe",
+        "en": "Chililabombwe",
+        "slug": "chililabombwe-zm102001016"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102001",
+        "level": 2,
+        "name": {
+          "local": "Chililabombwe",
+          "en": "Chililabombwe",
+          "slug": "chililabombwe-zm102001"
+        }
+      },
+      {
+        "id": "ZM102001016",
+        "level": 3,
+        "name": {
+          "local": "Chililabombwe",
+          "en": "Chililabombwe",
+          "slug": "chililabombwe-zm102001016"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.37",
+      "lon": "27.819"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102001016002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Miyanda",
+      "en": "Miyanda",
+      "slug": "miyanda"
+    },
+    "code": {
+      "id": "ZM102001016002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102001016",
+      "level": 3,
+      "name": {
+        "local": "Chililabombwe",
+        "en": "Chililabombwe",
+        "slug": "chililabombwe-zm102001016"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102001",
+        "level": 2,
+        "name": {
+          "local": "Chililabombwe",
+          "en": "Chililabombwe",
+          "slug": "chililabombwe-zm102001"
+        }
+      },
+      {
+        "id": "ZM102001016",
+        "level": 3,
+        "name": {
+          "local": "Chililabombwe",
+          "en": "Chililabombwe",
+          "slug": "chililabombwe-zm102001016"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.384",
+      "lon": "27.648"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102001016020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mukuka",
+      "en": "Mukuka",
+      "slug": "mukuka"
+    },
+    "code": {
+      "id": "ZM102001016020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102001016",
+      "level": 3,
+      "name": {
+        "local": "Chililabombwe",
+        "en": "Chililabombwe",
+        "slug": "chililabombwe-zm102001016"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102001",
+        "level": 2,
+        "name": {
+          "local": "Chililabombwe",
+          "en": "Chililabombwe",
+          "slug": "chililabombwe-zm102001"
+        }
+      },
+      {
+        "id": "ZM102001016",
+        "level": 3,
+        "name": {
+          "local": "Chililabombwe",
+          "en": "Chililabombwe",
+          "slug": "chililabombwe-zm102001016"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.356",
+      "lon": "27.834"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102001016012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mumba",
+      "en": "Mumba",
+      "slug": "mumba"
+    },
+    "code": {
+      "id": "ZM102001016012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102001016",
+      "level": 3,
+      "name": {
+        "local": "Chililabombwe",
+        "en": "Chililabombwe",
+        "slug": "chililabombwe-zm102001016"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102001",
+        "level": 2,
+        "name": {
+          "local": "Chililabombwe",
+          "en": "Chililabombwe",
+          "slug": "chililabombwe-zm102001"
+        }
+      },
+      {
+        "id": "ZM102001016",
+        "level": 3,
+        "name": {
+          "local": "Chililabombwe",
+          "en": "Chililabombwe",
+          "slug": "chililabombwe-zm102001016"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.363",
+      "lon": "27.848"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102001016015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mvula",
+      "en": "Mvula",
+      "slug": "mvula"
+    },
+    "code": {
+      "id": "ZM102001016015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102001016",
+      "level": 3,
+      "name": {
+        "local": "Chililabombwe",
+        "en": "Chililabombwe",
+        "slug": "chililabombwe-zm102001016"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102001",
+        "level": 2,
+        "name": {
+          "local": "Chililabombwe",
+          "en": "Chililabombwe",
+          "slug": "chililabombwe-zm102001"
+        }
+      },
+      {
+        "id": "ZM102001016",
+        "level": 3,
+        "name": {
+          "local": "Chililabombwe",
+          "en": "Chililabombwe",
+          "slug": "chililabombwe-zm102001016"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.37",
+      "lon": "27.828"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102001016014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nakatindi",
+      "en": "Nakatindi",
+      "slug": "nakatindi"
+    },
+    "code": {
+      "id": "ZM102001016014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102001016",
+      "level": 3,
+      "name": {
+        "local": "Chililabombwe",
+        "en": "Chililabombwe",
+        "slug": "chililabombwe-zm102001016"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102001",
+        "level": 2,
+        "name": {
+          "local": "Chililabombwe",
+          "en": "Chililabombwe",
+          "slug": "chililabombwe-zm102001"
+        }
+      },
+      {
+        "id": "ZM102001016",
+        "level": 3,
+        "name": {
+          "local": "Chililabombwe",
+          "en": "Chililabombwe",
+          "slug": "chililabombwe-zm102001016"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.359",
+      "lon": "27.837"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102001016018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ngebe",
+      "en": "Ngebe",
+      "slug": "ngebe"
+    },
+    "code": {
+      "id": "ZM102001016018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102001016",
+      "level": 3,
+      "name": {
+        "local": "Chililabombwe",
+        "en": "Chililabombwe",
+        "slug": "chililabombwe-zm102001016"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102001",
+        "level": 2,
+        "name": {
+          "local": "Chililabombwe",
+          "en": "Chililabombwe",
+          "slug": "chililabombwe-zm102001"
+        }
+      },
+      {
+        "id": "ZM102001016",
+        "level": 3,
+        "name": {
+          "local": "Chililabombwe",
+          "en": "Chililabombwe",
+          "slug": "chililabombwe-zm102001016"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.36",
+      "lon": "27.827"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102001016003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Silwizya",
+      "en": "Silwizya",
+      "slug": "silwizya"
+    },
+    "code": {
+      "id": "ZM102001016003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102001016",
+      "level": 3,
+      "name": {
+        "local": "Chililabombwe",
+        "en": "Chililabombwe",
+        "slug": "chililabombwe-zm102001016"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102001",
+        "level": 2,
+        "name": {
+          "local": "Chililabombwe",
+          "en": "Chililabombwe",
+          "slug": "chililabombwe-zm102001"
+        }
+      },
+      {
+        "id": "ZM102001016",
+        "level": 3,
+        "name": {
+          "local": "Chililabombwe",
+          "en": "Chililabombwe",
+          "slug": "chililabombwe-zm102001016"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.415",
+      "lon": "27.79"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102001016021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Yotam Muleya",
+      "en": "Yotam Muleya",
+      "slug": "yotam-muleya"
+    },
+    "code": {
+      "id": "ZM102001016021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102001016",
+      "level": 3,
+      "name": {
+        "local": "Chililabombwe",
+        "en": "Chililabombwe",
+        "slug": "chililabombwe-zm102001016"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102001",
+        "level": 2,
+        "name": {
+          "local": "Chililabombwe",
+          "en": "Chililabombwe",
+          "slug": "chililabombwe-zm102001"
+        }
+      },
+      {
+        "id": "ZM102001016",
+        "level": 3,
+        "name": {
+          "local": "Chililabombwe",
+          "en": "Chililabombwe",
+          "slug": "chililabombwe-zm102001016"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.353",
+      "lon": "27.834"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

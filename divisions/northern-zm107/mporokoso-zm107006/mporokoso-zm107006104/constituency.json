@@ -1,0 +1,56 @@
+{
+  "id": "ZM107006104",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Mporokoso",
+    "en": "Mporokoso",
+    "slug": "mporokoso-zm107006104"
+  },
+  "code": {
+    "id": "ZM107006104",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM107006",
+    "level": 2,
+    "name": {
+      "local": "Mporokoso",
+      "en": "Mporokoso",
+      "slug": "mporokoso-zm107006"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM107",
+      "level": 1,
+      "name": {
+        "local": "Northern",
+        "en": "Northern",
+        "slug": "northern-zm107"
+      }
+    },
+    {
+      "id": "ZM107006",
+      "level": 2,
+      "name": {
+        "local": "Mporokoso",
+        "en": "Mporokoso",
+        "slug": "mporokoso-zm107006"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 12
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-9.463",
+    "lon": "29.931"
+  },
+  "metadata": {},
+  "source": {}
+}

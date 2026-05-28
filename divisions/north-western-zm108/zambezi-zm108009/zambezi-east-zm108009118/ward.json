@@ -1,0 +1,632 @@
+[
+  {
+    "id": "ZM108009118007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chileng'a Chizenzi",
+      "en": "Chileng'a Chizenzi",
+      "slug": "chilenga-chizenzi"
+    },
+    "code": {
+      "id": "ZM108009118007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108009118",
+      "level": 3,
+      "name": {
+        "local": "Zambezi East",
+        "en": "Zambezi East",
+        "slug": "zambezi-east-zm108009118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108009",
+        "level": 2,
+        "name": {
+          "local": "Zambezi",
+          "en": "Zambezi",
+          "slug": "zambezi-zm108009"
+        }
+      },
+      {
+        "id": "ZM108009118",
+        "level": 3,
+        "name": {
+          "local": "Zambezi East",
+          "en": "Zambezi East",
+          "slug": "zambezi-east-zm108009118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.459",
+      "lon": "23.173"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108009118004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chitokoloki",
+      "en": "Chitokoloki",
+      "slug": "chitokoloki"
+    },
+    "code": {
+      "id": "ZM108009118004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108009118",
+      "level": 3,
+      "name": {
+        "local": "Zambezi East",
+        "en": "Zambezi East",
+        "slug": "zambezi-east-zm108009118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108009",
+        "level": 2,
+        "name": {
+          "local": "Zambezi",
+          "en": "Zambezi",
+          "slug": "zambezi-zm108009"
+        }
+      },
+      {
+        "id": "ZM108009118",
+        "level": 3,
+        "name": {
+          "local": "Zambezi East",
+          "en": "Zambezi East",
+          "slug": "zambezi-east-zm108009118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.887",
+      "lon": "23.326"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108009118009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Dipalata",
+      "en": "Dipalata",
+      "slug": "dipalata"
+    },
+    "code": {
+      "id": "ZM108009118009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108009118",
+      "level": 3,
+      "name": {
+        "local": "Zambezi East",
+        "en": "Zambezi East",
+        "slug": "zambezi-east-zm108009118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108009",
+        "level": 2,
+        "name": {
+          "local": "Zambezi",
+          "en": "Zambezi",
+          "slug": "zambezi-zm108009"
+        }
+      },
+      {
+        "id": "ZM108009118",
+        "level": 3,
+        "name": {
+          "local": "Zambezi East",
+          "en": "Zambezi East",
+          "slug": "zambezi-east-zm108009118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.332",
+      "lon": "23.356"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108009118005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kasesi Chivweji",
+      "en": "Kasesi Chivweji",
+      "slug": "kasesi-chivweji"
+    },
+    "code": {
+      "id": "ZM108009118005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108009118",
+      "level": 3,
+      "name": {
+        "local": "Zambezi East",
+        "en": "Zambezi East",
+        "slug": "zambezi-east-zm108009118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108009",
+        "level": 2,
+        "name": {
+          "local": "Zambezi",
+          "en": "Zambezi",
+          "slug": "zambezi-zm108009"
+        }
+      },
+      {
+        "id": "ZM108009118",
+        "level": 3,
+        "name": {
+          "local": "Zambezi East",
+          "en": "Zambezi East",
+          "slug": "zambezi-east-zm108009118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.663",
+      "lon": "23.231"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108009118010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lunkunyi",
+      "en": "Lunkunyi",
+      "slug": "lunkunyi"
+    },
+    "code": {
+      "id": "ZM108009118010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108009118",
+      "level": 3,
+      "name": {
+        "local": "Zambezi East",
+        "en": "Zambezi East",
+        "slug": "zambezi-east-zm108009118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108009",
+        "level": 2,
+        "name": {
+          "local": "Zambezi",
+          "en": "Zambezi",
+          "slug": "zambezi-zm108009"
+        }
+      },
+      {
+        "id": "ZM108009118",
+        "level": 3,
+        "name": {
+          "local": "Zambezi East",
+          "en": "Zambezi East",
+          "slug": "zambezi-east-zm108009118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.157",
+      "lon": "23.062"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108009118002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lwitadi Lwatembu",
+      "en": "Lwitadi Lwatembu",
+      "slug": "lwitadi-lwatembu"
+    },
+    "code": {
+      "id": "ZM108009118002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108009118",
+      "level": 3,
+      "name": {
+        "local": "Zambezi East",
+        "en": "Zambezi East",
+        "slug": "zambezi-east-zm108009118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108009",
+        "level": 2,
+        "name": {
+          "local": "Zambezi",
+          "en": "Zambezi",
+          "slug": "zambezi-zm108009"
+        }
+      },
+      {
+        "id": "ZM108009118",
+        "level": 3,
+        "name": {
+          "local": "Zambezi East",
+          "en": "Zambezi East",
+          "slug": "zambezi-east-zm108009118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.55",
+      "lon": "23.447"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108009118003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mpidi Kakong'a",
+      "en": "Mpidi Kakong'a",
+      "slug": "mpidi-kakonga"
+    },
+    "code": {
+      "id": "ZM108009118003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108009118",
+      "level": 3,
+      "name": {
+        "local": "Zambezi East",
+        "en": "Zambezi East",
+        "slug": "zambezi-east-zm108009118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108009",
+        "level": 2,
+        "name": {
+          "local": "Zambezi",
+          "en": "Zambezi",
+          "slug": "zambezi-zm108009"
+        }
+      },
+      {
+        "id": "ZM108009118",
+        "level": 3,
+        "name": {
+          "local": "Zambezi East",
+          "en": "Zambezi East",
+          "slug": "zambezi-east-zm108009118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.98",
+      "lon": "23.437"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108009118008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mukanda Nkunda",
+      "en": "Mukanda Nkunda",
+      "slug": "mukanda-nkunda"
+    },
+    "code": {
+      "id": "ZM108009118008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108009118",
+      "level": 3,
+      "name": {
+        "local": "Zambezi East",
+        "en": "Zambezi East",
+        "slug": "zambezi-east-zm108009118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108009",
+        "level": 2,
+        "name": {
+          "local": "Zambezi",
+          "en": "Zambezi",
+          "slug": "zambezi-zm108009"
+        }
+      },
+      {
+        "id": "ZM108009118",
+        "level": 3,
+        "name": {
+          "local": "Zambezi East",
+          "en": "Zambezi East",
+          "slug": "zambezi-east-zm108009118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.366",
+      "lon": "23.145"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108009118001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyakuleng'a",
+      "en": "Nyakuleng'a",
+      "slug": "nyakulenga"
+    },
+    "code": {
+      "id": "ZM108009118001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108009118",
+      "level": 3,
+      "name": {
+        "local": "Zambezi East",
+        "en": "Zambezi East",
+        "slug": "zambezi-east-zm108009118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108009",
+        "level": 2,
+        "name": {
+          "local": "Zambezi",
+          "en": "Zambezi",
+          "slug": "zambezi-zm108009"
+        }
+      },
+      {
+        "id": "ZM108009118",
+        "level": 3,
+        "name": {
+          "local": "Zambezi East",
+          "en": "Zambezi East",
+          "slug": "zambezi-east-zm108009118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.171",
+      "lon": "23.44"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108009118006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Zambezi",
+      "en": "Zambezi",
+      "slug": "zambezi"
+    },
+    "code": {
+      "id": "ZM108009118006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108009118",
+      "level": 3,
+      "name": {
+        "local": "Zambezi East",
+        "en": "Zambezi East",
+        "slug": "zambezi-east-zm108009118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108009",
+        "level": 2,
+        "name": {
+          "local": "Zambezi",
+          "en": "Zambezi",
+          "slug": "zambezi-zm108009"
+        }
+      },
+      {
+        "id": "ZM108009118",
+        "level": 3,
+        "name": {
+          "local": "Zambezi East",
+          "en": "Zambezi East",
+          "slug": "zambezi-east-zm108009118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.531",
+      "lon": "23.105"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

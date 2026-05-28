@@ -1,0 +1,48 @@
+{
+  "id": "ZM105004",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kafue",
+    "en": "Kafue",
+    "slug": "kafue-zm105004"
+  },
+  "code": {
+    "id": "ZM105004",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM105",
+    "level": 1,
+    "name": {
+      "local": "Lusaka",
+      "en": "Lusaka",
+      "slug": "lusaka-zm105"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM105",
+      "level": 1,
+      "name": {
+        "local": "Lusaka",
+        "en": "Lusaka",
+        "slug": "lusaka-zm105"
+      }
+    }
+  ],
+  "children_count": {
+    "constituency": 1,
+    "ward": 18
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-15.723",
+    "lon": "28.677"
+  },
+  "metadata": {},
+  "source": {}
+}

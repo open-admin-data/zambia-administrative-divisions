@@ -1,0 +1,48 @@
+{
+  "id": "ZM108003",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kabompo",
+    "en": "Kabompo",
+    "slug": "kabompo-zm108003"
+  },
+  "code": {
+    "id": "ZM108003",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM108",
+    "level": 1,
+    "name": {
+      "local": "North-Western",
+      "en": "North-Western",
+      "slug": "north-western-zm108"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM108",
+      "level": 1,
+      "name": {
+        "local": "North-Western",
+        "en": "North-Western",
+        "slug": "north-western-zm108"
+      }
+    }
+  ],
+  "children_count": {
+    "constituency": 1,
+    "ward": 17
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-13.517",
+    "lon": "23.988"
+  },
+  "metadata": {},
+  "source": {}
+}

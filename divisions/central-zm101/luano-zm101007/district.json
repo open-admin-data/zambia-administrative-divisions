@@ -1,0 +1,48 @@
+{
+  "id": "ZM101007",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Luano",
+    "en": "Luano",
+    "slug": "luano-zm101007"
+  },
+  "code": {
+    "id": "ZM101007",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM101",
+    "level": 1,
+    "name": {
+      "local": "Central",
+      "en": "Central",
+      "slug": "central-zm101"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM101",
+      "level": 1,
+      "name": {
+        "local": "Central",
+        "en": "Central",
+        "slug": "central-zm101"
+      }
+    }
+  ],
+  "children_count": {
+    "constituency": 1,
+    "ward": 12
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-14.461",
+    "lon": "29.568"
+  },
+  "metadata": {},
+  "source": {}
+}

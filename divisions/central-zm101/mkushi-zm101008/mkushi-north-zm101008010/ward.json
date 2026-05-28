@@ -1,0 +1,1010 @@
+[
+  {
+    "id": "ZM101008010008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chalata",
+      "en": "Chalata",
+      "slug": "chalata"
+    },
+    "code": {
+      "id": "ZM101008010008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101008010",
+      "level": 3,
+      "name": {
+        "local": "Mkushi North",
+        "en": "Mkushi North",
+        "slug": "mkushi-north-zm101008010"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101008",
+        "level": 2,
+        "name": {
+          "local": "Mkushi",
+          "en": "Mkushi",
+          "slug": "mkushi-zm101008"
+        }
+      },
+      {
+        "id": "ZM101008010",
+        "level": 3,
+        "name": {
+          "local": "Mkushi North",
+          "en": "Mkushi North",
+          "slug": "mkushi-north-zm101008010"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.549",
+      "lon": "29.757"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101008010005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chibefwe",
+      "en": "Chibefwe",
+      "slug": "chibefwe"
+    },
+    "code": {
+      "id": "ZM101008010005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101008010",
+      "level": 3,
+      "name": {
+        "local": "Mkushi North",
+        "en": "Mkushi North",
+        "slug": "mkushi-north-zm101008010"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101008",
+        "level": 2,
+        "name": {
+          "local": "Mkushi",
+          "en": "Mkushi",
+          "slug": "mkushi-zm101008"
+        }
+      },
+      {
+        "id": "ZM101008010",
+        "level": 3,
+        "name": {
+          "local": "Mkushi North",
+          "en": "Mkushi North",
+          "slug": "mkushi-north-zm101008010"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.613",
+      "lon": "29.396"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101008010013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chikanda",
+      "en": "Chikanda",
+      "slug": "chikanda"
+    },
+    "code": {
+      "id": "ZM101008010013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101008010",
+      "level": 3,
+      "name": {
+        "local": "Mkushi North",
+        "en": "Mkushi North",
+        "slug": "mkushi-north-zm101008010"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101008",
+        "level": 2,
+        "name": {
+          "local": "Mkushi",
+          "en": "Mkushi",
+          "slug": "mkushi-zm101008"
+        }
+      },
+      {
+        "id": "ZM101008010",
+        "level": 3,
+        "name": {
+          "local": "Mkushi North",
+          "en": "Mkushi North",
+          "slug": "mkushi-north-zm101008010"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.087",
+      "lon": "29.372"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101008010001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chitina",
+      "en": "Chitina",
+      "slug": "chitina"
+    },
+    "code": {
+      "id": "ZM101008010001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101008010",
+      "level": 3,
+      "name": {
+        "local": "Mkushi North",
+        "en": "Mkushi North",
+        "slug": "mkushi-north-zm101008010"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101008",
+        "level": 2,
+        "name": {
+          "local": "Mkushi",
+          "en": "Mkushi",
+          "slug": "mkushi-zm101008"
+        }
+      },
+      {
+        "id": "ZM101008010",
+        "level": 3,
+        "name": {
+          "local": "Mkushi North",
+          "en": "Mkushi North",
+          "slug": "mkushi-north-zm101008010"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.647",
+      "lon": "29.163"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101008010009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kabengeeshi",
+      "en": "Kabengeeshi",
+      "slug": "kabengeeshi"
+    },
+    "code": {
+      "id": "ZM101008010009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101008010",
+      "level": 3,
+      "name": {
+        "local": "Mkushi North",
+        "en": "Mkushi North",
+        "slug": "mkushi-north-zm101008010"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101008",
+        "level": 2,
+        "name": {
+          "local": "Mkushi",
+          "en": "Mkushi",
+          "slug": "mkushi-zm101008"
+        }
+      },
+      {
+        "id": "ZM101008010",
+        "level": 3,
+        "name": {
+          "local": "Mkushi North",
+          "en": "Mkushi North",
+          "slug": "mkushi-north-zm101008010"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.798",
+      "lon": "29.706"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101008010011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kalwa",
+      "en": "Kalwa",
+      "slug": "kalwa"
+    },
+    "code": {
+      "id": "ZM101008010011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101008010",
+      "level": 3,
+      "name": {
+        "local": "Mkushi North",
+        "en": "Mkushi North",
+        "slug": "mkushi-north-zm101008010"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101008",
+        "level": 2,
+        "name": {
+          "local": "Mkushi",
+          "en": "Mkushi",
+          "slug": "mkushi-zm101008"
+        }
+      },
+      {
+        "id": "ZM101008010",
+        "level": 3,
+        "name": {
+          "local": "Mkushi North",
+          "en": "Mkushi North",
+          "slug": "mkushi-north-zm101008010"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.995",
+      "lon": "29.811"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101008010014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Matuku",
+      "en": "Matuku",
+      "slug": "matuku"
+    },
+    "code": {
+      "id": "ZM101008010014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101008010",
+      "level": 3,
+      "name": {
+        "local": "Mkushi North",
+        "en": "Mkushi North",
+        "slug": "mkushi-north-zm101008010"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101008",
+        "level": 2,
+        "name": {
+          "local": "Mkushi",
+          "en": "Mkushi",
+          "slug": "mkushi-zm101008"
+        }
+      },
+      {
+        "id": "ZM101008010",
+        "level": 3,
+        "name": {
+          "local": "Mkushi North",
+          "en": "Mkushi North",
+          "slug": "mkushi-north-zm101008010"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.861",
+      "lon": "29.528"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101008010004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Munsakamba",
+      "en": "Munsakamba",
+      "slug": "munsakamba"
+    },
+    "code": {
+      "id": "ZM101008010004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101008010",
+      "level": 3,
+      "name": {
+        "local": "Mkushi North",
+        "en": "Mkushi North",
+        "slug": "mkushi-north-zm101008010"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101008",
+        "level": 2,
+        "name": {
+          "local": "Mkushi",
+          "en": "Mkushi",
+          "slug": "mkushi-zm101008"
+        }
+      },
+      {
+        "id": "ZM101008010",
+        "level": 3,
+        "name": {
+          "local": "Mkushi North",
+          "en": "Mkushi North",
+          "slug": "mkushi-north-zm101008010"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.497",
+      "lon": "29.309"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101008010016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Munshibemba",
+      "en": "Munshibemba",
+      "slug": "munshibemba"
+    },
+    "code": {
+      "id": "ZM101008010016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101008010",
+      "level": 3,
+      "name": {
+        "local": "Mkushi North",
+        "en": "Mkushi North",
+        "slug": "mkushi-north-zm101008010"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101008",
+        "level": 2,
+        "name": {
+          "local": "Mkushi",
+          "en": "Mkushi",
+          "slug": "mkushi-zm101008"
+        }
+      },
+      {
+        "id": "ZM101008010",
+        "level": 3,
+        "name": {
+          "local": "Mkushi North",
+          "en": "Mkushi North",
+          "slug": "mkushi-north-zm101008010"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.734",
+      "lon": "29.327"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101008010003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Musofu",
+      "en": "Musofu",
+      "slug": "musofu"
+    },
+    "code": {
+      "id": "ZM101008010003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101008010",
+      "level": 3,
+      "name": {
+        "local": "Mkushi North",
+        "en": "Mkushi North",
+        "slug": "mkushi-north-zm101008010"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101008",
+        "level": 2,
+        "name": {
+          "local": "Mkushi",
+          "en": "Mkushi",
+          "slug": "mkushi-zm101008"
+        }
+      },
+      {
+        "id": "ZM101008010",
+        "level": 3,
+        "name": {
+          "local": "Mkushi North",
+          "en": "Mkushi North",
+          "slug": "mkushi-north-zm101008010"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.554",
+      "lon": "29.047"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101008010007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nkolonga",
+      "en": "Nkolonga",
+      "slug": "nkolonga"
+    },
+    "code": {
+      "id": "ZM101008010007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101008010",
+      "level": 3,
+      "name": {
+        "local": "Mkushi North",
+        "en": "Mkushi North",
+        "slug": "mkushi-north-zm101008010"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101008",
+        "level": 2,
+        "name": {
+          "local": "Mkushi",
+          "en": "Mkushi",
+          "slug": "mkushi-zm101008"
+        }
+      },
+      {
+        "id": "ZM101008010",
+        "level": 3,
+        "name": {
+          "local": "Mkushi North",
+          "en": "Mkushi North",
+          "slug": "mkushi-north-zm101008010"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.543",
+      "lon": "29.574"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101008010012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nkulumashiba",
+      "en": "Nkulumashiba",
+      "slug": "nkulumashiba"
+    },
+    "code": {
+      "id": "ZM101008010012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101008010",
+      "level": 3,
+      "name": {
+        "local": "Mkushi North",
+        "en": "Mkushi North",
+        "slug": "mkushi-north-zm101008010"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101008",
+        "level": 2,
+        "name": {
+          "local": "Mkushi",
+          "en": "Mkushi",
+          "slug": "mkushi-zm101008"
+        }
+      },
+      {
+        "id": "ZM101008010",
+        "level": 3,
+        "name": {
+          "local": "Mkushi North",
+          "en": "Mkushi North",
+          "slug": "mkushi-north-zm101008010"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.096",
+      "lon": "29.547"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101008010002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nkumbi",
+      "en": "Nkumbi",
+      "slug": "nkumbi"
+    },
+    "code": {
+      "id": "ZM101008010002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101008010",
+      "level": 3,
+      "name": {
+        "local": "Mkushi North",
+        "en": "Mkushi North",
+        "slug": "mkushi-north-zm101008010"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101008",
+        "level": 2,
+        "name": {
+          "local": "Mkushi",
+          "en": "Mkushi",
+          "slug": "mkushi-zm101008"
+        }
+      },
+      {
+        "id": "ZM101008010",
+        "level": 3,
+        "name": {
+          "local": "Mkushi North",
+          "en": "Mkushi North",
+          "slug": "mkushi-north-zm101008010"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.707",
+      "lon": "29.034"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101008010010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nshinso",
+      "en": "Nshinso",
+      "slug": "nshinso"
+    },
+    "code": {
+      "id": "ZM101008010010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101008010",
+      "level": 3,
+      "name": {
+        "local": "Mkushi North",
+        "en": "Mkushi North",
+        "slug": "mkushi-north-zm101008010"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101008",
+        "level": 2,
+        "name": {
+          "local": "Mkushi",
+          "en": "Mkushi",
+          "slug": "mkushi-zm101008"
+        }
+      },
+      {
+        "id": "ZM101008010",
+        "level": 3,
+        "name": {
+          "local": "Mkushi North",
+          "en": "Mkushi North",
+          "slug": "mkushi-north-zm101008010"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.731",
+      "lon": "29.861"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101008010015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Tembwe",
+      "en": "Tembwe",
+      "slug": "tembwe"
+    },
+    "code": {
+      "id": "ZM101008010015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101008010",
+      "level": 3,
+      "name": {
+        "local": "Mkushi North",
+        "en": "Mkushi North",
+        "slug": "mkushi-north-zm101008010"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101008",
+        "level": 2,
+        "name": {
+          "local": "Mkushi",
+          "en": "Mkushi",
+          "slug": "mkushi-zm101008"
+        }
+      },
+      {
+        "id": "ZM101008010",
+        "level": 3,
+        "name": {
+          "local": "Mkushi North",
+          "en": "Mkushi North",
+          "slug": "mkushi-north-zm101008010"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.867",
+      "lon": "29.269"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101008010006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Upper Lunsenfwa",
+      "en": "Upper Lunsenfwa",
+      "slug": "upper-lunsenfwa"
+    },
+    "code": {
+      "id": "ZM101008010006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101008010",
+      "level": 3,
+      "name": {
+        "local": "Mkushi North",
+        "en": "Mkushi North",
+        "slug": "mkushi-north-zm101008010"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101008",
+        "level": 2,
+        "name": {
+          "local": "Mkushi",
+          "en": "Mkushi",
+          "slug": "mkushi-zm101008"
+        }
+      },
+      {
+        "id": "ZM101008010",
+        "level": 3,
+        "name": {
+          "local": "Mkushi North",
+          "en": "Mkushi North",
+          "slug": "mkushi-north-zm101008010"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.406",
+      "lon": "29.506"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

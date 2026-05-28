@@ -1,0 +1,1010 @@
+[
+  {
+    "id": "ZM109002121014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Batoka",
+      "en": "Batoka",
+      "slug": "batoka"
+    },
+    "code": {
+      "id": "ZM109002121014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109002121",
+      "level": 3,
+      "name": {
+        "local": "Choma Central",
+        "en": "Choma Central",
+        "slug": "choma-central-zm109002121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109002",
+        "level": 2,
+        "name": {
+          "local": "Choma",
+          "en": "Choma",
+          "slug": "choma-zm109002"
+        }
+      },
+      {
+        "id": "ZM109002121",
+        "level": 3,
+        "name": {
+          "local": "Choma Central",
+          "en": "Choma Central",
+          "slug": "choma-central-zm109002121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.806",
+      "lon": "27.224"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109002121010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kulundana",
+      "en": "Kulundana",
+      "slug": "kulundana"
+    },
+    "code": {
+      "id": "ZM109002121010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109002121",
+      "level": 3,
+      "name": {
+        "local": "Choma Central",
+        "en": "Choma Central",
+        "slug": "choma-central-zm109002121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109002",
+        "level": 2,
+        "name": {
+          "local": "Choma",
+          "en": "Choma",
+          "slug": "choma-zm109002"
+        }
+      },
+      {
+        "id": "ZM109002121",
+        "level": 3,
+        "name": {
+          "local": "Choma Central",
+          "en": "Choma Central",
+          "slug": "choma-central-zm109002121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.786",
+      "lon": "26.982"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109002121002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Masuku",
+      "en": "Masuku",
+      "slug": "masuku"
+    },
+    "code": {
+      "id": "ZM109002121002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109002121",
+      "level": 3,
+      "name": {
+        "local": "Choma Central",
+        "en": "Choma Central",
+        "slug": "choma-central-zm109002121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109002",
+        "level": 2,
+        "name": {
+          "local": "Choma",
+          "en": "Choma",
+          "slug": "choma-zm109002"
+        }
+      },
+      {
+        "id": "ZM109002121",
+        "level": 3,
+        "name": {
+          "local": "Choma Central",
+          "en": "Choma Central",
+          "slug": "choma-central-zm109002121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.202",
+      "lon": "27.075"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109002121015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Moomba",
+      "en": "Moomba",
+      "slug": "moomba"
+    },
+    "code": {
+      "id": "ZM109002121015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109002121",
+      "level": 3,
+      "name": {
+        "local": "Choma Central",
+        "en": "Choma Central",
+        "slug": "choma-central-zm109002121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109002",
+        "level": 2,
+        "name": {
+          "local": "Choma",
+          "en": "Choma",
+          "slug": "choma-zm109002"
+        }
+      },
+      {
+        "id": "ZM109002121",
+        "level": 3,
+        "name": {
+          "local": "Choma Central",
+          "en": "Choma Central",
+          "slug": "choma-central-zm109002121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.638",
+      "lon": "27.083"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109002121007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mubula",
+      "en": "Mubula",
+      "slug": "mubula"
+    },
+    "code": {
+      "id": "ZM109002121007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109002121",
+      "level": 3,
+      "name": {
+        "local": "Choma Central",
+        "en": "Choma Central",
+        "slug": "choma-central-zm109002121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109002",
+        "level": 2,
+        "name": {
+          "local": "Choma",
+          "en": "Choma",
+          "slug": "choma-zm109002"
+        }
+      },
+      {
+        "id": "ZM109002121",
+        "level": 3,
+        "name": {
+          "local": "Choma Central",
+          "en": "Choma Central",
+          "slug": "choma-central-zm109002121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.861",
+      "lon": "26.946"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109002121006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mutandalike",
+      "en": "Mutandalike",
+      "slug": "mutandalike"
+    },
+    "code": {
+      "id": "ZM109002121006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109002121",
+      "level": 3,
+      "name": {
+        "local": "Choma Central",
+        "en": "Choma Central",
+        "slug": "choma-central-zm109002121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109002",
+        "level": 2,
+        "name": {
+          "local": "Choma",
+          "en": "Choma",
+          "slug": "choma-zm109002"
+        }
+      },
+      {
+        "id": "ZM109002121",
+        "level": 3,
+        "name": {
+          "local": "Choma Central",
+          "en": "Choma Central",
+          "slug": "choma-central-zm109002121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.94",
+      "lon": "26.985"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109002121005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nakeempa",
+      "en": "Nakeempa",
+      "slug": "nakeempa"
+    },
+    "code": {
+      "id": "ZM109002121005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109002121",
+      "level": 3,
+      "name": {
+        "local": "Choma Central",
+        "en": "Choma Central",
+        "slug": "choma-central-zm109002121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109002",
+        "level": 2,
+        "name": {
+          "local": "Choma",
+          "en": "Choma",
+          "slug": "choma-zm109002"
+        }
+      },
+      {
+        "id": "ZM109002121",
+        "level": 3,
+        "name": {
+          "local": "Choma Central",
+          "en": "Choma Central",
+          "slug": "choma-central-zm109002121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.996",
+      "lon": "26.906"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109002121001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Namuswa",
+      "en": "Namuswa",
+      "slug": "namuswa"
+    },
+    "code": {
+      "id": "ZM109002121001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109002121",
+      "level": 3,
+      "name": {
+        "local": "Choma Central",
+        "en": "Choma Central",
+        "slug": "choma-central-zm109002121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109002",
+        "level": 2,
+        "name": {
+          "local": "Choma",
+          "en": "Choma",
+          "slug": "choma-zm109002"
+        }
+      },
+      {
+        "id": "ZM109002121",
+        "level": 3,
+        "name": {
+          "local": "Choma Central",
+          "en": "Choma Central",
+          "slug": "choma-central-zm109002121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.382",
+      "lon": "27.023"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109002121012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Siamambo",
+      "en": "Siamambo",
+      "slug": "siamambo"
+    },
+    "code": {
+      "id": "ZM109002121012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109002121",
+      "level": 3,
+      "name": {
+        "local": "Choma Central",
+        "en": "Choma Central",
+        "slug": "choma-central-zm109002121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109002",
+        "level": 2,
+        "name": {
+          "local": "Choma",
+          "en": "Choma",
+          "slug": "choma-zm109002"
+        }
+      },
+      {
+        "id": "ZM109002121",
+        "level": 3,
+        "name": {
+          "local": "Choma Central",
+          "en": "Choma Central",
+          "slug": "choma-central-zm109002121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.871",
+      "lon": "27.063"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109002121003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Siasikabole",
+      "en": "Siasikabole",
+      "slug": "siasikabole"
+    },
+    "code": {
+      "id": "ZM109002121003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109002121",
+      "level": 3,
+      "name": {
+        "local": "Choma Central",
+        "en": "Choma Central",
+        "slug": "choma-central-zm109002121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109002",
+        "level": 2,
+        "name": {
+          "local": "Choma",
+          "en": "Choma",
+          "slug": "choma-zm109002"
+        }
+      },
+      {
+        "id": "ZM109002121",
+        "level": 3,
+        "name": {
+          "local": "Choma Central",
+          "en": "Choma Central",
+          "slug": "choma-central-zm109002121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.093",
+      "lon": "27.076"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109002121013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sikalongo",
+      "en": "Sikalongo",
+      "slug": "sikalongo"
+    },
+    "code": {
+      "id": "ZM109002121013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109002121",
+      "level": 3,
+      "name": {
+        "local": "Choma Central",
+        "en": "Choma Central",
+        "slug": "choma-central-zm109002121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109002",
+        "level": 2,
+        "name": {
+          "local": "Choma",
+          "en": "Choma",
+          "slug": "choma-zm109002"
+        }
+      },
+      {
+        "id": "ZM109002121",
+        "level": 3,
+        "name": {
+          "local": "Choma Central",
+          "en": "Choma Central",
+          "slug": "choma-central-zm109002121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.977",
+      "lon": "27.247"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109002121008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sikalundu",
+      "en": "Sikalundu",
+      "slug": "sikalundu"
+    },
+    "code": {
+      "id": "ZM109002121008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109002121",
+      "level": 3,
+      "name": {
+        "local": "Choma Central",
+        "en": "Choma Central",
+        "slug": "choma-central-zm109002121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109002",
+        "level": 2,
+        "name": {
+          "local": "Choma",
+          "en": "Choma",
+          "slug": "choma-zm109002"
+        }
+      },
+      {
+        "id": "ZM109002121",
+        "level": 3,
+        "name": {
+          "local": "Choma Central",
+          "en": "Choma Central",
+          "slug": "choma-central-zm109002121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.822",
+      "lon": "26.958"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109002121011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Simacheche",
+      "en": "Simacheche",
+      "slug": "simacheche"
+    },
+    "code": {
+      "id": "ZM109002121011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109002121",
+      "level": 3,
+      "name": {
+        "local": "Choma Central",
+        "en": "Choma Central",
+        "slug": "choma-central-zm109002121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109002",
+        "level": 2,
+        "name": {
+          "local": "Choma",
+          "en": "Choma",
+          "slug": "choma-zm109002"
+        }
+      },
+      {
+        "id": "ZM109002121",
+        "level": 3,
+        "name": {
+          "local": "Choma Central",
+          "en": "Choma Central",
+          "slug": "choma-central-zm109002121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.818",
+      "lon": "27.027"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109002121016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Simamvwa",
+      "en": "Simamvwa",
+      "slug": "simamvwa"
+    },
+    "code": {
+      "id": "ZM109002121016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109002121",
+      "level": 3,
+      "name": {
+        "local": "Choma Central",
+        "en": "Choma Central",
+        "slug": "choma-central-zm109002121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109002",
+        "level": 2,
+        "name": {
+          "local": "Choma",
+          "en": "Choma",
+          "slug": "choma-zm109002"
+        }
+      },
+      {
+        "id": "ZM109002121",
+        "level": 3,
+        "name": {
+          "local": "Choma Central",
+          "en": "Choma Central",
+          "slug": "choma-central-zm109002121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.664",
+      "lon": "26.907"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109002121004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Singani",
+      "en": "Singani",
+      "slug": "singani"
+    },
+    "code": {
+      "id": "ZM109002121004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109002121",
+      "level": 3,
+      "name": {
+        "local": "Choma Central",
+        "en": "Choma Central",
+        "slug": "choma-central-zm109002121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109002",
+        "level": 2,
+        "name": {
+          "local": "Choma",
+          "en": "Choma",
+          "slug": "choma-zm109002"
+        }
+      },
+      {
+        "id": "ZM109002121",
+        "level": 3,
+        "name": {
+          "local": "Choma Central",
+          "en": "Choma Central",
+          "slug": "choma-central-zm109002121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.017",
+      "lon": "27.127"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109002121009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Stateland",
+      "en": "Stateland",
+      "slug": "stateland"
+    },
+    "code": {
+      "id": "ZM109002121009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109002121",
+      "level": 3,
+      "name": {
+        "local": "Choma Central",
+        "en": "Choma Central",
+        "slug": "choma-central-zm109002121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109002",
+        "level": 2,
+        "name": {
+          "local": "Choma",
+          "en": "Choma",
+          "slug": "choma-zm109002"
+        }
+      },
+      {
+        "id": "ZM109002121",
+        "level": 3,
+        "name": {
+          "local": "Choma Central",
+          "en": "Choma Central",
+          "slug": "choma-central-zm109002121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.844",
+      "lon": "26.822"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

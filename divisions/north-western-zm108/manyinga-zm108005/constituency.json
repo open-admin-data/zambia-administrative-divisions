@@ -1,0 +1,58 @@
+[
+  {
+    "id": "ZM108005112",
+    "level": 3,
+    "level_name": {
+      "local": "Constituency",
+      "en": "Constituency"
+    },
+    "name": {
+      "local": "Manyinga",
+      "en": "Manyinga",
+      "slug": "manyinga-zm108005112"
+    },
+    "code": {
+      "id": "ZM108005112",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108005",
+      "level": 2,
+      "name": {
+        "local": "Manyinga",
+        "en": "Manyinga",
+        "slug": "manyinga-zm108005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108005",
+        "level": 2,
+        "name": {
+          "local": "Manyinga",
+          "en": "Manyinga",
+          "slug": "manyinga-zm108005"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 14
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.081",
+      "lon": "24.312"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

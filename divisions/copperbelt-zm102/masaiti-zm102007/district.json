@@ -1,0 +1,48 @@
+{
+  "id": "ZM102007",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Masaiti",
+    "en": "Masaiti",
+    "slug": "masaiti-zm102007"
+  },
+  "code": {
+    "id": "ZM102007",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM102",
+    "level": 1,
+    "name": {
+      "local": "Copperbelt",
+      "en": "Copperbelt",
+      "slug": "copperbelt-zm102"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM102",
+      "level": 1,
+      "name": {
+        "local": "Copperbelt",
+        "en": "Copperbelt",
+        "slug": "copperbelt-zm102"
+      }
+    }
+  ],
+  "children_count": {
+    "constituency": 2,
+    "ward": 19
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-13.342",
+    "lon": "28.686"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,56 @@
+{
+  "id": "ZM110009149",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Mwandi",
+    "en": "Mwandi",
+    "slug": "mwandi-zm110009149"
+  },
+  "code": {
+    "id": "ZM110009149",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM110009",
+    "level": 2,
+    "name": {
+      "local": "Mwandi",
+      "en": "Mwandi",
+      "slug": "mwandi-zm110009"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM110",
+      "level": 1,
+      "name": {
+        "local": "Western",
+        "en": "Western",
+        "slug": "western-zm110"
+      }
+    },
+    {
+      "id": "ZM110009",
+      "level": 2,
+      "name": {
+        "local": "Mwandi",
+        "en": "Mwandi",
+        "slug": "mwandi-zm110009"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 12
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-17.112",
+    "lon": "24.684"
+  },
+  "metadata": {},
+  "source": {}
+}

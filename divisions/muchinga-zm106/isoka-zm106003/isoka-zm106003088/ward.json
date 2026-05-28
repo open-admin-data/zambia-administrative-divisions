@@ -1,0 +1,884 @@
+[
+  {
+    "id": "ZM106003088003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chinyonga",
+      "en": "Chinyonga",
+      "slug": "chinyonga"
+    },
+    "code": {
+      "id": "ZM106003088003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106003088",
+      "level": 3,
+      "name": {
+        "local": "Isoka",
+        "en": "Isoka",
+        "slug": "isoka-zm106003088"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106003",
+        "level": 2,
+        "name": {
+          "local": "Isoka",
+          "en": "Isoka",
+          "slug": "isoka-zm106003"
+        }
+      },
+      {
+        "id": "ZM106003088",
+        "level": 3,
+        "name": {
+          "local": "Isoka",
+          "en": "Isoka",
+          "slug": "isoka-zm106003088"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.114",
+      "lon": "32.675"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106003088002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Itukuta",
+      "en": "Itukuta",
+      "slug": "itukuta"
+    },
+    "code": {
+      "id": "ZM106003088002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106003088",
+      "level": 3,
+      "name": {
+        "local": "Isoka",
+        "en": "Isoka",
+        "slug": "isoka-zm106003088"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106003",
+        "level": 2,
+        "name": {
+          "local": "Isoka",
+          "en": "Isoka",
+          "slug": "isoka-zm106003"
+        }
+      },
+      {
+        "id": "ZM106003088",
+        "level": 3,
+        "name": {
+          "local": "Isoka",
+          "en": "Isoka",
+          "slug": "isoka-zm106003088"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.242",
+      "lon": "32.573"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106003088012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kabandama",
+      "en": "Kabandama",
+      "slug": "kabandama"
+    },
+    "code": {
+      "id": "ZM106003088012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106003088",
+      "level": 3,
+      "name": {
+        "local": "Isoka",
+        "en": "Isoka",
+        "slug": "isoka-zm106003088"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106003",
+        "level": 2,
+        "name": {
+          "local": "Isoka",
+          "en": "Isoka",
+          "slug": "isoka-zm106003"
+        }
+      },
+      {
+        "id": "ZM106003088",
+        "level": 3,
+        "name": {
+          "local": "Isoka",
+          "en": "Isoka",
+          "slug": "isoka-zm106003088"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.981",
+      "lon": "32.817"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106003088008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kalungu",
+      "en": "Kalungu",
+      "slug": "kalungu"
+    },
+    "code": {
+      "id": "ZM106003088008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106003088",
+      "level": 3,
+      "name": {
+        "local": "Isoka",
+        "en": "Isoka",
+        "slug": "isoka-zm106003088"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106003",
+        "level": 2,
+        "name": {
+          "local": "Isoka",
+          "en": "Isoka",
+          "slug": "isoka-zm106003"
+        }
+      },
+      {
+        "id": "ZM106003088",
+        "level": 3,
+        "name": {
+          "local": "Isoka",
+          "en": "Isoka",
+          "slug": "isoka-zm106003088"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.813",
+      "lon": "32.664"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106003088006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kantenshya",
+      "en": "Kantenshya",
+      "slug": "kantenshya"
+    },
+    "code": {
+      "id": "ZM106003088006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106003088",
+      "level": 3,
+      "name": {
+        "local": "Isoka",
+        "en": "Isoka",
+        "slug": "isoka-zm106003088"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106003",
+        "level": 2,
+        "name": {
+          "local": "Isoka",
+          "en": "Isoka",
+          "slug": "isoka-zm106003"
+        }
+      },
+      {
+        "id": "ZM106003088",
+        "level": 3,
+        "name": {
+          "local": "Isoka",
+          "en": "Isoka",
+          "slug": "isoka-zm106003088"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.026",
+      "lon": "32.563"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106003088011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kanyala",
+      "en": "Kanyala",
+      "slug": "kanyala"
+    },
+    "code": {
+      "id": "ZM106003088011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106003088",
+      "level": 3,
+      "name": {
+        "local": "Isoka",
+        "en": "Isoka",
+        "slug": "isoka-zm106003088"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106003",
+        "level": 2,
+        "name": {
+          "local": "Isoka",
+          "en": "Isoka",
+          "slug": "isoka-zm106003"
+        }
+      },
+      {
+        "id": "ZM106003088",
+        "level": 3,
+        "name": {
+          "local": "Isoka",
+          "en": "Isoka",
+          "slug": "isoka-zm106003088"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.773",
+      "lon": "33.108"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106003088007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kapililonga",
+      "en": "Kapililonga",
+      "slug": "kapililonga"
+    },
+    "code": {
+      "id": "ZM106003088007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106003088",
+      "level": 3,
+      "name": {
+        "local": "Isoka",
+        "en": "Isoka",
+        "slug": "isoka-zm106003088"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106003",
+        "level": 2,
+        "name": {
+          "local": "Isoka",
+          "en": "Isoka",
+          "slug": "isoka-zm106003"
+        }
+      },
+      {
+        "id": "ZM106003088",
+        "level": 3,
+        "name": {
+          "local": "Isoka",
+          "en": "Isoka",
+          "slug": "isoka-zm106003088"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.991",
+      "lon": "32.708"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106003088004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kasoka",
+      "en": "Kasoka",
+      "slug": "kasoka"
+    },
+    "code": {
+      "id": "ZM106003088004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106003088",
+      "level": 3,
+      "name": {
+        "local": "Isoka",
+        "en": "Isoka",
+        "slug": "isoka-zm106003088"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106003",
+        "level": 2,
+        "name": {
+          "local": "Isoka",
+          "en": "Isoka",
+          "slug": "isoka-zm106003"
+        }
+      },
+      {
+        "id": "ZM106003088",
+        "level": 3,
+        "name": {
+          "local": "Isoka",
+          "en": "Isoka",
+          "slug": "isoka-zm106003088"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.162",
+      "lon": "32.638"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106003088005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kawenga",
+      "en": "Kawenga",
+      "slug": "kawenga"
+    },
+    "code": {
+      "id": "ZM106003088005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106003088",
+      "level": 3,
+      "name": {
+        "local": "Isoka",
+        "en": "Isoka",
+        "slug": "isoka-zm106003088"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106003",
+        "level": 2,
+        "name": {
+          "local": "Isoka",
+          "en": "Isoka",
+          "slug": "isoka-zm106003"
+        }
+      },
+      {
+        "id": "ZM106003088",
+        "level": 3,
+        "name": {
+          "local": "Isoka",
+          "en": "Isoka",
+          "slug": "isoka-zm106003088"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.132",
+      "lon": "32.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106003088013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Luangwa",
+      "en": "Luangwa",
+      "slug": "luangwa"
+    },
+    "code": {
+      "id": "ZM106003088013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106003088",
+      "level": 3,
+      "name": {
+        "local": "Isoka",
+        "en": "Isoka",
+        "slug": "isoka-zm106003088"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106003",
+        "level": 2,
+        "name": {
+          "local": "Isoka",
+          "en": "Isoka",
+          "slug": "isoka-zm106003"
+        }
+      },
+      {
+        "id": "ZM106003088",
+        "level": 3,
+        "name": {
+          "local": "Isoka",
+          "en": "Isoka",
+          "slug": "isoka-zm106003088"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.152",
+      "lon": "32.999"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106003088001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Milongo",
+      "en": "Milongo",
+      "slug": "milongo"
+    },
+    "code": {
+      "id": "ZM106003088001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106003088",
+      "level": 3,
+      "name": {
+        "local": "Isoka",
+        "en": "Isoka",
+        "slug": "isoka-zm106003088"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106003",
+        "level": 2,
+        "name": {
+          "local": "Isoka",
+          "en": "Isoka",
+          "slug": "isoka-zm106003"
+        }
+      },
+      {
+        "id": "ZM106003088",
+        "level": 3,
+        "name": {
+          "local": "Isoka",
+          "en": "Isoka",
+          "slug": "isoka-zm106003088"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.319",
+      "lon": "32.66"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106003088010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mpungu",
+      "en": "Mpungu",
+      "slug": "mpungu"
+    },
+    "code": {
+      "id": "ZM106003088010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106003088",
+      "level": 3,
+      "name": {
+        "local": "Isoka",
+        "en": "Isoka",
+        "slug": "isoka-zm106003088"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106003",
+        "level": 2,
+        "name": {
+          "local": "Isoka",
+          "en": "Isoka",
+          "slug": "isoka-zm106003"
+        }
+      },
+      {
+        "id": "ZM106003088",
+        "level": 3,
+        "name": {
+          "local": "Isoka",
+          "en": "Isoka",
+          "slug": "isoka-zm106003088"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.799",
+      "lon": "33.233"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106003088014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nkombwa",
+      "en": "Nkombwa",
+      "slug": "nkombwa"
+    },
+    "code": {
+      "id": "ZM106003088014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106003088",
+      "level": 3,
+      "name": {
+        "local": "Isoka",
+        "en": "Isoka",
+        "slug": "isoka-zm106003088"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106003",
+        "level": 2,
+        "name": {
+          "local": "Isoka",
+          "en": "Isoka",
+          "slug": "isoka-zm106003"
+        }
+      },
+      {
+        "id": "ZM106003088",
+        "level": 3,
+        "name": {
+          "local": "Isoka",
+          "en": "Isoka",
+          "slug": "isoka-zm106003088"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.213",
+      "lon": "32.816"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106003088009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sansamwenje",
+      "en": "Sansamwenje",
+      "slug": "sansamwenje"
+    },
+    "code": {
+      "id": "ZM106003088009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106003088",
+      "level": 3,
+      "name": {
+        "local": "Isoka",
+        "en": "Isoka",
+        "slug": "isoka-zm106003088"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106003",
+        "level": 2,
+        "name": {
+          "local": "Isoka",
+          "en": "Isoka",
+          "slug": "isoka-zm106003"
+        }
+      },
+      {
+        "id": "ZM106003088",
+        "level": 3,
+        "name": {
+          "local": "Isoka",
+          "en": "Isoka",
+          "slug": "isoka-zm106003088"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.794",
+      "lon": "32.822"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

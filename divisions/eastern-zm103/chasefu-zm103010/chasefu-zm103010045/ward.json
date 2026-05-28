@@ -1,0 +1,632 @@
+[
+  {
+    "id": "ZM103010045008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chaboli",
+      "en": "Chaboli",
+      "slug": "chaboli"
+    },
+    "code": {
+      "id": "ZM103010045008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103010045",
+      "level": 3,
+      "name": {
+        "local": "Chasefu",
+        "en": "Chasefu",
+        "slug": "chasefu-zm103010045"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103010",
+        "level": 2,
+        "name": {
+          "local": "Chasefu",
+          "en": "Chasefu",
+          "slug": "chasefu-zm103010"
+        }
+      },
+      {
+        "id": "ZM103010045",
+        "level": 3,
+        "name": {
+          "local": "Chasefu",
+          "en": "Chasefu",
+          "slug": "chasefu-zm103010045"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.221",
+      "lon": "33.252"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103010045010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chizingizi",
+      "en": "Chizingizi",
+      "slug": "chizingizi"
+    },
+    "code": {
+      "id": "ZM103010045010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103010045",
+      "level": 3,
+      "name": {
+        "local": "Chasefu",
+        "en": "Chasefu",
+        "slug": "chasefu-zm103010045"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103010",
+        "level": 2,
+        "name": {
+          "local": "Chasefu",
+          "en": "Chasefu",
+          "slug": "chasefu-zm103010"
+        }
+      },
+      {
+        "id": "ZM103010045",
+        "level": 3,
+        "name": {
+          "local": "Chasefu",
+          "en": "Chasefu",
+          "slug": "chasefu-zm103010045"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.137",
+      "lon": "32.773"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103010045004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kajilime",
+      "en": "Kajilime",
+      "slug": "kajilime"
+    },
+    "code": {
+      "id": "ZM103010045004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103010045",
+      "level": 3,
+      "name": {
+        "local": "Chasefu",
+        "en": "Chasefu",
+        "slug": "chasefu-zm103010045"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103010",
+        "level": 2,
+        "name": {
+          "local": "Chasefu",
+          "en": "Chasefu",
+          "slug": "chasefu-zm103010"
+        }
+      },
+      {
+        "id": "ZM103010045",
+        "level": 3,
+        "name": {
+          "local": "Chasefu",
+          "en": "Chasefu",
+          "slug": "chasefu-zm103010045"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.898",
+      "lon": "33.073"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103010045006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kapilisanga",
+      "en": "Kapilisanga",
+      "slug": "kapilisanga"
+    },
+    "code": {
+      "id": "ZM103010045006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103010045",
+      "level": 3,
+      "name": {
+        "local": "Chasefu",
+        "en": "Chasefu",
+        "slug": "chasefu-zm103010045"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103010",
+        "level": 2,
+        "name": {
+          "local": "Chasefu",
+          "en": "Chasefu",
+          "slug": "chasefu-zm103010"
+        }
+      },
+      {
+        "id": "ZM103010045",
+        "level": 3,
+        "name": {
+          "local": "Chasefu",
+          "en": "Chasefu",
+          "slug": "chasefu-zm103010045"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.103",
+      "lon": "33.196"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103010045005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Luwerezi",
+      "en": "Luwerezi",
+      "slug": "luwerezi"
+    },
+    "code": {
+      "id": "ZM103010045005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103010045",
+      "level": 3,
+      "name": {
+        "local": "Chasefu",
+        "en": "Chasefu",
+        "slug": "chasefu-zm103010045"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103010",
+        "level": 2,
+        "name": {
+          "local": "Chasefu",
+          "en": "Chasefu",
+          "slug": "chasefu-zm103010"
+        }
+      },
+      {
+        "id": "ZM103010045",
+        "level": 3,
+        "name": {
+          "local": "Chasefu",
+          "en": "Chasefu",
+          "slug": "chasefu-zm103010045"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.004",
+      "lon": "32.852"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103010045003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Magodi",
+      "en": "Magodi",
+      "slug": "magodi"
+    },
+    "code": {
+      "id": "ZM103010045003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103010045",
+      "level": 3,
+      "name": {
+        "local": "Chasefu",
+        "en": "Chasefu",
+        "slug": "chasefu-zm103010045"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103010",
+        "level": 2,
+        "name": {
+          "local": "Chasefu",
+          "en": "Chasefu",
+          "slug": "chasefu-zm103010"
+        }
+      },
+      {
+        "id": "ZM103010045",
+        "level": 3,
+        "name": {
+          "local": "Chasefu",
+          "en": "Chasefu",
+          "slug": "chasefu-zm103010045"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.904",
+      "lon": "33.173"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103010045001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Manda Hill",
+      "en": "Manda Hill",
+      "slug": "manda-hill"
+    },
+    "code": {
+      "id": "ZM103010045001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103010045",
+      "level": 3,
+      "name": {
+        "local": "Chasefu",
+        "en": "Chasefu",
+        "slug": "chasefu-zm103010045"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103010",
+        "level": 2,
+        "name": {
+          "local": "Chasefu",
+          "en": "Chasefu",
+          "slug": "chasefu-zm103010"
+        }
+      },
+      {
+        "id": "ZM103010045",
+        "level": 3,
+        "name": {
+          "local": "Chasefu",
+          "en": "Chasefu",
+          "slug": "chasefu-zm103010045"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.701",
+      "lon": "33.226"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103010045007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Membe",
+      "en": "Membe",
+      "slug": "membe"
+    },
+    "code": {
+      "id": "ZM103010045007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103010045",
+      "level": 3,
+      "name": {
+        "local": "Chasefu",
+        "en": "Chasefu",
+        "slug": "chasefu-zm103010045"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103010",
+        "level": 2,
+        "name": {
+          "local": "Chasefu",
+          "en": "Chasefu",
+          "slug": "chasefu-zm103010"
+        }
+      },
+      {
+        "id": "ZM103010045",
+        "level": 3,
+        "name": {
+          "local": "Chasefu",
+          "en": "Chasefu",
+          "slug": "chasefu-zm103010045"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.182",
+      "lon": "33.208"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103010045009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nkhanga",
+      "en": "Nkhanga",
+      "slug": "nkhanga"
+    },
+    "code": {
+      "id": "ZM103010045009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103010045",
+      "level": 3,
+      "name": {
+        "local": "Chasefu",
+        "en": "Chasefu",
+        "slug": "chasefu-zm103010045"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103010",
+        "level": 2,
+        "name": {
+          "local": "Chasefu",
+          "en": "Chasefu",
+          "slug": "chasefu-zm103010"
+        }
+      },
+      {
+        "id": "ZM103010045",
+        "level": 3,
+        "name": {
+          "local": "Chasefu",
+          "en": "Chasefu",
+          "slug": "chasefu-zm103010045"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.155",
+      "lon": "33.06"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103010045002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Susa",
+      "en": "Susa",
+      "slug": "susa"
+    },
+    "code": {
+      "id": "ZM103010045002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103010045",
+      "level": 3,
+      "name": {
+        "local": "Chasefu",
+        "en": "Chasefu",
+        "slug": "chasefu-zm103010045"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103010",
+        "level": 2,
+        "name": {
+          "local": "Chasefu",
+          "en": "Chasefu",
+          "slug": "chasefu-zm103010"
+        }
+      },
+      {
+        "id": "ZM103010045",
+        "level": 3,
+        "name": {
+          "local": "Chasefu",
+          "en": "Chasefu",
+          "slug": "chasefu-zm103010045"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.839",
+      "lon": "33.25"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

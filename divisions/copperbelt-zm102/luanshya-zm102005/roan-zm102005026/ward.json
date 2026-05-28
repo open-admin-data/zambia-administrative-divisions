@@ -1,0 +1,884 @@
+[
+  {
+    "id": "ZM102005026030",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Buyantanshi",
+      "en": "Buyantanshi",
+      "slug": "buyantanshi"
+    },
+    "code": {
+      "id": "ZM102005026030",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102005026",
+      "level": 3,
+      "name": {
+        "local": "Roan",
+        "en": "Roan",
+        "slug": "roan-zm102005026"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102005",
+        "level": 2,
+        "name": {
+          "local": "Luanshya",
+          "en": "Luanshya",
+          "slug": "luanshya-zm102005"
+        }
+      },
+      {
+        "id": "ZM102005026",
+        "level": 3,
+        "name": {
+          "local": "Roan",
+          "en": "Roan",
+          "slug": "roan-zm102005026"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.103",
+      "lon": "28.342"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102005026022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chilabula",
+      "en": "Chilabula",
+      "slug": "chilabula"
+    },
+    "code": {
+      "id": "ZM102005026022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102005026",
+      "level": 3,
+      "name": {
+        "local": "Roan",
+        "en": "Roan",
+        "slug": "roan-zm102005026"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102005",
+        "level": 2,
+        "name": {
+          "local": "Luanshya",
+          "en": "Luanshya",
+          "slug": "luanshya-zm102005"
+        }
+      },
+      {
+        "id": "ZM102005026",
+        "level": 3,
+        "name": {
+          "local": "Roan",
+          "en": "Roan",
+          "slug": "roan-zm102005026"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.171",
+      "lon": "28.333"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102005026024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Justine Kabwe",
+      "en": "Justine Kabwe",
+      "slug": "justine-kabwe"
+    },
+    "code": {
+      "id": "ZM102005026024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102005026",
+      "level": 3,
+      "name": {
+        "local": "Roan",
+        "en": "Roan",
+        "slug": "roan-zm102005026"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102005",
+        "level": 2,
+        "name": {
+          "local": "Luanshya",
+          "en": "Luanshya",
+          "slug": "luanshya-zm102005"
+        }
+      },
+      {
+        "id": "ZM102005026",
+        "level": 3,
+        "name": {
+          "local": "Roan",
+          "en": "Roan",
+          "slug": "roan-zm102005026"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.112",
+      "lon": "28.34"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102005026021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kafubu",
+      "en": "Kafubu",
+      "slug": "kafubu"
+    },
+    "code": {
+      "id": "ZM102005026021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102005026",
+      "level": 3,
+      "name": {
+        "local": "Roan",
+        "en": "Roan",
+        "slug": "roan-zm102005026"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102005",
+        "level": 2,
+        "name": {
+          "local": "Luanshya",
+          "en": "Luanshya",
+          "slug": "luanshya-zm102005"
+        }
+      },
+      {
+        "id": "ZM102005026",
+        "level": 3,
+        "name": {
+          "local": "Roan",
+          "en": "Roan",
+          "slug": "roan-zm102005026"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.149",
+      "lon": "28.385"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102005026023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kafue",
+      "en": "Kafue",
+      "slug": "kafue"
+    },
+    "code": {
+      "id": "ZM102005026023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102005026",
+      "level": 3,
+      "name": {
+        "local": "Roan",
+        "en": "Roan",
+        "slug": "roan-zm102005026"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102005",
+        "level": 2,
+        "name": {
+          "local": "Luanshya",
+          "en": "Luanshya",
+          "slug": "luanshya-zm102005"
+        }
+      },
+      {
+        "id": "ZM102005026",
+        "level": 3,
+        "name": {
+          "local": "Roan",
+          "en": "Roan",
+          "slug": "roan-zm102005026"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.132",
+      "lon": "28.353"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102005026029",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kansengu",
+      "en": "Kansengu",
+      "slug": "kansengu"
+    },
+    "code": {
+      "id": "ZM102005026029",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102005026",
+      "level": 3,
+      "name": {
+        "local": "Roan",
+        "en": "Roan",
+        "slug": "roan-zm102005026"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102005",
+        "level": 2,
+        "name": {
+          "local": "Luanshya",
+          "en": "Luanshya",
+          "slug": "luanshya-zm102005"
+        }
+      },
+      {
+        "id": "ZM102005026",
+        "level": 3,
+        "name": {
+          "local": "Roan",
+          "en": "Roan",
+          "slug": "roan-zm102005026"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.1",
+      "lon": "28.317"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102005026018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kawama",
+      "en": "Kawama",
+      "slug": "kawama"
+    },
+    "code": {
+      "id": "ZM102005026018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102005026",
+      "level": 3,
+      "name": {
+        "local": "Roan",
+        "en": "Roan",
+        "slug": "roan-zm102005026"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102005",
+        "level": 2,
+        "name": {
+          "local": "Luanshya",
+          "en": "Luanshya",
+          "slug": "luanshya-zm102005"
+        }
+      },
+      {
+        "id": "ZM102005026",
+        "level": 3,
+        "name": {
+          "local": "Roan",
+          "en": "Roan",
+          "slug": "roan-zm102005026"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.063",
+      "lon": "28.275"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102005026019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lumumba",
+      "en": "Lumumba",
+      "slug": "lumumba"
+    },
+    "code": {
+      "id": "ZM102005026019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102005026",
+      "level": 3,
+      "name": {
+        "local": "Roan",
+        "en": "Roan",
+        "slug": "roan-zm102005026"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102005",
+        "level": 2,
+        "name": {
+          "local": "Luanshya",
+          "en": "Luanshya",
+          "slug": "luanshya-zm102005"
+        }
+      },
+      {
+        "id": "ZM102005026",
+        "level": 3,
+        "name": {
+          "local": "Roan",
+          "en": "Roan",
+          "slug": "roan-zm102005026"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.117",
+      "lon": "28.374"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102005026017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Maposa",
+      "en": "Maposa",
+      "slug": "maposa"
+    },
+    "code": {
+      "id": "ZM102005026017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102005026",
+      "level": 3,
+      "name": {
+        "local": "Roan",
+        "en": "Roan",
+        "slug": "roan-zm102005026"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102005",
+        "level": 2,
+        "name": {
+          "local": "Luanshya",
+          "en": "Luanshya",
+          "slug": "luanshya-zm102005"
+        }
+      },
+      {
+        "id": "ZM102005026",
+        "level": 3,
+        "name": {
+          "local": "Roan",
+          "en": "Roan",
+          "slug": "roan-zm102005026"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.992",
+      "lon": "28.355"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102005026027",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Milyashi",
+      "en": "Milyashi",
+      "slug": "milyashi"
+    },
+    "code": {
+      "id": "ZM102005026027",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102005026",
+      "level": 3,
+      "name": {
+        "local": "Roan",
+        "en": "Roan",
+        "slug": "roan-zm102005026"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102005",
+        "level": 2,
+        "name": {
+          "local": "Luanshya",
+          "en": "Luanshya",
+          "slug": "luanshya-zm102005"
+        }
+      },
+      {
+        "id": "ZM102005026",
+        "level": 3,
+        "name": {
+          "local": "Roan",
+          "en": "Roan",
+          "slug": "roan-zm102005026"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.112",
+      "lon": "28.313"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102005026026",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mpatamatu",
+      "en": "Mpatamatu",
+      "slug": "mpatamatu"
+    },
+    "code": {
+      "id": "ZM102005026026",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102005026",
+      "level": 3,
+      "name": {
+        "local": "Roan",
+        "en": "Roan",
+        "slug": "roan-zm102005026"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102005",
+        "level": 2,
+        "name": {
+          "local": "Luanshya",
+          "en": "Luanshya",
+          "slug": "luanshya-zm102005"
+        }
+      },
+      {
+        "id": "ZM102005026",
+        "level": 3,
+        "name": {
+          "local": "Roan",
+          "en": "Roan",
+          "slug": "roan-zm102005026"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.116",
+      "lon": "28.324"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102005026028",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ngebe",
+      "en": "Ngebe",
+      "slug": "ngebe"
+    },
+    "code": {
+      "id": "ZM102005026028",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102005026",
+      "level": 3,
+      "name": {
+        "local": "Roan",
+        "en": "Roan",
+        "slug": "roan-zm102005026"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102005",
+        "level": 2,
+        "name": {
+          "local": "Luanshya",
+          "en": "Luanshya",
+          "slug": "luanshya-zm102005"
+        }
+      },
+      {
+        "id": "ZM102005026",
+        "level": 3,
+        "name": {
+          "local": "Roan",
+          "en": "Roan",
+          "slug": "roan-zm102005026"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.104",
+      "lon": "28.306"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102005026020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nkoloma",
+      "en": "Nkoloma",
+      "slug": "nkoloma"
+    },
+    "code": {
+      "id": "ZM102005026020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102005026",
+      "level": 3,
+      "name": {
+        "local": "Roan",
+        "en": "Roan",
+        "slug": "roan-zm102005026"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102005",
+        "level": 2,
+        "name": {
+          "local": "Luanshya",
+          "en": "Luanshya",
+          "slug": "luanshya-zm102005"
+        }
+      },
+      {
+        "id": "ZM102005026",
+        "level": 3,
+        "name": {
+          "local": "Roan",
+          "en": "Roan",
+          "slug": "roan-zm102005026"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.147",
+      "lon": "28.366"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102005026025",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nkulumashiba",
+      "en": "Nkulumashiba",
+      "slug": "nkulumashiba"
+    },
+    "code": {
+      "id": "ZM102005026025",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102005026",
+      "level": 3,
+      "name": {
+        "local": "Roan",
+        "en": "Roan",
+        "slug": "roan-zm102005026"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102005",
+        "level": 2,
+        "name": {
+          "local": "Luanshya",
+          "en": "Luanshya",
+          "slug": "luanshya-zm102005"
+        }
+      },
+      {
+        "id": "ZM102005026",
+        "level": 3,
+        "name": {
+          "local": "Roan",
+          "en": "Roan",
+          "slug": "roan-zm102005026"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.106",
+      "lon": "28.325"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

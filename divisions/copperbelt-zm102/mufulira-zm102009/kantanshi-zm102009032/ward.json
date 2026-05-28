@@ -1,0 +1,695 @@
+[
+  {
+    "id": "ZM102009032017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bwafwano",
+      "en": "Bwafwano",
+      "slug": "bwafwano"
+    },
+    "code": {
+      "id": "ZM102009032017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102009032",
+      "level": 3,
+      "name": {
+        "local": "Kantanshi",
+        "en": "Kantanshi",
+        "slug": "kantanshi-zm102009032"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102009",
+        "level": 2,
+        "name": {
+          "local": "Mufulira",
+          "en": "Mufulira",
+          "slug": "mufulira-zm102009"
+        }
+      },
+      {
+        "id": "ZM102009032",
+        "level": 3,
+        "name": {
+          "local": "Kantanshi",
+          "en": "Kantanshi",
+          "slug": "kantanshi-zm102009032"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.554",
+      "lon": "28.24"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102009032020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bwembya Silwizya",
+      "en": "Bwembya Silwizya",
+      "slug": "bwembya-silwizya"
+    },
+    "code": {
+      "id": "ZM102009032020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102009032",
+      "level": 3,
+      "name": {
+        "local": "Kantanshi",
+        "en": "Kantanshi",
+        "slug": "kantanshi-zm102009032"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102009",
+        "level": 2,
+        "name": {
+          "local": "Mufulira",
+          "en": "Mufulira",
+          "slug": "mufulira-zm102009"
+        }
+      },
+      {
+        "id": "ZM102009032",
+        "level": 3,
+        "name": {
+          "local": "Kantanshi",
+          "en": "Kantanshi",
+          "slug": "kantanshi-zm102009032"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.548",
+      "lon": "28.221"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102009032014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "David Kaunda",
+      "en": "David Kaunda",
+      "slug": "david-kaunda"
+    },
+    "code": {
+      "id": "ZM102009032014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102009032",
+      "level": 3,
+      "name": {
+        "local": "Kantanshi",
+        "en": "Kantanshi",
+        "slug": "kantanshi-zm102009032"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102009",
+        "level": 2,
+        "name": {
+          "local": "Mufulira",
+          "en": "Mufulira",
+          "slug": "mufulira-zm102009"
+        }
+      },
+      {
+        "id": "ZM102009032",
+        "level": 3,
+        "name": {
+          "local": "Kantanshi",
+          "en": "Kantanshi",
+          "slug": "kantanshi-zm102009032"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.542",
+      "lon": "28.245"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102009032016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Leya Mukutu",
+      "en": "Leya Mukutu",
+      "slug": "leya-mukutu"
+    },
+    "code": {
+      "id": "ZM102009032016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102009032",
+      "level": 3,
+      "name": {
+        "local": "Kantanshi",
+        "en": "Kantanshi",
+        "slug": "kantanshi-zm102009032"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102009",
+        "level": 2,
+        "name": {
+          "local": "Mufulira",
+          "en": "Mufulira",
+          "slug": "mufulira-zm102009"
+        }
+      },
+      {
+        "id": "ZM102009032",
+        "level": 3,
+        "name": {
+          "local": "Kantanshi",
+          "en": "Kantanshi",
+          "slug": "kantanshi-zm102009032"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.544",
+      "lon": "28.237"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102009032015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Maina Soko",
+      "en": "Maina Soko",
+      "slug": "maina-soko"
+    },
+    "code": {
+      "id": "ZM102009032015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102009032",
+      "level": 3,
+      "name": {
+        "local": "Kantanshi",
+        "en": "Kantanshi",
+        "slug": "kantanshi-zm102009032"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102009",
+        "level": 2,
+        "name": {
+          "local": "Mufulira",
+          "en": "Mufulira",
+          "slug": "mufulira-zm102009"
+        }
+      },
+      {
+        "id": "ZM102009032",
+        "level": 3,
+        "name": {
+          "local": "Kantanshi",
+          "en": "Kantanshi",
+          "slug": "kantanshi-zm102009032"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.553",
+      "lon": "28.256"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102009032010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Minambe",
+      "en": "Minambe",
+      "slug": "minambe"
+    },
+    "code": {
+      "id": "ZM102009032010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102009032",
+      "level": 3,
+      "name": {
+        "local": "Kantanshi",
+        "en": "Kantanshi",
+        "slug": "kantanshi-zm102009032"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102009",
+        "level": 2,
+        "name": {
+          "local": "Mufulira",
+          "en": "Mufulira",
+          "slug": "mufulira-zm102009"
+        }
+      },
+      {
+        "id": "ZM102009032",
+        "level": 3,
+        "name": {
+          "local": "Kantanshi",
+          "en": "Kantanshi",
+          "slug": "kantanshi-zm102009032"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.459",
+      "lon": "28.299"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102009032011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mokambo",
+      "en": "Mokambo",
+      "slug": "mokambo"
+    },
+    "code": {
+      "id": "ZM102009032011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102009032",
+      "level": 3,
+      "name": {
+        "local": "Kantanshi",
+        "en": "Kantanshi",
+        "slug": "kantanshi-zm102009032"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102009",
+        "level": 2,
+        "name": {
+          "local": "Mufulira",
+          "en": "Mufulira",
+          "slug": "mufulira-zm102009"
+        }
+      },
+      {
+        "id": "ZM102009032",
+        "level": 3,
+        "name": {
+          "local": "Kantanshi",
+          "en": "Kantanshi",
+          "slug": "kantanshi-zm102009032"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.499",
+      "lon": "28.366"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102009032018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mulungushi",
+      "en": "Mulungushi",
+      "slug": "mulungushi"
+    },
+    "code": {
+      "id": "ZM102009032018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102009032",
+      "level": 3,
+      "name": {
+        "local": "Kantanshi",
+        "en": "Kantanshi",
+        "slug": "kantanshi-zm102009032"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102009",
+        "level": 2,
+        "name": {
+          "local": "Mufulira",
+          "en": "Mufulira",
+          "slug": "mufulira-zm102009"
+        }
+      },
+      {
+        "id": "ZM102009032",
+        "level": 3,
+        "name": {
+          "local": "Kantanshi",
+          "en": "Kantanshi",
+          "slug": "kantanshi-zm102009032"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.553",
+      "lon": "28.234"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102009032013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mupambe",
+      "en": "Mupambe",
+      "slug": "mupambe"
+    },
+    "code": {
+      "id": "ZM102009032013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102009032",
+      "level": 3,
+      "name": {
+        "local": "Kantanshi",
+        "en": "Kantanshi",
+        "slug": "kantanshi-zm102009032"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102009",
+        "level": 2,
+        "name": {
+          "local": "Mufulira",
+          "en": "Mufulira",
+          "slug": "mufulira-zm102009"
+        }
+      },
+      {
+        "id": "ZM102009032",
+        "level": 3,
+        "name": {
+          "local": "Kantanshi",
+          "en": "Kantanshi",
+          "slug": "kantanshi-zm102009032"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.536",
+      "lon": "28.279"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102009032012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Murundu",
+      "en": "Murundu",
+      "slug": "murundu"
+    },
+    "code": {
+      "id": "ZM102009032012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102009032",
+      "level": 3,
+      "name": {
+        "local": "Kantanshi",
+        "en": "Kantanshi",
+        "slug": "kantanshi-zm102009032"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102009",
+        "level": 2,
+        "name": {
+          "local": "Mufulira",
+          "en": "Mufulira",
+          "slug": "mufulira-zm102009"
+        }
+      },
+      {
+        "id": "ZM102009032",
+        "level": 3,
+        "name": {
+          "local": "Kantanshi",
+          "en": "Kantanshi",
+          "slug": "kantanshi-zm102009032"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.544",
+      "lon": "28.334"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102009032019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Shinde",
+      "en": "Shinde",
+      "slug": "shinde"
+    },
+    "code": {
+      "id": "ZM102009032019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102009032",
+      "level": 3,
+      "name": {
+        "local": "Kantanshi",
+        "en": "Kantanshi",
+        "slug": "kantanshi-zm102009032"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102009",
+        "level": 2,
+        "name": {
+          "local": "Mufulira",
+          "en": "Mufulira",
+          "slug": "mufulira-zm102009"
+        }
+      },
+      {
+        "id": "ZM102009032",
+        "level": 3,
+        "name": {
+          "local": "Kantanshi",
+          "en": "Kantanshi",
+          "slug": "kantanshi-zm102009032"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.547",
+      "lon": "28.23"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

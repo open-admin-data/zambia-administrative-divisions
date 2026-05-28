@@ -1,0 +1,48 @@
+{
+  "id": "ZM110004",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Luampa",
+    "en": "Luampa",
+    "slug": "luampa-zm110004"
+  },
+  "code": {
+    "id": "ZM110004",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM110",
+    "level": 1,
+    "name": {
+      "local": "Western",
+      "en": "Western",
+      "slug": "western-zm110"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM110",
+      "level": 1,
+      "name": {
+        "local": "Western",
+        "en": "Western",
+        "slug": "western-zm110"
+      }
+    }
+  ],
+  "children_count": {
+    "constituency": 1,
+    "ward": 12
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-15.433",
+    "lon": "24.846"
+  },
+  "metadata": {},
+  "source": {}
+}

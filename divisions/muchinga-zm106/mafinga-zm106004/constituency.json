@@ -1,0 +1,58 @@
+[
+  {
+    "id": "ZM106004089",
+    "level": 3,
+    "level_name": {
+      "local": "Constituency",
+      "en": "Constituency"
+    },
+    "name": {
+      "local": "Mafinga",
+      "en": "Mafinga",
+      "slug": "mafinga-zm106004089"
+    },
+    "code": {
+      "id": "ZM106004089",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106004",
+      "level": 2,
+      "name": {
+        "local": "Mafinga",
+        "en": "Mafinga",
+        "slug": "mafinga-zm106004"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106004",
+        "level": 2,
+        "name": {
+          "local": "Mafinga",
+          "en": "Mafinga",
+          "slug": "mafinga-zm106004"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 13
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.323",
+      "lon": "33.263"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

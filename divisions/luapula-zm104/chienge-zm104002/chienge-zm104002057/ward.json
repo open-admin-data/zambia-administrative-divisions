@@ -1,0 +1,947 @@
+[
+  {
+    "id": "ZM104002057002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chibamba",
+      "en": "Chibamba",
+      "slug": "chibamba"
+    },
+    "code": {
+      "id": "ZM104002057002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104002057",
+      "level": 3,
+      "name": {
+        "local": "Chienge",
+        "en": "Chienge",
+        "slug": "chienge-zm104002057"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104002",
+        "level": 2,
+        "name": {
+          "local": "Chienge",
+          "en": "Chienge",
+          "slug": "chienge-zm104002"
+        }
+      },
+      {
+        "id": "ZM104002057",
+        "level": 3,
+        "name": {
+          "local": "Chienge",
+          "en": "Chienge",
+          "slug": "chienge-zm104002057"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.506",
+      "lon": "29.011"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104002057007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chienge",
+      "en": "Chienge",
+      "slug": "chienge"
+    },
+    "code": {
+      "id": "ZM104002057007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104002057",
+      "level": 3,
+      "name": {
+        "local": "Chienge",
+        "en": "Chienge",
+        "slug": "chienge-zm104002057"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104002",
+        "level": 2,
+        "name": {
+          "local": "Chienge",
+          "en": "Chienge",
+          "slug": "chienge-zm104002"
+        }
+      },
+      {
+        "id": "ZM104002057",
+        "level": 3,
+        "name": {
+          "local": "Chienge",
+          "en": "Chienge",
+          "slug": "chienge-zm104002057"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.618",
+      "lon": "29.228"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104002057010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chipamba",
+      "en": "Chipamba",
+      "slug": "chipamba"
+    },
+    "code": {
+      "id": "ZM104002057010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104002057",
+      "level": 3,
+      "name": {
+        "local": "Chienge",
+        "en": "Chienge",
+        "slug": "chienge-zm104002057"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104002",
+        "level": 2,
+        "name": {
+          "local": "Chienge",
+          "en": "Chienge",
+          "slug": "chienge-zm104002"
+        }
+      },
+      {
+        "id": "ZM104002057",
+        "level": 3,
+        "name": {
+          "local": "Chienge",
+          "en": "Chienge",
+          "slug": "chienge-zm104002057"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.817",
+      "lon": "29.041"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104002057003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chipungu",
+      "en": "Chipungu",
+      "slug": "chipungu"
+    },
+    "code": {
+      "id": "ZM104002057003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104002057",
+      "level": 3,
+      "name": {
+        "local": "Chienge",
+        "en": "Chienge",
+        "slug": "chienge-zm104002057"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104002",
+        "level": 2,
+        "name": {
+          "local": "Chienge",
+          "en": "Chienge",
+          "slug": "chienge-zm104002"
+        }
+      },
+      {
+        "id": "ZM104002057",
+        "level": 3,
+        "name": {
+          "local": "Chienge",
+          "en": "Chienge",
+          "slug": "chienge-zm104002057"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.515",
+      "lon": "29.054"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104002057005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chitunda",
+      "en": "Chitunda",
+      "slug": "chitunda"
+    },
+    "code": {
+      "id": "ZM104002057005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104002057",
+      "level": 3,
+      "name": {
+        "local": "Chienge",
+        "en": "Chienge",
+        "slug": "chienge-zm104002057"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104002",
+        "level": 2,
+        "name": {
+          "local": "Chienge",
+          "en": "Chienge",
+          "slug": "chienge-zm104002"
+        }
+      },
+      {
+        "id": "ZM104002057",
+        "level": 3,
+        "name": {
+          "local": "Chienge",
+          "en": "Chienge",
+          "slug": "chienge-zm104002057"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.485",
+      "lon": "29.33"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104002057012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chitutu",
+      "en": "Chitutu",
+      "slug": "chitutu"
+    },
+    "code": {
+      "id": "ZM104002057012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104002057",
+      "level": 3,
+      "name": {
+        "local": "Chienge",
+        "en": "Chienge",
+        "slug": "chienge-zm104002057"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104002",
+        "level": 2,
+        "name": {
+          "local": "Chienge",
+          "en": "Chienge",
+          "slug": "chienge-zm104002"
+        }
+      },
+      {
+        "id": "ZM104002057",
+        "level": 3,
+        "name": {
+          "local": "Chienge",
+          "en": "Chienge",
+          "slug": "chienge-zm104002057"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.911",
+      "lon": "28.959"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104002057009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ifuna",
+      "en": "Ifuna",
+      "slug": "ifuna"
+    },
+    "code": {
+      "id": "ZM104002057009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104002057",
+      "level": 3,
+      "name": {
+        "local": "Chienge",
+        "en": "Chienge",
+        "slug": "chienge-zm104002057"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104002",
+        "level": 2,
+        "name": {
+          "local": "Chienge",
+          "en": "Chienge",
+          "slug": "chienge-zm104002"
+        }
+      },
+      {
+        "id": "ZM104002057",
+        "level": 3,
+        "name": {
+          "local": "Chienge",
+          "en": "Chienge",
+          "slug": "chienge-zm104002057"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.786",
+      "lon": "29.176"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104002057011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kalobwa",
+      "en": "Kalobwa",
+      "slug": "kalobwa"
+    },
+    "code": {
+      "id": "ZM104002057011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104002057",
+      "level": 3,
+      "name": {
+        "local": "Chienge",
+        "en": "Chienge",
+        "slug": "chienge-zm104002057"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104002",
+        "level": 2,
+        "name": {
+          "local": "Chienge",
+          "en": "Chienge",
+          "slug": "chienge-zm104002"
+        }
+      },
+      {
+        "id": "ZM104002057",
+        "level": 3,
+        "name": {
+          "local": "Chienge",
+          "en": "Chienge",
+          "slug": "chienge-zm104002057"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.839",
+      "lon": "28.975"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104002057013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kalungwishi",
+      "en": "Kalungwishi",
+      "slug": "kalungwishi"
+    },
+    "code": {
+      "id": "ZM104002057013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104002057",
+      "level": 3,
+      "name": {
+        "local": "Chienge",
+        "en": "Chienge",
+        "slug": "chienge-zm104002057"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104002",
+        "level": 2,
+        "name": {
+          "local": "Chienge",
+          "en": "Chienge",
+          "slug": "chienge-zm104002"
+        }
+      },
+      {
+        "id": "ZM104002057",
+        "level": 3,
+        "name": {
+          "local": "Chienge",
+          "en": "Chienge",
+          "slug": "chienge-zm104002057"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.029",
+      "lon": "29.11"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104002057008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Katete",
+      "en": "Katete",
+      "slug": "katete"
+    },
+    "code": {
+      "id": "ZM104002057008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104002057",
+      "level": 3,
+      "name": {
+        "local": "Chienge",
+        "en": "Chienge",
+        "slug": "chienge-zm104002057"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104002",
+        "level": 2,
+        "name": {
+          "local": "Chienge",
+          "en": "Chienge",
+          "slug": "chienge-zm104002"
+        }
+      },
+      {
+        "id": "ZM104002057",
+        "level": 3,
+        "name": {
+          "local": "Chienge",
+          "en": "Chienge",
+          "slug": "chienge-zm104002057"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.714",
+      "lon": "29.21"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104002057006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lambwe Chomba",
+      "en": "Lambwe Chomba",
+      "slug": "lambwe-chomba"
+    },
+    "code": {
+      "id": "ZM104002057006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104002057",
+      "level": 3,
+      "name": {
+        "local": "Chienge",
+        "en": "Chienge",
+        "slug": "chienge-zm104002057"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104002",
+        "level": 2,
+        "name": {
+          "local": "Chienge",
+          "en": "Chienge",
+          "slug": "chienge-zm104002"
+        }
+      },
+      {
+        "id": "ZM104002057",
+        "level": 3,
+        "name": {
+          "local": "Chienge",
+          "en": "Chienge",
+          "slug": "chienge-zm104002057"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.447",
+      "lon": "29.519"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104002057004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Luau",
+      "en": "Luau",
+      "slug": "luau"
+    },
+    "code": {
+      "id": "ZM104002057004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104002057",
+      "level": 3,
+      "name": {
+        "local": "Chienge",
+        "en": "Chienge",
+        "slug": "chienge-zm104002057"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104002",
+        "level": 2,
+        "name": {
+          "local": "Chienge",
+          "en": "Chienge",
+          "slug": "chienge-zm104002"
+        }
+      },
+      {
+        "id": "ZM104002057",
+        "level": 3,
+        "name": {
+          "local": "Chienge",
+          "en": "Chienge",
+          "slug": "chienge-zm104002057"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.534",
+      "lon": "29.107"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104002057001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lunchinda",
+      "en": "Lunchinda",
+      "slug": "lunchinda"
+    },
+    "code": {
+      "id": "ZM104002057001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104002057",
+      "level": 3,
+      "name": {
+        "local": "Chienge",
+        "en": "Chienge",
+        "slug": "chienge-zm104002057"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104002",
+        "level": 2,
+        "name": {
+          "local": "Chienge",
+          "en": "Chienge",
+          "slug": "chienge-zm104002"
+        }
+      },
+      {
+        "id": "ZM104002057",
+        "level": 3,
+        "name": {
+          "local": "Chienge",
+          "en": "Chienge",
+          "slug": "chienge-zm104002057"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.497",
+      "lon": "28.948"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104002057015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mununga",
+      "en": "Mununga",
+      "slug": "mununga"
+    },
+    "code": {
+      "id": "ZM104002057015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104002057",
+      "level": 3,
+      "name": {
+        "local": "Chienge",
+        "en": "Chienge",
+        "slug": "chienge-zm104002057"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104002",
+        "level": 2,
+        "name": {
+          "local": "Chienge",
+          "en": "Chienge",
+          "slug": "chienge-zm104002"
+        }
+      },
+      {
+        "id": "ZM104002057",
+        "level": 3,
+        "name": {
+          "local": "Chienge",
+          "en": "Chienge",
+          "slug": "chienge-zm104002057"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.029",
+      "lon": "28.934"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104002057014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Munwa",
+      "en": "Munwa",
+      "slug": "munwa"
+    },
+    "code": {
+      "id": "ZM104002057014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104002057",
+      "level": 3,
+      "name": {
+        "local": "Chienge",
+        "en": "Chienge",
+        "slug": "chienge-zm104002057"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104002",
+        "level": 2,
+        "name": {
+          "local": "Chienge",
+          "en": "Chienge",
+          "slug": "chienge-zm104002"
+        }
+      },
+      {
+        "id": "ZM104002057",
+        "level": 3,
+        "name": {
+          "local": "Chienge",
+          "en": "Chienge",
+          "slug": "chienge-zm104002057"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.023",
+      "lon": "29.023"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

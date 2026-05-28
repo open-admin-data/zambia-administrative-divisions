@@ -1,0 +1,48 @@
+{
+  "id": "ZM104005",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Lunga",
+    "en": "Lunga",
+    "slug": "lunga-zm104005"
+  },
+  "code": {
+    "id": "ZM104005",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM104",
+    "level": 1,
+    "name": {
+      "local": "Luapula",
+      "en": "Luapula",
+      "slug": "luapula-zm104"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM104",
+      "level": 1,
+      "name": {
+        "local": "Luapula",
+        "en": "Luapula",
+        "slug": "luapula-zm104"
+      }
+    }
+  ],
+  "children_count": {
+    "constituency": 1,
+    "ward": 10
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-11.57",
+    "lon": "30.123"
+  },
+  "metadata": {},
+  "source": {}
+}

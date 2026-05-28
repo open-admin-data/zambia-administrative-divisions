@@ -1,0 +1,56 @@
+{
+  "id": "ZM104003058",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Chipili",
+    "en": "Chipili",
+    "slug": "chipili-zm104003058"
+  },
+  "code": {
+    "id": "ZM104003058",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM104003",
+    "level": 2,
+    "name": {
+      "local": "Chipili",
+      "en": "Chipili",
+      "slug": "chipili-zm104003"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM104",
+      "level": 1,
+      "name": {
+        "local": "Luapula",
+        "en": "Luapula",
+        "slug": "luapula-zm104"
+      }
+    },
+    {
+      "id": "ZM104003",
+      "level": 2,
+      "name": {
+        "local": "Chipili",
+        "en": "Chipili",
+        "slug": "chipili-zm104003"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 12
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-10.48",
+    "lon": "29.14"
+  },
+  "metadata": {},
+  "source": {}
+}

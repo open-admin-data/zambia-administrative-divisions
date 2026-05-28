@@ -1,0 +1,48 @@
+{
+  "id": "ZM108006",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Mufumbwe",
+    "en": "Mufumbwe",
+    "slug": "mufumbwe-zm108006"
+  },
+  "code": {
+    "id": "ZM108006",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM108",
+    "level": 1,
+    "name": {
+      "local": "North-Western",
+      "en": "North-Western",
+      "slug": "north-western-zm108"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM108",
+      "level": 1,
+      "name": {
+        "local": "North-Western",
+        "en": "North-Western",
+        "slug": "north-western-zm108"
+      }
+    }
+  ],
+  "children_count": {
+    "constituency": 1,
+    "ward": 18
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-13.766",
+    "lon": "25.035"
+  },
+  "metadata": {},
+  "source": {}
+}

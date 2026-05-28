@@ -1,0 +1,317 @@
+[
+  {
+    "id": "ZM105006077008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chilenje",
+      "en": "Chilenje",
+      "slug": "chilenje"
+    },
+    "code": {
+      "id": "ZM105006077008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105006077",
+      "level": 3,
+      "name": {
+        "local": "Kabwata",
+        "en": "Kabwata",
+        "slug": "kabwata-zm105006077"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105006",
+        "level": 2,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105006"
+        }
+      },
+      {
+        "id": "ZM105006077",
+        "level": 3,
+        "name": {
+          "local": "Kabwata",
+          "en": "Kabwata",
+          "slug": "kabwata-zm105006077"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.467",
+      "lon": "28.34"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105006077006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kabwata",
+      "en": "Kabwata",
+      "slug": "kabwata"
+    },
+    "code": {
+      "id": "ZM105006077006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105006077",
+      "level": 3,
+      "name": {
+        "local": "Kabwata",
+        "en": "Kabwata",
+        "slug": "kabwata-zm105006077"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105006",
+        "level": 2,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105006"
+        }
+      },
+      {
+        "id": "ZM105006077",
+        "level": 3,
+        "name": {
+          "local": "Kabwata",
+          "en": "Kabwata",
+          "slug": "kabwata-zm105006077"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.44",
+      "lon": "28.304"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105006077009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kamulanga",
+      "en": "Kamulanga",
+      "slug": "kamulanga"
+    },
+    "code": {
+      "id": "ZM105006077009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105006077",
+      "level": 3,
+      "name": {
+        "local": "Kabwata",
+        "en": "Kabwata",
+        "slug": "kabwata-zm105006077"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105006",
+        "level": 2,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105006"
+        }
+      },
+      {
+        "id": "ZM105006077",
+        "level": 3,
+        "name": {
+          "local": "Kabwata",
+          "en": "Kabwata",
+          "slug": "kabwata-zm105006077"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.501",
+      "lon": "28.304"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105006077005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kamwala",
+      "en": "Kamwala",
+      "slug": "kamwala"
+    },
+    "code": {
+      "id": "ZM105006077005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105006077",
+      "level": 3,
+      "name": {
+        "local": "Kabwata",
+        "en": "Kabwata",
+        "slug": "kabwata-zm105006077"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105006",
+        "level": 2,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105006"
+        }
+      },
+      {
+        "id": "ZM105006077",
+        "level": 3,
+        "name": {
+          "local": "Kabwata",
+          "en": "Kabwata",
+          "slug": "kabwata-zm105006077"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.444",
+      "lon": "28.294"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105006077007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Libala",
+      "en": "Libala",
+      "slug": "libala"
+    },
+    "code": {
+      "id": "ZM105006077007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105006077",
+      "level": 3,
+      "name": {
+        "local": "Kabwata",
+        "en": "Kabwata",
+        "slug": "kabwata-zm105006077"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105006",
+        "level": 2,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105006"
+        }
+      },
+      {
+        "id": "ZM105006077",
+        "level": 3,
+        "name": {
+          "local": "Kabwata",
+          "en": "Kabwata",
+          "slug": "kabwata-zm105006077"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.457",
+      "lon": "28.323"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

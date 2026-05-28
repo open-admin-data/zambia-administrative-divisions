@@ -1,0 +1,58 @@
+[
+  {
+    "id": "ZM109009133",
+    "level": 3,
+    "level_name": {
+      "local": "Constituency",
+      "en": "Constituency"
+    },
+    "name": {
+      "local": "Namwala",
+      "en": "Namwala",
+      "slug": "namwala-zm109009133"
+    },
+    "code": {
+      "id": "ZM109009133",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109009",
+      "level": 2,
+      "name": {
+        "local": "Namwala",
+        "en": "Namwala",
+        "slug": "namwala-zm109009"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109009",
+        "level": 2,
+        "name": {
+          "local": "Namwala",
+          "en": "Namwala",
+          "slug": "namwala-zm109009"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 16
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.957",
+      "lon": "26.792"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

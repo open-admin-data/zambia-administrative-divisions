@@ -1,0 +1,482 @@
+[
+  {
+    "id": "ZM102001",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chililabombwe",
+      "en": "Chililabombwe",
+      "slug": "chililabombwe-zm102001"
+    },
+    "code": {
+      "id": "ZM102001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102",
+      "level": 1,
+      "name": {
+        "local": "Copperbelt",
+        "en": "Copperbelt",
+        "slug": "copperbelt-zm102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 24
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.358",
+      "lon": "27.761"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102002",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chingola",
+      "en": "Chingola",
+      "slug": "chingola-zm102002"
+    },
+    "code": {
+      "id": "ZM102002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102",
+      "level": 1,
+      "name": {
+        "local": "Copperbelt",
+        "en": "Copperbelt",
+        "slug": "copperbelt-zm102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 2,
+      "ward": 29
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.504",
+      "lon": "27.788"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102003",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kalulushi",
+      "en": "Kalulushi",
+      "slug": "kalulushi-zm102003"
+    },
+    "code": {
+      "id": "ZM102003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102",
+      "level": 1,
+      "name": {
+        "local": "Copperbelt",
+        "en": "Copperbelt",
+        "slug": "copperbelt-zm102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 24
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.761",
+      "lon": "27.855"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102004",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kitwe",
+      "en": "Kitwe",
+      "slug": "kitwe-zm102004"
+    },
+    "code": {
+      "id": "ZM102004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102",
+      "level": 1,
+      "name": {
+        "local": "Copperbelt",
+        "en": "Copperbelt",
+        "slug": "copperbelt-zm102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 5,
+      "ward": 32
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.83",
+      "lon": "28.262"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102005",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Luanshya",
+      "en": "Luanshya",
+      "slug": "luanshya-zm102005"
+    },
+    "code": {
+      "id": "ZM102005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102",
+      "level": 1,
+      "name": {
+        "local": "Copperbelt",
+        "en": "Copperbelt",
+        "slug": "copperbelt-zm102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 2,
+      "ward": 30
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.074",
+      "lon": "28.348"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102006",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lufwanyama",
+      "en": "Lufwanyama",
+      "slug": "lufwanyama-zm102006"
+    },
+    "code": {
+      "id": "ZM102006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102",
+      "level": 1,
+      "name": {
+        "local": "Copperbelt",
+        "en": "Copperbelt",
+        "slug": "copperbelt-zm102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 20
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.951",
+      "lon": "27.572"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102007",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Masaiti",
+      "en": "Masaiti",
+      "slug": "masaiti-zm102007"
+    },
+    "code": {
+      "id": "ZM102007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102",
+      "level": 1,
+      "name": {
+        "local": "Copperbelt",
+        "en": "Copperbelt",
+        "slug": "copperbelt-zm102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 2,
+      "ward": 19
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.342",
+      "lon": "28.686"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102008",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mpongwe",
+      "en": "Mpongwe",
+      "slug": "mpongwe-zm102008"
+    },
+    "code": {
+      "id": "ZM102008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102",
+      "level": 1,
+      "name": {
+        "local": "Copperbelt",
+        "en": "Copperbelt",
+        "slug": "copperbelt-zm102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 15
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.574",
+      "lon": "27.635"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102009",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mufulira",
+      "en": "Mufulira",
+      "slug": "mufulira-zm102009"
+    },
+    "code": {
+      "id": "ZM102009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102",
+      "level": 1,
+      "name": {
+        "local": "Copperbelt",
+        "en": "Copperbelt",
+        "slug": "copperbelt-zm102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 3,
+      "ward": 30
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.561",
+      "lon": "28.254"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102010",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ndola",
+      "en": "Ndola",
+      "slug": "ndola-zm102010"
+    },
+    "code": {
+      "id": "ZM102010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102",
+      "level": 1,
+      "name": {
+        "local": "Copperbelt",
+        "en": "Copperbelt",
+        "slug": "copperbelt-zm102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 4,
+      "ward": 30
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.946",
+      "lon": "28.536"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

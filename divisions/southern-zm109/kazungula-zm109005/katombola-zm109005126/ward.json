@@ -1,0 +1,1010 @@
+[
+  {
+    "id": "ZM109005126006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bombwe",
+      "en": "Bombwe",
+      "slug": "bombwe"
+    },
+    "code": {
+      "id": "ZM109005126006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109005126",
+      "level": 3,
+      "name": {
+        "local": "Katombola",
+        "en": "Katombola",
+        "slug": "katombola-zm109005126"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109005",
+        "level": 2,
+        "name": {
+          "local": "Kazungula",
+          "en": "Kazungula",
+          "slug": "kazungula-zm109005"
+        }
+      },
+      {
+        "id": "ZM109005126",
+        "level": 3,
+        "name": {
+          "local": "Katombola",
+          "en": "Katombola",
+          "slug": "katombola-zm109005126"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.094",
+      "lon": "25.284"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109005126002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chooma",
+      "en": "Chooma",
+      "slug": "chooma"
+    },
+    "code": {
+      "id": "ZM109005126002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109005126",
+      "level": 3,
+      "name": {
+        "local": "Katombola",
+        "en": "Katombola",
+        "slug": "katombola-zm109005126"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109005",
+        "level": 2,
+        "name": {
+          "local": "Kazungula",
+          "en": "Kazungula",
+          "slug": "kazungula-zm109005"
+        }
+      },
+      {
+        "id": "ZM109005126",
+        "level": 3,
+        "name": {
+          "local": "Katombola",
+          "en": "Katombola",
+          "slug": "katombola-zm109005126"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.874",
+      "lon": "25.581"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109005126012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kanchele",
+      "en": "Kanchele",
+      "slug": "kanchele"
+    },
+    "code": {
+      "id": "ZM109005126012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109005126",
+      "level": 3,
+      "name": {
+        "local": "Katombola",
+        "en": "Katombola",
+        "slug": "katombola-zm109005126"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109005",
+        "level": 2,
+        "name": {
+          "local": "Kazungula",
+          "en": "Kazungula",
+          "slug": "kazungula-zm109005"
+        }
+      },
+      {
+        "id": "ZM109005126",
+        "level": 3,
+        "name": {
+          "local": "Katombola",
+          "en": "Katombola",
+          "slug": "katombola-zm109005126"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.469",
+      "lon": "25.664"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109005126015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Katapazi",
+      "en": "Katapazi",
+      "slug": "katapazi"
+    },
+    "code": {
+      "id": "ZM109005126015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109005126",
+      "level": 3,
+      "name": {
+        "local": "Katombola",
+        "en": "Katombola",
+        "slug": "katombola-zm109005126"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109005",
+        "level": 2,
+        "name": {
+          "local": "Kazungula",
+          "en": "Kazungula",
+          "slug": "kazungula-zm109005"
+        }
+      },
+      {
+        "id": "ZM109005126",
+        "level": 3,
+        "name": {
+          "local": "Katombola",
+          "en": "Katombola",
+          "slug": "katombola-zm109005126"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.622",
+      "lon": "26.118"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109005126004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kauwe",
+      "en": "Kauwe",
+      "slug": "kauwe"
+    },
+    "code": {
+      "id": "ZM109005126004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109005126",
+      "level": 3,
+      "name": {
+        "local": "Katombola",
+        "en": "Katombola",
+        "slug": "katombola-zm109005126"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109005",
+        "level": 2,
+        "name": {
+          "local": "Kazungula",
+          "en": "Kazungula",
+          "slug": "kazungula-zm109005"
+        }
+      },
+      {
+        "id": "ZM109005126",
+        "level": 3,
+        "name": {
+          "local": "Katombola",
+          "en": "Katombola",
+          "slug": "katombola-zm109005126"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.067",
+      "lon": "26.095"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109005126008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kazungula Central",
+      "en": "Kazungula Central",
+      "slug": "kazungula-central"
+    },
+    "code": {
+      "id": "ZM109005126008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109005126",
+      "level": 3,
+      "name": {
+        "local": "Katombola",
+        "en": "Katombola",
+        "slug": "katombola-zm109005126"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109005",
+        "level": 2,
+        "name": {
+          "local": "Kazungula",
+          "en": "Kazungula",
+          "slug": "kazungula-zm109005"
+        }
+      },
+      {
+        "id": "ZM109005126",
+        "level": 3,
+        "name": {
+          "local": "Katombola",
+          "en": "Katombola",
+          "slug": "katombola-zm109005126"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.682",
+      "lon": "25.322"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109005126009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mandia",
+      "en": "Mandia",
+      "slug": "mandia"
+    },
+    "code": {
+      "id": "ZM109005126009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109005126",
+      "level": 3,
+      "name": {
+        "local": "Katombola",
+        "en": "Katombola",
+        "slug": "katombola-zm109005126"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109005",
+        "level": 2,
+        "name": {
+          "local": "Kazungula",
+          "en": "Kazungula",
+          "slug": "kazungula-zm109005"
+        }
+      },
+      {
+        "id": "ZM109005126",
+        "level": 3,
+        "name": {
+          "local": "Katombola",
+          "en": "Katombola",
+          "slug": "katombola-zm109005126"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.817",
+      "lon": "25.491"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109005126001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Moomba",
+      "en": "Moomba",
+      "slug": "moomba"
+    },
+    "code": {
+      "id": "ZM109005126001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109005126",
+      "level": 3,
+      "name": {
+        "local": "Katombola",
+        "en": "Katombola",
+        "slug": "katombola-zm109005126"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109005",
+        "level": 2,
+        "name": {
+          "local": "Kazungula",
+          "en": "Kazungula",
+          "slug": "kazungula-zm109005"
+        }
+      },
+      {
+        "id": "ZM109005126",
+        "level": 3,
+        "name": {
+          "local": "Katombola",
+          "en": "Katombola",
+          "slug": "katombola-zm109005126"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.411",
+      "lon": "25.378"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109005126016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mukuni",
+      "en": "Mukuni",
+      "slug": "mukuni"
+    },
+    "code": {
+      "id": "ZM109005126016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109005126",
+      "level": 3,
+      "name": {
+        "local": "Katombola",
+        "en": "Katombola",
+        "slug": "katombola-zm109005126"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109005",
+        "level": 2,
+        "name": {
+          "local": "Kazungula",
+          "en": "Kazungula",
+          "slug": "kazungula-zm109005"
+        }
+      },
+      {
+        "id": "ZM109005126",
+        "level": 3,
+        "name": {
+          "local": "Katombola",
+          "en": "Katombola",
+          "slug": "katombola-zm109005126"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.84",
+      "lon": "26.103"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109005126014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Musokotwane",
+      "en": "Musokotwane",
+      "slug": "musokotwane"
+    },
+    "code": {
+      "id": "ZM109005126014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109005126",
+      "level": 3,
+      "name": {
+        "local": "Katombola",
+        "en": "Katombola",
+        "slug": "katombola-zm109005126"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109005",
+        "level": 2,
+        "name": {
+          "local": "Kazungula",
+          "en": "Kazungula",
+          "slug": "kazungula-zm109005"
+        }
+      },
+      {
+        "id": "ZM109005126",
+        "level": 3,
+        "name": {
+          "local": "Katombola",
+          "en": "Katombola",
+          "slug": "katombola-zm109005126"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.615",
+      "lon": "25.896"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109005126003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nguba",
+      "en": "Nguba",
+      "slug": "nguba"
+    },
+    "code": {
+      "id": "ZM109005126003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109005126",
+      "level": 3,
+      "name": {
+        "local": "Katombola",
+        "en": "Katombola",
+        "slug": "katombola-zm109005126"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109005",
+        "level": 2,
+        "name": {
+          "local": "Kazungula",
+          "en": "Kazungula",
+          "slug": "kazungula-zm109005"
+        }
+      },
+      {
+        "id": "ZM109005126",
+        "level": 3,
+        "name": {
+          "local": "Katombola",
+          "en": "Katombola",
+          "slug": "katombola-zm109005126"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.86",
+      "lon": "26.088"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109005126011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ngwezi",
+      "en": "Ngwezi",
+      "slug": "ngwezi"
+    },
+    "code": {
+      "id": "ZM109005126011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109005126",
+      "level": 3,
+      "name": {
+        "local": "Katombola",
+        "en": "Katombola",
+        "slug": "katombola-zm109005126"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109005",
+        "level": 2,
+        "name": {
+          "local": "Kazungula",
+          "en": "Kazungula",
+          "slug": "kazungula-zm109005"
+        }
+      },
+      {
+        "id": "ZM109005126",
+        "level": 3,
+        "name": {
+          "local": "Katombola",
+          "en": "Katombola",
+          "slug": "katombola-zm109005126"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.345",
+      "lon": "25.44"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109005126005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyawa",
+      "en": "Nyawa",
+      "slug": "nyawa"
+    },
+    "code": {
+      "id": "ZM109005126005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109005126",
+      "level": 3,
+      "name": {
+        "local": "Katombola",
+        "en": "Katombola",
+        "slug": "katombola-zm109005126"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109005",
+        "level": 2,
+        "name": {
+          "local": "Kazungula",
+          "en": "Kazungula",
+          "slug": "kazungula-zm109005"
+        }
+      },
+      {
+        "id": "ZM109005126",
+        "level": 3,
+        "name": {
+          "local": "Katombola",
+          "en": "Katombola",
+          "slug": "katombola-zm109005126"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.17",
+      "lon": "25.72"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109005126010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sekute",
+      "en": "Sekute",
+      "slug": "sekute"
+    },
+    "code": {
+      "id": "ZM109005126010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109005126",
+      "level": 3,
+      "name": {
+        "local": "Katombola",
+        "en": "Katombola",
+        "slug": "katombola-zm109005126"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109005",
+        "level": 2,
+        "name": {
+          "local": "Kazungula",
+          "en": "Kazungula",
+          "slug": "kazungula-zm109005"
+        }
+      },
+      {
+        "id": "ZM109005126",
+        "level": 3,
+        "name": {
+          "local": "Katombola",
+          "en": "Katombola",
+          "slug": "katombola-zm109005126"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.618",
+      "lon": "25.568"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109005126007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sikaunzwe",
+      "en": "Sikaunzwe",
+      "slug": "sikaunzwe"
+    },
+    "code": {
+      "id": "ZM109005126007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109005126",
+      "level": 3,
+      "name": {
+        "local": "Katombola",
+        "en": "Katombola",
+        "slug": "katombola-zm109005126"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109005",
+        "level": 2,
+        "name": {
+          "local": "Kazungula",
+          "en": "Kazungula",
+          "slug": "kazungula-zm109005"
+        }
+      },
+      {
+        "id": "ZM109005126",
+        "level": 3,
+        "name": {
+          "local": "Katombola",
+          "en": "Katombola",
+          "slug": "katombola-zm109005126"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.463",
+      "lon": "25.205"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109005126013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Simango",
+      "en": "Simango",
+      "slug": "simango"
+    },
+    "code": {
+      "id": "ZM109005126013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109005126",
+      "level": 3,
+      "name": {
+        "local": "Katombola",
+        "en": "Katombola",
+        "slug": "katombola-zm109005126"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109005",
+        "level": 2,
+        "name": {
+          "local": "Kazungula",
+          "en": "Kazungula",
+          "slug": "kazungula-zm109005"
+        }
+      },
+      {
+        "id": "ZM109005126",
+        "level": 3,
+        "name": {
+          "local": "Katombola",
+          "en": "Katombola",
+          "slug": "katombola-zm109005126"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.408",
+      "lon": "25.951"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

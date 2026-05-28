@@ -1,0 +1,569 @@
+[
+  {
+    "id": "ZM109007129014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bennie Mwiinga",
+      "en": "Bennie Mwiinga",
+      "slug": "bennie-mwiinga"
+    },
+    "code": {
+      "id": "ZM109007129014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109007129",
+      "level": 3,
+      "name": {
+        "local": "Mazabuka Central",
+        "en": "Mazabuka Central",
+        "slug": "mazabuka-central-zm109007129"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109007",
+        "level": 2,
+        "name": {
+          "local": "Mazabuka",
+          "en": "Mazabuka",
+          "slug": "mazabuka-zm109007"
+        }
+      },
+      {
+        "id": "ZM109007129",
+        "level": 3,
+        "name": {
+          "local": "Mazabuka Central",
+          "en": "Mazabuka Central",
+          "slug": "mazabuka-central-zm109007129"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.901",
+      "lon": "27.713"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109007129015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chizobo",
+      "en": "Chizobo",
+      "slug": "chizobo"
+    },
+    "code": {
+      "id": "ZM109007129015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109007129",
+      "level": 3,
+      "name": {
+        "local": "Mazabuka Central",
+        "en": "Mazabuka Central",
+        "slug": "mazabuka-central-zm109007129"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109007",
+        "level": 2,
+        "name": {
+          "local": "Mazabuka",
+          "en": "Mazabuka",
+          "slug": "mazabuka-zm109007"
+        }
+      },
+      {
+        "id": "ZM109007129",
+        "level": 3,
+        "name": {
+          "local": "Mazabuka Central",
+          "en": "Mazabuka Central",
+          "slug": "mazabuka-central-zm109007129"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.99",
+      "lon": "27.814"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109007129016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kaonga",
+      "en": "Kaonga",
+      "slug": "kaonga"
+    },
+    "code": {
+      "id": "ZM109007129016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109007129",
+      "level": 3,
+      "name": {
+        "local": "Mazabuka Central",
+        "en": "Mazabuka Central",
+        "slug": "mazabuka-central-zm109007129"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109007",
+        "level": 2,
+        "name": {
+          "local": "Mazabuka",
+          "en": "Mazabuka",
+          "slug": "mazabuka-zm109007"
+        }
+      },
+      {
+        "id": "ZM109007129",
+        "level": 3,
+        "name": {
+          "local": "Mazabuka Central",
+          "en": "Mazabuka Central",
+          "slug": "mazabuka-central-zm109007129"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.887",
+      "lon": "27.805"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109007129019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lubombo",
+      "en": "Lubombo",
+      "slug": "lubombo"
+    },
+    "code": {
+      "id": "ZM109007129019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109007129",
+      "level": 3,
+      "name": {
+        "local": "Mazabuka Central",
+        "en": "Mazabuka Central",
+        "slug": "mazabuka-central-zm109007129"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109007",
+        "level": 2,
+        "name": {
+          "local": "Mazabuka",
+          "en": "Mazabuka",
+          "slug": "mazabuka-zm109007"
+        }
+      },
+      {
+        "id": "ZM109007129",
+        "level": 3,
+        "name": {
+          "local": "Mazabuka Central",
+          "en": "Mazabuka Central",
+          "slug": "mazabuka-central-zm109007129"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.901",
+      "lon": "27.924"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109007129013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mazabuka Central",
+      "en": "Mazabuka Central",
+      "slug": "mazabuka-central"
+    },
+    "code": {
+      "id": "ZM109007129013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109007129",
+      "level": 3,
+      "name": {
+        "local": "Mazabuka Central",
+        "en": "Mazabuka Central",
+        "slug": "mazabuka-central-zm109007129"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109007",
+        "level": 2,
+        "name": {
+          "local": "Mazabuka",
+          "en": "Mazabuka",
+          "slug": "mazabuka-zm109007"
+        }
+      },
+      {
+        "id": "ZM109007129",
+        "level": 3,
+        "name": {
+          "local": "Mazabuka Central",
+          "en": "Mazabuka Central",
+          "slug": "mazabuka-central-zm109007129"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.853",
+      "lon": "27.725"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109007129020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mugoto",
+      "en": "Mugoto",
+      "slug": "mugoto"
+    },
+    "code": {
+      "id": "ZM109007129020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109007129",
+      "level": 3,
+      "name": {
+        "local": "Mazabuka Central",
+        "en": "Mazabuka Central",
+        "slug": "mazabuka-central-zm109007129"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109007",
+        "level": 2,
+        "name": {
+          "local": "Mazabuka",
+          "en": "Mazabuka",
+          "slug": "mazabuka-zm109007"
+        }
+      },
+      {
+        "id": "ZM109007129",
+        "level": 3,
+        "name": {
+          "local": "Mazabuka Central",
+          "en": "Mazabuka Central",
+          "slug": "mazabuka-central-zm109007129"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.927",
+      "lon": "28.093"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109007129017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nakambala",
+      "en": "Nakambala",
+      "slug": "nakambala"
+    },
+    "code": {
+      "id": "ZM109007129017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109007129",
+      "level": 3,
+      "name": {
+        "local": "Mazabuka Central",
+        "en": "Mazabuka Central",
+        "slug": "mazabuka-central-zm109007129"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109007",
+        "level": 2,
+        "name": {
+          "local": "Mazabuka",
+          "en": "Mazabuka",
+          "slug": "mazabuka-zm109007"
+        }
+      },
+      {
+        "id": "ZM109007129",
+        "level": 3,
+        "name": {
+          "local": "Mazabuka Central",
+          "en": "Mazabuka Central",
+          "slug": "mazabuka-central-zm109007129"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.756",
+      "lon": "27.785"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109007129018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nega Nega",
+      "en": "Nega Nega",
+      "slug": "nega-nega"
+    },
+    "code": {
+      "id": "ZM109007129018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109007129",
+      "level": 3,
+      "name": {
+        "local": "Mazabuka Central",
+        "en": "Mazabuka Central",
+        "slug": "mazabuka-central-zm109007129"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109007",
+        "level": 2,
+        "name": {
+          "local": "Mazabuka",
+          "en": "Mazabuka",
+          "slug": "mazabuka-zm109007"
+        }
+      },
+      {
+        "id": "ZM109007129",
+        "level": 3,
+        "name": {
+          "local": "Mazabuka Central",
+          "en": "Mazabuka Central",
+          "slug": "mazabuka-central-zm109007129"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.804",
+      "lon": "28.005"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109007129012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Siyoowi",
+      "en": "Siyoowi",
+      "slug": "siyoowi"
+    },
+    "code": {
+      "id": "ZM109007129012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109007129",
+      "level": 3,
+      "name": {
+        "local": "Mazabuka Central",
+        "en": "Mazabuka Central",
+        "slug": "mazabuka-central-zm109007129"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109007",
+        "level": 2,
+        "name": {
+          "local": "Mazabuka",
+          "en": "Mazabuka",
+          "slug": "mazabuka-zm109007"
+        }
+      },
+      {
+        "id": "ZM109007129",
+        "level": 3,
+        "name": {
+          "local": "Mazabuka Central",
+          "en": "Mazabuka Central",
+          "slug": "mazabuka-central-zm109007129"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.756",
+      "lon": "27.648"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

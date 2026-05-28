@@ -1,0 +1,56 @@
+{
+  "id": "ZM107010102",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Senga Hill",
+    "en": "Senga Hill",
+    "slug": "senga-hill-zm107010102"
+  },
+  "code": {
+    "id": "ZM107010102",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM107010",
+    "level": 2,
+    "name": {
+      "local": "Senga Hill",
+      "en": "Senga Hill",
+      "slug": "senga-hill-zm107010"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM107",
+      "level": 1,
+      "name": {
+        "local": "Northern",
+        "en": "Northern",
+        "slug": "northern-zm107"
+      }
+    },
+    {
+      "id": "ZM107010",
+      "level": 2,
+      "name": {
+        "local": "Senga Hill",
+        "en": "Senga Hill",
+        "slug": "senga-hill-zm107010"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 10
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-9.277",
+    "lon": "31.826"
+  },
+  "metadata": {},
+  "source": {}
+}

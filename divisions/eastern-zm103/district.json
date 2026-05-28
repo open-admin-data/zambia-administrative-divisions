@@ -1,0 +1,722 @@
+[
+  {
+    "id": "ZM103001",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chadiza",
+      "en": "Chadiza",
+      "slug": "chadiza-zm103001"
+    },
+    "code": {
+      "id": "ZM103001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103",
+      "level": 1,
+      "name": {
+        "local": "Eastern",
+        "en": "Eastern",
+        "slug": "eastern-zm103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 20
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.113",
+      "lon": "32.476"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103015",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chama",
+      "en": "Chama",
+      "slug": "chama-zm103015"
+    },
+    "code": {
+      "id": "ZM103015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103",
+      "level": 1,
+      "name": {
+        "local": "Eastern",
+        "en": "Eastern",
+        "slug": "eastern-zm103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 2,
+      "ward": 24
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.274",
+      "lon": "32.798"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103010",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chasefu",
+      "en": "Chasefu",
+      "slug": "chasefu-zm103010"
+    },
+    "code": {
+      "id": "ZM103010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103",
+      "level": 1,
+      "name": {
+        "local": "Eastern",
+        "en": "Eastern",
+        "slug": "eastern-zm103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.922",
+      "lon": "33.154"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103011",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chipangali",
+      "en": "Chipangali",
+      "slug": "chipangali-zm103011"
+    },
+    "code": {
+      "id": "ZM103011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103",
+      "level": 1,
+      "name": {
+        "local": "Eastern",
+        "en": "Eastern",
+        "slug": "eastern-zm103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.319",
+      "lon": "32.68"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103002",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chipata",
+      "en": "Chipata",
+      "slug": "chipata-zm103002"
+    },
+    "code": {
+      "id": "ZM103002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103",
+      "level": 1,
+      "name": {
+        "local": "Eastern",
+        "en": "Eastern",
+        "slug": "eastern-zm103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 2,
+      "ward": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.742",
+      "lon": "32.637"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103012",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kasenengwa",
+      "en": "Kasenengwa",
+      "slug": "kasenengwa-zm103012"
+    },
+    "code": {
+      "id": "ZM103012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103",
+      "level": 1,
+      "name": {
+        "local": "Eastern",
+        "en": "Eastern",
+        "slug": "eastern-zm103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.666",
+      "lon": "32.265"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103003",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Katete",
+      "en": "Katete",
+      "slug": "katete-zm103003"
+    },
+    "code": {
+      "id": "ZM103003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103",
+      "level": 1,
+      "name": {
+        "local": "Eastern",
+        "en": "Eastern",
+        "slug": "eastern-zm103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 2,
+      "ward": 22
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.048",
+      "lon": "32.022"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103013",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lumezi",
+      "en": "Lumezi",
+      "slug": "lumezi-zm103013"
+    },
+    "code": {
+      "id": "ZM103013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103",
+      "level": 1,
+      "name": {
+        "local": "Eastern",
+        "en": "Eastern",
+        "slug": "eastern-zm103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.696",
+      "lon": "32.539"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103004",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lundazi",
+      "en": "Lundazi",
+      "slug": "lundazi-zm103004"
+    },
+    "code": {
+      "id": "ZM103004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103",
+      "level": 1,
+      "name": {
+        "local": "Eastern",
+        "en": "Eastern",
+        "slug": "eastern-zm103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.415",
+      "lon": "33.337"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103014",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lusangazi",
+      "en": "Lusangazi",
+      "slug": "lusangazi-zm103014"
+    },
+    "code": {
+      "id": "ZM103014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103",
+      "level": 1,
+      "name": {
+        "local": "Eastern",
+        "en": "Eastern",
+        "slug": "eastern-zm103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.775",
+      "lon": "31.409"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103005",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mambwe",
+      "en": "Mambwe",
+      "slug": "mambwe-zm103005"
+    },
+    "code": {
+      "id": "ZM103005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103",
+      "level": 1,
+      "name": {
+        "local": "Eastern",
+        "en": "Eastern",
+        "slug": "eastern-zm103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 15
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.357",
+      "lon": "32.024"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103006",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nyimba",
+      "en": "Nyimba",
+      "slug": "nyimba-zm103006"
+    },
+    "code": {
+      "id": "ZM103006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103",
+      "level": 1,
+      "name": {
+        "local": "Eastern",
+        "en": "Eastern",
+        "slug": "eastern-zm103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 15
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.393",
+      "lon": "30.582"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103007",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Petauke",
+      "en": "Petauke",
+      "slug": "petauke-zm103007"
+    },
+    "code": {
+      "id": "ZM103007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103",
+      "level": 1,
+      "name": {
+        "local": "Eastern",
+        "en": "Eastern",
+        "slug": "eastern-zm103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 2,
+      "ward": 18
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.377",
+      "lon": "31.283"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103008",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sinda",
+      "en": "Sinda",
+      "slug": "sinda-zm103008"
+    },
+    "code": {
+      "id": "ZM103008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103",
+      "level": 1,
+      "name": {
+        "local": "Eastern",
+        "en": "Eastern",
+        "slug": "eastern-zm103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 2,
+      "ward": 19
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.258",
+      "lon": "31.778"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103009",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vubwi",
+      "en": "Vubwi",
+      "slug": "vubwi-zm103009"
+    },
+    "code": {
+      "id": "ZM103009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103",
+      "level": 1,
+      "name": {
+        "local": "Eastern",
+        "en": "Eastern",
+        "slug": "eastern-zm103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.994",
+      "lon": "32.906"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

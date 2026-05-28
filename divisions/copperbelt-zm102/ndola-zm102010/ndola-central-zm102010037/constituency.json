@@ -1,0 +1,56 @@
+{
+  "id": "ZM102010037",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Ndola Central",
+    "en": "Ndola Central",
+    "slug": "ndola-central-zm102010037"
+  },
+  "code": {
+    "id": "ZM102010037",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM102010",
+    "level": 2,
+    "name": {
+      "local": "Ndola",
+      "en": "Ndola",
+      "slug": "ndola-zm102010"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM102",
+      "level": 1,
+      "name": {
+        "local": "Copperbelt",
+        "en": "Copperbelt",
+        "slug": "copperbelt-zm102"
+      }
+    },
+    {
+      "id": "ZM102010",
+      "level": 2,
+      "name": {
+        "local": "Ndola",
+        "en": "Ndola",
+        "slug": "ndola-zm102010"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 7
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-12.87",
+    "lon": "28.422"
+  },
+  "metadata": {},
+  "source": {}
+}

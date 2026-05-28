@@ -1,0 +1,58 @@
+[
+  {
+    "id": "ZM104002057",
+    "level": 3,
+    "level_name": {
+      "local": "Constituency",
+      "en": "Constituency"
+    },
+    "name": {
+      "local": "Chienge",
+      "en": "Chienge",
+      "slug": "chienge-zm104002057"
+    },
+    "code": {
+      "id": "ZM104002057",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104002",
+      "level": 2,
+      "name": {
+        "local": "Chienge",
+        "en": "Chienge",
+        "slug": "chienge-zm104002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104002",
+        "level": 2,
+        "name": {
+          "local": "Chienge",
+          "en": "Chienge",
+          "slug": "chienge-zm104002"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 15
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.777",
+      "lon": "29.11"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

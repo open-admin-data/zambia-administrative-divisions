@@ -1,0 +1,56 @@
+{
+  "id": "ZM103004047",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Lundazi",
+    "en": "Lundazi",
+    "slug": "lundazi-zm103004047"
+  },
+  "code": {
+    "id": "ZM103004047",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM103004",
+    "level": 2,
+    "name": {
+      "local": "Lundazi",
+      "en": "Lundazi",
+      "slug": "lundazi-zm103004"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM103",
+      "level": 1,
+      "name": {
+        "local": "Eastern",
+        "en": "Eastern",
+        "slug": "eastern-zm103"
+      }
+    },
+    {
+      "id": "ZM103004",
+      "level": 2,
+      "name": {
+        "local": "Lundazi",
+        "en": "Lundazi",
+        "slug": "lundazi-zm103004"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 10
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-12.415",
+    "lon": "33.337"
+  },
+  "metadata": {},
+  "source": {}
+}

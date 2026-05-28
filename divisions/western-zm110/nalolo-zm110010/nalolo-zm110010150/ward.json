@@ -1,0 +1,758 @@
+[
+  {
+    "id": "ZM110010150007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kambai",
+      "en": "Kambai",
+      "slug": "kambai"
+    },
+    "code": {
+      "id": "ZM110010150007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110010150",
+      "level": 3,
+      "name": {
+        "local": "Nalolo",
+        "en": "Nalolo",
+        "slug": "nalolo-zm110010150"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110010",
+        "level": 2,
+        "name": {
+          "local": "Nalolo",
+          "en": "Nalolo",
+          "slug": "nalolo-zm110010"
+        }
+      },
+      {
+        "id": "ZM110010150",
+        "level": 3,
+        "name": {
+          "local": "Nalolo",
+          "en": "Nalolo",
+          "slug": "nalolo-zm110010150"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.582",
+      "lon": "22.97"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110010150002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kataba",
+      "en": "Kataba",
+      "slug": "kataba"
+    },
+    "code": {
+      "id": "ZM110010150002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110010150",
+      "level": 3,
+      "name": {
+        "local": "Nalolo",
+        "en": "Nalolo",
+        "slug": "nalolo-zm110010150"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110010",
+        "level": 2,
+        "name": {
+          "local": "Nalolo",
+          "en": "Nalolo",
+          "slug": "nalolo-zm110010"
+        }
+      },
+      {
+        "id": "ZM110010150",
+        "level": 3,
+        "name": {
+          "local": "Nalolo",
+          "en": "Nalolo",
+          "slug": "nalolo-zm110010150"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.481",
+      "lon": "23.342"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110010150011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Likulwe",
+      "en": "Likulwe",
+      "slug": "likulwe"
+    },
+    "code": {
+      "id": "ZM110010150011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110010150",
+      "level": 3,
+      "name": {
+        "local": "Nalolo",
+        "en": "Nalolo",
+        "slug": "nalolo-zm110010150"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110010",
+        "level": 2,
+        "name": {
+          "local": "Nalolo",
+          "en": "Nalolo",
+          "slug": "nalolo-zm110010"
+        }
+      },
+      {
+        "id": "ZM110010150",
+        "level": 3,
+        "name": {
+          "local": "Nalolo",
+          "en": "Nalolo",
+          "slug": "nalolo-zm110010150"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.963",
+      "lon": "22.859"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110010150003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lubosi",
+      "en": "Lubosi",
+      "slug": "lubosi"
+    },
+    "code": {
+      "id": "ZM110010150003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110010150",
+      "level": 3,
+      "name": {
+        "local": "Nalolo",
+        "en": "Nalolo",
+        "slug": "nalolo-zm110010150"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110010",
+        "level": 2,
+        "name": {
+          "local": "Nalolo",
+          "en": "Nalolo",
+          "slug": "nalolo-zm110010"
+        }
+      },
+      {
+        "id": "ZM110010150",
+        "level": 3,
+        "name": {
+          "local": "Nalolo",
+          "en": "Nalolo",
+          "slug": "nalolo-zm110010150"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.598",
+      "lon": "23.393"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110010150009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lyamakumba",
+      "en": "Lyamakumba",
+      "slug": "lyamakumba"
+    },
+    "code": {
+      "id": "ZM110010150009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110010150",
+      "level": 3,
+      "name": {
+        "local": "Nalolo",
+        "en": "Nalolo",
+        "slug": "nalolo-zm110010150"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110010",
+        "level": 2,
+        "name": {
+          "local": "Nalolo",
+          "en": "Nalolo",
+          "slug": "nalolo-zm110010"
+        }
+      },
+      {
+        "id": "ZM110010150",
+        "level": 3,
+        "name": {
+          "local": "Nalolo",
+          "en": "Nalolo",
+          "slug": "nalolo-zm110010150"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.869",
+      "lon": "23.134"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110010150008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Makoka",
+      "en": "Makoka",
+      "slug": "makoka"
+    },
+    "code": {
+      "id": "ZM110010150008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110010150",
+      "level": 3,
+      "name": {
+        "local": "Nalolo",
+        "en": "Nalolo",
+        "slug": "nalolo-zm110010150"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110010",
+        "level": 2,
+        "name": {
+          "local": "Nalolo",
+          "en": "Nalolo",
+          "slug": "nalolo-zm110010"
+        }
+      },
+      {
+        "id": "ZM110010150",
+        "level": 3,
+        "name": {
+          "local": "Nalolo",
+          "en": "Nalolo",
+          "slug": "nalolo-zm110010150"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.713",
+      "lon": "23.074"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110010150001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mukukutu",
+      "en": "Mukukutu",
+      "slug": "mukukutu"
+    },
+    "code": {
+      "id": "ZM110010150001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110010150",
+      "level": 3,
+      "name": {
+        "local": "Nalolo",
+        "en": "Nalolo",
+        "slug": "nalolo-zm110010150"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110010",
+        "level": 2,
+        "name": {
+          "local": "Nalolo",
+          "en": "Nalolo",
+          "slug": "nalolo-zm110010"
+        }
+      },
+      {
+        "id": "ZM110010150",
+        "level": 3,
+        "name": {
+          "local": "Nalolo",
+          "en": "Nalolo",
+          "slug": "nalolo-zm110010150"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.493",
+      "lon": "23.202"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110010150005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Muoyo",
+      "en": "Muoyo",
+      "slug": "muoyo"
+    },
+    "code": {
+      "id": "ZM110010150005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110010150",
+      "level": 3,
+      "name": {
+        "local": "Nalolo",
+        "en": "Nalolo",
+        "slug": "nalolo-zm110010150"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110010",
+        "level": 2,
+        "name": {
+          "local": "Nalolo",
+          "en": "Nalolo",
+          "slug": "nalolo-zm110010"
+        }
+      },
+      {
+        "id": "ZM110010150",
+        "level": 3,
+        "name": {
+          "local": "Nalolo",
+          "en": "Nalolo",
+          "slug": "nalolo-zm110010150"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.573",
+      "lon": "23.26"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110010150004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nanjucha",
+      "en": "Nanjucha",
+      "slug": "nanjucha"
+    },
+    "code": {
+      "id": "ZM110010150004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110010150",
+      "level": 3,
+      "name": {
+        "local": "Nalolo",
+        "en": "Nalolo",
+        "slug": "nalolo-zm110010150"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110010",
+        "level": 2,
+        "name": {
+          "local": "Nalolo",
+          "en": "Nalolo",
+          "slug": "nalolo-zm110010"
+        }
+      },
+      {
+        "id": "ZM110010150",
+        "level": 3,
+        "name": {
+          "local": "Nalolo",
+          "en": "Nalolo",
+          "slug": "nalolo-zm110010150"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.69",
+      "lon": "23.194"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110010150012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Shekela",
+      "en": "Shekela",
+      "slug": "shekela"
+    },
+    "code": {
+      "id": "ZM110010150012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110010150",
+      "level": 3,
+      "name": {
+        "local": "Nalolo",
+        "en": "Nalolo",
+        "slug": "nalolo-zm110010150"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110010",
+        "level": 2,
+        "name": {
+          "local": "Nalolo",
+          "en": "Nalolo",
+          "slug": "nalolo-zm110010"
+        }
+      },
+      {
+        "id": "ZM110010150",
+        "level": 3,
+        "name": {
+          "local": "Nalolo",
+          "en": "Nalolo",
+          "slug": "nalolo-zm110010150"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.75",
+      "lon": "22.774"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110010150010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Silowana",
+      "en": "Silowana",
+      "slug": "silowana"
+    },
+    "code": {
+      "id": "ZM110010150010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110010150",
+      "level": 3,
+      "name": {
+        "local": "Nalolo",
+        "en": "Nalolo",
+        "slug": "nalolo-zm110010150"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110010",
+        "level": 2,
+        "name": {
+          "local": "Nalolo",
+          "en": "Nalolo",
+          "slug": "nalolo-zm110010"
+        }
+      },
+      {
+        "id": "ZM110010150",
+        "level": 3,
+        "name": {
+          "local": "Nalolo",
+          "en": "Nalolo",
+          "slug": "nalolo-zm110010150"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.11",
+      "lon": "23.197"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110010150006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ukolo",
+      "en": "Ukolo",
+      "slug": "ukolo"
+    },
+    "code": {
+      "id": "ZM110010150006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110010150",
+      "level": 3,
+      "name": {
+        "local": "Nalolo",
+        "en": "Nalolo",
+        "slug": "nalolo-zm110010150"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110010",
+        "level": 2,
+        "name": {
+          "local": "Nalolo",
+          "en": "Nalolo",
+          "slug": "nalolo-zm110010"
+        }
+      },
+      {
+        "id": "ZM110010150",
+        "level": 3,
+        "name": {
+          "local": "Nalolo",
+          "en": "Nalolo",
+          "slug": "nalolo-zm110010150"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.57",
+      "lon": "23.076"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

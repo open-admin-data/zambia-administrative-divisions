@@ -1,0 +1,758 @@
+[
+  {
+    "id": "ZM101012001006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chabota",
+      "en": "Chabota",
+      "slug": "chabota"
+    },
+    "code": {
+      "id": "ZM101012001006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101012001",
+      "level": 3,
+      "name": {
+        "local": "Mwembezhi",
+        "en": "Mwembezhi",
+        "slug": "mwembezhi-zm101012001"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101012",
+        "level": 2,
+        "name": {
+          "local": "Shibuyunji",
+          "en": "Shibuyunji",
+          "slug": "shibuyunji-zm101012"
+        }
+      },
+      {
+        "id": "ZM101012001",
+        "level": 3,
+        "name": {
+          "local": "Mwembezhi",
+          "en": "Mwembezhi",
+          "slug": "mwembezhi-zm101012001"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.328",
+      "lon": "27.613"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101012001011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chikonka",
+      "en": "Chikonka",
+      "slug": "chikonka"
+    },
+    "code": {
+      "id": "ZM101012001011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101012001",
+      "level": 3,
+      "name": {
+        "local": "Mwembezhi",
+        "en": "Mwembezhi",
+        "slug": "mwembezhi-zm101012001"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101012",
+        "level": 2,
+        "name": {
+          "local": "Shibuyunji",
+          "en": "Shibuyunji",
+          "slug": "shibuyunji-zm101012"
+        }
+      },
+      {
+        "id": "ZM101012001",
+        "level": 3,
+        "name": {
+          "local": "Mwembezhi",
+          "en": "Mwembezhi",
+          "slug": "mwembezhi-zm101012001"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.527",
+      "lon": "27.757"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101012001005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kalundu",
+      "en": "Kalundu",
+      "slug": "kalundu"
+    },
+    "code": {
+      "id": "ZM101012001005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101012001",
+      "level": 3,
+      "name": {
+        "local": "Mwembezhi",
+        "en": "Mwembezhi",
+        "slug": "mwembezhi-zm101012001"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101012",
+        "level": 2,
+        "name": {
+          "local": "Shibuyunji",
+          "en": "Shibuyunji",
+          "slug": "shibuyunji-zm101012"
+        }
+      },
+      {
+        "id": "ZM101012001",
+        "level": 3,
+        "name": {
+          "local": "Mwembezhi",
+          "en": "Mwembezhi",
+          "slug": "mwembezhi-zm101012001"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.41",
+      "lon": "27.728"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101012001002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kapyanga East",
+      "en": "Kapyanga East",
+      "slug": "kapyanga-east"
+    },
+    "code": {
+      "id": "ZM101012001002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101012001",
+      "level": 3,
+      "name": {
+        "local": "Mwembezhi",
+        "en": "Mwembezhi",
+        "slug": "mwembezhi-zm101012001"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101012",
+        "level": 2,
+        "name": {
+          "local": "Shibuyunji",
+          "en": "Shibuyunji",
+          "slug": "shibuyunji-zm101012"
+        }
+      },
+      {
+        "id": "ZM101012001",
+        "level": 3,
+        "name": {
+          "local": "Mwembezhi",
+          "en": "Mwembezhi",
+          "slug": "mwembezhi-zm101012001"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.17",
+      "lon": "27.624"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101012001001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kapyanga West",
+      "en": "Kapyanga West",
+      "slug": "kapyanga-west"
+    },
+    "code": {
+      "id": "ZM101012001001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101012001",
+      "level": 3,
+      "name": {
+        "local": "Mwembezhi",
+        "en": "Mwembezhi",
+        "slug": "mwembezhi-zm101012001"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101012",
+        "level": 2,
+        "name": {
+          "local": "Shibuyunji",
+          "en": "Shibuyunji",
+          "slug": "shibuyunji-zm101012"
+        }
+      },
+      {
+        "id": "ZM101012001",
+        "level": 3,
+        "name": {
+          "local": "Mwembezhi",
+          "en": "Mwembezhi",
+          "slug": "mwembezhi-zm101012001"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.095",
+      "lon": "27.559"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101012001007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Makombwe",
+      "en": "Makombwe",
+      "slug": "makombwe"
+    },
+    "code": {
+      "id": "ZM101012001007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101012001",
+      "level": 3,
+      "name": {
+        "local": "Mwembezhi",
+        "en": "Mwembezhi",
+        "slug": "mwembezhi-zm101012001"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101012",
+        "level": 2,
+        "name": {
+          "local": "Shibuyunji",
+          "en": "Shibuyunji",
+          "slug": "shibuyunji-zm101012"
+        }
+      },
+      {
+        "id": "ZM101012001",
+        "level": 3,
+        "name": {
+          "local": "Mwembezhi",
+          "en": "Mwembezhi",
+          "slug": "mwembezhi-zm101012001"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.418",
+      "lon": "27.842"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101012001003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mukulaikwa",
+      "en": "Mukulaikwa",
+      "slug": "mukulaikwa"
+    },
+    "code": {
+      "id": "ZM101012001003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101012001",
+      "level": 3,
+      "name": {
+        "local": "Mwembezhi",
+        "en": "Mwembezhi",
+        "slug": "mwembezhi-zm101012001"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101012",
+        "level": 2,
+        "name": {
+          "local": "Shibuyunji",
+          "en": "Shibuyunji",
+          "slug": "shibuyunji-zm101012"
+        }
+      },
+      {
+        "id": "ZM101012001",
+        "level": 3,
+        "name": {
+          "local": "Mwembezhi",
+          "en": "Mwembezhi",
+          "slug": "mwembezhi-zm101012001"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.276",
+      "lon": "27.697"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101012001004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mutombe",
+      "en": "Mutombe",
+      "slug": "mutombe"
+    },
+    "code": {
+      "id": "ZM101012001004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101012001",
+      "level": 3,
+      "name": {
+        "local": "Mwembezhi",
+        "en": "Mwembezhi",
+        "slug": "mwembezhi-zm101012001"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101012",
+        "level": 2,
+        "name": {
+          "local": "Shibuyunji",
+          "en": "Shibuyunji",
+          "slug": "shibuyunji-zm101012"
+        }
+      },
+      {
+        "id": "ZM101012001",
+        "level": 3,
+        "name": {
+          "local": "Mwembezhi",
+          "en": "Mwembezhi",
+          "slug": "mwembezhi-zm101012001"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.345",
+      "lon": "27.72"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101012001012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nakaiba",
+      "en": "Nakaiba",
+      "slug": "nakaiba"
+    },
+    "code": {
+      "id": "ZM101012001012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101012001",
+      "level": 3,
+      "name": {
+        "local": "Mwembezhi",
+        "en": "Mwembezhi",
+        "slug": "mwembezhi-zm101012001"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101012",
+        "level": 2,
+        "name": {
+          "local": "Shibuyunji",
+          "en": "Shibuyunji",
+          "slug": "shibuyunji-zm101012"
+        }
+      },
+      {
+        "id": "ZM101012001",
+        "level": 3,
+        "name": {
+          "local": "Mwembezhi",
+          "en": "Mwembezhi",
+          "slug": "mwembezhi-zm101012001"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.54",
+      "lon": "27.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101012001008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nampeya",
+      "en": "Nampeya",
+      "slug": "nampeya"
+    },
+    "code": {
+      "id": "ZM101012001008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101012001",
+      "level": 3,
+      "name": {
+        "local": "Mwembezhi",
+        "en": "Mwembezhi",
+        "slug": "mwembezhi-zm101012001"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101012",
+        "level": 2,
+        "name": {
+          "local": "Shibuyunji",
+          "en": "Shibuyunji",
+          "slug": "shibuyunji-zm101012"
+        }
+      },
+      {
+        "id": "ZM101012001",
+        "level": 3,
+        "name": {
+          "local": "Mwembezhi",
+          "en": "Mwembezhi",
+          "slug": "mwembezhi-zm101012001"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.425",
+      "lon": "27.91"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101012001009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nampundwe",
+      "en": "Nampundwe",
+      "slug": "nampundwe"
+    },
+    "code": {
+      "id": "ZM101012001009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101012001",
+      "level": 3,
+      "name": {
+        "local": "Mwembezhi",
+        "en": "Mwembezhi",
+        "slug": "mwembezhi-zm101012001"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101012",
+        "level": 2,
+        "name": {
+          "local": "Shibuyunji",
+          "en": "Shibuyunji",
+          "slug": "shibuyunji-zm101012"
+        }
+      },
+      {
+        "id": "ZM101012001",
+        "level": 3,
+        "name": {
+          "local": "Mwembezhi",
+          "en": "Mwembezhi",
+          "slug": "mwembezhi-zm101012001"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.516",
+      "lon": "27.919"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101012001010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sala",
+      "en": "Sala",
+      "slug": "sala"
+    },
+    "code": {
+      "id": "ZM101012001010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101012001",
+      "level": 3,
+      "name": {
+        "local": "Mwembezhi",
+        "en": "Mwembezhi",
+        "slug": "mwembezhi-zm101012001"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101012",
+        "level": 2,
+        "name": {
+          "local": "Shibuyunji",
+          "en": "Shibuyunji",
+          "slug": "shibuyunji-zm101012"
+        }
+      },
+      {
+        "id": "ZM101012001",
+        "level": 3,
+        "name": {
+          "local": "Mwembezhi",
+          "en": "Mwembezhi",
+          "slug": "mwembezhi-zm101012001"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.514",
+      "lon": "27.837"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

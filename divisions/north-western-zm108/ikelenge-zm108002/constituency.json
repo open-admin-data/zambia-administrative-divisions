@@ -1,0 +1,58 @@
+[
+  {
+    "id": "ZM108002109",
+    "level": 3,
+    "level_name": {
+      "local": "Constituency",
+      "en": "Constituency"
+    },
+    "name": {
+      "local": "Ikeleng'i",
+      "en": "Ikeleng'i",
+      "slug": "ikelengi-zm108002109"
+    },
+    "code": {
+      "id": "ZM108002109",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108002",
+      "level": 2,
+      "name": {
+        "local": "Ikelenge",
+        "en": "Ikelenge",
+        "slug": "ikelenge-zm108002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108002",
+        "level": 2,
+        "name": {
+          "local": "Ikelenge",
+          "en": "Ikelenge",
+          "slug": "ikelenge-zm108002"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.254",
+      "lon": "24.215"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

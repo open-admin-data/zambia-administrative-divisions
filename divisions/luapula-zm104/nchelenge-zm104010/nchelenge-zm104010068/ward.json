@@ -1,0 +1,947 @@
+[
+  {
+    "id": "ZM104010068004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chilongo",
+      "en": "Chilongo",
+      "slug": "chilongo"
+    },
+    "code": {
+      "id": "ZM104010068004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104010068",
+      "level": 3,
+      "name": {
+        "local": "Nchelenge",
+        "en": "Nchelenge",
+        "slug": "nchelenge-zm104010068"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104010",
+        "level": 2,
+        "name": {
+          "local": "Nchelenge",
+          "en": "Nchelenge",
+          "slug": "nchelenge-zm104010"
+        }
+      },
+      {
+        "id": "ZM104010068",
+        "level": 3,
+        "name": {
+          "local": "Nchelenge",
+          "en": "Nchelenge",
+          "slug": "nchelenge-zm104010068"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.348",
+      "lon": "28.861"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104010068011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chisenga",
+      "en": "Chisenga",
+      "slug": "chisenga"
+    },
+    "code": {
+      "id": "ZM104010068011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104010068",
+      "level": 3,
+      "name": {
+        "local": "Nchelenge",
+        "en": "Nchelenge",
+        "slug": "nchelenge-zm104010068"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104010",
+        "level": 2,
+        "name": {
+          "local": "Nchelenge",
+          "en": "Nchelenge",
+          "slug": "nchelenge-zm104010"
+        }
+      },
+      {
+        "id": "ZM104010068",
+        "level": 3,
+        "name": {
+          "local": "Nchelenge",
+          "en": "Nchelenge",
+          "slug": "nchelenge-zm104010068"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.503",
+      "lon": "28.644"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104010068008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Isokwe",
+      "en": "Isokwe",
+      "slug": "isokwe"
+    },
+    "code": {
+      "id": "ZM104010068008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104010068",
+      "level": 3,
+      "name": {
+        "local": "Nchelenge",
+        "en": "Nchelenge",
+        "slug": "nchelenge-zm104010068"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104010",
+        "level": 2,
+        "name": {
+          "local": "Nchelenge",
+          "en": "Nchelenge",
+          "slug": "nchelenge-zm104010"
+        }
+      },
+      {
+        "id": "ZM104010068",
+        "level": 3,
+        "name": {
+          "local": "Nchelenge",
+          "en": "Nchelenge",
+          "slug": "nchelenge-zm104010068"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.404",
+      "lon": "28.607"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104010068001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kabuta",
+      "en": "Kabuta",
+      "slug": "kabuta"
+    },
+    "code": {
+      "id": "ZM104010068001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104010068",
+      "level": 3,
+      "name": {
+        "local": "Nchelenge",
+        "en": "Nchelenge",
+        "slug": "nchelenge-zm104010068"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104010",
+        "level": 2,
+        "name": {
+          "local": "Nchelenge",
+          "en": "Nchelenge",
+          "slug": "nchelenge-zm104010"
+        }
+      },
+      {
+        "id": "ZM104010068",
+        "level": 3,
+        "name": {
+          "local": "Nchelenge",
+          "en": "Nchelenge",
+          "slug": "nchelenge-zm104010068"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.089",
+      "lon": "28.808"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104010068010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kasamba",
+      "en": "Kasamba",
+      "slug": "kasamba"
+    },
+    "code": {
+      "id": "ZM104010068010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104010068",
+      "level": 3,
+      "name": {
+        "local": "Nchelenge",
+        "en": "Nchelenge",
+        "slug": "nchelenge-zm104010068"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104010",
+        "level": 2,
+        "name": {
+          "local": "Nchelenge",
+          "en": "Nchelenge",
+          "slug": "nchelenge-zm104010"
+        }
+      },
+      {
+        "id": "ZM104010068",
+        "level": 3,
+        "name": {
+          "local": "Nchelenge",
+          "en": "Nchelenge",
+          "slug": "nchelenge-zm104010068"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.399",
+      "lon": "28.737"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104010068005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kashikishi",
+      "en": "Kashikishi",
+      "slug": "kashikishi"
+    },
+    "code": {
+      "id": "ZM104010068005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104010068",
+      "level": 3,
+      "name": {
+        "local": "Nchelenge",
+        "en": "Nchelenge",
+        "slug": "nchelenge-zm104010068"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104010",
+        "level": 2,
+        "name": {
+          "local": "Nchelenge",
+          "en": "Nchelenge",
+          "slug": "nchelenge-zm104010"
+        }
+      },
+      {
+        "id": "ZM104010068",
+        "level": 3,
+        "name": {
+          "local": "Nchelenge",
+          "en": "Nchelenge",
+          "slug": "nchelenge-zm104010068"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.263",
+      "lon": "28.615"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104010068015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Katofyo",
+      "en": "Katofyo",
+      "slug": "katofyo"
+    },
+    "code": {
+      "id": "ZM104010068015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104010068",
+      "level": 3,
+      "name": {
+        "local": "Nchelenge",
+        "en": "Nchelenge",
+        "slug": "nchelenge-zm104010068"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104010",
+        "level": 2,
+        "name": {
+          "local": "Nchelenge",
+          "en": "Nchelenge",
+          "slug": "nchelenge-zm104010"
+        }
+      },
+      {
+        "id": "ZM104010068",
+        "level": 3,
+        "name": {
+          "local": "Nchelenge",
+          "en": "Nchelenge",
+          "slug": "nchelenge-zm104010068"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.731",
+      "lon": "28.852"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104010068007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kilwa",
+      "en": "Kilwa",
+      "slug": "kilwa"
+    },
+    "code": {
+      "id": "ZM104010068007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104010068",
+      "level": 3,
+      "name": {
+        "local": "Nchelenge",
+        "en": "Nchelenge",
+        "slug": "nchelenge-zm104010068"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104010",
+        "level": 2,
+        "name": {
+          "local": "Nchelenge",
+          "en": "Nchelenge",
+          "slug": "nchelenge-zm104010"
+        }
+      },
+      {
+        "id": "ZM104010068",
+        "level": 3,
+        "name": {
+          "local": "Nchelenge",
+          "en": "Nchelenge",
+          "slug": "nchelenge-zm104010068"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.292",
+      "lon": "28.453"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104010068014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mofwe",
+      "en": "Mofwe",
+      "slug": "mofwe"
+    },
+    "code": {
+      "id": "ZM104010068014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104010068",
+      "level": 3,
+      "name": {
+        "local": "Nchelenge",
+        "en": "Nchelenge",
+        "slug": "nchelenge-zm104010068"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104010",
+        "level": 2,
+        "name": {
+          "local": "Nchelenge",
+          "en": "Nchelenge",
+          "slug": "nchelenge-zm104010"
+        }
+      },
+      {
+        "id": "ZM104010068",
+        "level": 3,
+        "name": {
+          "local": "Nchelenge",
+          "en": "Nchelenge",
+          "slug": "nchelenge-zm104010068"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.65",
+      "lon": "28.78"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104010068012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mulwe",
+      "en": "Mulwe",
+      "slug": "mulwe"
+    },
+    "code": {
+      "id": "ZM104010068012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104010068",
+      "level": 3,
+      "name": {
+        "local": "Nchelenge",
+        "en": "Nchelenge",
+        "slug": "nchelenge-zm104010068"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104010",
+        "level": 2,
+        "name": {
+          "local": "Nchelenge",
+          "en": "Nchelenge",
+          "slug": "nchelenge-zm104010"
+        }
+      },
+      {
+        "id": "ZM104010068",
+        "level": 3,
+        "name": {
+          "local": "Nchelenge",
+          "en": "Nchelenge",
+          "slug": "nchelenge-zm104010068"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.48",
+      "lon": "28.836"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104010068002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Munkombwe",
+      "en": "Munkombwe",
+      "slug": "munkombwe"
+    },
+    "code": {
+      "id": "ZM104010068002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104010068",
+      "level": 3,
+      "name": {
+        "local": "Nchelenge",
+        "en": "Nchelenge",
+        "slug": "nchelenge-zm104010068"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104010",
+        "level": 2,
+        "name": {
+          "local": "Nchelenge",
+          "en": "Nchelenge",
+          "slug": "nchelenge-zm104010"
+        }
+      },
+      {
+        "id": "ZM104010068",
+        "level": 3,
+        "name": {
+          "local": "Nchelenge",
+          "en": "Nchelenge",
+          "slug": "nchelenge-zm104010068"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.226",
+      "lon": "29.074"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104010068003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwatishi",
+      "en": "Mwatishi",
+      "slug": "mwatishi"
+    },
+    "code": {
+      "id": "ZM104010068003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104010068",
+      "level": 3,
+      "name": {
+        "local": "Nchelenge",
+        "en": "Nchelenge",
+        "slug": "nchelenge-zm104010068"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104010",
+        "level": 2,
+        "name": {
+          "local": "Nchelenge",
+          "en": "Nchelenge",
+          "slug": "nchelenge-zm104010"
+        }
+      },
+      {
+        "id": "ZM104010068",
+        "level": 3,
+        "name": {
+          "local": "Nchelenge",
+          "en": "Nchelenge",
+          "slug": "nchelenge-zm104010068"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.181",
+      "lon": "28.673"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104010068009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nchelenge",
+      "en": "Nchelenge",
+      "slug": "nchelenge"
+    },
+    "code": {
+      "id": "ZM104010068009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104010068",
+      "level": 3,
+      "name": {
+        "local": "Nchelenge",
+        "en": "Nchelenge",
+        "slug": "nchelenge-zm104010068"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104010",
+        "level": 2,
+        "name": {
+          "local": "Nchelenge",
+          "en": "Nchelenge",
+          "slug": "nchelenge-zm104010"
+        }
+      },
+      {
+        "id": "ZM104010068",
+        "level": 3,
+        "name": {
+          "local": "Nchelenge",
+          "en": "Nchelenge",
+          "slug": "nchelenge-zm104010068"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.362",
+      "lon": "28.744"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104010068006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nsembaishe",
+      "en": "Nsembaishe",
+      "slug": "nsembaishe"
+    },
+    "code": {
+      "id": "ZM104010068006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104010068",
+      "level": 3,
+      "name": {
+        "local": "Nchelenge",
+        "en": "Nchelenge",
+        "slug": "nchelenge-zm104010068"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104010",
+        "level": 2,
+        "name": {
+          "local": "Nchelenge",
+          "en": "Nchelenge",
+          "slug": "nchelenge-zm104010"
+        }
+      },
+      {
+        "id": "ZM104010068",
+        "level": 3,
+        "name": {
+          "local": "Nchelenge",
+          "en": "Nchelenge",
+          "slug": "nchelenge-zm104010068"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.249",
+      "lon": "28.431"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104010068013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Shabo",
+      "en": "Shabo",
+      "slug": "shabo"
+    },
+    "code": {
+      "id": "ZM104010068013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104010068",
+      "level": 3,
+      "name": {
+        "local": "Nchelenge",
+        "en": "Nchelenge",
+        "slug": "nchelenge-zm104010068"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104010",
+        "level": 2,
+        "name": {
+          "local": "Nchelenge",
+          "en": "Nchelenge",
+          "slug": "nchelenge-zm104010"
+        }
+      },
+      {
+        "id": "ZM104010068",
+        "level": 3,
+        "name": {
+          "local": "Nchelenge",
+          "en": "Nchelenge",
+          "slug": "nchelenge-zm104010068"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.551",
+      "lon": "28.739"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

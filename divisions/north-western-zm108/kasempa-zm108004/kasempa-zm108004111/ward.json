@@ -1,0 +1,1514 @@
+[
+  {
+    "id": "ZM108004111023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Dengwe",
+      "en": "Dengwe",
+      "slug": "dengwe"
+    },
+    "code": {
+      "id": "ZM108004111023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108004111",
+      "level": 3,
+      "name": {
+        "local": "Kasempa",
+        "en": "Kasempa",
+        "slug": "kasempa-zm108004111"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108004",
+        "level": 2,
+        "name": {
+          "local": "Kasempa",
+          "en": "Kasempa",
+          "slug": "kasempa-zm108004"
+        }
+      },
+      {
+        "id": "ZM108004111",
+        "level": 3,
+        "name": {
+          "local": "Kasempa",
+          "en": "Kasempa",
+          "slug": "kasempa-zm108004111"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.247",
+      "lon": "25.878"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108004111003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ingwe",
+      "en": "Ingwe",
+      "slug": "ingwe"
+    },
+    "code": {
+      "id": "ZM108004111003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108004111",
+      "level": 3,
+      "name": {
+        "local": "Kasempa",
+        "en": "Kasempa",
+        "slug": "kasempa-zm108004111"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108004",
+        "level": 2,
+        "name": {
+          "local": "Kasempa",
+          "en": "Kasempa",
+          "slug": "kasempa-zm108004"
+        }
+      },
+      {
+        "id": "ZM108004111",
+        "level": 3,
+        "name": {
+          "local": "Kasempa",
+          "en": "Kasempa",
+          "slug": "kasempa-zm108004111"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.961",
+      "lon": "25.995"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108004111013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Jifumpa",
+      "en": "Jifumpa",
+      "slug": "jifumpa"
+    },
+    "code": {
+      "id": "ZM108004111013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108004111",
+      "level": 3,
+      "name": {
+        "local": "Kasempa",
+        "en": "Kasempa",
+        "slug": "kasempa-zm108004111"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108004",
+        "level": 2,
+        "name": {
+          "local": "Kasempa",
+          "en": "Kasempa",
+          "slug": "kasempa-zm108004"
+        }
+      },
+      {
+        "id": "ZM108004111",
+        "level": 3,
+        "name": {
+          "local": "Kasempa",
+          "en": "Kasempa",
+          "slug": "kasempa-zm108004111"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.26",
+      "lon": "26.545"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108004111004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kaimbwe",
+      "en": "Kaimbwe",
+      "slug": "kaimbwe"
+    },
+    "code": {
+      "id": "ZM108004111004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108004111",
+      "level": 3,
+      "name": {
+        "local": "Kasempa",
+        "en": "Kasempa",
+        "slug": "kasempa-zm108004111"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108004",
+        "level": 2,
+        "name": {
+          "local": "Kasempa",
+          "en": "Kasempa",
+          "slug": "kasempa-zm108004"
+        }
+      },
+      {
+        "id": "ZM108004111",
+        "level": 3,
+        "name": {
+          "local": "Kasempa",
+          "en": "Kasempa",
+          "slug": "kasempa-zm108004111"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.046",
+      "lon": "26.17"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108004111022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kalombe",
+      "en": "Kalombe",
+      "slug": "kalombe"
+    },
+    "code": {
+      "id": "ZM108004111022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108004111",
+      "level": 3,
+      "name": {
+        "local": "Kasempa",
+        "en": "Kasempa",
+        "slug": "kasempa-zm108004111"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108004",
+        "level": 2,
+        "name": {
+          "local": "Kasempa",
+          "en": "Kasempa",
+          "slug": "kasempa-zm108004"
+        }
+      },
+      {
+        "id": "ZM108004111",
+        "level": 3,
+        "name": {
+          "local": "Kasempa",
+          "en": "Kasempa",
+          "slug": "kasempa-zm108004111"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.352",
+      "lon": "25.65"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108004111012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kamakechi",
+      "en": "Kamakechi",
+      "slug": "kamakechi"
+    },
+    "code": {
+      "id": "ZM108004111012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108004111",
+      "level": 3,
+      "name": {
+        "local": "Kasempa",
+        "en": "Kasempa",
+        "slug": "kasempa-zm108004111"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108004",
+        "level": 2,
+        "name": {
+          "local": "Kasempa",
+          "en": "Kasempa",
+          "slug": "kasempa-zm108004"
+        }
+      },
+      {
+        "id": "ZM108004111",
+        "level": 3,
+        "name": {
+          "local": "Kasempa",
+          "en": "Kasempa",
+          "slug": "kasempa-zm108004111"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.954",
+      "lon": "26.141"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108004111001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kamakuku",
+      "en": "Kamakuku",
+      "slug": "kamakuku"
+    },
+    "code": {
+      "id": "ZM108004111001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108004111",
+      "level": 3,
+      "name": {
+        "local": "Kasempa",
+        "en": "Kasempa",
+        "slug": "kasempa-zm108004111"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108004",
+        "level": 2,
+        "name": {
+          "local": "Kasempa",
+          "en": "Kasempa",
+          "slug": "kasempa-zm108004"
+        }
+      },
+      {
+        "id": "ZM108004111",
+        "level": 3,
+        "name": {
+          "local": "Kasempa",
+          "en": "Kasempa",
+          "slug": "kasempa-zm108004111"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.132",
+      "lon": "25.635"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108004111005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kamatete",
+      "en": "Kamatete",
+      "slug": "kamatete"
+    },
+    "code": {
+      "id": "ZM108004111005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108004111",
+      "level": 3,
+      "name": {
+        "local": "Kasempa",
+        "en": "Kasempa",
+        "slug": "kasempa-zm108004111"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108004",
+        "level": 2,
+        "name": {
+          "local": "Kasempa",
+          "en": "Kasempa",
+          "slug": "kasempa-zm108004"
+        }
+      },
+      {
+        "id": "ZM108004111",
+        "level": 3,
+        "name": {
+          "local": "Kasempa",
+          "en": "Kasempa",
+          "slug": "kasempa-zm108004111"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.301",
+      "lon": "26.043"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108004111024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kamusongolwa",
+      "en": "Kamusongolwa",
+      "slug": "kamusongolwa"
+    },
+    "code": {
+      "id": "ZM108004111024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108004111",
+      "level": 3,
+      "name": {
+        "local": "Kasempa",
+        "en": "Kasempa",
+        "slug": "kasempa-zm108004111"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108004",
+        "level": 2,
+        "name": {
+          "local": "Kasempa",
+          "en": "Kasempa",
+          "slug": "kasempa-zm108004"
+        }
+      },
+      {
+        "id": "ZM108004111",
+        "level": 3,
+        "name": {
+          "local": "Kasempa",
+          "en": "Kasempa",
+          "slug": "kasempa-zm108004111"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.423",
+      "lon": "25.832"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108004111015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kanongo",
+      "en": "Kanongo",
+      "slug": "kanongo"
+    },
+    "code": {
+      "id": "ZM108004111015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108004111",
+      "level": 3,
+      "name": {
+        "local": "Kasempa",
+        "en": "Kasempa",
+        "slug": "kasempa-zm108004111"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108004",
+        "level": 2,
+        "name": {
+          "local": "Kasempa",
+          "en": "Kasempa",
+          "slug": "kasempa-zm108004"
+        }
+      },
+      {
+        "id": "ZM108004111",
+        "level": 3,
+        "name": {
+          "local": "Kasempa",
+          "en": "Kasempa",
+          "slug": "kasempa-zm108004111"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.753",
+      "lon": "26.133"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108004111017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kantenda",
+      "en": "Kantenda",
+      "slug": "kantenda"
+    },
+    "code": {
+      "id": "ZM108004111017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108004111",
+      "level": 3,
+      "name": {
+        "local": "Kasempa",
+        "en": "Kasempa",
+        "slug": "kasempa-zm108004111"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108004",
+        "level": 2,
+        "name": {
+          "local": "Kasempa",
+          "en": "Kasempa",
+          "slug": "kasempa-zm108004"
+        }
+      },
+      {
+        "id": "ZM108004111",
+        "level": 3,
+        "name": {
+          "local": "Kasempa",
+          "en": "Kasempa",
+          "slug": "kasempa-zm108004111"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.513",
+      "lon": "25.962"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108004111011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kelongwa",
+      "en": "Kelongwa",
+      "slug": "kelongwa"
+    },
+    "code": {
+      "id": "ZM108004111011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108004111",
+      "level": 3,
+      "name": {
+        "local": "Kasempa",
+        "en": "Kasempa",
+        "slug": "kasempa-zm108004111"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108004",
+        "level": 2,
+        "name": {
+          "local": "Kasempa",
+          "en": "Kasempa",
+          "slug": "kasempa-zm108004"
+        }
+      },
+      {
+        "id": "ZM108004111",
+        "level": 3,
+        "name": {
+          "local": "Kasempa",
+          "en": "Kasempa",
+          "slug": "kasempa-zm108004111"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.699",
+      "lon": "26.494"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108004111020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kikonkomene",
+      "en": "Kikonkomene",
+      "slug": "kikonkomene"
+    },
+    "code": {
+      "id": "ZM108004111020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108004111",
+      "level": 3,
+      "name": {
+        "local": "Kasempa",
+        "en": "Kasempa",
+        "slug": "kasempa-zm108004111"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108004",
+        "level": 2,
+        "name": {
+          "local": "Kasempa",
+          "en": "Kasempa",
+          "slug": "kasempa-zm108004"
+        }
+      },
+      {
+        "id": "ZM108004111",
+        "level": 3,
+        "name": {
+          "local": "Kasempa",
+          "en": "Kasempa",
+          "slug": "kasempa-zm108004111"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.509",
+      "lon": "25.838"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108004111010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lubofu",
+      "en": "Lubofu",
+      "slug": "lubofu"
+    },
+    "code": {
+      "id": "ZM108004111010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108004111",
+      "level": 3,
+      "name": {
+        "local": "Kasempa",
+        "en": "Kasempa",
+        "slug": "kasempa-zm108004111"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108004",
+        "level": 2,
+        "name": {
+          "local": "Kasempa",
+          "en": "Kasempa",
+          "slug": "kasempa-zm108004"
+        }
+      },
+      {
+        "id": "ZM108004111",
+        "level": 3,
+        "name": {
+          "local": "Kasempa",
+          "en": "Kasempa",
+          "slug": "kasempa-zm108004111"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.606",
+      "lon": "26.172"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108004111009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Maako",
+      "en": "Maako",
+      "slug": "maako"
+    },
+    "code": {
+      "id": "ZM108004111009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108004111",
+      "level": 3,
+      "name": {
+        "local": "Kasempa",
+        "en": "Kasempa",
+        "slug": "kasempa-zm108004111"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108004",
+        "level": 2,
+        "name": {
+          "local": "Kasempa",
+          "en": "Kasempa",
+          "slug": "kasempa-zm108004"
+        }
+      },
+      {
+        "id": "ZM108004111",
+        "level": 3,
+        "name": {
+          "local": "Kasempa",
+          "en": "Kasempa",
+          "slug": "kasempa-zm108004111"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.502",
+      "lon": "26.583"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108004111016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mpungu",
+      "en": "Mpungu",
+      "slug": "mpungu"
+    },
+    "code": {
+      "id": "ZM108004111016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108004111",
+      "level": 3,
+      "name": {
+        "local": "Kasempa",
+        "en": "Kasempa",
+        "slug": "kasempa-zm108004111"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108004",
+        "level": 2,
+        "name": {
+          "local": "Kasempa",
+          "en": "Kasempa",
+          "slug": "kasempa-zm108004"
+        }
+      },
+      {
+        "id": "ZM108004111",
+        "level": 3,
+        "name": {
+          "local": "Kasempa",
+          "en": "Kasempa",
+          "slug": "kasempa-zm108004111"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.614",
+      "lon": "26.033"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108004111006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mukema",
+      "en": "Mukema",
+      "slug": "mukema"
+    },
+    "code": {
+      "id": "ZM108004111006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108004111",
+      "level": 3,
+      "name": {
+        "local": "Kasempa",
+        "en": "Kasempa",
+        "slug": "kasempa-zm108004111"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108004",
+        "level": 2,
+        "name": {
+          "local": "Kasempa",
+          "en": "Kasempa",
+          "slug": "kasempa-zm108004"
+        }
+      },
+      {
+        "id": "ZM108004111",
+        "level": 3,
+        "name": {
+          "local": "Kasempa",
+          "en": "Kasempa",
+          "slug": "kasempa-zm108004111"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.13",
+      "lon": "26.338"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108004111007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mukinda",
+      "en": "Mukinda",
+      "slug": "mukinda"
+    },
+    "code": {
+      "id": "ZM108004111007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108004111",
+      "level": 3,
+      "name": {
+        "local": "Kasempa",
+        "en": "Kasempa",
+        "slug": "kasempa-zm108004111"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108004",
+        "level": 2,
+        "name": {
+          "local": "Kasempa",
+          "en": "Kasempa",
+          "slug": "kasempa-zm108004"
+        }
+      },
+      {
+        "id": "ZM108004111",
+        "level": 3,
+        "name": {
+          "local": "Kasempa",
+          "en": "Kasempa",
+          "slug": "kasempa-zm108004111"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.09",
+      "lon": "26.528"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108004111014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mukunashi",
+      "en": "Mukunashi",
+      "slug": "mukunashi"
+    },
+    "code": {
+      "id": "ZM108004111014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108004111",
+      "level": 3,
+      "name": {
+        "local": "Kasempa",
+        "en": "Kasempa",
+        "slug": "kasempa-zm108004111"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108004",
+        "level": 2,
+        "name": {
+          "local": "Kasempa",
+          "en": "Kasempa",
+          "slug": "kasempa-zm108004"
+        }
+      },
+      {
+        "id": "ZM108004111",
+        "level": 3,
+        "name": {
+          "local": "Kasempa",
+          "en": "Kasempa",
+          "slug": "kasempa-zm108004111"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.975",
+      "lon": "25.903"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108004111021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Njenga",
+      "en": "Njenga",
+      "slug": "njenga"
+    },
+    "code": {
+      "id": "ZM108004111021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108004111",
+      "level": 3,
+      "name": {
+        "local": "Kasempa",
+        "en": "Kasempa",
+        "slug": "kasempa-zm108004111"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108004",
+        "level": 2,
+        "name": {
+          "local": "Kasempa",
+          "en": "Kasempa",
+          "slug": "kasempa-zm108004"
+        }
+      },
+      {
+        "id": "ZM108004111",
+        "level": 3,
+        "name": {
+          "local": "Kasempa",
+          "en": "Kasempa",
+          "slug": "kasempa-zm108004111"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.569",
+      "lon": "25.727"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108004111019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nkenyauna",
+      "en": "Nkenyauna",
+      "slug": "nkenyauna"
+    },
+    "code": {
+      "id": "ZM108004111019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108004111",
+      "level": 3,
+      "name": {
+        "local": "Kasempa",
+        "en": "Kasempa",
+        "slug": "kasempa-zm108004111"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108004",
+        "level": 2,
+        "name": {
+          "local": "Kasempa",
+          "en": "Kasempa",
+          "slug": "kasempa-zm108004"
+        }
+      },
+      {
+        "id": "ZM108004111",
+        "level": 3,
+        "name": {
+          "local": "Kasempa",
+          "en": "Kasempa",
+          "slug": "kasempa-zm108004111"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.482",
+      "lon": "25.888"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108004111002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nselauke",
+      "en": "Nselauke",
+      "slug": "nselauke"
+    },
+    "code": {
+      "id": "ZM108004111002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108004111",
+      "level": 3,
+      "name": {
+        "local": "Kasempa",
+        "en": "Kasempa",
+        "slug": "kasempa-zm108004111"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108004",
+        "level": 2,
+        "name": {
+          "local": "Kasempa",
+          "en": "Kasempa",
+          "slug": "kasempa-zm108004"
+        }
+      },
+      {
+        "id": "ZM108004111",
+        "level": 3,
+        "name": {
+          "local": "Kasempa",
+          "en": "Kasempa",
+          "slug": "kasempa-zm108004111"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.097",
+      "lon": "25.849"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108004111008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyoka",
+      "en": "Nyoka",
+      "slug": "nyoka"
+    },
+    "code": {
+      "id": "ZM108004111008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108004111",
+      "level": 3,
+      "name": {
+        "local": "Kasempa",
+        "en": "Kasempa",
+        "slug": "kasempa-zm108004111"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108004",
+        "level": 2,
+        "name": {
+          "local": "Kasempa",
+          "en": "Kasempa",
+          "slug": "kasempa-zm108004"
+        }
+      },
+      {
+        "id": "ZM108004111",
+        "level": 3,
+        "name": {
+          "local": "Kasempa",
+          "en": "Kasempa",
+          "slug": "kasempa-zm108004111"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.384",
+      "lon": "26.699"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108004111018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Shibende",
+      "en": "Shibende",
+      "slug": "shibende"
+    },
+    "code": {
+      "id": "ZM108004111018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108004111",
+      "level": 3,
+      "name": {
+        "local": "Kasempa",
+        "en": "Kasempa",
+        "slug": "kasempa-zm108004111"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108004",
+        "level": 2,
+        "name": {
+          "local": "Kasempa",
+          "en": "Kasempa",
+          "slug": "kasempa-zm108004"
+        }
+      },
+      {
+        "id": "ZM108004111",
+        "level": 3,
+        "name": {
+          "local": "Kasempa",
+          "en": "Kasempa",
+          "slug": "kasempa-zm108004111"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.561",
+      "lon": "25.884"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

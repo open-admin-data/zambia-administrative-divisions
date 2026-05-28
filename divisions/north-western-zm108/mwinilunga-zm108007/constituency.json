@@ -1,0 +1,58 @@
+[
+  {
+    "id": "ZM108007114",
+    "level": 3,
+    "level_name": {
+      "local": "Constituency",
+      "en": "Constituency"
+    },
+    "name": {
+      "local": "Mwinilunga",
+      "en": "Mwinilunga",
+      "slug": "mwinilunga-zm108007114"
+    },
+    "code": {
+      "id": "ZM108007114",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108007",
+      "level": 2,
+      "name": {
+        "local": "Mwinilunga",
+        "en": "Mwinilunga",
+        "slug": "mwinilunga-zm108007"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108007",
+        "level": 2,
+        "name": {
+          "local": "Mwinilunga",
+          "en": "Mwinilunga",
+          "slug": "mwinilunga-zm108007"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 21
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.156",
+      "lon": "24.586"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

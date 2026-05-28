@@ -1,0 +1,58 @@
+[
+  {
+    "id": "ZM108010117",
+    "level": 3,
+    "level_name": {
+      "local": "Constituency",
+      "en": "Constituency"
+    },
+    "name": {
+      "local": "Kalumbila",
+      "en": "Kalumbila",
+      "slug": "kalumbila-zm108010117"
+    },
+    "code": {
+      "id": "ZM108010117",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108010",
+      "level": 2,
+      "name": {
+        "local": "Kalumbila",
+        "en": "Kalumbila",
+        "slug": "kalumbila-zm108010"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108010",
+        "level": 2,
+        "name": {
+          "local": "Kalumbila",
+          "en": "Kalumbila",
+          "slug": "kalumbila-zm108010"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.362",
+      "lon": "25.671"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

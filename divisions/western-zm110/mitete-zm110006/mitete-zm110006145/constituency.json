@@ -1,0 +1,56 @@
+{
+  "id": "ZM110006145",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Mitete",
+    "en": "Mitete",
+    "slug": "mitete-zm110006145"
+  },
+  "code": {
+    "id": "ZM110006145",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM110006",
+    "level": 2,
+    "name": {
+      "local": "Mitete",
+      "en": "Mitete",
+      "slug": "mitete-zm110006"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM110",
+      "level": 1,
+      "name": {
+        "local": "Western",
+        "en": "Western",
+        "slug": "western-zm110"
+      }
+    },
+    {
+      "id": "ZM110006",
+      "level": 2,
+      "name": {
+        "local": "Mitete",
+        "en": "Mitete",
+        "slug": "mitete-zm110006"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 13
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-14.284",
+    "lon": "22.938"
+  },
+  "metadata": {},
+  "source": {}
+}

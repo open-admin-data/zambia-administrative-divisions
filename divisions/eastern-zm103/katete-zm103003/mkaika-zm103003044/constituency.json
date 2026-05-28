@@ -1,0 +1,56 @@
+{
+  "id": "ZM103003044",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Mkaika",
+    "en": "Mkaika",
+    "slug": "mkaika-zm103003044"
+  },
+  "code": {
+    "id": "ZM103003044",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM103003",
+    "level": 2,
+    "name": {
+      "local": "Katete",
+      "en": "Katete",
+      "slug": "katete-zm103003"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM103",
+      "level": 1,
+      "name": {
+        "local": "Eastern",
+        "en": "Eastern",
+        "slug": "eastern-zm103"
+      }
+    },
+    {
+      "id": "ZM103003",
+      "level": 2,
+      "name": {
+        "local": "Katete",
+        "en": "Katete",
+        "slug": "katete-zm103003"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 10
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-13.961",
+    "lon": "31.987"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,506 @@
+[
+  {
+    "id": "ZM102010034001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chichele",
+      "en": "Chichele",
+      "slug": "chichele"
+    },
+    "code": {
+      "id": "ZM102010034001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102010034",
+      "level": 3,
+      "name": {
+        "local": "Bwana Mkubwa",
+        "en": "Bwana Mkubwa",
+        "slug": "bwana-mkubwa-zm102010034"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102010",
+        "level": 2,
+        "name": {
+          "local": "Ndola",
+          "en": "Ndola",
+          "slug": "ndola-zm102010"
+        }
+      },
+      {
+        "id": "ZM102010034",
+        "level": 3,
+        "name": {
+          "local": "Bwana Mkubwa",
+          "en": "Bwana Mkubwa",
+          "slug": "bwana-mkubwa-zm102010034"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.079",
+      "lon": "28.56"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102010034006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Itawa",
+      "en": "Itawa",
+      "slug": "itawa"
+    },
+    "code": {
+      "id": "ZM102010034006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102010034",
+      "level": 3,
+      "name": {
+        "local": "Bwana Mkubwa",
+        "en": "Bwana Mkubwa",
+        "slug": "bwana-mkubwa-zm102010034"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102010",
+        "level": 2,
+        "name": {
+          "local": "Ndola",
+          "en": "Ndola",
+          "slug": "ndola-zm102010"
+        }
+      },
+      {
+        "id": "ZM102010034",
+        "level": 3,
+        "name": {
+          "local": "Bwana Mkubwa",
+          "en": "Bwana Mkubwa",
+          "slug": "bwana-mkubwa-zm102010034"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.991",
+      "lon": "28.68"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102010034002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kantolomba",
+      "en": "Kantolomba",
+      "slug": "kantolomba"
+    },
+    "code": {
+      "id": "ZM102010034002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102010034",
+      "level": 3,
+      "name": {
+        "local": "Bwana Mkubwa",
+        "en": "Bwana Mkubwa",
+        "slug": "bwana-mkubwa-zm102010034"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102010",
+        "level": 2,
+        "name": {
+          "local": "Ndola",
+          "en": "Ndola",
+          "slug": "ndola-zm102010"
+        }
+      },
+      {
+        "id": "ZM102010034",
+        "level": 3,
+        "name": {
+          "local": "Bwana Mkubwa",
+          "en": "Bwana Mkubwa",
+          "slug": "bwana-mkubwa-zm102010034"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.029",
+      "lon": "28.599"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102010034008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kavu",
+      "en": "Kavu",
+      "slug": "kavu"
+    },
+    "code": {
+      "id": "ZM102010034008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102010034",
+      "level": 3,
+      "name": {
+        "local": "Bwana Mkubwa",
+        "en": "Bwana Mkubwa",
+        "slug": "bwana-mkubwa-zm102010034"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102010",
+        "level": 2,
+        "name": {
+          "local": "Ndola",
+          "en": "Ndola",
+          "slug": "ndola-zm102010"
+        }
+      },
+      {
+        "id": "ZM102010034",
+        "level": 3,
+        "name": {
+          "local": "Bwana Mkubwa",
+          "en": "Bwana Mkubwa",
+          "slug": "bwana-mkubwa-zm102010034"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.095",
+      "lon": "28.671"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102010034004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lupili",
+      "en": "Lupili",
+      "slug": "lupili"
+    },
+    "code": {
+      "id": "ZM102010034004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102010034",
+      "level": 3,
+      "name": {
+        "local": "Bwana Mkubwa",
+        "en": "Bwana Mkubwa",
+        "slug": "bwana-mkubwa-zm102010034"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102010",
+        "level": 2,
+        "name": {
+          "local": "Ndola",
+          "en": "Ndola",
+          "slug": "ndola-zm102010"
+        }
+      },
+      {
+        "id": "ZM102010034",
+        "level": 3,
+        "name": {
+          "local": "Bwana Mkubwa",
+          "en": "Bwana Mkubwa",
+          "slug": "bwana-mkubwa-zm102010034"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.032",
+      "lon": "28.625"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102010034007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Munkulungwe",
+      "en": "Munkulungwe",
+      "slug": "munkulungwe"
+    },
+    "code": {
+      "id": "ZM102010034007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102010034",
+      "level": 3,
+      "name": {
+        "local": "Bwana Mkubwa",
+        "en": "Bwana Mkubwa",
+        "slug": "bwana-mkubwa-zm102010034"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102010",
+        "level": 2,
+        "name": {
+          "local": "Ndola",
+          "en": "Ndola",
+          "slug": "ndola-zm102010"
+        }
+      },
+      {
+        "id": "ZM102010034",
+        "level": 3,
+        "name": {
+          "local": "Bwana Mkubwa",
+          "en": "Bwana Mkubwa",
+          "slug": "bwana-mkubwa-zm102010034"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.056",
+      "lon": "28.742"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102010034003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mushili",
+      "en": "Mushili",
+      "slug": "mushili"
+    },
+    "code": {
+      "id": "ZM102010034003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102010034",
+      "level": 3,
+      "name": {
+        "local": "Bwana Mkubwa",
+        "en": "Bwana Mkubwa",
+        "slug": "bwana-mkubwa-zm102010034"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102010",
+        "level": 2,
+        "name": {
+          "local": "Ndola",
+          "en": "Ndola",
+          "slug": "ndola-zm102010"
+        }
+      },
+      {
+        "id": "ZM102010034",
+        "level": 3,
+        "name": {
+          "local": "Bwana Mkubwa",
+          "en": "Bwana Mkubwa",
+          "slug": "bwana-mkubwa-zm102010034"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.023",
+      "lon": "28.631"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102010034005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Twashuka",
+      "en": "Twashuka",
+      "slug": "twashuka"
+    },
+    "code": {
+      "id": "ZM102010034005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102010034",
+      "level": 3,
+      "name": {
+        "local": "Bwana Mkubwa",
+        "en": "Bwana Mkubwa",
+        "slug": "bwana-mkubwa-zm102010034"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102010",
+        "level": 2,
+        "name": {
+          "local": "Ndola",
+          "en": "Ndola",
+          "slug": "ndola-zm102010"
+        }
+      },
+      {
+        "id": "ZM102010034",
+        "level": 3,
+        "name": {
+          "local": "Bwana Mkubwa",
+          "en": "Bwana Mkubwa",
+          "slug": "bwana-mkubwa-zm102010034"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.038",
+      "lon": "28.662"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

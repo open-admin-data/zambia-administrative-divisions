@@ -1,0 +1,821 @@
+[
+  {
+    "id": "ZM107012100012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bwalinde",
+      "en": "Bwalinde",
+      "slug": "bwalinde"
+    },
+    "code": {
+      "id": "ZM107012100012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107012100",
+      "level": 3,
+      "name": {
+        "local": "Lupososhi",
+        "en": "Lupososhi",
+        "slug": "lupososhi-zm107012100"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107012",
+        "level": 2,
+        "name": {
+          "local": "Lupososhi",
+          "en": "Lupososhi",
+          "slug": "lupososhi-zm107012"
+        }
+      },
+      {
+        "id": "ZM107012100",
+        "level": 3,
+        "name": {
+          "local": "Lupososhi",
+          "en": "Lupososhi",
+          "slug": "lupososhi-zm107012100"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.773",
+      "lon": "29.964"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107012100011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ibale",
+      "en": "Ibale",
+      "slug": "ibale"
+    },
+    "code": {
+      "id": "ZM107012100011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107012100",
+      "level": 3,
+      "name": {
+        "local": "Lupososhi",
+        "en": "Lupososhi",
+        "slug": "lupososhi-zm107012100"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107012",
+        "level": 2,
+        "name": {
+          "local": "Lupososhi",
+          "en": "Lupososhi",
+          "slug": "lupososhi-zm107012"
+        }
+      },
+      {
+        "id": "ZM107012100",
+        "level": 3,
+        "name": {
+          "local": "Lupososhi",
+          "en": "Lupososhi",
+          "slug": "lupososhi-zm107012100"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.681",
+      "lon": "29.817"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107012100010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ilambo",
+      "en": "Ilambo",
+      "slug": "ilambo"
+    },
+    "code": {
+      "id": "ZM107012100010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107012100",
+      "level": 3,
+      "name": {
+        "local": "Lupososhi",
+        "en": "Lupososhi",
+        "slug": "lupososhi-zm107012100"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107012",
+        "level": 2,
+        "name": {
+          "local": "Lupososhi",
+          "en": "Lupososhi",
+          "slug": "lupososhi-zm107012"
+        }
+      },
+      {
+        "id": "ZM107012100",
+        "level": 3,
+        "name": {
+          "local": "Lupososhi",
+          "en": "Lupososhi",
+          "slug": "lupososhi-zm107012100"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.668",
+      "lon": "29.735"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107012100001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Intandashi",
+      "en": "Intandashi",
+      "slug": "intandashi"
+    },
+    "code": {
+      "id": "ZM107012100001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107012100",
+      "level": 3,
+      "name": {
+        "local": "Lupososhi",
+        "en": "Lupososhi",
+        "slug": "lupososhi-zm107012100"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107012",
+        "level": 2,
+        "name": {
+          "local": "Lupososhi",
+          "en": "Lupososhi",
+          "slug": "lupososhi-zm107012"
+        }
+      },
+      {
+        "id": "ZM107012100",
+        "level": 3,
+        "name": {
+          "local": "Lupososhi",
+          "en": "Lupososhi",
+          "slug": "lupososhi-zm107012100"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.991",
+      "lon": "29.305"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107012100002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kaela",
+      "en": "Kaela",
+      "slug": "kaela"
+    },
+    "code": {
+      "id": "ZM107012100002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107012100",
+      "level": 3,
+      "name": {
+        "local": "Lupososhi",
+        "en": "Lupososhi",
+        "slug": "lupososhi-zm107012100"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107012",
+        "level": 2,
+        "name": {
+          "local": "Lupososhi",
+          "en": "Lupososhi",
+          "slug": "lupososhi-zm107012"
+        }
+      },
+      {
+        "id": "ZM107012100",
+        "level": 3,
+        "name": {
+          "local": "Lupososhi",
+          "en": "Lupososhi",
+          "slug": "lupososhi-zm107012100"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.867",
+      "lon": "29.325"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107012100006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kafinsa",
+      "en": "Kafinsa",
+      "slug": "kafinsa"
+    },
+    "code": {
+      "id": "ZM107012100006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107012100",
+      "level": 3,
+      "name": {
+        "local": "Lupososhi",
+        "en": "Lupososhi",
+        "slug": "lupososhi-zm107012100"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107012",
+        "level": 2,
+        "name": {
+          "local": "Lupososhi",
+          "en": "Lupososhi",
+          "slug": "lupososhi-zm107012"
+        }
+      },
+      {
+        "id": "ZM107012100",
+        "level": 3,
+        "name": {
+          "local": "Lupososhi",
+          "en": "Lupososhi",
+          "slug": "lupososhi-zm107012100"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.573",
+      "lon": "29.625"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107012100003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kalinga",
+      "en": "Kalinga",
+      "slug": "kalinga"
+    },
+    "code": {
+      "id": "ZM107012100003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107012100",
+      "level": 3,
+      "name": {
+        "local": "Lupososhi",
+        "en": "Lupososhi",
+        "slug": "lupososhi-zm107012100"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107012",
+        "level": 2,
+        "name": {
+          "local": "Lupososhi",
+          "en": "Lupososhi",
+          "slug": "lupososhi-zm107012"
+        }
+      },
+      {
+        "id": "ZM107012100",
+        "level": 3,
+        "name": {
+          "local": "Lupososhi",
+          "en": "Lupososhi",
+          "slug": "lupososhi-zm107012100"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.743",
+      "lon": "29.277"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107012100007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kampemba",
+      "en": "Kampemba",
+      "slug": "kampemba"
+    },
+    "code": {
+      "id": "ZM107012100007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107012100",
+      "level": 3,
+      "name": {
+        "local": "Lupososhi",
+        "en": "Lupososhi",
+        "slug": "lupososhi-zm107012100"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107012",
+        "level": 2,
+        "name": {
+          "local": "Lupososhi",
+          "en": "Lupososhi",
+          "slug": "lupososhi-zm107012"
+        }
+      },
+      {
+        "id": "ZM107012100",
+        "level": 3,
+        "name": {
+          "local": "Lupososhi",
+          "en": "Lupososhi",
+          "slug": "lupososhi-zm107012100"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.338",
+      "lon": "29.577"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107012100005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Katilye",
+      "en": "Katilye",
+      "slug": "katilye"
+    },
+    "code": {
+      "id": "ZM107012100005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107012100",
+      "level": 3,
+      "name": {
+        "local": "Lupososhi",
+        "en": "Lupososhi",
+        "slug": "lupososhi-zm107012100"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107012",
+        "level": 2,
+        "name": {
+          "local": "Lupososhi",
+          "en": "Lupososhi",
+          "slug": "lupososhi-zm107012"
+        }
+      },
+      {
+        "id": "ZM107012100",
+        "level": 3,
+        "name": {
+          "local": "Lupososhi",
+          "en": "Lupososhi",
+          "slug": "lupososhi-zm107012100"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.611",
+      "lon": "29.525"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107012100013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lubwa",
+      "en": "Lubwa",
+      "slug": "lubwa"
+    },
+    "code": {
+      "id": "ZM107012100013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107012100",
+      "level": 3,
+      "name": {
+        "local": "Lupososhi",
+        "en": "Lupososhi",
+        "slug": "lupososhi-zm107012100"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107012",
+        "level": 2,
+        "name": {
+          "local": "Lupososhi",
+          "en": "Lupososhi",
+          "slug": "lupososhi-zm107012"
+        }
+      },
+      {
+        "id": "ZM107012100",
+        "level": 3,
+        "name": {
+          "local": "Lupososhi",
+          "en": "Lupososhi",
+          "slug": "lupososhi-zm107012100"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.816",
+      "lon": "29.846"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107012100009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mufili",
+      "en": "Mufili",
+      "slug": "mufili"
+    },
+    "code": {
+      "id": "ZM107012100009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107012100",
+      "level": 3,
+      "name": {
+        "local": "Lupososhi",
+        "en": "Lupososhi",
+        "slug": "lupososhi-zm107012100"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107012",
+        "level": 2,
+        "name": {
+          "local": "Lupososhi",
+          "en": "Lupososhi",
+          "slug": "lupososhi-zm107012"
+        }
+      },
+      {
+        "id": "ZM107012100",
+        "level": 3,
+        "name": {
+          "local": "Lupososhi",
+          "en": "Lupososhi",
+          "slug": "lupososhi-zm107012100"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.499",
+      "lon": "29.817"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107012100008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mulalashi",
+      "en": "Mulalashi",
+      "slug": "mulalashi"
+    },
+    "code": {
+      "id": "ZM107012100008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107012100",
+      "level": 3,
+      "name": {
+        "local": "Lupososhi",
+        "en": "Lupososhi",
+        "slug": "lupososhi-zm107012100"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107012",
+        "level": 2,
+        "name": {
+          "local": "Lupososhi",
+          "en": "Lupososhi",
+          "slug": "lupososhi-zm107012"
+        }
+      },
+      {
+        "id": "ZM107012100",
+        "level": 3,
+        "name": {
+          "local": "Lupososhi",
+          "en": "Lupososhi",
+          "slug": "lupososhi-zm107012100"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.426",
+      "lon": "29.737"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107012100004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Munshinga",
+      "en": "Munshinga",
+      "slug": "munshinga"
+    },
+    "code": {
+      "id": "ZM107012100004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107012100",
+      "level": 3,
+      "name": {
+        "local": "Lupososhi",
+        "en": "Lupososhi",
+        "slug": "lupososhi-zm107012100"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107012",
+        "level": 2,
+        "name": {
+          "local": "Lupososhi",
+          "en": "Lupososhi",
+          "slug": "lupososhi-zm107012"
+        }
+      },
+      {
+        "id": "ZM107012100",
+        "level": 3,
+        "name": {
+          "local": "Lupososhi",
+          "en": "Lupososhi",
+          "slug": "lupososhi-zm107012100"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.72",
+      "lon": "29.519"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,758 @@
+[
+  {
+    "id": "ZM101002003009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chamuka",
+      "en": "Chamuka",
+      "slug": "chamuka"
+    },
+    "code": {
+      "id": "ZM101002003009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101002003",
+      "level": 3,
+      "name": {
+        "local": "Chisamba",
+        "en": "Chisamba",
+        "slug": "chisamba-zm101002003"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101002",
+        "level": 2,
+        "name": {
+          "local": "Chisamba",
+          "en": "Chisamba",
+          "slug": "chisamba-zm101002"
+        }
+      },
+      {
+        "id": "ZM101002003",
+        "level": 3,
+        "name": {
+          "local": "Chisamba",
+          "en": "Chisamba",
+          "slug": "chisamba-zm101002003"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.942",
+      "lon": "28.654"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101002003004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chikonkomene",
+      "en": "Chikonkomene",
+      "slug": "chikonkomene"
+    },
+    "code": {
+      "id": "ZM101002003004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101002003",
+      "level": 3,
+      "name": {
+        "local": "Chisamba",
+        "en": "Chisamba",
+        "slug": "chisamba-zm101002003"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101002",
+        "level": 2,
+        "name": {
+          "local": "Chisamba",
+          "en": "Chisamba",
+          "slug": "chisamba-zm101002"
+        }
+      },
+      {
+        "id": "ZM101002003",
+        "level": 3,
+        "name": {
+          "local": "Chisamba",
+          "en": "Chisamba",
+          "slug": "chisamba-zm101002003"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.662",
+      "lon": "28.6"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101002003011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chisamba",
+      "en": "Chisamba",
+      "slug": "chisamba"
+    },
+    "code": {
+      "id": "ZM101002003011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101002003",
+      "level": 3,
+      "name": {
+        "local": "Chisamba",
+        "en": "Chisamba",
+        "slug": "chisamba-zm101002003"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101002",
+        "level": 2,
+        "name": {
+          "local": "Chisamba",
+          "en": "Chisamba",
+          "slug": "chisamba-zm101002"
+        }
+      },
+      {
+        "id": "ZM101002003",
+        "level": 3,
+        "name": {
+          "local": "Chisamba",
+          "en": "Chisamba",
+          "slug": "chisamba-zm101002003"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15",
+      "lon": "28.295"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101002003010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kamano",
+      "en": "Kamano",
+      "slug": "kamano"
+    },
+    "code": {
+      "id": "ZM101002003010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101002003",
+      "level": 3,
+      "name": {
+        "local": "Chisamba",
+        "en": "Chisamba",
+        "slug": "chisamba-zm101002003"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101002",
+        "level": 2,
+        "name": {
+          "local": "Chisamba",
+          "en": "Chisamba",
+          "slug": "chisamba-zm101002"
+        }
+      },
+      {
+        "id": "ZM101002003",
+        "level": 3,
+        "name": {
+          "local": "Chisamba",
+          "en": "Chisamba",
+          "slug": "chisamba-zm101002003"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.966",
+      "lon": "28.456"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101002003001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Liteta",
+      "en": "Liteta",
+      "slug": "liteta"
+    },
+    "code": {
+      "id": "ZM101002003001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101002003",
+      "level": 3,
+      "name": {
+        "local": "Chisamba",
+        "en": "Chisamba",
+        "slug": "chisamba-zm101002003"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101002",
+        "level": 2,
+        "name": {
+          "local": "Chisamba",
+          "en": "Chisamba",
+          "slug": "chisamba-zm101002"
+        }
+      },
+      {
+        "id": "ZM101002003",
+        "level": 3,
+        "name": {
+          "local": "Chisamba",
+          "en": "Chisamba",
+          "slug": "chisamba-zm101002003"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.762",
+      "lon": "28.195"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101002003012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Miswa",
+      "en": "Miswa",
+      "slug": "miswa"
+    },
+    "code": {
+      "id": "ZM101002003012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101002003",
+      "level": 3,
+      "name": {
+        "local": "Chisamba",
+        "en": "Chisamba",
+        "slug": "chisamba-zm101002003"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101002",
+        "level": 2,
+        "name": {
+          "local": "Chisamba",
+          "en": "Chisamba",
+          "slug": "chisamba-zm101002"
+        }
+      },
+      {
+        "id": "ZM101002003",
+        "level": 3,
+        "name": {
+          "local": "Chisamba",
+          "en": "Chisamba",
+          "slug": "chisamba-zm101002003"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.902",
+      "lon": "28.241"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101002003002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Monangombe",
+      "en": "Monangombe",
+      "slug": "monangombe"
+    },
+    "code": {
+      "id": "ZM101002003002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101002003",
+      "level": 3,
+      "name": {
+        "local": "Chisamba",
+        "en": "Chisamba",
+        "slug": "chisamba-zm101002003"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101002",
+        "level": 2,
+        "name": {
+          "local": "Chisamba",
+          "en": "Chisamba",
+          "slug": "chisamba-zm101002"
+        }
+      },
+      {
+        "id": "ZM101002003",
+        "level": 3,
+        "name": {
+          "local": "Chisamba",
+          "en": "Chisamba",
+          "slug": "chisamba-zm101002003"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.725",
+      "lon": "28.336"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101002003006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mulungushi",
+      "en": "Mulungushi",
+      "slug": "mulungushi"
+    },
+    "code": {
+      "id": "ZM101002003006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101002003",
+      "level": 3,
+      "name": {
+        "local": "Chisamba",
+        "en": "Chisamba",
+        "slug": "chisamba-zm101002003"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101002",
+        "level": 2,
+        "name": {
+          "local": "Chisamba",
+          "en": "Chisamba",
+          "slug": "chisamba-zm101002"
+        }
+      },
+      {
+        "id": "ZM101002003",
+        "level": 3,
+        "name": {
+          "local": "Chisamba",
+          "en": "Chisamba",
+          "slug": "chisamba-zm101002003"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.687",
+      "lon": "28.736"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101002003005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Muswishi",
+      "en": "Muswishi",
+      "slug": "muswishi"
+    },
+    "code": {
+      "id": "ZM101002003005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101002003",
+      "level": 3,
+      "name": {
+        "local": "Chisamba",
+        "en": "Chisamba",
+        "slug": "chisamba-zm101002003"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101002",
+        "level": 2,
+        "name": {
+          "local": "Chisamba",
+          "en": "Chisamba",
+          "slug": "chisamba-zm101002"
+        }
+      },
+      {
+        "id": "ZM101002003",
+        "level": 3,
+        "name": {
+          "local": "Chisamba",
+          "en": "Chisamba",
+          "slug": "chisamba-zm101002003"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.481",
+      "lon": "28.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101002003003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mutenga",
+      "en": "Mutenga",
+      "slug": "mutenga"
+    },
+    "code": {
+      "id": "ZM101002003003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101002003",
+      "level": 3,
+      "name": {
+        "local": "Chisamba",
+        "en": "Chisamba",
+        "slug": "chisamba-zm101002003"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101002",
+        "level": 2,
+        "name": {
+          "local": "Chisamba",
+          "en": "Chisamba",
+          "slug": "chisamba-zm101002"
+        }
+      },
+      {
+        "id": "ZM101002003",
+        "level": 3,
+        "name": {
+          "local": "Chisamba",
+          "en": "Chisamba",
+          "slug": "chisamba-zm101002003"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.746",
+      "lon": "28.459"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101002003007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwantaya",
+      "en": "Mwantaya",
+      "slug": "mwantaya"
+    },
+    "code": {
+      "id": "ZM101002003007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101002003",
+      "level": 3,
+      "name": {
+        "local": "Chisamba",
+        "en": "Chisamba",
+        "slug": "chisamba-zm101002003"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101002",
+        "level": 2,
+        "name": {
+          "local": "Chisamba",
+          "en": "Chisamba",
+          "slug": "chisamba-zm101002"
+        }
+      },
+      {
+        "id": "ZM101002003",
+        "level": 3,
+        "name": {
+          "local": "Chisamba",
+          "en": "Chisamba",
+          "slug": "chisamba-zm101002003"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.887",
+      "lon": "28.797"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101002003008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwapula",
+      "en": "Mwapula",
+      "slug": "mwapula"
+    },
+    "code": {
+      "id": "ZM101002003008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101002003",
+      "level": 3,
+      "name": {
+        "local": "Chisamba",
+        "en": "Chisamba",
+        "slug": "chisamba-zm101002003"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101002",
+        "level": 2,
+        "name": {
+          "local": "Chisamba",
+          "en": "Chisamba",
+          "slug": "chisamba-zm101002"
+        }
+      },
+      {
+        "id": "ZM101002003",
+        "level": 3,
+        "name": {
+          "local": "Chisamba",
+          "en": "Chisamba",
+          "slug": "chisamba-zm101002003"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.032",
+      "lon": "28.813"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

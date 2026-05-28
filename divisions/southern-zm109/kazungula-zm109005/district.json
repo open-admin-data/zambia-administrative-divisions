@@ -1,0 +1,48 @@
+{
+  "id": "ZM109005",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kazungula",
+    "en": "Kazungula",
+    "slug": "kazungula-zm109005"
+  },
+  "code": {
+    "id": "ZM109005",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM109",
+    "level": 1,
+    "name": {
+      "local": "Southern",
+      "en": "Southern",
+      "slug": "southern-zm109"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM109",
+      "level": 1,
+      "name": {
+        "local": "Southern",
+        "en": "Southern",
+        "slug": "southern-zm109"
+      }
+    }
+  ],
+  "children_count": {
+    "constituency": 1,
+    "ward": 16
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-17.051",
+    "lon": "25.695"
+  },
+  "metadata": {},
+  "source": {}
+}

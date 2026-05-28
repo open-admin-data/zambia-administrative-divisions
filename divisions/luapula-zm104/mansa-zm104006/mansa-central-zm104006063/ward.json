@@ -1,0 +1,632 @@
+[
+  {
+    "id": "ZM104006063013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chansunsu",
+      "en": "Chansunsu",
+      "slug": "chansunsu"
+    },
+    "code": {
+      "id": "ZM104006063013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104006063",
+      "level": 3,
+      "name": {
+        "local": "Mansa Central",
+        "en": "Mansa Central",
+        "slug": "mansa-central-zm104006063"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104006",
+        "level": 2,
+        "name": {
+          "local": "Mansa",
+          "en": "Mansa",
+          "slug": "mansa-zm104006"
+        }
+      },
+      {
+        "id": "ZM104006063",
+        "level": 3,
+        "name": {
+          "local": "Mansa Central",
+          "en": "Mansa Central",
+          "slug": "mansa-central-zm104006063"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.31",
+      "lon": "28.994"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104006063020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chibeleka",
+      "en": "Chibeleka",
+      "slug": "chibeleka"
+    },
+    "code": {
+      "id": "ZM104006063020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104006063",
+      "level": 3,
+      "name": {
+        "local": "Mansa Central",
+        "en": "Mansa Central",
+        "slug": "mansa-central-zm104006063"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104006",
+        "level": 2,
+        "name": {
+          "local": "Mansa",
+          "en": "Mansa",
+          "slug": "mansa-zm104006"
+        }
+      },
+      {
+        "id": "ZM104006063",
+        "level": 3,
+        "name": {
+          "local": "Mansa Central",
+          "en": "Mansa Central",
+          "slug": "mansa-central-zm104006063"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.39",
+      "lon": "28.547"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104006063015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chilyapa",
+      "en": "Chilyapa",
+      "slug": "chilyapa"
+    },
+    "code": {
+      "id": "ZM104006063015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104006063",
+      "level": 3,
+      "name": {
+        "local": "Mansa Central",
+        "en": "Mansa Central",
+        "slug": "mansa-central-zm104006063"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104006",
+        "level": 2,
+        "name": {
+          "local": "Mansa",
+          "en": "Mansa",
+          "slug": "mansa-zm104006"
+        }
+      },
+      {
+        "id": "ZM104006063",
+        "level": 3,
+        "name": {
+          "local": "Mansa Central",
+          "en": "Mansa Central",
+          "slug": "mansa-central-zm104006063"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.241",
+      "lon": "28.928"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104006063019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Fimpulu",
+      "en": "Fimpulu",
+      "slug": "fimpulu"
+    },
+    "code": {
+      "id": "ZM104006063019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104006063",
+      "level": 3,
+      "name": {
+        "local": "Mansa Central",
+        "en": "Mansa Central",
+        "slug": "mansa-central-zm104006063"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104006",
+        "level": 2,
+        "name": {
+          "local": "Mansa",
+          "en": "Mansa",
+          "slug": "mansa-zm104006"
+        }
+      },
+      {
+        "id": "ZM104006063",
+        "level": 3,
+        "name": {
+          "local": "Mansa Central",
+          "en": "Mansa Central",
+          "slug": "mansa-central-zm104006063"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.437",
+      "lon": "28.825"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104006063018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lukangaba",
+      "en": "Lukangaba",
+      "slug": "lukangaba"
+    },
+    "code": {
+      "id": "ZM104006063018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104006063",
+      "level": 3,
+      "name": {
+        "local": "Mansa Central",
+        "en": "Mansa Central",
+        "slug": "mansa-central-zm104006063"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104006",
+        "level": 2,
+        "name": {
+          "local": "Mansa",
+          "en": "Mansa",
+          "slug": "mansa-zm104006"
+        }
+      },
+      {
+        "id": "ZM104006063",
+        "level": 3,
+        "name": {
+          "local": "Mansa Central",
+          "en": "Mansa Central",
+          "slug": "mansa-central-zm104006063"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.334",
+      "lon": "28.728"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104006063012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lwingishi",
+      "en": "Lwingishi",
+      "slug": "lwingishi"
+    },
+    "code": {
+      "id": "ZM104006063012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104006063",
+      "level": 3,
+      "name": {
+        "local": "Mansa Central",
+        "en": "Mansa Central",
+        "slug": "mansa-central-zm104006063"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104006",
+        "level": 2,
+        "name": {
+          "local": "Mansa",
+          "en": "Mansa",
+          "slug": "mansa-zm104006"
+        }
+      },
+      {
+        "id": "ZM104006063",
+        "level": 3,
+        "name": {
+          "local": "Mansa Central",
+          "en": "Mansa Central",
+          "slug": "mansa-central-zm104006063"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.325",
+      "lon": "29.156"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104006063016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Muchinka",
+      "en": "Muchinka",
+      "slug": "muchinka"
+    },
+    "code": {
+      "id": "ZM104006063016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104006063",
+      "level": 3,
+      "name": {
+        "local": "Mansa Central",
+        "en": "Mansa Central",
+        "slug": "mansa-central-zm104006063"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104006",
+        "level": 2,
+        "name": {
+          "local": "Mansa",
+          "en": "Mansa",
+          "slug": "mansa-zm104006"
+        }
+      },
+      {
+        "id": "ZM104006063",
+        "level": 3,
+        "name": {
+          "local": "Mansa Central",
+          "en": "Mansa Central",
+          "slug": "mansa-central-zm104006063"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.238",
+      "lon": "28.848"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104006063017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mulenshi",
+      "en": "Mulenshi",
+      "slug": "mulenshi"
+    },
+    "code": {
+      "id": "ZM104006063017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104006063",
+      "level": 3,
+      "name": {
+        "local": "Mansa Central",
+        "en": "Mansa Central",
+        "slug": "mansa-central-zm104006063"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104006",
+        "level": 2,
+        "name": {
+          "local": "Mansa",
+          "en": "Mansa",
+          "slug": "mansa-zm104006"
+        }
+      },
+      {
+        "id": "ZM104006063",
+        "level": 3,
+        "name": {
+          "local": "Mansa Central",
+          "en": "Mansa Central",
+          "slug": "mansa-central-zm104006063"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.216",
+      "lon": "28.845"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104006063011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Musaba",
+      "en": "Musaba",
+      "slug": "musaba"
+    },
+    "code": {
+      "id": "ZM104006063011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104006063",
+      "level": 3,
+      "name": {
+        "local": "Mansa Central",
+        "en": "Mansa Central",
+        "slug": "mansa-central-zm104006063"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104006",
+        "level": 2,
+        "name": {
+          "local": "Mansa",
+          "en": "Mansa",
+          "slug": "mansa-zm104006"
+        }
+      },
+      {
+        "id": "ZM104006063",
+        "level": 3,
+        "name": {
+          "local": "Mansa Central",
+          "en": "Mansa Central",
+          "slug": "mansa-central-zm104006063"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.436",
+      "lon": "29.312"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104006063014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Namwandwe",
+      "en": "Namwandwe",
+      "slug": "namwandwe"
+    },
+    "code": {
+      "id": "ZM104006063014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104006063",
+      "level": 3,
+      "name": {
+        "local": "Mansa Central",
+        "en": "Mansa Central",
+        "slug": "mansa-central-zm104006063"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104006",
+        "level": 2,
+        "name": {
+          "local": "Mansa",
+          "en": "Mansa",
+          "slug": "mansa-zm104006"
+        }
+      },
+      {
+        "id": "ZM104006063",
+        "level": 3,
+        "name": {
+          "local": "Mansa Central",
+          "en": "Mansa Central",
+          "slug": "mansa-central-zm104006063"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.21",
+      "lon": "28.903"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

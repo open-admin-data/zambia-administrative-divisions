@@ -1,0 +1,48 @@
+{
+  "id": "ZM108004",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kasempa",
+    "en": "Kasempa",
+    "slug": "kasempa-zm108004"
+  },
+  "code": {
+    "id": "ZM108004",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM108",
+    "level": 1,
+    "name": {
+      "local": "North-Western",
+      "en": "North-Western",
+      "slug": "north-western-zm108"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM108",
+      "level": 1,
+      "name": {
+        "local": "North-Western",
+        "en": "North-Western",
+        "slug": "north-western-zm108"
+      }
+    }
+  ],
+  "children_count": {
+    "constituency": 1,
+    "ward": 24
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-13.795",
+    "lon": "26.257"
+  },
+  "metadata": {},
+  "source": {}
+}

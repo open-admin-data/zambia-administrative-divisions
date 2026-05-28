@@ -1,0 +1,884 @@
+[
+  {
+    "id": "ZM110012152010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Imatanda",
+      "en": "Imatanda",
+      "slug": "imatanda"
+    },
+    "code": {
+      "id": "ZM110012152010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110012152",
+      "level": 3,
+      "name": {
+        "local": "Senanga",
+        "en": "Senanga",
+        "slug": "senanga-zm110012152"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110012",
+        "level": 2,
+        "name": {
+          "local": "Senanga",
+          "en": "Senanga",
+          "slug": "senanga-zm110012"
+        }
+      },
+      {
+        "id": "ZM110012152",
+        "level": 3,
+        "name": {
+          "local": "Senanga",
+          "en": "Senanga",
+          "slug": "senanga-zm110012152"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.133",
+      "lon": "23.33"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110012152011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Imatongo",
+      "en": "Imatongo",
+      "slug": "imatongo"
+    },
+    "code": {
+      "id": "ZM110012152011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110012152",
+      "level": 3,
+      "name": {
+        "local": "Senanga",
+        "en": "Senanga",
+        "slug": "senanga-zm110012152"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110012",
+        "level": 2,
+        "name": {
+          "local": "Senanga",
+          "en": "Senanga",
+          "slug": "senanga-zm110012"
+        }
+      },
+      {
+        "id": "ZM110012152",
+        "level": 3,
+        "name": {
+          "local": "Senanga",
+          "en": "Senanga",
+          "slug": "senanga-zm110012152"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.019",
+      "lon": "23.333"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110012152014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Liangati",
+      "en": "Liangati",
+      "slug": "liangati"
+    },
+    "code": {
+      "id": "ZM110012152014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110012152",
+      "level": 3,
+      "name": {
+        "local": "Senanga",
+        "en": "Senanga",
+        "slug": "senanga-zm110012152"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110012",
+        "level": 2,
+        "name": {
+          "local": "Senanga",
+          "en": "Senanga",
+          "slug": "senanga-zm110012"
+        }
+      },
+      {
+        "id": "ZM110012152",
+        "level": 3,
+        "name": {
+          "local": "Senanga",
+          "en": "Senanga",
+          "slug": "senanga-zm110012152"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.712",
+      "lon": "23.387"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110012152012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lipuwe",
+      "en": "Lipuwe",
+      "slug": "lipuwe"
+    },
+    "code": {
+      "id": "ZM110012152012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110012152",
+      "level": 3,
+      "name": {
+        "local": "Senanga",
+        "en": "Senanga",
+        "slug": "senanga-zm110012152"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110012",
+        "level": 2,
+        "name": {
+          "local": "Senanga",
+          "en": "Senanga",
+          "slug": "senanga-zm110012"
+        }
+      },
+      {
+        "id": "ZM110012152",
+        "level": 3,
+        "name": {
+          "local": "Senanga",
+          "en": "Senanga",
+          "slug": "senanga-zm110012152"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.901",
+      "lon": "23.461"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110012152006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lumbe",
+      "en": "Lumbe",
+      "slug": "lumbe"
+    },
+    "code": {
+      "id": "ZM110012152006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110012152",
+      "level": 3,
+      "name": {
+        "local": "Senanga",
+        "en": "Senanga",
+        "slug": "senanga-zm110012152"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110012",
+        "level": 2,
+        "name": {
+          "local": "Senanga",
+          "en": "Senanga",
+          "slug": "senanga-zm110012"
+        }
+      },
+      {
+        "id": "ZM110012152",
+        "level": 3,
+        "name": {
+          "local": "Senanga",
+          "en": "Senanga",
+          "slug": "senanga-zm110012152"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.374",
+      "lon": "23.997"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110012152001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lumbe Nanyezu",
+      "en": "Lumbe Nanyezu",
+      "slug": "lumbe-nanyezu"
+    },
+    "code": {
+      "id": "ZM110012152001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110012152",
+      "level": 3,
+      "name": {
+        "local": "Senanga",
+        "en": "Senanga",
+        "slug": "senanga-zm110012152"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110012",
+        "level": 2,
+        "name": {
+          "local": "Senanga",
+          "en": "Senanga",
+          "slug": "senanga-zm110012"
+        }
+      },
+      {
+        "id": "ZM110012152",
+        "level": 3,
+        "name": {
+          "local": "Senanga",
+          "en": "Senanga",
+          "slug": "senanga-zm110012152"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.681",
+      "lon": "24.317"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110012152002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mata",
+      "en": "Mata",
+      "slug": "mata"
+    },
+    "code": {
+      "id": "ZM110012152002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110012152",
+      "level": 3,
+      "name": {
+        "local": "Senanga",
+        "en": "Senanga",
+        "slug": "senanga-zm110012152"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110012",
+        "level": 2,
+        "name": {
+          "local": "Senanga",
+          "en": "Senanga",
+          "slug": "senanga-zm110012"
+        }
+      },
+      {
+        "id": "ZM110012152",
+        "level": 3,
+        "name": {
+          "local": "Senanga",
+          "en": "Senanga",
+          "slug": "senanga-zm110012152"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.713",
+      "lon": "24.097"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110012152004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Muweswa",
+      "en": "Muweswa",
+      "slug": "muweswa"
+    },
+    "code": {
+      "id": "ZM110012152004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110012152",
+      "level": 3,
+      "name": {
+        "local": "Senanga",
+        "en": "Senanga",
+        "slug": "senanga-zm110012152"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110012",
+        "level": 2,
+        "name": {
+          "local": "Senanga",
+          "en": "Senanga",
+          "slug": "senanga-zm110012"
+        }
+      },
+      {
+        "id": "ZM110012152",
+        "level": 3,
+        "name": {
+          "local": "Senanga",
+          "en": "Senanga",
+          "slug": "senanga-zm110012152"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.105",
+      "lon": "23.759"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110012152013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwanambuyu",
+      "en": "Mwanambuyu",
+      "slug": "mwanambuyu"
+    },
+    "code": {
+      "id": "ZM110012152013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110012152",
+      "level": 3,
+      "name": {
+        "local": "Senanga",
+        "en": "Senanga",
+        "slug": "senanga-zm110012152"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110012",
+        "level": 2,
+        "name": {
+          "local": "Senanga",
+          "en": "Senanga",
+          "slug": "senanga-zm110012"
+        }
+      },
+      {
+        "id": "ZM110012152",
+        "level": 3,
+        "name": {
+          "local": "Senanga",
+          "en": "Senanga",
+          "slug": "senanga-zm110012152"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.915",
+      "lon": "23.324"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110012152008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Naluywa",
+      "en": "Naluywa",
+      "slug": "naluywa"
+    },
+    "code": {
+      "id": "ZM110012152008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110012152",
+      "level": 3,
+      "name": {
+        "local": "Senanga",
+        "en": "Senanga",
+        "slug": "senanga-zm110012152"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110012",
+        "level": 2,
+        "name": {
+          "local": "Senanga",
+          "en": "Senanga",
+          "slug": "senanga-zm110012"
+        }
+      },
+      {
+        "id": "ZM110012152",
+        "level": 3,
+        "name": {
+          "local": "Senanga",
+          "en": "Senanga",
+          "slug": "senanga-zm110012152"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.226",
+      "lon": "23.511"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110012152003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Namukokoba",
+      "en": "Namukokoba",
+      "slug": "namukokoba"
+    },
+    "code": {
+      "id": "ZM110012152003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110012152",
+      "level": 3,
+      "name": {
+        "local": "Senanga",
+        "en": "Senanga",
+        "slug": "senanga-zm110012152"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110012",
+        "level": 2,
+        "name": {
+          "local": "Senanga",
+          "en": "Senanga",
+          "slug": "senanga-zm110012"
+        }
+      },
+      {
+        "id": "ZM110012152",
+        "level": 3,
+        "name": {
+          "local": "Senanga",
+          "en": "Senanga",
+          "slug": "senanga-zm110012152"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.893",
+      "lon": "23.64"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110012152005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sibukali",
+      "en": "Sibukali",
+      "slug": "sibukali"
+    },
+    "code": {
+      "id": "ZM110012152005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110012152",
+      "level": 3,
+      "name": {
+        "local": "Senanga",
+        "en": "Senanga",
+        "slug": "senanga-zm110012152"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110012",
+        "level": 2,
+        "name": {
+          "local": "Senanga",
+          "en": "Senanga",
+          "slug": "senanga-zm110012"
+        }
+      },
+      {
+        "id": "ZM110012152",
+        "level": 3,
+        "name": {
+          "local": "Senanga",
+          "en": "Senanga",
+          "slug": "senanga-zm110012152"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.355",
+      "lon": "23.76"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110012152007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Silwizi",
+      "en": "Silwizi",
+      "slug": "silwizi"
+    },
+    "code": {
+      "id": "ZM110012152007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110012152",
+      "level": 3,
+      "name": {
+        "local": "Senanga",
+        "en": "Senanga",
+        "slug": "senanga-zm110012152"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110012",
+        "level": 2,
+        "name": {
+          "local": "Senanga",
+          "en": "Senanga",
+          "slug": "senanga-zm110012"
+        }
+      },
+      {
+        "id": "ZM110012152",
+        "level": 3,
+        "name": {
+          "local": "Senanga",
+          "en": "Senanga",
+          "slug": "senanga-zm110012152"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.535",
+      "lon": "23.626"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110012152009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Wanyau",
+      "en": "Wanyau",
+      "slug": "wanyau"
+    },
+    "code": {
+      "id": "ZM110012152009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110012152",
+      "level": 3,
+      "name": {
+        "local": "Senanga",
+        "en": "Senanga",
+        "slug": "senanga-zm110012152"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110012",
+        "level": 2,
+        "name": {
+          "local": "Senanga",
+          "en": "Senanga",
+          "slug": "senanga-zm110012"
+        }
+      },
+      {
+        "id": "ZM110012152",
+        "level": 3,
+        "name": {
+          "local": "Senanga",
+          "en": "Senanga",
+          "slug": "senanga-zm110012152"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.191",
+      "lon": "23.353"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

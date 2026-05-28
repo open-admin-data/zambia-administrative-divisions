@@ -1,0 +1,1073 @@
+[
+  {
+    "id": "ZM108003110007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chifuwe",
+      "en": "Chifuwe",
+      "slug": "chifuwe"
+    },
+    "code": {
+      "id": "ZM108003110007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108003110",
+      "level": 3,
+      "name": {
+        "local": "Kabompo",
+        "en": "Kabompo",
+        "slug": "kabompo-zm108003110"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108003",
+        "level": 2,
+        "name": {
+          "local": "Kabompo",
+          "en": "Kabompo",
+          "slug": "kabompo-zm108003"
+        }
+      },
+      {
+        "id": "ZM108003110",
+        "level": 3,
+        "name": {
+          "local": "Kabompo",
+          "en": "Kabompo",
+          "slug": "kabompo-zm108003110"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.766",
+      "lon": "24.379"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108003110015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chikenge",
+      "en": "Chikenge",
+      "slug": "chikenge"
+    },
+    "code": {
+      "id": "ZM108003110015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108003110",
+      "level": 3,
+      "name": {
+        "local": "Kabompo",
+        "en": "Kabompo",
+        "slug": "kabompo-zm108003110"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108003",
+        "level": 2,
+        "name": {
+          "local": "Kabompo",
+          "en": "Kabompo",
+          "slug": "kabompo-zm108003"
+        }
+      },
+      {
+        "id": "ZM108003110",
+        "level": 3,
+        "name": {
+          "local": "Kabompo",
+          "en": "Kabompo",
+          "slug": "kabompo-zm108003110"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.472",
+      "lon": "23.782"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108003110002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chikonkwelo",
+      "en": "Chikonkwelo",
+      "slug": "chikonkwelo"
+    },
+    "code": {
+      "id": "ZM108003110002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108003110",
+      "level": 3,
+      "name": {
+        "local": "Kabompo",
+        "en": "Kabompo",
+        "slug": "kabompo-zm108003110"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108003",
+        "level": 2,
+        "name": {
+          "local": "Kabompo",
+          "en": "Kabompo",
+          "slug": "kabompo-zm108003"
+        }
+      },
+      {
+        "id": "ZM108003110",
+        "level": 3,
+        "name": {
+          "local": "Kabompo",
+          "en": "Kabompo",
+          "slug": "kabompo-zm108003110"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.284",
+      "lon": "24.048"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108003110005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kabompo",
+      "en": "Kabompo",
+      "slug": "kabompo"
+    },
+    "code": {
+      "id": "ZM108003110005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108003110",
+      "level": 3,
+      "name": {
+        "local": "Kabompo",
+        "en": "Kabompo",
+        "slug": "kabompo-zm108003110"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108003",
+        "level": 2,
+        "name": {
+          "local": "Kabompo",
+          "en": "Kabompo",
+          "slug": "kabompo-zm108003"
+        }
+      },
+      {
+        "id": "ZM108003110",
+        "level": 3,
+        "name": {
+          "local": "Kabompo",
+          "en": "Kabompo",
+          "slug": "kabompo-zm108003110"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.599",
+      "lon": "24.167"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108003110010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kabulamema",
+      "en": "Kabulamema",
+      "slug": "kabulamema"
+    },
+    "code": {
+      "id": "ZM108003110010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108003110",
+      "level": 3,
+      "name": {
+        "local": "Kabompo",
+        "en": "Kabompo",
+        "slug": "kabompo-zm108003110"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108003",
+        "level": 2,
+        "name": {
+          "local": "Kabompo",
+          "en": "Kabompo",
+          "slug": "kabompo-zm108003"
+        }
+      },
+      {
+        "id": "ZM108003110",
+        "level": 3,
+        "name": {
+          "local": "Kabompo",
+          "en": "Kabompo",
+          "slug": "kabompo-zm108003110"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.87",
+      "lon": "23.954"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108003110014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kalwilo",
+      "en": "Kalwilo",
+      "slug": "kalwilo"
+    },
+    "code": {
+      "id": "ZM108003110014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108003110",
+      "level": 3,
+      "name": {
+        "local": "Kabompo",
+        "en": "Kabompo",
+        "slug": "kabompo-zm108003110"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108003",
+        "level": 2,
+        "name": {
+          "local": "Kabompo",
+          "en": "Kabompo",
+          "slug": "kabompo-zm108003"
+        }
+      },
+      {
+        "id": "ZM108003110",
+        "level": 3,
+        "name": {
+          "local": "Kabompo",
+          "en": "Kabompo",
+          "slug": "kabompo-zm108003110"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.379",
+      "lon": "23.718"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108003110004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kamafwafwa",
+      "en": "Kamafwafwa",
+      "slug": "kamafwafwa"
+    },
+    "code": {
+      "id": "ZM108003110004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108003110",
+      "level": 3,
+      "name": {
+        "local": "Kabompo",
+        "en": "Kabompo",
+        "slug": "kabompo-zm108003110"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108003",
+        "level": 2,
+        "name": {
+          "local": "Kabompo",
+          "en": "Kabompo",
+          "slug": "kabompo-zm108003"
+        }
+      },
+      {
+        "id": "ZM108003110",
+        "level": 3,
+        "name": {
+          "local": "Kabompo",
+          "en": "Kabompo",
+          "slug": "kabompo-zm108003110"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.481",
+      "lon": "24.287"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108003110011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kamisamba",
+      "en": "Kamisamba",
+      "slug": "kamisamba"
+    },
+    "code": {
+      "id": "ZM108003110011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108003110",
+      "level": 3,
+      "name": {
+        "local": "Kabompo",
+        "en": "Kabompo",
+        "slug": "kabompo-zm108003110"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108003",
+        "level": 2,
+        "name": {
+          "local": "Kabompo",
+          "en": "Kabompo",
+          "slug": "kabompo-zm108003"
+        }
+      },
+      {
+        "id": "ZM108003110",
+        "level": 3,
+        "name": {
+          "local": "Kabompo",
+          "en": "Kabompo",
+          "slug": "kabompo-zm108003110"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.956",
+      "lon": "23.723"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108003110008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kamisombo",
+      "en": "Kamisombo",
+      "slug": "kamisombo"
+    },
+    "code": {
+      "id": "ZM108003110008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108003110",
+      "level": 3,
+      "name": {
+        "local": "Kabompo",
+        "en": "Kabompo",
+        "slug": "kabompo-zm108003110"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108003",
+        "level": 2,
+        "name": {
+          "local": "Kabompo",
+          "en": "Kabompo",
+          "slug": "kabompo-zm108003"
+        }
+      },
+      {
+        "id": "ZM108003110",
+        "level": 3,
+        "name": {
+          "local": "Kabompo",
+          "en": "Kabompo",
+          "slug": "kabompo-zm108003110"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.719",
+      "lon": "24.181"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108003110016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Katuva",
+      "en": "Katuva",
+      "slug": "katuva"
+    },
+    "code": {
+      "id": "ZM108003110016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108003110",
+      "level": 3,
+      "name": {
+        "local": "Kabompo",
+        "en": "Kabompo",
+        "slug": "kabompo-zm108003110"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108003",
+        "level": 2,
+        "name": {
+          "local": "Kabompo",
+          "en": "Kabompo",
+          "slug": "kabompo-zm108003"
+        }
+      },
+      {
+        "id": "ZM108003110",
+        "level": 3,
+        "name": {
+          "local": "Kabompo",
+          "en": "Kabompo",
+          "slug": "kabompo-zm108003110"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.352",
+      "lon": "23.899"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108003110001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kayombo",
+      "en": "Kayombo",
+      "slug": "kayombo"
+    },
+    "code": {
+      "id": "ZM108003110001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108003110",
+      "level": 3,
+      "name": {
+        "local": "Kabompo",
+        "en": "Kabompo",
+        "slug": "kabompo-zm108003110"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108003",
+        "level": 2,
+        "name": {
+          "local": "Kabompo",
+          "en": "Kabompo",
+          "slug": "kabompo-zm108003"
+        }
+      },
+      {
+        "id": "ZM108003110",
+        "level": 3,
+        "name": {
+          "local": "Kabompo",
+          "en": "Kabompo",
+          "slug": "kabompo-zm108003110"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.129",
+      "lon": "23.918"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108003110006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Litoya",
+      "en": "Litoya",
+      "slug": "litoya"
+    },
+    "code": {
+      "id": "ZM108003110006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108003110",
+      "level": 3,
+      "name": {
+        "local": "Kabompo",
+        "en": "Kabompo",
+        "slug": "kabompo-zm108003110"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108003",
+        "level": 2,
+        "name": {
+          "local": "Kabompo",
+          "en": "Kabompo",
+          "slug": "kabompo-zm108003"
+        }
+      },
+      {
+        "id": "ZM108003110",
+        "level": 3,
+        "name": {
+          "local": "Kabompo",
+          "en": "Kabompo",
+          "slug": "kabompo-zm108003110"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.652",
+      "lon": "24.371"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108003110003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Luli",
+      "en": "Luli",
+      "slug": "luli"
+    },
+    "code": {
+      "id": "ZM108003110003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108003110",
+      "level": 3,
+      "name": {
+        "local": "Kabompo",
+        "en": "Kabompo",
+        "slug": "kabompo-zm108003110"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108003",
+        "level": 2,
+        "name": {
+          "local": "Kabompo",
+          "en": "Kabompo",
+          "slug": "kabompo-zm108003"
+        }
+      },
+      {
+        "id": "ZM108003110",
+        "level": 3,
+        "name": {
+          "local": "Kabompo",
+          "en": "Kabompo",
+          "slug": "kabompo-zm108003110"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.547",
+      "lon": "24.035"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108003110017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lunyiwe",
+      "en": "Lunyiwe",
+      "slug": "lunyiwe"
+    },
+    "code": {
+      "id": "ZM108003110017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108003110",
+      "level": 3,
+      "name": {
+        "local": "Kabompo",
+        "en": "Kabompo",
+        "slug": "kabompo-zm108003110"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108003",
+        "level": 2,
+        "name": {
+          "local": "Kabompo",
+          "en": "Kabompo",
+          "slug": "kabompo-zm108003"
+        }
+      },
+      {
+        "id": "ZM108003110",
+        "level": 3,
+        "name": {
+          "local": "Kabompo",
+          "en": "Kabompo",
+          "slug": "kabompo-zm108003110"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.11",
+      "lon": "23.68"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108003110013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Maveve",
+      "en": "Maveve",
+      "slug": "maveve"
+    },
+    "code": {
+      "id": "ZM108003110013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108003110",
+      "level": 3,
+      "name": {
+        "local": "Kabompo",
+        "en": "Kabompo",
+        "slug": "kabompo-zm108003110"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108003",
+        "level": 2,
+        "name": {
+          "local": "Kabompo",
+          "en": "Kabompo",
+          "slug": "kabompo-zm108003"
+        }
+      },
+      {
+        "id": "ZM108003110",
+        "level": 3,
+        "name": {
+          "local": "Kabompo",
+          "en": "Kabompo",
+          "slug": "kabompo-zm108003110"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.726",
+      "lon": "23.794"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108003110012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mumbeji",
+      "en": "Mumbeji",
+      "slug": "mumbeji"
+    },
+    "code": {
+      "id": "ZM108003110012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108003110",
+      "level": 3,
+      "name": {
+        "local": "Kabompo",
+        "en": "Kabompo",
+        "slug": "kabompo-zm108003110"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108003",
+        "level": 2,
+        "name": {
+          "local": "Kabompo",
+          "en": "Kabompo",
+          "slug": "kabompo-zm108003"
+        }
+      },
+      {
+        "id": "ZM108003110",
+        "level": 3,
+        "name": {
+          "local": "Kabompo",
+          "en": "Kabompo",
+          "slug": "kabompo-zm108003110"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.846",
+      "lon": "23.758"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108003110009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nkulwashi",
+      "en": "Nkulwashi",
+      "slug": "nkulwashi"
+    },
+    "code": {
+      "id": "ZM108003110009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108003110",
+      "level": 3,
+      "name": {
+        "local": "Kabompo",
+        "en": "Kabompo",
+        "slug": "kabompo-zm108003110"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108003",
+        "level": 2,
+        "name": {
+          "local": "Kabompo",
+          "en": "Kabompo",
+          "slug": "kabompo-zm108003"
+        }
+      },
+      {
+        "id": "ZM108003110",
+        "level": 3,
+        "name": {
+          "local": "Kabompo",
+          "en": "Kabompo",
+          "slug": "kabompo-zm108003110"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.792",
+      "lon": "24.046"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

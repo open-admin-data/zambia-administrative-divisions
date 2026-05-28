@@ -1,0 +1,56 @@
+{
+  "id": "ZM104010068",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Nchelenge",
+    "en": "Nchelenge",
+    "slug": "nchelenge-zm104010068"
+  },
+  "code": {
+    "id": "ZM104010068",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM104010",
+    "level": 2,
+    "name": {
+      "local": "Nchelenge",
+      "en": "Nchelenge",
+      "slug": "nchelenge-zm104010"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM104",
+      "level": 1,
+      "name": {
+        "local": "Luapula",
+        "en": "Luapula",
+        "slug": "luapula-zm104"
+      }
+    },
+    {
+      "id": "ZM104010",
+      "level": 2,
+      "name": {
+        "local": "Nchelenge",
+        "en": "Nchelenge",
+        "slug": "nchelenge-zm104010"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 15
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-9.368",
+    "lon": "28.727"
+  },
+  "metadata": {},
+  "source": {}
+}

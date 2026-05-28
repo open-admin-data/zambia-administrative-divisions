@@ -1,0 +1,884 @@
+[
+  {
+    "id": "ZM110001138004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Buleya",
+      "en": "Buleya",
+      "slug": "buleya"
+    },
+    "code": {
+      "id": "ZM110001138004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110001138",
+      "level": 3,
+      "name": {
+        "local": "Kalabo Central",
+        "en": "Kalabo Central",
+        "slug": "kalabo-central-zm110001138"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110001",
+        "level": 2,
+        "name": {
+          "local": "Kalabo",
+          "en": "Kalabo",
+          "slug": "kalabo-zm110001"
+        }
+      },
+      {
+        "id": "ZM110001138",
+        "level": 3,
+        "name": {
+          "local": "Kalabo Central",
+          "en": "Kalabo Central",
+          "slug": "kalabo-central-zm110001138"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.102",
+      "lon": "22.7"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110001138011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chilele",
+      "en": "Chilele",
+      "slug": "chilele"
+    },
+    "code": {
+      "id": "ZM110001138011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110001138",
+      "level": 3,
+      "name": {
+        "local": "Kalabo Central",
+        "en": "Kalabo Central",
+        "slug": "kalabo-central-zm110001138"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110001",
+        "level": 2,
+        "name": {
+          "local": "Kalabo",
+          "en": "Kalabo",
+          "slug": "kalabo-zm110001"
+        }
+      },
+      {
+        "id": "ZM110001138",
+        "level": 3,
+        "name": {
+          "local": "Kalabo Central",
+          "en": "Kalabo Central",
+          "slug": "kalabo-central-zm110001138"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.273",
+      "lon": "22.592"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110001138010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kandambo",
+      "en": "Kandambo",
+      "slug": "kandambo"
+    },
+    "code": {
+      "id": "ZM110001138010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110001138",
+      "level": 3,
+      "name": {
+        "local": "Kalabo Central",
+        "en": "Kalabo Central",
+        "slug": "kalabo-central-zm110001138"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110001",
+        "level": 2,
+        "name": {
+          "local": "Kalabo",
+          "en": "Kalabo",
+          "slug": "kalabo-zm110001"
+        }
+      },
+      {
+        "id": "ZM110001138",
+        "level": 3,
+        "name": {
+          "local": "Kalabo Central",
+          "en": "Kalabo Central",
+          "slug": "kalabo-central-zm110001138"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.417",
+      "lon": "22.584"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110001138013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Liumba",
+      "en": "Liumba",
+      "slug": "liumba"
+    },
+    "code": {
+      "id": "ZM110001138013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110001138",
+      "level": 3,
+      "name": {
+        "local": "Kalabo Central",
+        "en": "Kalabo Central",
+        "slug": "kalabo-central-zm110001138"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110001",
+        "level": 2,
+        "name": {
+          "local": "Kalabo",
+          "en": "Kalabo",
+          "slug": "kalabo-zm110001"
+        }
+      },
+      {
+        "id": "ZM110001138",
+        "level": 3,
+        "name": {
+          "local": "Kalabo Central",
+          "en": "Kalabo Central",
+          "slug": "kalabo-central-zm110001138"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.025",
+      "lon": "22.486"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110001138002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Luanginga",
+      "en": "Luanginga",
+      "slug": "luanginga"
+    },
+    "code": {
+      "id": "ZM110001138002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110001138",
+      "level": 3,
+      "name": {
+        "local": "Kalabo Central",
+        "en": "Kalabo Central",
+        "slug": "kalabo-central-zm110001138"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110001",
+        "level": 2,
+        "name": {
+          "local": "Kalabo",
+          "en": "Kalabo",
+          "slug": "kalabo-zm110001"
+        }
+      },
+      {
+        "id": "ZM110001138",
+        "level": 3,
+        "name": {
+          "local": "Kalabo Central",
+          "en": "Kalabo Central",
+          "slug": "kalabo-central-zm110001138"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.025",
+      "lon": "22.696"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110001138006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lukona",
+      "en": "Lukona",
+      "slug": "lukona"
+    },
+    "code": {
+      "id": "ZM110001138006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110001138",
+      "level": 3,
+      "name": {
+        "local": "Kalabo Central",
+        "en": "Kalabo Central",
+        "slug": "kalabo-central-zm110001138"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110001",
+        "level": 2,
+        "name": {
+          "local": "Kalabo",
+          "en": "Kalabo",
+          "slug": "kalabo-zm110001"
+        }
+      },
+      {
+        "id": "ZM110001138",
+        "level": 3,
+        "name": {
+          "local": "Kalabo Central",
+          "en": "Kalabo Central",
+          "slug": "kalabo-central-zm110001138"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.335",
+      "lon": "22.834"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110001138012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lutwi",
+      "en": "Lutwi",
+      "slug": "lutwi"
+    },
+    "code": {
+      "id": "ZM110001138012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110001138",
+      "level": 3,
+      "name": {
+        "local": "Kalabo Central",
+        "en": "Kalabo Central",
+        "slug": "kalabo-central-zm110001138"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110001",
+        "level": 2,
+        "name": {
+          "local": "Kalabo",
+          "en": "Kalabo",
+          "slug": "kalabo-zm110001"
+        }
+      },
+      {
+        "id": "ZM110001138",
+        "level": 3,
+        "name": {
+          "local": "Kalabo Central",
+          "en": "Kalabo Central",
+          "slug": "kalabo-central-zm110001138"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.164",
+      "lon": "22.535"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110001138003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mapungu",
+      "en": "Mapungu",
+      "slug": "mapungu"
+    },
+    "code": {
+      "id": "ZM110001138003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110001138",
+      "level": 3,
+      "name": {
+        "local": "Kalabo Central",
+        "en": "Kalabo Central",
+        "slug": "kalabo-central-zm110001138"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110001",
+        "level": 2,
+        "name": {
+          "local": "Kalabo",
+          "en": "Kalabo",
+          "slug": "kalabo-zm110001"
+        }
+      },
+      {
+        "id": "ZM110001138",
+        "level": 3,
+        "name": {
+          "local": "Kalabo Central",
+          "en": "Kalabo Central",
+          "slug": "kalabo-central-zm110001138"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.097",
+      "lon": "22.81"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110001138009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mitwi",
+      "en": "Mitwi",
+      "slug": "mitwi"
+    },
+    "code": {
+      "id": "ZM110001138009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110001138",
+      "level": 3,
+      "name": {
+        "local": "Kalabo Central",
+        "en": "Kalabo Central",
+        "slug": "kalabo-central-zm110001138"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110001",
+        "level": 2,
+        "name": {
+          "local": "Kalabo",
+          "en": "Kalabo",
+          "slug": "kalabo-zm110001"
+        }
+      },
+      {
+        "id": "ZM110001138",
+        "level": 3,
+        "name": {
+          "local": "Kalabo Central",
+          "en": "Kalabo Central",
+          "slug": "kalabo-central-zm110001138"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.625",
+      "lon": "22.591"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110001138001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Muchatanga",
+      "en": "Muchatanga",
+      "slug": "muchatanga"
+    },
+    "code": {
+      "id": "ZM110001138001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110001138",
+      "level": 3,
+      "name": {
+        "local": "Kalabo Central",
+        "en": "Kalabo Central",
+        "slug": "kalabo-central-zm110001138"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110001",
+        "level": 2,
+        "name": {
+          "local": "Kalabo",
+          "en": "Kalabo",
+          "slug": "kalabo-zm110001"
+        }
+      },
+      {
+        "id": "ZM110001138",
+        "level": 3,
+        "name": {
+          "local": "Kalabo Central",
+          "en": "Kalabo Central",
+          "slug": "kalabo-central-zm110001138"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.987",
+      "lon": "22.656"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110001138007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Namulilo",
+      "en": "Namulilo",
+      "slug": "namulilo"
+    },
+    "code": {
+      "id": "ZM110001138007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110001138",
+      "level": 3,
+      "name": {
+        "local": "Kalabo Central",
+        "en": "Kalabo Central",
+        "slug": "kalabo-central-zm110001138"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110001",
+        "level": 2,
+        "name": {
+          "local": "Kalabo",
+          "en": "Kalabo",
+          "slug": "kalabo-zm110001"
+        }
+      },
+      {
+        "id": "ZM110001138",
+        "level": 3,
+        "name": {
+          "local": "Kalabo Central",
+          "en": "Kalabo Central",
+          "slug": "kalabo-central-zm110001138"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.463",
+      "lon": "22.874"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110001138005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ndoka",
+      "en": "Ndoka",
+      "slug": "ndoka"
+    },
+    "code": {
+      "id": "ZM110001138005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110001138",
+      "level": 3,
+      "name": {
+        "local": "Kalabo Central",
+        "en": "Kalabo Central",
+        "slug": "kalabo-central-zm110001138"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110001",
+        "level": 2,
+        "name": {
+          "local": "Kalabo",
+          "en": "Kalabo",
+          "slug": "kalabo-zm110001"
+        }
+      },
+      {
+        "id": "ZM110001138",
+        "level": 3,
+        "name": {
+          "local": "Kalabo Central",
+          "en": "Kalabo Central",
+          "slug": "kalabo-central-zm110001138"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.244",
+      "lon": "22.741"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110001138008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ng'uma",
+      "en": "Ng'uma",
+      "slug": "nguma"
+    },
+    "code": {
+      "id": "ZM110001138008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110001138",
+      "level": 3,
+      "name": {
+        "local": "Kalabo Central",
+        "en": "Kalabo Central",
+        "slug": "kalabo-central-zm110001138"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110001",
+        "level": 2,
+        "name": {
+          "local": "Kalabo",
+          "en": "Kalabo",
+          "slug": "kalabo-zm110001"
+        }
+      },
+      {
+        "id": "ZM110001138",
+        "level": 3,
+        "name": {
+          "local": "Kalabo Central",
+          "en": "Kalabo Central",
+          "slug": "kalabo-central-zm110001138"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.455",
+      "lon": "22.73"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110001138014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Yuka",
+      "en": "Yuka",
+      "slug": "yuka"
+    },
+    "code": {
+      "id": "ZM110001138014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110001138",
+      "level": 3,
+      "name": {
+        "local": "Kalabo Central",
+        "en": "Kalabo Central",
+        "slug": "kalabo-central-zm110001138"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110001",
+        "level": 2,
+        "name": {
+          "local": "Kalabo",
+          "en": "Kalabo",
+          "slug": "kalabo-zm110001"
+        }
+      },
+      {
+        "id": "ZM110001138",
+        "level": 3,
+        "name": {
+          "local": "Kalabo Central",
+          "en": "Kalabo Central",
+          "slug": "kalabo-central-zm110001138"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.024",
+      "lon": "22.588"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,632 @@
+[
+  {
+    "id": "ZM108002109005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chanachamuhing'a",
+      "en": "Chanachamuhing'a",
+      "slug": "chanachamuhinga"
+    },
+    "code": {
+      "id": "ZM108002109005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108002109",
+      "level": 3,
+      "name": {
+        "local": "Ikeleng'i",
+        "en": "Ikeleng'i",
+        "slug": "ikelengi-zm108002109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108002",
+        "level": 2,
+        "name": {
+          "local": "Ikelenge",
+          "en": "Ikelenge",
+          "slug": "ikelenge-zm108002"
+        }
+      },
+      {
+        "id": "ZM108002109",
+        "level": 3,
+        "name": {
+          "local": "Ikeleng'i",
+          "en": "Ikeleng'i",
+          "slug": "ikelengi-zm108002109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.013",
+      "lon": "24.046"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108002109008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ikeleng'i",
+      "en": "Ikeleng'i",
+      "slug": "ikelengi"
+    },
+    "code": {
+      "id": "ZM108002109008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108002109",
+      "level": 3,
+      "name": {
+        "local": "Ikeleng'i",
+        "en": "Ikeleng'i",
+        "slug": "ikelengi-zm108002109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108002",
+        "level": 2,
+        "name": {
+          "local": "Ikelenge",
+          "en": "Ikelenge",
+          "slug": "ikelenge-zm108002"
+        }
+      },
+      {
+        "id": "ZM108002109",
+        "level": 3,
+        "name": {
+          "local": "Ikeleng'i",
+          "en": "Ikeleng'i",
+          "slug": "ikelengi-zm108002109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.281",
+      "lon": "24.315"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108002109004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Jimbe",
+      "en": "Jimbe",
+      "slug": "jimbe"
+    },
+    "code": {
+      "id": "ZM108002109004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108002109",
+      "level": 3,
+      "name": {
+        "local": "Ikeleng'i",
+        "en": "Ikeleng'i",
+        "slug": "ikelengi-zm108002109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108002",
+        "level": 2,
+        "name": {
+          "local": "Ikelenge",
+          "en": "Ikelenge",
+          "slug": "ikelenge-zm108002"
+        }
+      },
+      {
+        "id": "ZM108002109",
+        "level": 3,
+        "name": {
+          "local": "Ikeleng'i",
+          "en": "Ikeleng'i",
+          "slug": "ikelengi-zm108002109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.073",
+      "lon": "24.081"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108002109002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kafweku",
+      "en": "Kafweku",
+      "slug": "kafweku"
+    },
+    "code": {
+      "id": "ZM108002109002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108002109",
+      "level": 3,
+      "name": {
+        "local": "Ikeleng'i",
+        "en": "Ikeleng'i",
+        "slug": "ikelengi-zm108002109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108002",
+        "level": 2,
+        "name": {
+          "local": "Ikelenge",
+          "en": "Ikelenge",
+          "slug": "ikelenge-zm108002"
+        }
+      },
+      {
+        "id": "ZM108002109",
+        "level": 3,
+        "name": {
+          "local": "Ikeleng'i",
+          "en": "Ikeleng'i",
+          "slug": "ikelengi-zm108002109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.289",
+      "lon": "24.097"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108002109010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lwakela",
+      "en": "Lwakela",
+      "slug": "lwakela"
+    },
+    "code": {
+      "id": "ZM108002109010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108002109",
+      "level": 3,
+      "name": {
+        "local": "Ikeleng'i",
+        "en": "Ikeleng'i",
+        "slug": "ikelengi-zm108002109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108002",
+        "level": 2,
+        "name": {
+          "local": "Ikelenge",
+          "en": "Ikelenge",
+          "slug": "ikelenge-zm108002"
+        }
+      },
+      {
+        "id": "ZM108002109",
+        "level": 3,
+        "name": {
+          "local": "Ikeleng'i",
+          "en": "Ikeleng'i",
+          "slug": "ikelengi-zm108002109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.524",
+      "lon": "24.574"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108002109009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mukang'ala",
+      "en": "Mukang'ala",
+      "slug": "mukangala"
+    },
+    "code": {
+      "id": "ZM108002109009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108002109",
+      "level": 3,
+      "name": {
+        "local": "Ikeleng'i",
+        "en": "Ikeleng'i",
+        "slug": "ikelengi-zm108002109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108002",
+        "level": 2,
+        "name": {
+          "local": "Ikelenge",
+          "en": "Ikelenge",
+          "slug": "ikelenge-zm108002"
+        }
+      },
+      {
+        "id": "ZM108002109",
+        "level": 3,
+        "name": {
+          "local": "Ikeleng'i",
+          "en": "Ikeleng'i",
+          "slug": "ikelengi-zm108002109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.443",
+      "lon": "24.323"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108002109003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwilombi",
+      "en": "Mwilombi",
+      "slug": "mwilombi"
+    },
+    "code": {
+      "id": "ZM108002109003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108002109",
+      "level": 3,
+      "name": {
+        "local": "Ikeleng'i",
+        "en": "Ikeleng'i",
+        "slug": "ikelengi-zm108002109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108002",
+        "level": 2,
+        "name": {
+          "local": "Ikelenge",
+          "en": "Ikelenge",
+          "slug": "ikelenge-zm108002"
+        }
+      },
+      {
+        "id": "ZM108002109",
+        "level": 3,
+        "name": {
+          "local": "Ikeleng'i",
+          "en": "Ikeleng'i",
+          "slug": "ikelengi-zm108002109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.181",
+      "lon": "24.129"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108002109001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwininyilamba",
+      "en": "Mwininyilamba",
+      "slug": "mwininyilamba"
+    },
+    "code": {
+      "id": "ZM108002109001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108002109",
+      "level": 3,
+      "name": {
+        "local": "Ikeleng'i",
+        "en": "Ikeleng'i",
+        "slug": "ikelengi-zm108002109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108002",
+        "level": 2,
+        "name": {
+          "local": "Ikelenge",
+          "en": "Ikelenge",
+          "slug": "ikelenge-zm108002"
+        }
+      },
+      {
+        "id": "ZM108002109",
+        "level": 3,
+        "name": {
+          "local": "Ikeleng'i",
+          "en": "Ikeleng'i",
+          "slug": "ikelengi-zm108002109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.317",
+      "lon": "24.199"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108002109006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyakaseya",
+      "en": "Nyakaseya",
+      "slug": "nyakaseya"
+    },
+    "code": {
+      "id": "ZM108002109006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108002109",
+      "level": 3,
+      "name": {
+        "local": "Ikeleng'i",
+        "en": "Ikeleng'i",
+        "slug": "ikelengi-zm108002109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108002",
+        "level": 2,
+        "name": {
+          "local": "Ikelenge",
+          "en": "Ikelenge",
+          "slug": "ikelenge-zm108002"
+        }
+      },
+      {
+        "id": "ZM108002109",
+        "level": 3,
+        "name": {
+          "local": "Ikeleng'i",
+          "en": "Ikeleng'i",
+          "slug": "ikelengi-zm108002109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.118",
+      "lon": "24.252"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108002109007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sakeji",
+      "en": "Sakeji",
+      "slug": "sakeji"
+    },
+    "code": {
+      "id": "ZM108002109007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108002109",
+      "level": 3,
+      "name": {
+        "local": "Ikeleng'i",
+        "en": "Ikeleng'i",
+        "slug": "ikelengi-zm108002109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108002",
+        "level": 2,
+        "name": {
+          "local": "Ikelenge",
+          "en": "Ikelenge",
+          "slug": "ikelenge-zm108002"
+        }
+      },
+      {
+        "id": "ZM108002109",
+        "level": 3,
+        "name": {
+          "local": "Ikeleng'i",
+          "en": "Ikeleng'i",
+          "slug": "ikelengi-zm108002109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.181",
+      "lon": "24.32"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

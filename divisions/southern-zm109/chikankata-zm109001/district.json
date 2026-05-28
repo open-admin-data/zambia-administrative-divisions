@@ -1,0 +1,48 @@
+{
+  "id": "ZM109001",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Chikankata",
+    "en": "Chikankata",
+    "slug": "chikankata-zm109001"
+  },
+  "code": {
+    "id": "ZM109001",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM109",
+    "level": 1,
+    "name": {
+      "local": "Southern",
+      "en": "Southern",
+      "slug": "southern-zm109"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM109",
+      "level": 1,
+      "name": {
+        "local": "Southern",
+        "en": "Southern",
+        "slug": "southern-zm109"
+      }
+    }
+  ],
+  "children_count": {
+    "constituency": 1,
+    "ward": 14
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-16.032",
+    "lon": "28.22"
+  },
+  "metadata": {},
+  "source": {}
+}

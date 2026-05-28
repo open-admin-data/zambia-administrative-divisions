@@ -1,0 +1,13 @@
+id,name.local,name.en,name.slug,code.id,children_count.constituency,children_count.ward,geo.lat,geo.lon
+ZM104001,Chembe,Chembe,chembe-zm104001,ZM104001,1,8,-11.746,28.642
+ZM104002,Chienge,Chienge,chienge-zm104002,ZM104002,1,15,-8.777,29.11
+ZM104012,Chifunabuli,Chifunabuli,chifunabuli-zm104012,ZM104012,1,13,-11.09,29.657
+ZM104003,Chipili,Chipili,chipili-zm104003,ZM104003,1,12,-10.48,29.14
+ZM104004,Kawambwa,Kawambwa,kawambwa-zm104004,ZM104004,2,18,-9.765,29.376
+ZM104005,Lunga,Lunga,lunga-zm104005,ZM104005,1,10,-11.57,30.123
+ZM104006,Mansa,Mansa,mansa-zm104006,ZM104006,2,20,-11.124,28.965
+ZM104007,Milenge,Milenge,milenge-zm104007,ZM104007,1,15,-11.938,29.212
+ZM104008,Mwansabombwe,Mwansabombwe,mwansabombwe-zm104008,ZM104008,1,12,-9.955,28.778
+ZM104009,Mwense,Mwense,mwense-zm104009,ZM104009,2,21,-10.52,28.74
+ZM104010,Nchelenge,Nchelenge,nchelenge-zm104010,ZM104010,1,15,-9.368,28.727
+ZM104011,Samfya,Samfya,samfya-zm104011,ZM104011,1,10,-11.747,29.648

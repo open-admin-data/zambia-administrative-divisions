@@ -1,0 +1,58 @@
+[
+  {
+    "id": "ZM101003004",
+    "level": 3,
+    "level_name": {
+      "local": "Constituency",
+      "en": "Constituency"
+    },
+    "name": {
+      "local": "Chitambo",
+      "en": "Chitambo",
+      "slug": "chitambo-zm101003004"
+    },
+    "code": {
+      "id": "ZM101003004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101003",
+      "level": 2,
+      "name": {
+        "local": "Chitambo",
+        "en": "Chitambo",
+        "slug": "chitambo-zm101003"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101003",
+        "level": 2,
+        "name": {
+          "local": "Chitambo",
+          "en": "Chitambo",
+          "slug": "chitambo-zm101003"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.543",
+      "lon": "30.4"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

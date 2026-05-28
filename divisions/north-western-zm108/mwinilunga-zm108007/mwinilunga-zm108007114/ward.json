@@ -1,0 +1,1325 @@
+[
+  {
+    "id": "ZM108007114002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chibwika",
+      "en": "Chibwika",
+      "slug": "chibwika"
+    },
+    "code": {
+      "id": "ZM108007114002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108007114",
+      "level": 3,
+      "name": {
+        "local": "Mwinilunga",
+        "en": "Mwinilunga",
+        "slug": "mwinilunga-zm108007114"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108007",
+        "level": 2,
+        "name": {
+          "local": "Mwinilunga",
+          "en": "Mwinilunga",
+          "slug": "mwinilunga-zm108007"
+        }
+      },
+      {
+        "id": "ZM108007114",
+        "level": 3,
+        "name": {
+          "local": "Mwinilunga",
+          "en": "Mwinilunga",
+          "slug": "mwinilunga-zm108007114"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.121",
+      "lon": "24.294"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108007114016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chisasa",
+      "en": "Chisasa",
+      "slug": "chisasa"
+    },
+    "code": {
+      "id": "ZM108007114016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108007114",
+      "level": 3,
+      "name": {
+        "local": "Mwinilunga",
+        "en": "Mwinilunga",
+        "slug": "mwinilunga-zm108007114"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108007",
+        "level": 2,
+        "name": {
+          "local": "Mwinilunga",
+          "en": "Mwinilunga",
+          "slug": "mwinilunga-zm108007"
+        }
+      },
+      {
+        "id": "ZM108007114",
+        "level": 3,
+        "name": {
+          "local": "Mwinilunga",
+          "en": "Mwinilunga",
+          "slug": "mwinilunga-zm108007114"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.196",
+      "lon": "25.076"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108007114006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kabanda",
+      "en": "Kabanda",
+      "slug": "kabanda"
+    },
+    "code": {
+      "id": "ZM108007114006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108007114",
+      "level": 3,
+      "name": {
+        "local": "Mwinilunga",
+        "en": "Mwinilunga",
+        "slug": "mwinilunga-zm108007114"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108007",
+        "level": 2,
+        "name": {
+          "local": "Mwinilunga",
+          "en": "Mwinilunga",
+          "slug": "mwinilunga-zm108007"
+        }
+      },
+      {
+        "id": "ZM108007114",
+        "level": 3,
+        "name": {
+          "local": "Mwinilunga",
+          "en": "Mwinilunga",
+          "slug": "mwinilunga-zm108007114"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.703",
+      "lon": "24.382"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108007114013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kakoma",
+      "en": "Kakoma",
+      "slug": "kakoma"
+    },
+    "code": {
+      "id": "ZM108007114013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108007114",
+      "level": 3,
+      "name": {
+        "local": "Mwinilunga",
+        "en": "Mwinilunga",
+        "slug": "mwinilunga-zm108007114"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108007",
+        "level": 2,
+        "name": {
+          "local": "Mwinilunga",
+          "en": "Mwinilunga",
+          "slug": "mwinilunga-zm108007"
+        }
+      },
+      {
+        "id": "ZM108007114",
+        "level": 3,
+        "name": {
+          "local": "Mwinilunga",
+          "en": "Mwinilunga",
+          "slug": "mwinilunga-zm108007114"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.33",
+      "lon": "25.014"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108007114003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kamapanda",
+      "en": "Kamapanda",
+      "slug": "kamapanda"
+    },
+    "code": {
+      "id": "ZM108007114003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108007114",
+      "level": 3,
+      "name": {
+        "local": "Mwinilunga",
+        "en": "Mwinilunga",
+        "slug": "mwinilunga-zm108007114"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108007",
+        "level": 2,
+        "name": {
+          "local": "Mwinilunga",
+          "en": "Mwinilunga",
+          "slug": "mwinilunga-zm108007"
+        }
+      },
+      {
+        "id": "ZM108007114",
+        "level": 3,
+        "name": {
+          "local": "Mwinilunga",
+          "en": "Mwinilunga",
+          "slug": "mwinilunga-zm108007114"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.038",
+      "lon": "24.109"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108007114008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kampemba",
+      "en": "Kampemba",
+      "slug": "kampemba"
+    },
+    "code": {
+      "id": "ZM108007114008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108007114",
+      "level": 3,
+      "name": {
+        "local": "Mwinilunga",
+        "en": "Mwinilunga",
+        "slug": "mwinilunga-zm108007114"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108007",
+        "level": 2,
+        "name": {
+          "local": "Mwinilunga",
+          "en": "Mwinilunga",
+          "slug": "mwinilunga-zm108007"
+        }
+      },
+      {
+        "id": "ZM108007114",
+        "level": 3,
+        "name": {
+          "local": "Mwinilunga",
+          "en": "Mwinilunga",
+          "slug": "mwinilunga-zm108007114"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.692",
+      "lon": "24.278"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108007114004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kanongesha",
+      "en": "Kanongesha",
+      "slug": "kanongesha"
+    },
+    "code": {
+      "id": "ZM108007114004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108007114",
+      "level": 3,
+      "name": {
+        "local": "Mwinilunga",
+        "en": "Mwinilunga",
+        "slug": "mwinilunga-zm108007114"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108007",
+        "level": 2,
+        "name": {
+          "local": "Mwinilunga",
+          "en": "Mwinilunga",
+          "slug": "mwinilunga-zm108007"
+        }
+      },
+      {
+        "id": "ZM108007114",
+        "level": 3,
+        "name": {
+          "local": "Mwinilunga",
+          "en": "Mwinilunga",
+          "slug": "mwinilunga-zm108007114"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.624",
+      "lon": "24.134"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108007114012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kanyama",
+      "en": "Kanyama",
+      "slug": "kanyama"
+    },
+    "code": {
+      "id": "ZM108007114012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108007114",
+      "level": 3,
+      "name": {
+        "local": "Mwinilunga",
+        "en": "Mwinilunga",
+        "slug": "mwinilunga-zm108007114"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108007",
+        "level": 2,
+        "name": {
+          "local": "Mwinilunga",
+          "en": "Mwinilunga",
+          "slug": "mwinilunga-zm108007"
+        }
+      },
+      {
+        "id": "ZM108007114",
+        "level": 3,
+        "name": {
+          "local": "Mwinilunga",
+          "en": "Mwinilunga",
+          "slug": "mwinilunga-zm108007114"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.425",
+      "lon": "24.737"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108007114021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kanyikomboshi",
+      "en": "Kanyikomboshi",
+      "slug": "kanyikomboshi"
+    },
+    "code": {
+      "id": "ZM108007114021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108007114",
+      "level": 3,
+      "name": {
+        "local": "Mwinilunga",
+        "en": "Mwinilunga",
+        "slug": "mwinilunga-zm108007114"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108007",
+        "level": 2,
+        "name": {
+          "local": "Mwinilunga",
+          "en": "Mwinilunga",
+          "slug": "mwinilunga-zm108007"
+        }
+      },
+      {
+        "id": "ZM108007114",
+        "level": 3,
+        "name": {
+          "local": "Mwinilunga",
+          "en": "Mwinilunga",
+          "slug": "mwinilunga-zm108007114"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.018",
+      "lon": "24.567"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108007114001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kanzenzi",
+      "en": "Kanzenzi",
+      "slug": "kanzenzi"
+    },
+    "code": {
+      "id": "ZM108007114001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108007114",
+      "level": 3,
+      "name": {
+        "local": "Mwinilunga",
+        "en": "Mwinilunga",
+        "slug": "mwinilunga-zm108007114"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108007",
+        "level": 2,
+        "name": {
+          "local": "Mwinilunga",
+          "en": "Mwinilunga",
+          "slug": "mwinilunga-zm108007"
+        }
+      },
+      {
+        "id": "ZM108007114",
+        "level": 3,
+        "name": {
+          "local": "Mwinilunga",
+          "en": "Mwinilunga",
+          "slug": "mwinilunga-zm108007114"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.42",
+      "lon": "24.231"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108007114011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kapundu",
+      "en": "Kapundu",
+      "slug": "kapundu"
+    },
+    "code": {
+      "id": "ZM108007114011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108007114",
+      "level": 3,
+      "name": {
+        "local": "Mwinilunga",
+        "en": "Mwinilunga",
+        "slug": "mwinilunga-zm108007114"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108007",
+        "level": 2,
+        "name": {
+          "local": "Mwinilunga",
+          "en": "Mwinilunga",
+          "slug": "mwinilunga-zm108007"
+        }
+      },
+      {
+        "id": "ZM108007114",
+        "level": 3,
+        "name": {
+          "local": "Mwinilunga",
+          "en": "Mwinilunga",
+          "slug": "mwinilunga-zm108007114"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.611",
+      "lon": "24.851"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108007114014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kasampula",
+      "en": "Kasampula",
+      "slug": "kasampula"
+    },
+    "code": {
+      "id": "ZM108007114014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108007114",
+      "level": 3,
+      "name": {
+        "local": "Mwinilunga",
+        "en": "Mwinilunga",
+        "slug": "mwinilunga-zm108007114"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108007",
+        "level": 2,
+        "name": {
+          "local": "Mwinilunga",
+          "en": "Mwinilunga",
+          "slug": "mwinilunga-zm108007"
+        }
+      },
+      {
+        "id": "ZM108007114",
+        "level": 3,
+        "name": {
+          "local": "Mwinilunga",
+          "en": "Mwinilunga",
+          "slug": "mwinilunga-zm108007114"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.606",
+      "lon": "25.173"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108007114005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kawiku",
+      "en": "Kawiku",
+      "slug": "kawiku"
+    },
+    "code": {
+      "id": "ZM108007114005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108007114",
+      "level": 3,
+      "name": {
+        "local": "Mwinilunga",
+        "en": "Mwinilunga",
+        "slug": "mwinilunga-zm108007114"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108007",
+        "level": 2,
+        "name": {
+          "local": "Mwinilunga",
+          "en": "Mwinilunga",
+          "slug": "mwinilunga-zm108007"
+        }
+      },
+      {
+        "id": "ZM108007114",
+        "level": 3,
+        "name": {
+          "local": "Mwinilunga",
+          "en": "Mwinilunga",
+          "slug": "mwinilunga-zm108007114"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.609",
+      "lon": "24.375"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108007114015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lumwana",
+      "en": "Lumwana",
+      "slug": "lumwana"
+    },
+    "code": {
+      "id": "ZM108007114015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108007114",
+      "level": 3,
+      "name": {
+        "local": "Mwinilunga",
+        "en": "Mwinilunga",
+        "slug": "mwinilunga-zm108007114"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108007",
+        "level": 2,
+        "name": {
+          "local": "Mwinilunga",
+          "en": "Mwinilunga",
+          "slug": "mwinilunga-zm108007"
+        }
+      },
+      {
+        "id": "ZM108007114",
+        "level": 3,
+        "name": {
+          "local": "Mwinilunga",
+          "en": "Mwinilunga",
+          "slug": "mwinilunga-zm108007114"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.872",
+      "lon": "25.081"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108007114017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Makuya",
+      "en": "Makuya",
+      "slug": "makuya"
+    },
+    "code": {
+      "id": "ZM108007114017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108007114",
+      "level": 3,
+      "name": {
+        "local": "Mwinilunga",
+        "en": "Mwinilunga",
+        "slug": "mwinilunga-zm108007114"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108007",
+        "level": 2,
+        "name": {
+          "local": "Mwinilunga",
+          "en": "Mwinilunga",
+          "slug": "mwinilunga-zm108007"
+        }
+      },
+      {
+        "id": "ZM108007114",
+        "level": 3,
+        "name": {
+          "local": "Mwinilunga",
+          "en": "Mwinilunga",
+          "slug": "mwinilunga-zm108007114"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.357",
+      "lon": "24.956"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108007114009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mudanyama",
+      "en": "Mudanyama",
+      "slug": "mudanyama"
+    },
+    "code": {
+      "id": "ZM108007114009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108007114",
+      "level": 3,
+      "name": {
+        "local": "Mwinilunga",
+        "en": "Mwinilunga",
+        "slug": "mwinilunga-zm108007114"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108007",
+        "level": 2,
+        "name": {
+          "local": "Mwinilunga",
+          "en": "Mwinilunga",
+          "slug": "mwinilunga-zm108007"
+        }
+      },
+      {
+        "id": "ZM108007114",
+        "level": 3,
+        "name": {
+          "local": "Mwinilunga",
+          "en": "Mwinilunga",
+          "slug": "mwinilunga-zm108007114"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.883",
+      "lon": "24.387"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108007114007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mulumbi",
+      "en": "Mulumbi",
+      "slug": "mulumbi"
+    },
+    "code": {
+      "id": "ZM108007114007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108007114",
+      "level": 3,
+      "name": {
+        "local": "Mwinilunga",
+        "en": "Mwinilunga",
+        "slug": "mwinilunga-zm108007114"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108007",
+        "level": 2,
+        "name": {
+          "local": "Mwinilunga",
+          "en": "Mwinilunga",
+          "slug": "mwinilunga-zm108007"
+        }
+      },
+      {
+        "id": "ZM108007114",
+        "level": 3,
+        "name": {
+          "local": "Mwinilunga",
+          "en": "Mwinilunga",
+          "slug": "mwinilunga-zm108007114"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.716",
+      "lon": "24.43"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108007114010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mundwiji",
+      "en": "Mundwiji",
+      "slug": "mundwiji"
+    },
+    "code": {
+      "id": "ZM108007114010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108007114",
+      "level": 3,
+      "name": {
+        "local": "Mwinilunga",
+        "en": "Mwinilunga",
+        "slug": "mwinilunga-zm108007114"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108007",
+        "level": 2,
+        "name": {
+          "local": "Mwinilunga",
+          "en": "Mwinilunga",
+          "slug": "mwinilunga-zm108007"
+        }
+      },
+      {
+        "id": "ZM108007114",
+        "level": 3,
+        "name": {
+          "local": "Mwinilunga",
+          "en": "Mwinilunga",
+          "slug": "mwinilunga-zm108007114"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.645",
+      "lon": "24.618"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108007114018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ntambu",
+      "en": "Ntambu",
+      "slug": "ntambu"
+    },
+    "code": {
+      "id": "ZM108007114018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108007114",
+      "level": 3,
+      "name": {
+        "local": "Mwinilunga",
+        "en": "Mwinilunga",
+        "slug": "mwinilunga-zm108007114"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108007",
+        "level": 2,
+        "name": {
+          "local": "Mwinilunga",
+          "en": "Mwinilunga",
+          "slug": "mwinilunga-zm108007"
+        }
+      },
+      {
+        "id": "ZM108007114",
+        "level": 3,
+        "name": {
+          "local": "Mwinilunga",
+          "en": "Mwinilunga",
+          "slug": "mwinilunga-zm108007114"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.67",
+      "lon": "24.723"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108007114019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sailunga",
+      "en": "Sailunga",
+      "slug": "sailunga"
+    },
+    "code": {
+      "id": "ZM108007114019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108007114",
+      "level": 3,
+      "name": {
+        "local": "Mwinilunga",
+        "en": "Mwinilunga",
+        "slug": "mwinilunga-zm108007114"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108007",
+        "level": 2,
+        "name": {
+          "local": "Mwinilunga",
+          "en": "Mwinilunga",
+          "slug": "mwinilunga-zm108007"
+        }
+      },
+      {
+        "id": "ZM108007114",
+        "level": 3,
+        "name": {
+          "local": "Mwinilunga",
+          "en": "Mwinilunga",
+          "slug": "mwinilunga-zm108007114"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.042",
+      "lon": "24.859"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108007114020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Samuteba",
+      "en": "Samuteba",
+      "slug": "samuteba"
+    },
+    "code": {
+      "id": "ZM108007114020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108007114",
+      "level": 3,
+      "name": {
+        "local": "Mwinilunga",
+        "en": "Mwinilunga",
+        "slug": "mwinilunga-zm108007114"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108007",
+        "level": 2,
+        "name": {
+          "local": "Mwinilunga",
+          "en": "Mwinilunga",
+          "slug": "mwinilunga-zm108007"
+        }
+      },
+      {
+        "id": "ZM108007114",
+        "level": 3,
+        "name": {
+          "local": "Mwinilunga",
+          "en": "Mwinilunga",
+          "slug": "mwinilunga-zm108007114"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.83",
+      "lon": "24.705"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

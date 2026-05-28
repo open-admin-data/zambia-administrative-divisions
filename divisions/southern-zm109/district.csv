@@ -1,0 +1,15 @@
+id,name.local,name.en,name.slug,code.id,children_count.constituency,children_count.ward,geo.lat,geo.lon
+ZM109001,Chikankata,Chikankata,chikankata-zm109001,ZM109001,1,14,-16.032,28.22
+ZM109002,Choma,Choma,choma-zm109002,ZM109002,2,28,-16.86,27.048
+ZM109003,Gwembe,Gwembe,gwembe-zm109003,ZM109003,1,16,-16.661,28.005
+ZM109014,Itezhi-Tezhi,Itezhi-Tezhi,itezhi-tezhi-zm109014,ZM109014,1,15,-15.923,25.873
+ZM109004,Kalomo,Kalomo,kalomo-zm109004,ZM109004,2,20,-16.843,26.431
+ZM109005,Kazungula,Kazungula,kazungula-zm109005,ZM109005,1,16,-17.051,25.695
+ZM109006,Livingstone,Livingstone,livingstone-zm109006,ZM109006,1,20,-17.81,25.825
+ZM109007,Mazabuka,Mazabuka,mazabuka-zm109007,ZM109007,2,20,-15.894,27.777
+ZM109008,Monze,Monze,monze-zm109008,ZM109008,3,25,-16.129,27.342
+ZM109009,Namwala,Namwala,namwala-zm109009,ZM109009,1,16,-15.957,26.792
+ZM109010,Pemba,Pemba,pemba-zm109010,ZM109010,1,12,-16.756,27.403
+ZM109011,Siavonga,Siavonga,siavonga-zm109011,ZM109011,1,12,-16.408,28.478
+ZM109012,Sinazongwe,Sinazongwe,sinazongwe-zm109012,ZM109012,1,16,-17.457,27.282
+ZM109013,Zimba,Zimba,zimba-zm109013,ZM109013,1,12,-17.667,26.619

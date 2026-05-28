@@ -1,0 +1,884 @@
+[
+  {
+    "id": "ZM109001120014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chakanza",
+      "en": "Chakanza",
+      "slug": "chakanza"
+    },
+    "code": {
+      "id": "ZM109001120014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109001120",
+      "level": 3,
+      "name": {
+        "local": "Chikankata",
+        "en": "Chikankata",
+        "slug": "chikankata-zm109001120"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109001",
+        "level": 2,
+        "name": {
+          "local": "Chikankata",
+          "en": "Chikankata",
+          "slug": "chikankata-zm109001"
+        }
+      },
+      {
+        "id": "ZM109001120",
+        "level": 3,
+        "name": {
+          "local": "Chikankata",
+          "en": "Chikankata",
+          "slug": "chikankata-zm109001120"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.104",
+      "lon": "27.98"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109001120006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chikani",
+      "en": "Chikani",
+      "slug": "chikani"
+    },
+    "code": {
+      "id": "ZM109001120006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109001120",
+      "level": 3,
+      "name": {
+        "local": "Chikankata",
+        "en": "Chikankata",
+        "slug": "chikankata-zm109001120"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109001",
+        "level": 2,
+        "name": {
+          "local": "Chikankata",
+          "en": "Chikankata",
+          "slug": "chikankata-zm109001"
+        }
+      },
+      {
+        "id": "ZM109001120",
+        "level": 3,
+        "name": {
+          "local": "Chikankata",
+          "en": "Chikankata",
+          "slug": "chikankata-zm109001120"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.077",
+      "lon": "28.335"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109001120010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chikombola",
+      "en": "Chikombola",
+      "slug": "chikombola"
+    },
+    "code": {
+      "id": "ZM109001120010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109001120",
+      "level": 3,
+      "name": {
+        "local": "Chikankata",
+        "en": "Chikankata",
+        "slug": "chikankata-zm109001120"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109001",
+        "level": 2,
+        "name": {
+          "local": "Chikankata",
+          "en": "Chikankata",
+          "slug": "chikankata-zm109001"
+        }
+      },
+      {
+        "id": "ZM109001120",
+        "level": 3,
+        "name": {
+          "local": "Chikankata",
+          "en": "Chikankata",
+          "slug": "chikankata-zm109001120"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.192",
+      "lon": "28.263"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109001120008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chitete",
+      "en": "Chitete",
+      "slug": "chitete"
+    },
+    "code": {
+      "id": "ZM109001120008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109001120",
+      "level": 3,
+      "name": {
+        "local": "Chikankata",
+        "en": "Chikankata",
+        "slug": "chikankata-zm109001120"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109001",
+        "level": 2,
+        "name": {
+          "local": "Chikankata",
+          "en": "Chikankata",
+          "slug": "chikankata-zm109001"
+        }
+      },
+      {
+        "id": "ZM109001120",
+        "level": 3,
+        "name": {
+          "local": "Chikankata",
+          "en": "Chikankata",
+          "slug": "chikankata-zm109001120"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.066",
+      "lon": "28.129"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109001120001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kasengo",
+      "en": "Kasengo",
+      "slug": "kasengo"
+    },
+    "code": {
+      "id": "ZM109001120001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109001120",
+      "level": 3,
+      "name": {
+        "local": "Chikankata",
+        "en": "Chikankata",
+        "slug": "chikankata-zm109001120"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109001",
+        "level": 2,
+        "name": {
+          "local": "Chikankata",
+          "en": "Chikankata",
+          "slug": "chikankata-zm109001"
+        }
+      },
+      {
+        "id": "ZM109001120",
+        "level": 3,
+        "name": {
+          "local": "Chikankata",
+          "en": "Chikankata",
+          "slug": "chikankata-zm109001120"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.82",
+      "lon": "28.115"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109001120012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mabwetuba",
+      "en": "Mabwetuba",
+      "slug": "mabwetuba"
+    },
+    "code": {
+      "id": "ZM109001120012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109001120",
+      "level": 3,
+      "name": {
+        "local": "Chikankata",
+        "en": "Chikankata",
+        "slug": "chikankata-zm109001120"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109001",
+        "level": 2,
+        "name": {
+          "local": "Chikankata",
+          "en": "Chikankata",
+          "slug": "chikankata-zm109001"
+        }
+      },
+      {
+        "id": "ZM109001120",
+        "level": 3,
+        "name": {
+          "local": "Chikankata",
+          "en": "Chikankata",
+          "slug": "chikankata-zm109001120"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.248",
+      "lon": "28.098"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109001120009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Malala",
+      "en": "Malala",
+      "slug": "malala"
+    },
+    "code": {
+      "id": "ZM109001120009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109001120",
+      "level": 3,
+      "name": {
+        "local": "Chikankata",
+        "en": "Chikankata",
+        "slug": "chikankata-zm109001120"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109001",
+        "level": 2,
+        "name": {
+          "local": "Chikankata",
+          "en": "Chikankata",
+          "slug": "chikankata-zm109001"
+        }
+      },
+      {
+        "id": "ZM109001120",
+        "level": 3,
+        "name": {
+          "local": "Chikankata",
+          "en": "Chikankata",
+          "slug": "chikankata-zm109001120"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.161",
+      "lon": "28.148"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109001120011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Munyomenzyi",
+      "en": "Munyomenzyi",
+      "slug": "munyomenzyi"
+    },
+    "code": {
+      "id": "ZM109001120011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109001120",
+      "level": 3,
+      "name": {
+        "local": "Chikankata",
+        "en": "Chikankata",
+        "slug": "chikankata-zm109001120"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109001",
+        "level": 2,
+        "name": {
+          "local": "Chikankata",
+          "en": "Chikankata",
+          "slug": "chikankata-zm109001"
+        }
+      },
+      {
+        "id": "ZM109001120",
+        "level": 3,
+        "name": {
+          "local": "Chikankata",
+          "en": "Chikankata",
+          "slug": "chikankata-zm109001120"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.252",
+      "lon": "28.245"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109001120005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Musaya",
+      "en": "Musaya",
+      "slug": "musaya"
+    },
+    "code": {
+      "id": "ZM109001120005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109001120",
+      "level": 3,
+      "name": {
+        "local": "Chikankata",
+        "en": "Chikankata",
+        "slug": "chikankata-zm109001120"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109001",
+        "level": 2,
+        "name": {
+          "local": "Chikankata",
+          "en": "Chikankata",
+          "slug": "chikankata-zm109001"
+        }
+      },
+      {
+        "id": "ZM109001120",
+        "level": 3,
+        "name": {
+          "local": "Chikankata",
+          "en": "Chikankata",
+          "slug": "chikankata-zm109001120"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.975",
+      "lon": "28.445"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109001120004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Namalundu",
+      "en": "Namalundu",
+      "slug": "namalundu"
+    },
+    "code": {
+      "id": "ZM109001120004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109001120",
+      "level": 3,
+      "name": {
+        "local": "Chikankata",
+        "en": "Chikankata",
+        "slug": "chikankata-zm109001120"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109001",
+        "level": 2,
+        "name": {
+          "local": "Chikankata",
+          "en": "Chikankata",
+          "slug": "chikankata-zm109001"
+        }
+      },
+      {
+        "id": "ZM109001120",
+        "level": 3,
+        "name": {
+          "local": "Chikankata",
+          "en": "Chikankata",
+          "slug": "chikankata-zm109001120"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.846",
+      "lon": "28.406"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109001120002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nansenga",
+      "en": "Nansenga",
+      "slug": "nansenga"
+    },
+    "code": {
+      "id": "ZM109001120002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109001120",
+      "level": 3,
+      "name": {
+        "local": "Chikankata",
+        "en": "Chikankata",
+        "slug": "chikankata-zm109001120"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109001",
+        "level": 2,
+        "name": {
+          "local": "Chikankata",
+          "en": "Chikankata",
+          "slug": "chikankata-zm109001"
+        }
+      },
+      {
+        "id": "ZM109001120",
+        "level": 3,
+        "name": {
+          "local": "Chikankata",
+          "en": "Chikankata",
+          "slug": "chikankata-zm109001120"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.909",
+      "lon": "28.272"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109001120007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nzingu",
+      "en": "Nzingu",
+      "slug": "nzingu"
+    },
+    "code": {
+      "id": "ZM109001120007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109001120",
+      "level": 3,
+      "name": {
+        "local": "Chikankata",
+        "en": "Chikankata",
+        "slug": "chikankata-zm109001120"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109001",
+        "level": 2,
+        "name": {
+          "local": "Chikankata",
+          "en": "Chikankata",
+          "slug": "chikankata-zm109001"
+        }
+      },
+      {
+        "id": "ZM109001120",
+        "level": 3,
+        "name": {
+          "local": "Chikankata",
+          "en": "Chikankata",
+          "slug": "chikankata-zm109001120"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.986",
+      "lon": "28.173"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109001120003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Turnpike",
+      "en": "Turnpike",
+      "slug": "turnpike"
+    },
+    "code": {
+      "id": "ZM109001120003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109001120",
+      "level": 3,
+      "name": {
+        "local": "Chikankata",
+        "en": "Chikankata",
+        "slug": "chikankata-zm109001120"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109001",
+        "level": 2,
+        "name": {
+          "local": "Chikankata",
+          "en": "Chikankata",
+          "slug": "chikankata-zm109001"
+        }
+      },
+      {
+        "id": "ZM109001120",
+        "level": 3,
+        "name": {
+          "local": "Chikankata",
+          "en": "Chikankata",
+          "slug": "chikankata-zm109001120"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.853",
+      "lon": "28.315"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109001120013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Upper Kaleya",
+      "en": "Upper Kaleya",
+      "slug": "upper-kaleya"
+    },
+    "code": {
+      "id": "ZM109001120013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109001120",
+      "level": 3,
+      "name": {
+        "local": "Chikankata",
+        "en": "Chikankata",
+        "slug": "chikankata-zm109001120"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109001",
+        "level": 2,
+        "name": {
+          "local": "Chikankata",
+          "en": "Chikankata",
+          "slug": "chikankata-zm109001"
+        }
+      },
+      {
+        "id": "ZM109001120",
+        "level": 3,
+        "name": {
+          "local": "Chikankata",
+          "en": "Chikankata",
+          "slug": "chikankata-zm109001120"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.115",
+      "lon": "28.049"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

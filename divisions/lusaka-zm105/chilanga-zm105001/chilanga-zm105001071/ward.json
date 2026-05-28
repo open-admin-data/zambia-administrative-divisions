@@ -1,0 +1,758 @@
+[
+  {
+    "id": "ZM105001071008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chilanga",
+      "en": "Chilanga",
+      "slug": "chilanga"
+    },
+    "code": {
+      "id": "ZM105001071008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105001071",
+      "level": 3,
+      "name": {
+        "local": "Chilanga",
+        "en": "Chilanga",
+        "slug": "chilanga-zm105001071"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105001",
+        "level": 2,
+        "name": {
+          "local": "Chilanga",
+          "en": "Chilanga",
+          "slug": "chilanga-zm105001"
+        }
+      },
+      {
+        "id": "ZM105001071",
+        "level": 3,
+        "name": {
+          "local": "Chilanga",
+          "en": "Chilanga",
+          "slug": "chilanga-zm105001071"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.595",
+      "lon": "28.318"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105001071010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chilongolo",
+      "en": "Chilongolo",
+      "slug": "chilongolo"
+    },
+    "code": {
+      "id": "ZM105001071010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105001071",
+      "level": 3,
+      "name": {
+        "local": "Chilanga",
+        "en": "Chilanga",
+        "slug": "chilanga-zm105001071"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105001",
+        "level": 2,
+        "name": {
+          "local": "Chilanga",
+          "en": "Chilanga",
+          "slug": "chilanga-zm105001"
+        }
+      },
+      {
+        "id": "ZM105001071",
+        "level": 3,
+        "name": {
+          "local": "Chilanga",
+          "en": "Chilanga",
+          "slug": "chilanga-zm105001071"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.517",
+      "lon": "28.087"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105001071002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chinyanja",
+      "en": "Chinyanja",
+      "slug": "chinyanja"
+    },
+    "code": {
+      "id": "ZM105001071002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105001071",
+      "level": 3,
+      "name": {
+        "local": "Chilanga",
+        "en": "Chilanga",
+        "slug": "chilanga-zm105001071"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105001",
+        "level": 2,
+        "name": {
+          "local": "Chilanga",
+          "en": "Chilanga",
+          "slug": "chilanga-zm105001"
+        }
+      },
+      {
+        "id": "ZM105001071",
+        "level": 3,
+        "name": {
+          "local": "Chilanga",
+          "en": "Chilanga",
+          "slug": "chilanga-zm105001071"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.369",
+      "lon": "27.982"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105001071012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kalundu",
+      "en": "Kalundu",
+      "slug": "kalundu"
+    },
+    "code": {
+      "id": "ZM105001071012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105001071",
+      "level": 3,
+      "name": {
+        "local": "Chilanga",
+        "en": "Chilanga",
+        "slug": "chilanga-zm105001071"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105001",
+        "level": 2,
+        "name": {
+          "local": "Chilanga",
+          "en": "Chilanga",
+          "slug": "chilanga-zm105001"
+        }
+      },
+      {
+        "id": "ZM105001071",
+        "level": 3,
+        "name": {
+          "local": "Chilanga",
+          "en": "Chilanga",
+          "slug": "chilanga-zm105001071"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.405",
+      "lon": "28.118"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105001071005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kasupe",
+      "en": "Kasupe",
+      "slug": "kasupe"
+    },
+    "code": {
+      "id": "ZM105001071005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105001071",
+      "level": 3,
+      "name": {
+        "local": "Chilanga",
+        "en": "Chilanga",
+        "slug": "chilanga-zm105001071"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105001",
+        "level": 2,
+        "name": {
+          "local": "Chilanga",
+          "en": "Chilanga",
+          "slug": "chilanga-zm105001"
+        }
+      },
+      {
+        "id": "ZM105001071",
+        "level": 3,
+        "name": {
+          "local": "Chilanga",
+          "en": "Chilanga",
+          "slug": "chilanga-zm105001071"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.347",
+      "lon": "28.193"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105001071003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mondengwa",
+      "en": "Mondengwa",
+      "slug": "mondengwa"
+    },
+    "code": {
+      "id": "ZM105001071003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105001071",
+      "level": 3,
+      "name": {
+        "local": "Chilanga",
+        "en": "Chilanga",
+        "slug": "chilanga-zm105001071"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105001",
+        "level": 2,
+        "name": {
+          "local": "Chilanga",
+          "en": "Chilanga",
+          "slug": "chilanga-zm105001"
+        }
+      },
+      {
+        "id": "ZM105001071",
+        "level": 3,
+        "name": {
+          "local": "Chilanga",
+          "en": "Chilanga",
+          "slug": "chilanga-zm105001071"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.327",
+      "lon": "28.027"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105001071009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mount Makulu",
+      "en": "Mount Makulu",
+      "slug": "mount-makulu"
+    },
+    "code": {
+      "id": "ZM105001071009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105001071",
+      "level": 3,
+      "name": {
+        "local": "Chilanga",
+        "en": "Chilanga",
+        "slug": "chilanga-zm105001071"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105001",
+        "level": 2,
+        "name": {
+          "local": "Chilanga",
+          "en": "Chilanga",
+          "slug": "chilanga-zm105001"
+        }
+      },
+      {
+        "id": "ZM105001071",
+        "level": 3,
+        "name": {
+          "local": "Chilanga",
+          "en": "Chilanga",
+          "slug": "chilanga-zm105001071"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.574",
+      "lon": "28.187"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105001071001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwembeshi",
+      "en": "Mwembeshi",
+      "slug": "mwembeshi"
+    },
+    "code": {
+      "id": "ZM105001071001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105001071",
+      "level": 3,
+      "name": {
+        "local": "Chilanga",
+        "en": "Chilanga",
+        "slug": "chilanga-zm105001071"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105001",
+        "level": 2,
+        "name": {
+          "local": "Chilanga",
+          "en": "Chilanga",
+          "slug": "chilanga-zm105001"
+        }
+      },
+      {
+        "id": "ZM105001071",
+        "level": 3,
+        "name": {
+          "local": "Chilanga",
+          "en": "Chilanga",
+          "slug": "chilanga-zm105001071"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.315",
+      "lon": "27.857"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105001071011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nakachenje",
+      "en": "Nakachenje",
+      "slug": "nakachenje"
+    },
+    "code": {
+      "id": "ZM105001071011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105001071",
+      "level": 3,
+      "name": {
+        "local": "Chilanga",
+        "en": "Chilanga",
+        "slug": "chilanga-zm105001071"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105001",
+        "level": 2,
+        "name": {
+          "local": "Chilanga",
+          "en": "Chilanga",
+          "slug": "chilanga-zm105001"
+        }
+      },
+      {
+        "id": "ZM105001071",
+        "level": 3,
+        "name": {
+          "local": "Chilanga",
+          "en": "Chilanga",
+          "slug": "chilanga-zm105001071"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.464",
+      "lon": "28.008"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105001071006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Namalombwe",
+      "en": "Namalombwe",
+      "slug": "namalombwe"
+    },
+    "code": {
+      "id": "ZM105001071006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105001071",
+      "level": 3,
+      "name": {
+        "local": "Chilanga",
+        "en": "Chilanga",
+        "slug": "chilanga-zm105001071"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105001",
+        "level": 2,
+        "name": {
+          "local": "Chilanga",
+          "en": "Chilanga",
+          "slug": "chilanga-zm105001"
+        }
+      },
+      {
+        "id": "ZM105001071",
+        "level": 3,
+        "name": {
+          "local": "Chilanga",
+          "en": "Chilanga",
+          "slug": "chilanga-zm105001071"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.424",
+      "lon": "28.139"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105001071007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "New Farms",
+      "en": "New Farms",
+      "slug": "new-farms"
+    },
+    "code": {
+      "id": "ZM105001071007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105001071",
+      "level": 3,
+      "name": {
+        "local": "Chilanga",
+        "en": "Chilanga",
+        "slug": "chilanga-zm105001071"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105001",
+        "level": 2,
+        "name": {
+          "local": "Chilanga",
+          "en": "Chilanga",
+          "slug": "chilanga-zm105001"
+        }
+      },
+      {
+        "id": "ZM105001071",
+        "level": 3,
+        "name": {
+          "local": "Chilanga",
+          "en": "Chilanga",
+          "slug": "chilanga-zm105001071"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.481",
+      "lon": "28.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105001071004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyemba",
+      "en": "Nyemba",
+      "slug": "nyemba"
+    },
+    "code": {
+      "id": "ZM105001071004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105001071",
+      "level": 3,
+      "name": {
+        "local": "Chilanga",
+        "en": "Chilanga",
+        "slug": "chilanga-zm105001071"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105001",
+        "level": 2,
+        "name": {
+          "local": "Chilanga",
+          "en": "Chilanga",
+          "slug": "chilanga-zm105001"
+        }
+      },
+      {
+        "id": "ZM105001071",
+        "level": 3,
+        "name": {
+          "local": "Chilanga",
+          "en": "Chilanga",
+          "slug": "chilanga-zm105001071"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.332",
+      "lon": "28.125"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

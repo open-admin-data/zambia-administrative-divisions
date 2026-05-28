@@ -1,0 +1,569 @@
+[
+  {
+    "id": "ZM107005101005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Intala",
+      "en": "Intala",
+      "slug": "intala"
+    },
+    "code": {
+      "id": "ZM107005101005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107005101",
+      "level": 3,
+      "name": {
+        "local": "Mbala",
+        "en": "Mbala",
+        "slug": "mbala-zm107005101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107005",
+        "level": 2,
+        "name": {
+          "local": "Mbala",
+          "en": "Mbala",
+          "slug": "mbala-zm107005"
+        }
+      },
+      {
+        "id": "ZM107005101",
+        "level": 3,
+        "name": {
+          "local": "Mbala",
+          "en": "Mbala",
+          "slug": "mbala-zm107005101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.75",
+      "lon": "31.5"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107005101004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kalambo Falls",
+      "en": "Kalambo Falls",
+      "slug": "kalambo-falls"
+    },
+    "code": {
+      "id": "ZM107005101004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107005101",
+      "level": 3,
+      "name": {
+        "local": "Mbala",
+        "en": "Mbala",
+        "slug": "mbala-zm107005101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107005",
+        "level": 2,
+        "name": {
+          "local": "Mbala",
+          "en": "Mbala",
+          "slug": "mbala-zm107005"
+        }
+      },
+      {
+        "id": "ZM107005101",
+        "level": 3,
+        "name": {
+          "local": "Mbala",
+          "en": "Mbala",
+          "slug": "mbala-zm107005101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.673",
+      "lon": "31.354"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107005101006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kawimbe",
+      "en": "Kawimbe",
+      "slug": "kawimbe"
+    },
+    "code": {
+      "id": "ZM107005101006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107005101",
+      "level": 3,
+      "name": {
+        "local": "Mbala",
+        "en": "Mbala",
+        "slug": "mbala-zm107005101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107005",
+        "level": 2,
+        "name": {
+          "local": "Mbala",
+          "en": "Mbala",
+          "slug": "mbala-zm107005"
+        }
+      },
+      {
+        "id": "ZM107005101",
+        "level": 3,
+        "name": {
+          "local": "Mbala",
+          "en": "Mbala",
+          "slug": "mbala-zm107005101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.89",
+      "lon": "31.502"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107005101002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kazimolwa",
+      "en": "Kazimolwa",
+      "slug": "kazimolwa"
+    },
+    "code": {
+      "id": "ZM107005101002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107005101",
+      "level": 3,
+      "name": {
+        "local": "Mbala",
+        "en": "Mbala",
+        "slug": "mbala-zm107005101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107005",
+        "level": 2,
+        "name": {
+          "local": "Mbala",
+          "en": "Mbala",
+          "slug": "mbala-zm107005"
+        }
+      },
+      {
+        "id": "ZM107005101",
+        "level": 3,
+        "name": {
+          "local": "Mbala",
+          "en": "Mbala",
+          "slug": "mbala-zm107005101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.857",
+      "lon": "31.378"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107005101008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lwandi",
+      "en": "Lwandi",
+      "slug": "lwandi"
+    },
+    "code": {
+      "id": "ZM107005101008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107005101",
+      "level": 3,
+      "name": {
+        "local": "Mbala",
+        "en": "Mbala",
+        "slug": "mbala-zm107005101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107005",
+        "level": 2,
+        "name": {
+          "local": "Mbala",
+          "en": "Mbala",
+          "slug": "mbala-zm107005"
+        }
+      },
+      {
+        "id": "ZM107005101",
+        "level": 3,
+        "name": {
+          "local": "Mbala",
+          "en": "Mbala",
+          "slug": "mbala-zm107005101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.005",
+      "lon": "31.688"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107005101003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Motomoto",
+      "en": "Motomoto",
+      "slug": "motomoto"
+    },
+    "code": {
+      "id": "ZM107005101003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107005101",
+      "level": 3,
+      "name": {
+        "local": "Mbala",
+        "en": "Mbala",
+        "slug": "mbala-zm107005101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107005",
+        "level": 2,
+        "name": {
+          "local": "Mbala",
+          "en": "Mbala",
+          "slug": "mbala-zm107005"
+        }
+      },
+      {
+        "id": "ZM107005101",
+        "level": 3,
+        "name": {
+          "local": "Mbala",
+          "en": "Mbala",
+          "slug": "mbala-zm107005101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.794",
+      "lon": "31.391"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107005101007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwamba",
+      "en": "Mwamba",
+      "slug": "mwamba"
+    },
+    "code": {
+      "id": "ZM107005101007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107005101",
+      "level": 3,
+      "name": {
+        "local": "Mbala",
+        "en": "Mbala",
+        "slug": "mbala-zm107005101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107005",
+        "level": 2,
+        "name": {
+          "local": "Mbala",
+          "en": "Mbala",
+          "slug": "mbala-zm107005"
+        }
+      },
+      {
+        "id": "ZM107005101",
+        "level": 3,
+        "name": {
+          "local": "Mbala",
+          "en": "Mbala",
+          "slug": "mbala-zm107005101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.966",
+      "lon": "31.547"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107005101001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwambezi",
+      "en": "Mwambezi",
+      "slug": "mwambezi"
+    },
+    "code": {
+      "id": "ZM107005101001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107005101",
+      "level": 3,
+      "name": {
+        "local": "Mbala",
+        "en": "Mbala",
+        "slug": "mbala-zm107005101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107005",
+        "level": 2,
+        "name": {
+          "local": "Mbala",
+          "en": "Mbala",
+          "slug": "mbala-zm107005"
+        }
+      },
+      {
+        "id": "ZM107005101",
+        "level": 3,
+        "name": {
+          "local": "Mbala",
+          "en": "Mbala",
+          "slug": "mbala-zm107005101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.971",
+      "lon": "31.274"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107005101009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nsunzu",
+      "en": "Nsunzu",
+      "slug": "nsunzu"
+    },
+    "code": {
+      "id": "ZM107005101009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107005101",
+      "level": 3,
+      "name": {
+        "local": "Mbala",
+        "en": "Mbala",
+        "slug": "mbala-zm107005101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107005",
+        "level": 2,
+        "name": {
+          "local": "Mbala",
+          "en": "Mbala",
+          "slug": "mbala-zm107005"
+        }
+      },
+      {
+        "id": "ZM107005101",
+        "level": 3,
+        "name": {
+          "local": "Mbala",
+          "en": "Mbala",
+          "slug": "mbala-zm107005101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.119",
+      "lon": "31.386"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

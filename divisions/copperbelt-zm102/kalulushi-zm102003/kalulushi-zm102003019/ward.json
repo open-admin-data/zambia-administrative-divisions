@@ -1,0 +1,1514 @@
+[
+  {
+    "id": "ZM102003019015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Buseko",
+      "en": "Buseko",
+      "slug": "buseko"
+    },
+    "code": {
+      "id": "ZM102003019015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102003019",
+      "level": 3,
+      "name": {
+        "local": "Kalulushi",
+        "en": "Kalulushi",
+        "slug": "kalulushi-zm102003019"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102003",
+        "level": 2,
+        "name": {
+          "local": "Kalulushi",
+          "en": "Kalulushi",
+          "slug": "kalulushi-zm102003"
+        }
+      },
+      {
+        "id": "ZM102003019",
+        "level": 3,
+        "name": {
+          "local": "Kalulushi",
+          "en": "Kalulushi",
+          "slug": "kalulushi-zm102003019"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.857",
+      "lon": "28.127"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102003019003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chambishi",
+      "en": "Chambishi",
+      "slug": "chambishi"
+    },
+    "code": {
+      "id": "ZM102003019003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102003019",
+      "level": 3,
+      "name": {
+        "local": "Kalulushi",
+        "en": "Kalulushi",
+        "slug": "kalulushi-zm102003019"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102003",
+        "level": 2,
+        "name": {
+          "local": "Kalulushi",
+          "en": "Kalulushi",
+          "slug": "kalulushi-zm102003"
+        }
+      },
+      {
+        "id": "ZM102003019",
+        "level": 3,
+        "name": {
+          "local": "Kalulushi",
+          "en": "Kalulushi",
+          "slug": "kalulushi-zm102003019"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.636",
+      "lon": "28.057"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102003019024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chati",
+      "en": "Chati",
+      "slug": "chati"
+    },
+    "code": {
+      "id": "ZM102003019024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102003019",
+      "level": 3,
+      "name": {
+        "local": "Kalulushi",
+        "en": "Kalulushi",
+        "slug": "kalulushi-zm102003019"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102003",
+        "level": 2,
+        "name": {
+          "local": "Kalulushi",
+          "en": "Kalulushi",
+          "slug": "kalulushi-zm102003"
+        }
+      },
+      {
+        "id": "ZM102003019",
+        "level": 3,
+        "name": {
+          "local": "Kalulushi",
+          "en": "Kalulushi",
+          "slug": "kalulushi-zm102003019"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.798",
+      "lon": "27.81"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102003019023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chembe",
+      "en": "Chembe",
+      "slug": "chembe"
+    },
+    "code": {
+      "id": "ZM102003019023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102003019",
+      "level": 3,
+      "name": {
+        "local": "Kalulushi",
+        "en": "Kalulushi",
+        "slug": "kalulushi-zm102003019"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102003",
+        "level": 2,
+        "name": {
+          "local": "Kalulushi",
+          "en": "Kalulushi",
+          "slug": "kalulushi-zm102003"
+        }
+      },
+      {
+        "id": "ZM102003019",
+        "level": 3,
+        "name": {
+          "local": "Kalulushi",
+          "en": "Kalulushi",
+          "slug": "kalulushi-zm102003019"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.798",
+      "lon": "27.959"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102003019017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chibuluma",
+      "en": "Chibuluma",
+      "slug": "chibuluma"
+    },
+    "code": {
+      "id": "ZM102003019017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102003019",
+      "level": 3,
+      "name": {
+        "local": "Kalulushi",
+        "en": "Kalulushi",
+        "slug": "kalulushi-zm102003019"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102003",
+        "level": 2,
+        "name": {
+          "local": "Kalulushi",
+          "en": "Kalulushi",
+          "slug": "kalulushi-zm102003"
+        }
+      },
+      {
+        "id": "ZM102003019",
+        "level": 3,
+        "name": {
+          "local": "Kalulushi",
+          "en": "Kalulushi",
+          "slug": "kalulushi-zm102003019"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.851",
+      "lon": "28.14"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102003019011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Dongwe",
+      "en": "Dongwe",
+      "slug": "dongwe"
+    },
+    "code": {
+      "id": "ZM102003019011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102003019",
+      "level": 3,
+      "name": {
+        "local": "Kalulushi",
+        "en": "Kalulushi",
+        "slug": "kalulushi-zm102003019"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102003",
+        "level": 2,
+        "name": {
+          "local": "Kalulushi",
+          "en": "Kalulushi",
+          "slug": "kalulushi-zm102003"
+        }
+      },
+      {
+        "id": "ZM102003019",
+        "level": 3,
+        "name": {
+          "local": "Kalulushi",
+          "en": "Kalulushi",
+          "slug": "kalulushi-zm102003019"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.85",
+      "lon": "28.092"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102003019008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ichimpe",
+      "en": "Ichimpe",
+      "slug": "ichimpe"
+    },
+    "code": {
+      "id": "ZM102003019008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102003019",
+      "level": 3,
+      "name": {
+        "local": "Kalulushi",
+        "en": "Kalulushi",
+        "slug": "kalulushi-zm102003019"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102003",
+        "level": 2,
+        "name": {
+          "local": "Kalulushi",
+          "en": "Kalulushi",
+          "slug": "kalulushi-zm102003"
+        }
+      },
+      {
+        "id": "ZM102003019",
+        "level": 3,
+        "name": {
+          "local": "Kalulushi",
+          "en": "Kalulushi",
+          "slug": "kalulushi-zm102003019"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.774",
+      "lon": "28.077"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102003019020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kafue",
+      "en": "Kafue",
+      "slug": "kafue"
+    },
+    "code": {
+      "id": "ZM102003019020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102003019",
+      "level": 3,
+      "name": {
+        "local": "Kalulushi",
+        "en": "Kalulushi",
+        "slug": "kalulushi-zm102003019"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102003",
+        "level": 2,
+        "name": {
+          "local": "Kalulushi",
+          "en": "Kalulushi",
+          "slug": "kalulushi-zm102003"
+        }
+      },
+      {
+        "id": "ZM102003019",
+        "level": 3,
+        "name": {
+          "local": "Kalulushi",
+          "en": "Kalulushi",
+          "slug": "kalulushi-zm102003019"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.851",
+      "lon": "28.097"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102003019009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kalanga",
+      "en": "Kalanga",
+      "slug": "kalanga"
+    },
+    "code": {
+      "id": "ZM102003019009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102003019",
+      "level": 3,
+      "name": {
+        "local": "Kalulushi",
+        "en": "Kalulushi",
+        "slug": "kalulushi-zm102003019"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102003",
+        "level": 2,
+        "name": {
+          "local": "Kalulushi",
+          "en": "Kalulushi",
+          "slug": "kalulushi-zm102003"
+        }
+      },
+      {
+        "id": "ZM102003019",
+        "level": 3,
+        "name": {
+          "local": "Kalulushi",
+          "en": "Kalulushi",
+          "slug": "kalulushi-zm102003019"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.825",
+      "lon": "28.081"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102003019014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kalengwa",
+      "en": "Kalengwa",
+      "slug": "kalengwa"
+    },
+    "code": {
+      "id": "ZM102003019014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102003019",
+      "level": 3,
+      "name": {
+        "local": "Kalulushi",
+        "en": "Kalulushi",
+        "slug": "kalulushi-zm102003019"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102003",
+        "level": 2,
+        "name": {
+          "local": "Kalulushi",
+          "en": "Kalulushi",
+          "slug": "kalulushi-zm102003"
+        }
+      },
+      {
+        "id": "ZM102003019",
+        "level": 3,
+        "name": {
+          "local": "Kalulushi",
+          "en": "Kalulushi",
+          "slug": "kalulushi-zm102003019"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.848",
+      "lon": "28.138"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102003019012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kalungwishi",
+      "en": "Kalungwishi",
+      "slug": "kalungwishi"
+    },
+    "code": {
+      "id": "ZM102003019012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102003019",
+      "level": 3,
+      "name": {
+        "local": "Kalulushi",
+        "en": "Kalulushi",
+        "slug": "kalulushi-zm102003019"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102003",
+        "level": 2,
+        "name": {
+          "local": "Kalulushi",
+          "en": "Kalulushi",
+          "slug": "kalulushi-zm102003"
+        }
+      },
+      {
+        "id": "ZM102003019",
+        "level": 3,
+        "name": {
+          "local": "Kalulushi",
+          "en": "Kalulushi",
+          "slug": "kalulushi-zm102003019"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.843",
+      "lon": "28.098"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102003019016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kankonshi",
+      "en": "Kankonshi",
+      "slug": "kankonshi"
+    },
+    "code": {
+      "id": "ZM102003019016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102003019",
+      "level": 3,
+      "name": {
+        "local": "Kalulushi",
+        "en": "Kalulushi",
+        "slug": "kalulushi-zm102003019"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102003",
+        "level": 2,
+        "name": {
+          "local": "Kalulushi",
+          "en": "Kalulushi",
+          "slug": "kalulushi-zm102003"
+        }
+      },
+      {
+        "id": "ZM102003019",
+        "level": 3,
+        "name": {
+          "local": "Kalulushi",
+          "en": "Kalulushi",
+          "slug": "kalulushi-zm102003019"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.858",
+      "lon": "28.132"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102003019013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Luapula",
+      "en": "Luapula",
+      "slug": "luapula"
+    },
+    "code": {
+      "id": "ZM102003019013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102003019",
+      "level": 3,
+      "name": {
+        "local": "Kalulushi",
+        "en": "Kalulushi",
+        "slug": "kalulushi-zm102003019"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102003",
+        "level": 2,
+        "name": {
+          "local": "Kalulushi",
+          "en": "Kalulushi",
+          "slug": "kalulushi-zm102003"
+        }
+      },
+      {
+        "id": "ZM102003019",
+        "level": 3,
+        "name": {
+          "local": "Kalulushi",
+          "en": "Kalulushi",
+          "slug": "kalulushi-zm102003019"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.845",
+      "lon": "28.119"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102003019022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lubanga",
+      "en": "Lubanga",
+      "slug": "lubanga"
+    },
+    "code": {
+      "id": "ZM102003019022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102003019",
+      "level": 3,
+      "name": {
+        "local": "Kalulushi",
+        "en": "Kalulushi",
+        "slug": "kalulushi-zm102003019"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102003",
+        "level": 2,
+        "name": {
+          "local": "Kalulushi",
+          "en": "Kalulushi",
+          "slug": "kalulushi-zm102003"
+        }
+      },
+      {
+        "id": "ZM102003019",
+        "level": 3,
+        "name": {
+          "local": "Kalulushi",
+          "en": "Kalulushi",
+          "slug": "kalulushi-zm102003019"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.861",
+      "lon": "27.97"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102003019010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lubuto",
+      "en": "Lubuto",
+      "slug": "lubuto"
+    },
+    "code": {
+      "id": "ZM102003019010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102003019",
+      "level": 3,
+      "name": {
+        "local": "Kalulushi",
+        "en": "Kalulushi",
+        "slug": "kalulushi-zm102003019"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102003",
+        "level": 2,
+        "name": {
+          "local": "Kalulushi",
+          "en": "Kalulushi",
+          "slug": "kalulushi-zm102003"
+        }
+      },
+      {
+        "id": "ZM102003019",
+        "level": 3,
+        "name": {
+          "local": "Kalulushi",
+          "en": "Kalulushi",
+          "slug": "kalulushi-zm102003019"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.846",
+      "lon": "28.086"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102003019005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lukoshi",
+      "en": "Lukoshi",
+      "slug": "lukoshi"
+    },
+    "code": {
+      "id": "ZM102003019005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102003019",
+      "level": 3,
+      "name": {
+        "local": "Kalulushi",
+        "en": "Kalulushi",
+        "slug": "kalulushi-zm102003019"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102003",
+        "level": 2,
+        "name": {
+          "local": "Kalulushi",
+          "en": "Kalulushi",
+          "slug": "kalulushi-zm102003"
+        }
+      },
+      {
+        "id": "ZM102003019",
+        "level": 3,
+        "name": {
+          "local": "Kalulushi",
+          "en": "Kalulushi",
+          "slug": "kalulushi-zm102003019"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.633",
+      "lon": "28.123"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102003019006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lulamba",
+      "en": "Lulamba",
+      "slug": "lulamba"
+    },
+    "code": {
+      "id": "ZM102003019006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102003019",
+      "level": 3,
+      "name": {
+        "local": "Kalulushi",
+        "en": "Kalulushi",
+        "slug": "kalulushi-zm102003019"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102003",
+        "level": 2,
+        "name": {
+          "local": "Kalulushi",
+          "en": "Kalulushi",
+          "slug": "kalulushi-zm102003"
+        }
+      },
+      {
+        "id": "ZM102003019",
+        "level": 3,
+        "name": {
+          "local": "Kalulushi",
+          "en": "Kalulushi",
+          "slug": "kalulushi-zm102003019"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.673",
+      "lon": "28.116"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102003019001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Musakashi",
+      "en": "Musakashi",
+      "slug": "musakashi"
+    },
+    "code": {
+      "id": "ZM102003019001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102003019",
+      "level": 3,
+      "name": {
+        "local": "Kalulushi",
+        "en": "Kalulushi",
+        "slug": "kalulushi-zm102003019"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102003",
+        "level": 2,
+        "name": {
+          "local": "Kalulushi",
+          "en": "Kalulushi",
+          "slug": "kalulushi-zm102003"
+        }
+      },
+      {
+        "id": "ZM102003019",
+        "level": 3,
+        "name": {
+          "local": "Kalulushi",
+          "en": "Kalulushi",
+          "slug": "kalulushi-zm102003019"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.619",
+      "lon": "28.014"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102003019007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwambashi",
+      "en": "Mwambashi",
+      "slug": "mwambashi"
+    },
+    "code": {
+      "id": "ZM102003019007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102003019",
+      "level": 3,
+      "name": {
+        "local": "Kalulushi",
+        "en": "Kalulushi",
+        "slug": "kalulushi-zm102003019"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102003",
+        "level": 2,
+        "name": {
+          "local": "Kalulushi",
+          "en": "Kalulushi",
+          "slug": "kalulushi-zm102003"
+        }
+      },
+      {
+        "id": "ZM102003019",
+        "level": 3,
+        "name": {
+          "local": "Kalulushi",
+          "en": "Kalulushi",
+          "slug": "kalulushi-zm102003019"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.686",
+      "lon": "28.022"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102003019019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ngweshi",
+      "en": "Ngweshi",
+      "slug": "ngweshi"
+    },
+    "code": {
+      "id": "ZM102003019019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102003019",
+      "level": 3,
+      "name": {
+        "local": "Kalulushi",
+        "en": "Kalulushi",
+        "slug": "kalulushi-zm102003019"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102003",
+        "level": 2,
+        "name": {
+          "local": "Kalulushi",
+          "en": "Kalulushi",
+          "slug": "kalulushi-zm102003"
+        }
+      },
+      {
+        "id": "ZM102003019",
+        "level": 3,
+        "name": {
+          "local": "Kalulushi",
+          "en": "Kalulushi",
+          "slug": "kalulushi-zm102003019"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.861",
+      "lon": "28.108"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102003019021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nsokoloko",
+      "en": "Nsokoloko",
+      "slug": "nsokoloko"
+    },
+    "code": {
+      "id": "ZM102003019021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102003019",
+      "level": 3,
+      "name": {
+        "local": "Kalulushi",
+        "en": "Kalulushi",
+        "slug": "kalulushi-zm102003019"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102003",
+        "level": 2,
+        "name": {
+          "local": "Kalulushi",
+          "en": "Kalulushi",
+          "slug": "kalulushi-zm102003"
+        }
+      },
+      {
+        "id": "ZM102003019",
+        "level": 3,
+        "name": {
+          "local": "Kalulushi",
+          "en": "Kalulushi",
+          "slug": "kalulushi-zm102003019"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.861",
+      "lon": "28.071"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102003019018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Remmy Chisupa",
+      "en": "Remmy Chisupa",
+      "slug": "remmy-chisupa"
+    },
+    "code": {
+      "id": "ZM102003019018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102003019",
+      "level": 3,
+      "name": {
+        "local": "Kalulushi",
+        "en": "Kalulushi",
+        "slug": "kalulushi-zm102003019"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102003",
+        "level": 2,
+        "name": {
+          "local": "Kalulushi",
+          "en": "Kalulushi",
+          "slug": "kalulushi-zm102003"
+        }
+      },
+      {
+        "id": "ZM102003019",
+        "level": 3,
+        "name": {
+          "local": "Kalulushi",
+          "en": "Kalulushi",
+          "slug": "kalulushi-zm102003019"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.888",
+      "lon": "28.121"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102003019002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sitwe",
+      "en": "Sitwe",
+      "slug": "sitwe"
+    },
+    "code": {
+      "id": "ZM102003019002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102003019",
+      "level": 3,
+      "name": {
+        "local": "Kalulushi",
+        "en": "Kalulushi",
+        "slug": "kalulushi-zm102003019"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102003",
+        "level": 2,
+        "name": {
+          "local": "Kalulushi",
+          "en": "Kalulushi",
+          "slug": "kalulushi-zm102003"
+        }
+      },
+      {
+        "id": "ZM102003019",
+        "level": 3,
+        "name": {
+          "local": "Kalulushi",
+          "en": "Kalulushi",
+          "slug": "kalulushi-zm102003019"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.616",
+      "lon": "28.054"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102003019004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Twaiteka",
+      "en": "Twaiteka",
+      "slug": "twaiteka"
+    },
+    "code": {
+      "id": "ZM102003019004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102003019",
+      "level": 3,
+      "name": {
+        "local": "Kalulushi",
+        "en": "Kalulushi",
+        "slug": "kalulushi-zm102003019"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102003",
+        "level": 2,
+        "name": {
+          "local": "Kalulushi",
+          "en": "Kalulushi",
+          "slug": "kalulushi-zm102003"
+        }
+      },
+      {
+        "id": "ZM102003019",
+        "level": 3,
+        "name": {
+          "local": "Kalulushi",
+          "en": "Kalulushi",
+          "slug": "kalulushi-zm102003019"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.621",
+      "lon": "28.079"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

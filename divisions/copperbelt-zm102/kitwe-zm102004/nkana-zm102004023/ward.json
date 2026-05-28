@@ -1,0 +1,506 @@
+[
+  {
+    "id": "ZM102004023019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Buchi",
+      "en": "Buchi",
+      "slug": "buchi"
+    },
+    "code": {
+      "id": "ZM102004023019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102004023",
+      "level": 3,
+      "name": {
+        "local": "Nkana",
+        "en": "Nkana",
+        "slug": "nkana-zm102004023"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102004",
+        "level": 2,
+        "name": {
+          "local": "Kitwe",
+          "en": "Kitwe",
+          "slug": "kitwe-zm102004"
+        }
+      },
+      {
+        "id": "ZM102004023",
+        "level": 3,
+        "name": {
+          "local": "Nkana",
+          "en": "Nkana",
+          "slug": "nkana-zm102004023"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.788",
+      "lon": "28.211"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102004023023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kamakonde",
+      "en": "Kamakonde",
+      "slug": "kamakonde"
+    },
+    "code": {
+      "id": "ZM102004023023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102004023",
+      "level": 3,
+      "name": {
+        "local": "Nkana",
+        "en": "Nkana",
+        "slug": "nkana-zm102004023"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102004",
+        "level": 2,
+        "name": {
+          "local": "Kitwe",
+          "en": "Kitwe",
+          "slug": "kitwe-zm102004"
+        }
+      },
+      {
+        "id": "ZM102004023",
+        "level": 3,
+        "name": {
+          "local": "Nkana",
+          "en": "Nkana",
+          "slug": "nkana-zm102004023"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.802",
+      "lon": "28.122"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102004023026",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Luyando",
+      "en": "Luyando",
+      "slug": "luyando"
+    },
+    "code": {
+      "id": "ZM102004023026",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102004023",
+      "level": 3,
+      "name": {
+        "local": "Nkana",
+        "en": "Nkana",
+        "slug": "nkana-zm102004023"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102004",
+        "level": 2,
+        "name": {
+          "local": "Kitwe",
+          "en": "Kitwe",
+          "slug": "kitwe-zm102004"
+        }
+      },
+      {
+        "id": "ZM102004023",
+        "level": 3,
+        "name": {
+          "local": "Nkana",
+          "en": "Nkana",
+          "slug": "nkana-zm102004023"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.77",
+      "lon": "28.172"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102004023025",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mindolo",
+      "en": "Mindolo",
+      "slug": "mindolo"
+    },
+    "code": {
+      "id": "ZM102004023025",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102004023",
+      "level": 3,
+      "name": {
+        "local": "Nkana",
+        "en": "Nkana",
+        "slug": "nkana-zm102004023"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102004",
+        "level": 2,
+        "name": {
+          "local": "Kitwe",
+          "en": "Kitwe",
+          "slug": "kitwe-zm102004"
+        }
+      },
+      {
+        "id": "ZM102004023",
+        "level": 3,
+        "name": {
+          "local": "Nkana",
+          "en": "Nkana",
+          "slug": "nkana-zm102004023"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.782",
+      "lon": "28.188"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102004023024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Miseshi",
+      "en": "Miseshi",
+      "slug": "miseshi"
+    },
+    "code": {
+      "id": "ZM102004023024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102004023",
+      "level": 3,
+      "name": {
+        "local": "Nkana",
+        "en": "Nkana",
+        "slug": "nkana-zm102004023"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102004",
+        "level": 2,
+        "name": {
+          "local": "Kitwe",
+          "en": "Kitwe",
+          "slug": "kitwe-zm102004"
+        }
+      },
+      {
+        "id": "ZM102004023",
+        "level": 3,
+        "name": {
+          "local": "Nkana",
+          "en": "Nkana",
+          "slug": "nkana-zm102004023"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.787",
+      "lon": "28.148"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102004023021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mukuba",
+      "en": "Mukuba",
+      "slug": "mukuba"
+    },
+    "code": {
+      "id": "ZM102004023021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102004023",
+      "level": 3,
+      "name": {
+        "local": "Nkana",
+        "en": "Nkana",
+        "slug": "nkana-zm102004023"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102004",
+        "level": 2,
+        "name": {
+          "local": "Kitwe",
+          "en": "Kitwe",
+          "slug": "kitwe-zm102004"
+        }
+      },
+      {
+        "id": "ZM102004023",
+        "level": 3,
+        "name": {
+          "local": "Nkana",
+          "en": "Nkana",
+          "slug": "nkana-zm102004023"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.812",
+      "lon": "28.2"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102004023020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Parklands",
+      "en": "Parklands",
+      "slug": "parklands"
+    },
+    "code": {
+      "id": "ZM102004023020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102004023",
+      "level": 3,
+      "name": {
+        "local": "Nkana",
+        "en": "Nkana",
+        "slug": "nkana-zm102004023"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102004",
+        "level": 2,
+        "name": {
+          "local": "Kitwe",
+          "en": "Kitwe",
+          "slug": "kitwe-zm102004"
+        }
+      },
+      {
+        "id": "ZM102004023",
+        "level": 3,
+        "name": {
+          "local": "Nkana",
+          "en": "Nkana",
+          "slug": "nkana-zm102004023"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.809",
+      "lon": "28.22"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102004023022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Rokana",
+      "en": "Rokana",
+      "slug": "rokana"
+    },
+    "code": {
+      "id": "ZM102004023022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102004023",
+      "level": 3,
+      "name": {
+        "local": "Nkana",
+        "en": "Nkana",
+        "slug": "nkana-zm102004023"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102004",
+        "level": 2,
+        "name": {
+          "local": "Kitwe",
+          "en": "Kitwe",
+          "slug": "kitwe-zm102004"
+        }
+      },
+      {
+        "id": "ZM102004023",
+        "level": 3,
+        "name": {
+          "local": "Nkana",
+          "en": "Nkana",
+          "slug": "nkana-zm102004023"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.847",
+      "lon": "28.173"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

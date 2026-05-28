@@ -1,0 +1,56 @@
+{
+  "id": "ZM109008131",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Monze Central",
+    "en": "Monze Central",
+    "slug": "monze-central-zm109008131"
+  },
+  "code": {
+    "id": "ZM109008131",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM109008",
+    "level": 2,
+    "name": {
+      "local": "Monze",
+      "en": "Monze",
+      "slug": "monze-zm109008"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM109",
+      "level": 1,
+      "name": {
+        "local": "Southern",
+        "en": "Southern",
+        "slug": "southern-zm109"
+      }
+    },
+    {
+      "id": "ZM109008",
+      "level": 2,
+      "name": {
+        "local": "Monze",
+        "en": "Monze",
+        "slug": "monze-zm109008"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 12
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-16.356",
+    "lon": "27.402"
+  },
+  "metadata": {},
+  "source": {}
+}

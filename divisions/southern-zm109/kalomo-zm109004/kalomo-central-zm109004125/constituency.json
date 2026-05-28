@@ -1,0 +1,56 @@
+{
+  "id": "ZM109004125",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Kalomo Central",
+    "en": "Kalomo Central",
+    "slug": "kalomo-central-zm109004125"
+  },
+  "code": {
+    "id": "ZM109004125",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM109004",
+    "level": 2,
+    "name": {
+      "local": "Kalomo",
+      "en": "Kalomo",
+      "slug": "kalomo-zm109004"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM109",
+      "level": 1,
+      "name": {
+        "local": "Southern",
+        "en": "Southern",
+        "slug": "southern-zm109"
+      }
+    },
+    {
+      "id": "ZM109004",
+      "level": 2,
+      "name": {
+        "local": "Kalomo",
+        "en": "Kalomo",
+        "slug": "kalomo-zm109004"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 12
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-16.969",
+    "lon": "26.511"
+  },
+  "metadata": {},
+  "source": {}
+}

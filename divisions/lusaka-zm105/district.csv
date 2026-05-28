@@ -1,0 +1,8 @@
+id,name.local,name.en,name.slug,code.id,children_count.constituency,children_count.ward,geo.lat,geo.lon
+ZM105001,Chilanga,Chilanga,chilanga-zm105001,ZM105001,1,12,-15.451,28.088
+ZM105002,Chirundu,Chirundu,chirundu-zm105002,ZM105002,1,12,-16.104,28.642
+ZM105003,Chongwe,Chongwe,chongwe-zm105003,ZM105003,1,21,-15.39,28.62
+ZM105004,Kafue,Kafue,kafue-zm105004,ZM105004,1,18,-15.723,28.677
+ZM105005,Luangwa,Luangwa,luangwa-zm105005,ZM105005,1,17,-15.353,30.068
+ZM105006,Lusaka,Lusaka,lusaka-zm105006,ZM105006,7,38,-15.426,28.313
+ZM105007,Rufunsa,Rufunsa,rufunsa-zm105007,ZM105007,1,12,-15.164,29.465

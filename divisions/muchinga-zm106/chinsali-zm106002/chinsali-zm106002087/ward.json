@@ -1,0 +1,1073 @@
+[
+  {
+    "id": "ZM106002087017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chambeshi",
+      "en": "Chambeshi",
+      "slug": "chambeshi"
+    },
+    "code": {
+      "id": "ZM106002087017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106002087",
+      "level": 3,
+      "name": {
+        "local": "Chinsali",
+        "en": "Chinsali",
+        "slug": "chinsali-zm106002087"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106002",
+        "level": 2,
+        "name": {
+          "local": "Chinsali",
+          "en": "Chinsali",
+          "slug": "chinsali-zm106002"
+        }
+      },
+      {
+        "id": "ZM106002087",
+        "level": 3,
+        "name": {
+          "local": "Chinsali",
+          "en": "Chinsali",
+          "slug": "chinsali-zm106002087"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.359",
+      "lon": "31.999"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106002087004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chilinda",
+      "en": "Chilinda",
+      "slug": "chilinda"
+    },
+    "code": {
+      "id": "ZM106002087004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106002087",
+      "level": 3,
+      "name": {
+        "local": "Chinsali",
+        "en": "Chinsali",
+        "slug": "chinsali-zm106002087"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106002",
+        "level": 2,
+        "name": {
+          "local": "Chinsali",
+          "en": "Chinsali",
+          "slug": "chinsali-zm106002"
+        }
+      },
+      {
+        "id": "ZM106002087",
+        "level": 3,
+        "name": {
+          "local": "Chinsali",
+          "en": "Chinsali",
+          "slug": "chinsali-zm106002087"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.009",
+      "lon": "32.272"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106002087003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chilunda",
+      "en": "Chilunda",
+      "slug": "chilunda"
+    },
+    "code": {
+      "id": "ZM106002087003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106002087",
+      "level": 3,
+      "name": {
+        "local": "Chinsali",
+        "en": "Chinsali",
+        "slug": "chinsali-zm106002087"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106002",
+        "level": 2,
+        "name": {
+          "local": "Chinsali",
+          "en": "Chinsali",
+          "slug": "chinsali-zm106002"
+        }
+      },
+      {
+        "id": "ZM106002087",
+        "level": 3,
+        "name": {
+          "local": "Chinsali",
+          "en": "Chinsali",
+          "slug": "chinsali-zm106002087"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.962",
+      "lon": "32.412"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106002087016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chinsali",
+      "en": "Chinsali",
+      "slug": "chinsali"
+    },
+    "code": {
+      "id": "ZM106002087016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106002087",
+      "level": 3,
+      "name": {
+        "local": "Chinsali",
+        "en": "Chinsali",
+        "slug": "chinsali-zm106002087"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106002",
+        "level": 2,
+        "name": {
+          "local": "Chinsali",
+          "en": "Chinsali",
+          "slug": "chinsali-zm106002"
+        }
+      },
+      {
+        "id": "ZM106002087",
+        "level": 3,
+        "name": {
+          "local": "Chinsali",
+          "en": "Chinsali",
+          "slug": "chinsali-zm106002087"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.508",
+      "lon": "32.07"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106002087009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chipanga",
+      "en": "Chipanga",
+      "slug": "chipanga"
+    },
+    "code": {
+      "id": "ZM106002087009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106002087",
+      "level": 3,
+      "name": {
+        "local": "Chinsali",
+        "en": "Chinsali",
+        "slug": "chinsali-zm106002087"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106002",
+        "level": 2,
+        "name": {
+          "local": "Chinsali",
+          "en": "Chinsali",
+          "slug": "chinsali-zm106002"
+        }
+      },
+      {
+        "id": "ZM106002087",
+        "level": 3,
+        "name": {
+          "local": "Chinsali",
+          "en": "Chinsali",
+          "slug": "chinsali-zm106002087"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.417",
+      "lon": "32.219"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106002087002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chunga",
+      "en": "Chunga",
+      "slug": "chunga"
+    },
+    "code": {
+      "id": "ZM106002087002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106002087",
+      "level": 3,
+      "name": {
+        "local": "Chinsali",
+        "en": "Chinsali",
+        "slug": "chinsali-zm106002087"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106002",
+        "level": 2,
+        "name": {
+          "local": "Chinsali",
+          "en": "Chinsali",
+          "slug": "chinsali-zm106002"
+        }
+      },
+      {
+        "id": "ZM106002087",
+        "level": 3,
+        "name": {
+          "local": "Chinsali",
+          "en": "Chinsali",
+          "slug": "chinsali-zm106002087"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.84",
+      "lon": "32.401"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106002087015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ichinga",
+      "en": "Ichinga",
+      "slug": "ichinga"
+    },
+    "code": {
+      "id": "ZM106002087015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106002087",
+      "level": 3,
+      "name": {
+        "local": "Chinsali",
+        "en": "Chinsali",
+        "slug": "chinsali-zm106002087"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106002",
+        "level": 2,
+        "name": {
+          "local": "Chinsali",
+          "en": "Chinsali",
+          "slug": "chinsali-zm106002"
+        }
+      },
+      {
+        "id": "ZM106002087",
+        "level": 3,
+        "name": {
+          "local": "Chinsali",
+          "en": "Chinsali",
+          "slug": "chinsali-zm106002087"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.496",
+      "lon": "31.873"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106002087001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Itapa",
+      "en": "Itapa",
+      "slug": "itapa"
+    },
+    "code": {
+      "id": "ZM106002087001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106002087",
+      "level": 3,
+      "name": {
+        "local": "Chinsali",
+        "en": "Chinsali",
+        "slug": "chinsali-zm106002087"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106002",
+        "level": 2,
+        "name": {
+          "local": "Chinsali",
+          "en": "Chinsali",
+          "slug": "chinsali-zm106002"
+        }
+      },
+      {
+        "id": "ZM106002087",
+        "level": 3,
+        "name": {
+          "local": "Chinsali",
+          "en": "Chinsali",
+          "slug": "chinsali-zm106002087"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.943",
+      "lon": "32.186"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106002087012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ituntwe",
+      "en": "Ituntwe",
+      "slug": "ituntwe"
+    },
+    "code": {
+      "id": "ZM106002087012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106002087",
+      "level": 3,
+      "name": {
+        "local": "Chinsali",
+        "en": "Chinsali",
+        "slug": "chinsali-zm106002087"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106002",
+        "level": 2,
+        "name": {
+          "local": "Chinsali",
+          "en": "Chinsali",
+          "slug": "chinsali-zm106002"
+        }
+      },
+      {
+        "id": "ZM106002087",
+        "level": 3,
+        "name": {
+          "local": "Chinsali",
+          "en": "Chinsali",
+          "slug": "chinsali-zm106002087"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.713",
+      "lon": "32.138"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106002087007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kaunga",
+      "en": "Kaunga",
+      "slug": "kaunga"
+    },
+    "code": {
+      "id": "ZM106002087007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106002087",
+      "level": 3,
+      "name": {
+        "local": "Chinsali",
+        "en": "Chinsali",
+        "slug": "chinsali-zm106002087"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106002",
+        "level": 2,
+        "name": {
+          "local": "Chinsali",
+          "en": "Chinsali",
+          "slug": "chinsali-zm106002"
+        }
+      },
+      {
+        "id": "ZM106002087",
+        "level": 3,
+        "name": {
+          "local": "Chinsali",
+          "en": "Chinsali",
+          "slug": "chinsali-zm106002087"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.266",
+      "lon": "32.239"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106002087010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lubu",
+      "en": "Lubu",
+      "slug": "lubu"
+    },
+    "code": {
+      "id": "ZM106002087010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106002087",
+      "level": 3,
+      "name": {
+        "local": "Chinsali",
+        "en": "Chinsali",
+        "slug": "chinsali-zm106002087"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106002",
+        "level": 2,
+        "name": {
+          "local": "Chinsali",
+          "en": "Chinsali",
+          "slug": "chinsali-zm106002"
+        }
+      },
+      {
+        "id": "ZM106002087",
+        "level": 3,
+        "name": {
+          "local": "Chinsali",
+          "en": "Chinsali",
+          "slug": "chinsali-zm106002087"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.531",
+      "lon": "32.227"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106002087014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lubwa",
+      "en": "Lubwa",
+      "slug": "lubwa"
+    },
+    "code": {
+      "id": "ZM106002087014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106002087",
+      "level": 3,
+      "name": {
+        "local": "Chinsali",
+        "en": "Chinsali",
+        "slug": "chinsali-zm106002087"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106002",
+        "level": 2,
+        "name": {
+          "local": "Chinsali",
+          "en": "Chinsali",
+          "slug": "chinsali-zm106002"
+        }
+      },
+      {
+        "id": "ZM106002087",
+        "level": 3,
+        "name": {
+          "local": "Chinsali",
+          "en": "Chinsali",
+          "slug": "chinsali-zm106002087"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.63",
+      "lon": "31.893"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106002087008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Malalo",
+      "en": "Malalo",
+      "slug": "malalo"
+    },
+    "code": {
+      "id": "ZM106002087008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106002087",
+      "level": 3,
+      "name": {
+        "local": "Chinsali",
+        "en": "Chinsali",
+        "slug": "chinsali-zm106002087"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106002",
+        "level": 2,
+        "name": {
+          "local": "Chinsali",
+          "en": "Chinsali",
+          "slug": "chinsali-zm106002"
+        }
+      },
+      {
+        "id": "ZM106002087",
+        "level": 3,
+        "name": {
+          "local": "Chinsali",
+          "en": "Chinsali",
+          "slug": "chinsali-zm106002087"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.306",
+      "lon": "32.434"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106002087005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mikunku",
+      "en": "Mikunku",
+      "slug": "mikunku"
+    },
+    "code": {
+      "id": "ZM106002087005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106002087",
+      "level": 3,
+      "name": {
+        "local": "Chinsali",
+        "en": "Chinsali",
+        "slug": "chinsali-zm106002087"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106002",
+        "level": 2,
+        "name": {
+          "local": "Chinsali",
+          "en": "Chinsali",
+          "slug": "chinsali-zm106002"
+        }
+      },
+      {
+        "id": "ZM106002087",
+        "level": 3,
+        "name": {
+          "local": "Chinsali",
+          "en": "Chinsali",
+          "slug": "chinsali-zm106002087"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.111",
+      "lon": "32.301"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106002087006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Milemba",
+      "en": "Milemba",
+      "slug": "milemba"
+    },
+    "code": {
+      "id": "ZM106002087006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106002087",
+      "level": 3,
+      "name": {
+        "local": "Chinsali",
+        "en": "Chinsali",
+        "slug": "chinsali-zm106002087"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106002",
+        "level": 2,
+        "name": {
+          "local": "Chinsali",
+          "en": "Chinsali",
+          "slug": "chinsali-zm106002"
+        }
+      },
+      {
+        "id": "ZM106002087",
+        "level": 3,
+        "name": {
+          "local": "Chinsali",
+          "en": "Chinsali",
+          "slug": "chinsali-zm106002087"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.174",
+      "lon": "32.334"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106002087011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Munwakubili",
+      "en": "Munwakubili",
+      "slug": "munwakubili"
+    },
+    "code": {
+      "id": "ZM106002087011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106002087",
+      "level": 3,
+      "name": {
+        "local": "Chinsali",
+        "en": "Chinsali",
+        "slug": "chinsali-zm106002087"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106002",
+        "level": 2,
+        "name": {
+          "local": "Chinsali",
+          "en": "Chinsali",
+          "slug": "chinsali-zm106002"
+        }
+      },
+      {
+        "id": "ZM106002087",
+        "level": 3,
+        "name": {
+          "local": "Chinsali",
+          "en": "Chinsali",
+          "slug": "chinsali-zm106002087"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.631",
+      "lon": "32.231"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106002087013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nkakula",
+      "en": "Nkakula",
+      "slug": "nkakula"
+    },
+    "code": {
+      "id": "ZM106002087013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106002087",
+      "level": 3,
+      "name": {
+        "local": "Chinsali",
+        "en": "Chinsali",
+        "slug": "chinsali-zm106002087"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106002",
+        "level": 2,
+        "name": {
+          "local": "Chinsali",
+          "en": "Chinsali",
+          "slug": "chinsali-zm106002"
+        }
+      },
+      {
+        "id": "ZM106002087",
+        "level": 3,
+        "name": {
+          "local": "Chinsali",
+          "en": "Chinsali",
+          "slug": "chinsali-zm106002087"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.667",
+      "lon": "31.982"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

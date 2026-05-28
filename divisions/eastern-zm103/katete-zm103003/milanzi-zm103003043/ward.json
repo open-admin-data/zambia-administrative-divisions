@@ -1,0 +1,758 @@
+[
+  {
+    "id": "ZM103003043019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chindwale",
+      "en": "Chindwale",
+      "slug": "chindwale"
+    },
+    "code": {
+      "id": "ZM103003043019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103003043",
+      "level": 3,
+      "name": {
+        "local": "Milanzi",
+        "en": "Milanzi",
+        "slug": "milanzi-zm103003043"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103003",
+        "level": 2,
+        "name": {
+          "local": "Katete",
+          "en": "Katete",
+          "slug": "katete-zm103003"
+        }
+      },
+      {
+        "id": "ZM103003043",
+        "level": 3,
+        "name": {
+          "local": "Milanzi",
+          "en": "Milanzi",
+          "slug": "milanzi-zm103003043"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.317",
+      "lon": "32.024"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103003043022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Dole",
+      "en": "Dole",
+      "slug": "dole"
+    },
+    "code": {
+      "id": "ZM103003043022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103003043",
+      "level": 3,
+      "name": {
+        "local": "Milanzi",
+        "en": "Milanzi",
+        "slug": "milanzi-zm103003043"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103003",
+        "level": 2,
+        "name": {
+          "local": "Katete",
+          "en": "Katete",
+          "slug": "katete-zm103003"
+        }
+      },
+      {
+        "id": "ZM103003043",
+        "level": 3,
+        "name": {
+          "local": "Milanzi",
+          "en": "Milanzi",
+          "slug": "milanzi-zm103003043"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.172",
+      "lon": "32.05"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103003043016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kafumbwe",
+      "en": "Kafumbwe",
+      "slug": "kafumbwe"
+    },
+    "code": {
+      "id": "ZM103003043016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103003043",
+      "level": 3,
+      "name": {
+        "local": "Milanzi",
+        "en": "Milanzi",
+        "slug": "milanzi-zm103003043"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103003",
+        "level": 2,
+        "name": {
+          "local": "Katete",
+          "en": "Katete",
+          "slug": "katete-zm103003"
+        }
+      },
+      {
+        "id": "ZM103003043",
+        "level": 3,
+        "name": {
+          "local": "Milanzi",
+          "en": "Milanzi",
+          "slug": "milanzi-zm103003043"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.268",
+      "lon": "32.267"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103003043012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kamphambe",
+      "en": "Kamphambe",
+      "slug": "kamphambe"
+    },
+    "code": {
+      "id": "ZM103003043012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103003043",
+      "level": 3,
+      "name": {
+        "local": "Milanzi",
+        "en": "Milanzi",
+        "slug": "milanzi-zm103003043"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103003",
+        "level": 2,
+        "name": {
+          "local": "Katete",
+          "en": "Katete",
+          "slug": "katete-zm103003"
+        }
+      },
+      {
+        "id": "ZM103003043",
+        "level": 3,
+        "name": {
+          "local": "Milanzi",
+          "en": "Milanzi",
+          "slug": "milanzi-zm103003043"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.069",
+      "lon": "32.164"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103003043020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kapangulula",
+      "en": "Kapangulula",
+      "slug": "kapangulula"
+    },
+    "code": {
+      "id": "ZM103003043020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103003043",
+      "level": 3,
+      "name": {
+        "local": "Milanzi",
+        "en": "Milanzi",
+        "slug": "milanzi-zm103003043"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103003",
+        "level": 2,
+        "name": {
+          "local": "Katete",
+          "en": "Katete",
+          "slug": "katete-zm103003"
+        }
+      },
+      {
+        "id": "ZM103003043",
+        "level": 3,
+        "name": {
+          "local": "Milanzi",
+          "en": "Milanzi",
+          "slug": "milanzi-zm103003043"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.264",
+      "lon": "32.101"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103003043018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kapoche",
+      "en": "Kapoche",
+      "slug": "kapoche"
+    },
+    "code": {
+      "id": "ZM103003043018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103003043",
+      "level": 3,
+      "name": {
+        "local": "Milanzi",
+        "en": "Milanzi",
+        "slug": "milanzi-zm103003043"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103003",
+        "level": 2,
+        "name": {
+          "local": "Katete",
+          "en": "Katete",
+          "slug": "katete-zm103003"
+        }
+      },
+      {
+        "id": "ZM103003043",
+        "level": 3,
+        "name": {
+          "local": "Milanzi",
+          "en": "Milanzi",
+          "slug": "milanzi-zm103003043"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.344",
+      "lon": "32.089"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103003043021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kasambandola",
+      "en": "Kasambandola",
+      "slug": "kasambandola"
+    },
+    "code": {
+      "id": "ZM103003043021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103003043",
+      "level": 3,
+      "name": {
+        "local": "Milanzi",
+        "en": "Milanzi",
+        "slug": "milanzi-zm103003043"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103003",
+        "level": 2,
+        "name": {
+          "local": "Katete",
+          "en": "Katete",
+          "slug": "katete-zm103003"
+        }
+      },
+      {
+        "id": "ZM103003043",
+        "level": 3,
+        "name": {
+          "local": "Milanzi",
+          "en": "Milanzi",
+          "slug": "milanzi-zm103003043"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.211",
+      "lon": "32.125"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103003043013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Katiula",
+      "en": "Katiula",
+      "slug": "katiula"
+    },
+    "code": {
+      "id": "ZM103003043013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103003043",
+      "level": 3,
+      "name": {
+        "local": "Milanzi",
+        "en": "Milanzi",
+        "slug": "milanzi-zm103003043"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103003",
+        "level": 2,
+        "name": {
+          "local": "Katete",
+          "en": "Katete",
+          "slug": "katete-zm103003"
+        }
+      },
+      {
+        "id": "ZM103003043",
+        "level": 3,
+        "name": {
+          "local": "Milanzi",
+          "en": "Milanzi",
+          "slug": "milanzi-zm103003043"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.112",
+      "lon": "32.242"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103003043011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kazakaluba",
+      "en": "Kazakaluba",
+      "slug": "kazakaluba"
+    },
+    "code": {
+      "id": "ZM103003043011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103003043",
+      "level": 3,
+      "name": {
+        "local": "Milanzi",
+        "en": "Milanzi",
+        "slug": "milanzi-zm103003043"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103003",
+        "level": 2,
+        "name": {
+          "local": "Katete",
+          "en": "Katete",
+          "slug": "katete-zm103003"
+        }
+      },
+      {
+        "id": "ZM103003043",
+        "level": 3,
+        "name": {
+          "local": "Milanzi",
+          "en": "Milanzi",
+          "slug": "milanzi-zm103003043"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.971",
+      "lon": "32.228"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103003043014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kazala",
+      "en": "Kazala",
+      "slug": "kazala"
+    },
+    "code": {
+      "id": "ZM103003043014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103003043",
+      "level": 3,
+      "name": {
+        "local": "Milanzi",
+        "en": "Milanzi",
+        "slug": "milanzi-zm103003043"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103003",
+        "level": 2,
+        "name": {
+          "local": "Katete",
+          "en": "Katete",
+          "slug": "katete-zm103003"
+        }
+      },
+      {
+        "id": "ZM103003043",
+        "level": 3,
+        "name": {
+          "local": "Milanzi",
+          "en": "Milanzi",
+          "slug": "milanzi-zm103003043"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.166",
+      "lon": "32.199"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103003043017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Milanzi",
+      "en": "Milanzi",
+      "slug": "milanzi"
+    },
+    "code": {
+      "id": "ZM103003043017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103003043",
+      "level": 3,
+      "name": {
+        "local": "Milanzi",
+        "en": "Milanzi",
+        "slug": "milanzi-zm103003043"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103003",
+        "level": 2,
+        "name": {
+          "local": "Katete",
+          "en": "Katete",
+          "slug": "katete-zm103003"
+        }
+      },
+      {
+        "id": "ZM103003043",
+        "level": 3,
+        "name": {
+          "local": "Milanzi",
+          "en": "Milanzi",
+          "slug": "milanzi-zm103003043"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.277",
+      "lon": "32.163"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103003043015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Yowoyani",
+      "en": "Yowoyani",
+      "slug": "yowoyani"
+    },
+    "code": {
+      "id": "ZM103003043015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103003043",
+      "level": 3,
+      "name": {
+        "local": "Milanzi",
+        "en": "Milanzi",
+        "slug": "milanzi-zm103003043"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103003",
+        "level": 2,
+        "name": {
+          "local": "Katete",
+          "en": "Katete",
+          "slug": "katete-zm103003"
+        }
+      },
+      {
+        "id": "ZM103003043",
+        "level": 3,
+        "name": {
+          "local": "Milanzi",
+          "en": "Milanzi",
+          "slug": "milanzi-zm103003043"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.244",
+      "lon": "32.204"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

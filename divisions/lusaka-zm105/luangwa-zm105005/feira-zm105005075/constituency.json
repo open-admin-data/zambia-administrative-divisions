@@ -1,0 +1,56 @@
+{
+  "id": "ZM105005075",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Feira",
+    "en": "Feira",
+    "slug": "feira-zm105005075"
+  },
+  "code": {
+    "id": "ZM105005075",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM105005",
+    "level": 2,
+    "name": {
+      "local": "Luangwa",
+      "en": "Luangwa",
+      "slug": "luangwa-zm105005"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM105",
+      "level": 1,
+      "name": {
+        "local": "Lusaka",
+        "en": "Lusaka",
+        "slug": "lusaka-zm105"
+      }
+    },
+    {
+      "id": "ZM105005",
+      "level": 2,
+      "name": {
+        "local": "Luangwa",
+        "en": "Luangwa",
+        "slug": "luangwa-zm105005"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 17
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-15.353",
+    "lon": "30.068"
+  },
+  "metadata": {},
+  "source": {}
+}

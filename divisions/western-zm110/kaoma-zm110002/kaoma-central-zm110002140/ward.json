@@ -1,0 +1,569 @@
+[
+  {
+    "id": "ZM110002140002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kalumwange",
+      "en": "Kalumwange",
+      "slug": "kalumwange"
+    },
+    "code": {
+      "id": "ZM110002140002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110002140",
+      "level": 3,
+      "name": {
+        "local": "Kaoma Central",
+        "en": "Kaoma Central",
+        "slug": "kaoma-central-zm110002140"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110002",
+        "level": 2,
+        "name": {
+          "local": "Kaoma",
+          "en": "Kaoma",
+          "slug": "kaoma-zm110002"
+        }
+      },
+      {
+        "id": "ZM110002140",
+        "level": 3,
+        "name": {
+          "local": "Kaoma Central",
+          "en": "Kaoma Central",
+          "slug": "kaoma-central-zm110002140"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.31",
+      "lon": "25.008"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110002140007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kashamu",
+      "en": "Kashamu",
+      "slug": "kashamu"
+    },
+    "code": {
+      "id": "ZM110002140007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110002140",
+      "level": 3,
+      "name": {
+        "local": "Kaoma Central",
+        "en": "Kaoma Central",
+        "slug": "kaoma-central-zm110002140"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110002",
+        "level": 2,
+        "name": {
+          "local": "Kaoma",
+          "en": "Kaoma",
+          "slug": "kaoma-zm110002"
+        }
+      },
+      {
+        "id": "ZM110002140",
+        "level": 3,
+        "name": {
+          "local": "Kaoma Central",
+          "en": "Kaoma Central",
+          "slug": "kaoma-central-zm110002140"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.891",
+      "lon": "24.796"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110002140005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Longe",
+      "en": "Longe",
+      "slug": "longe"
+    },
+    "code": {
+      "id": "ZM110002140005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110002140",
+      "level": 3,
+      "name": {
+        "local": "Kaoma Central",
+        "en": "Kaoma Central",
+        "slug": "kaoma-central-zm110002140"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110002",
+        "level": 2,
+        "name": {
+          "local": "Kaoma",
+          "en": "Kaoma",
+          "slug": "kaoma-zm110002"
+        }
+      },
+      {
+        "id": "ZM110002140",
+        "level": 3,
+        "name": {
+          "local": "Kaoma Central",
+          "en": "Kaoma Central",
+          "slug": "kaoma-central-zm110002140"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.808",
+      "lon": "24.879"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110002140001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lunyati",
+      "en": "Lunyati",
+      "slug": "lunyati"
+    },
+    "code": {
+      "id": "ZM110002140001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110002140",
+      "level": 3,
+      "name": {
+        "local": "Kaoma Central",
+        "en": "Kaoma Central",
+        "slug": "kaoma-central-zm110002140"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110002",
+        "level": 2,
+        "name": {
+          "local": "Kaoma",
+          "en": "Kaoma",
+          "slug": "kaoma-zm110002"
+        }
+      },
+      {
+        "id": "ZM110002140",
+        "level": 3,
+        "name": {
+          "local": "Kaoma Central",
+          "en": "Kaoma Central",
+          "slug": "kaoma-central-zm110002140"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.23",
+      "lon": "24.792"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110002140006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mulamatila",
+      "en": "Mulamatila",
+      "slug": "mulamatila"
+    },
+    "code": {
+      "id": "ZM110002140006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110002140",
+      "level": 3,
+      "name": {
+        "local": "Kaoma Central",
+        "en": "Kaoma Central",
+        "slug": "kaoma-central-zm110002140"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110002",
+        "level": 2,
+        "name": {
+          "local": "Kaoma",
+          "en": "Kaoma",
+          "slug": "kaoma-zm110002"
+        }
+      },
+      {
+        "id": "ZM110002140",
+        "level": 3,
+        "name": {
+          "local": "Kaoma Central",
+          "en": "Kaoma Central",
+          "slug": "kaoma-central-zm110002140"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.813",
+      "lon": "24.827"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110002140008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Naliele",
+      "en": "Naliele",
+      "slug": "naliele"
+    },
+    "code": {
+      "id": "ZM110002140008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110002140",
+      "level": 3,
+      "name": {
+        "local": "Kaoma Central",
+        "en": "Kaoma Central",
+        "slug": "kaoma-central-zm110002140"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110002",
+        "level": 2,
+        "name": {
+          "local": "Kaoma",
+          "en": "Kaoma",
+          "slug": "kaoma-zm110002"
+        }
+      },
+      {
+        "id": "ZM110002140",
+        "level": 3,
+        "name": {
+          "local": "Kaoma Central",
+          "en": "Kaoma Central",
+          "slug": "kaoma-central-zm110002140"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.835",
+      "lon": "24.751"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110002140004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Namaloba",
+      "en": "Namaloba",
+      "slug": "namaloba"
+    },
+    "code": {
+      "id": "ZM110002140004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110002140",
+      "level": 3,
+      "name": {
+        "local": "Kaoma Central",
+        "en": "Kaoma Central",
+        "slug": "kaoma-central-zm110002140"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110002",
+        "level": 2,
+        "name": {
+          "local": "Kaoma",
+          "en": "Kaoma",
+          "slug": "kaoma-zm110002"
+        }
+      },
+      {
+        "id": "ZM110002140",
+        "level": 3,
+        "name": {
+          "local": "Kaoma Central",
+          "en": "Kaoma Central",
+          "slug": "kaoma-central-zm110002140"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.661",
+      "lon": "24.852"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110002140009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Shilombo",
+      "en": "Shilombo",
+      "slug": "shilombo"
+    },
+    "code": {
+      "id": "ZM110002140009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110002140",
+      "level": 3,
+      "name": {
+        "local": "Kaoma Central",
+        "en": "Kaoma Central",
+        "slug": "kaoma-central-zm110002140"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110002",
+        "level": 2,
+        "name": {
+          "local": "Kaoma",
+          "en": "Kaoma",
+          "slug": "kaoma-zm110002"
+        }
+      },
+      {
+        "id": "ZM110002140",
+        "level": 3,
+        "name": {
+          "local": "Kaoma Central",
+          "en": "Kaoma Central",
+          "slug": "kaoma-central-zm110002140"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.754",
+      "lon": "24.739"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110002140003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Shitwa",
+      "en": "Shitwa",
+      "slug": "shitwa"
+    },
+    "code": {
+      "id": "ZM110002140003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110002140",
+      "level": 3,
+      "name": {
+        "local": "Kaoma Central",
+        "en": "Kaoma Central",
+        "slug": "kaoma-central-zm110002140"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110002",
+        "level": 2,
+        "name": {
+          "local": "Kaoma",
+          "en": "Kaoma",
+          "slug": "kaoma-zm110002"
+        }
+      },
+      {
+        "id": "ZM110002140",
+        "level": 3,
+        "name": {
+          "local": "Kaoma Central",
+          "en": "Kaoma Central",
+          "slug": "kaoma-central-zm110002140"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.536",
+      "lon": "24.874"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

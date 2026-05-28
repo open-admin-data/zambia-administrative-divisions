@@ -1,0 +1,58 @@
+[
+  {
+    "id": "ZM102006027",
+    "level": 3,
+    "level_name": {
+      "local": "Constituency",
+      "en": "Constituency"
+    },
+    "name": {
+      "local": "Lufwanyama",
+      "en": "Lufwanyama",
+      "slug": "lufwanyama-zm102006027"
+    },
+    "code": {
+      "id": "ZM102006027",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102006",
+      "level": 2,
+      "name": {
+        "local": "Lufwanyama",
+        "en": "Lufwanyama",
+        "slug": "lufwanyama-zm102006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102006",
+        "level": 2,
+        "name": {
+          "local": "Lufwanyama",
+          "en": "Lufwanyama",
+          "slug": "lufwanyama-zm102006"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 20
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.951",
+      "lon": "27.572"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

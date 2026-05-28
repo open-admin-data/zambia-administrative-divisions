@@ -1,0 +1,770 @@
+[
+  {
+    "id": "ZM110001",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kalabo",
+      "en": "Kalabo",
+      "slug": "kalabo-zm110001"
+    },
+    "code": {
+      "id": "ZM110001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110",
+      "level": 1,
+      "name": {
+        "local": "Western",
+        "en": "Western",
+        "slug": "western-zm110"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 2,
+      "ward": 24
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.856",
+      "lon": "22.786"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110002",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kaoma",
+      "en": "Kaoma",
+      "slug": "kaoma-zm110002"
+    },
+    "code": {
+      "id": "ZM110002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110",
+      "level": 1,
+      "name": {
+        "local": "Western",
+        "en": "Western",
+        "slug": "western-zm110"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 2,
+      "ward": 18
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.518",
+      "lon": "24.621"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110003",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Limulunga",
+      "en": "Limulunga",
+      "slug": "limulunga-zm110003"
+    },
+    "code": {
+      "id": "ZM110003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110",
+      "level": 1,
+      "name": {
+        "local": "Western",
+        "en": "Western",
+        "slug": "western-zm110"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 13
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.96",
+      "lon": "23.389"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110004",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Luampa",
+      "en": "Luampa",
+      "slug": "luampa-zm110004"
+    },
+    "code": {
+      "id": "ZM110004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110",
+      "level": 1,
+      "name": {
+        "local": "Western",
+        "en": "Western",
+        "slug": "western-zm110"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.433",
+      "lon": "24.846"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110005",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lukulu",
+      "en": "Lukulu",
+      "slug": "lukulu-zm110005"
+    },
+    "code": {
+      "id": "ZM110005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110",
+      "level": 1,
+      "name": {
+        "local": "Western",
+        "en": "Western",
+        "slug": "western-zm110"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 17
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.375",
+      "lon": "23.847"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110006",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mitete",
+      "en": "Mitete",
+      "slug": "mitete-zm110006"
+    },
+    "code": {
+      "id": "ZM110006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110",
+      "level": 1,
+      "name": {
+        "local": "Western",
+        "en": "Western",
+        "slug": "western-zm110"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 13
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.284",
+      "lon": "22.938"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110007",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mongu",
+      "en": "Mongu",
+      "slug": "mongu-zm110007"
+    },
+    "code": {
+      "id": "ZM110007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110",
+      "level": 1,
+      "name": {
+        "local": "Western",
+        "en": "Western",
+        "slug": "western-zm110"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 2,
+      "ward": 27
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.443",
+      "lon": "23.718"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110008",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mulobezi",
+      "en": "Mulobezi",
+      "slug": "mulobezi-zm110008"
+    },
+    "code": {
+      "id": "ZM110008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110",
+      "level": 1,
+      "name": {
+        "local": "Western",
+        "en": "Western",
+        "slug": "western-zm110"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.28",
+      "lon": "24.727"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110009",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mwandi",
+      "en": "Mwandi",
+      "slug": "mwandi-zm110009"
+    },
+    "code": {
+      "id": "ZM110009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110",
+      "level": 1,
+      "name": {
+        "local": "Western",
+        "en": "Western",
+        "slug": "western-zm110"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.112",
+      "lon": "24.684"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110010",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nalolo",
+      "en": "Nalolo",
+      "slug": "nalolo-zm110010"
+    },
+    "code": {
+      "id": "ZM110010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110",
+      "level": 1,
+      "name": {
+        "local": "Western",
+        "en": "Western",
+        "slug": "western-zm110"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.831",
+      "lon": "22.879"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110011",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nkeyema",
+      "en": "Nkeyema",
+      "slug": "nkeyema-zm110011"
+    },
+    "code": {
+      "id": "ZM110011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110",
+      "level": 1,
+      "name": {
+        "local": "Western",
+        "en": "Western",
+        "slug": "western-zm110"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.861",
+      "lon": "25.162"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110012",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Senanga",
+      "en": "Senanga",
+      "slug": "senanga-zm110012"
+    },
+    "code": {
+      "id": "ZM110012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110",
+      "level": 1,
+      "name": {
+        "local": "Western",
+        "en": "Western",
+        "slug": "western-zm110"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 14
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.023",
+      "lon": "23.693"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110013",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sesheke",
+      "en": "Sesheke",
+      "slug": "sesheke-zm110013"
+    },
+    "code": {
+      "id": "ZM110013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110",
+      "level": 1,
+      "name": {
+        "local": "Western",
+        "en": "Western",
+        "slug": "western-zm110"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.931",
+      "lon": "23.864"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110014",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shangombo",
+      "en": "Shangombo",
+      "slug": "shangombo-zm110014"
+    },
+    "code": {
+      "id": "ZM110014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110",
+      "level": 1,
+      "name": {
+        "local": "Western",
+        "en": "Western",
+        "slug": "western-zm110"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.495",
+      "lon": "22.485"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110015",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sikongo",
+      "en": "Sikongo",
+      "slug": "sikongo-zm110015"
+    },
+    "code": {
+      "id": "ZM110015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110",
+      "level": 1,
+      "name": {
+        "local": "Western",
+        "en": "Western",
+        "slug": "western-zm110"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 14
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.323",
+      "lon": "22.247"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110016",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sioma",
+      "en": "Sioma",
+      "slug": "sioma-zm110016"
+    },
+    "code": {
+      "id": "ZM110016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110",
+      "level": 1,
+      "name": {
+        "local": "Western",
+        "en": "Western",
+        "slug": "western-zm110"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.757",
+      "lon": "23.145"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

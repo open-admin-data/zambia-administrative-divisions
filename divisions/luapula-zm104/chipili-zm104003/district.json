@@ -1,0 +1,48 @@
+{
+  "id": "ZM104003",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Chipili",
+    "en": "Chipili",
+    "slug": "chipili-zm104003"
+  },
+  "code": {
+    "id": "ZM104003",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM104",
+    "level": 1,
+    "name": {
+      "local": "Luapula",
+      "en": "Luapula",
+      "slug": "luapula-zm104"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM104",
+      "level": 1,
+      "name": {
+        "local": "Luapula",
+        "en": "Luapula",
+        "slug": "luapula-zm104"
+      }
+    }
+  ],
+  "children_count": {
+    "constituency": 1,
+    "ward": 12
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-10.48",
+    "lon": "29.14"
+  },
+  "metadata": {},
+  "source": {}
+}

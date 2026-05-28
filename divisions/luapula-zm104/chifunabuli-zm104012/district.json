@@ -1,0 +1,48 @@
+{
+  "id": "ZM104012",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Chifunabuli",
+    "en": "Chifunabuli",
+    "slug": "chifunabuli-zm104012"
+  },
+  "code": {
+    "id": "ZM104012",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM104",
+    "level": 1,
+    "name": {
+      "local": "Luapula",
+      "en": "Luapula",
+      "slug": "luapula-zm104"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM104",
+      "level": 1,
+      "name": {
+        "local": "Luapula",
+        "en": "Luapula",
+        "slug": "luapula-zm104"
+      }
+    }
+  ],
+  "children_count": {
+    "constituency": 1,
+    "ward": 13
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-11.09",
+    "lon": "29.657"
+  },
+  "metadata": {},
+  "source": {}
+}

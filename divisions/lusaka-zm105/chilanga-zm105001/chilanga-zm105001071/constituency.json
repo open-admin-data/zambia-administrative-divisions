@@ -1,0 +1,56 @@
+{
+  "id": "ZM105001071",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Chilanga",
+    "en": "Chilanga",
+    "slug": "chilanga-zm105001071"
+  },
+  "code": {
+    "id": "ZM105001071",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM105001",
+    "level": 2,
+    "name": {
+      "local": "Chilanga",
+      "en": "Chilanga",
+      "slug": "chilanga-zm105001"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM105",
+      "level": 1,
+      "name": {
+        "local": "Lusaka",
+        "en": "Lusaka",
+        "slug": "lusaka-zm105"
+      }
+    },
+    {
+      "id": "ZM105001",
+      "level": 2,
+      "name": {
+        "local": "Chilanga",
+        "en": "Chilanga",
+        "slug": "chilanga-zm105001"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 12
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-15.451",
+    "lon": "28.088"
+  },
+  "metadata": {},
+  "source": {}
+}

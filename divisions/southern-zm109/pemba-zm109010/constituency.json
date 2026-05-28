@@ -1,0 +1,58 @@
+[
+  {
+    "id": "ZM109010134",
+    "level": 3,
+    "level_name": {
+      "local": "Constituency",
+      "en": "Constituency"
+    },
+    "name": {
+      "local": "Pemba",
+      "en": "Pemba",
+      "slug": "pemba-zm109010134"
+    },
+    "code": {
+      "id": "ZM109010134",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109010",
+      "level": 2,
+      "name": {
+        "local": "Pemba",
+        "en": "Pemba",
+        "slug": "pemba-zm109010"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109010",
+        "level": 2,
+        "name": {
+          "local": "Pemba",
+          "en": "Pemba",
+          "slug": "pemba-zm109010"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.756",
+      "lon": "27.403"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

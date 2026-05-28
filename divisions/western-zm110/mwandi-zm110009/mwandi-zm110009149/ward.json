@@ -1,0 +1,758 @@
+[
+  {
+    "id": "ZM110009149006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Adonsi",
+      "en": "Adonsi",
+      "slug": "adonsi"
+    },
+    "code": {
+      "id": "ZM110009149006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110009149",
+      "level": 3,
+      "name": {
+        "local": "Mwandi",
+        "en": "Mwandi",
+        "slug": "mwandi-zm110009149"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110009",
+        "level": 2,
+        "name": {
+          "local": "Mwandi",
+          "en": "Mwandi",
+          "slug": "mwandi-zm110009"
+        }
+      },
+      {
+        "id": "ZM110009149",
+        "level": 3,
+        "name": {
+          "local": "Mwandi",
+          "en": "Mwandi",
+          "slug": "mwandi-zm110009149"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.169",
+      "lon": "25.012"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110009149001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chisu",
+      "en": "Chisu",
+      "slug": "chisu"
+    },
+    "code": {
+      "id": "ZM110009149001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110009149",
+      "level": 3,
+      "name": {
+        "local": "Mwandi",
+        "en": "Mwandi",
+        "slug": "mwandi-zm110009149"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110009",
+        "level": 2,
+        "name": {
+          "local": "Mwandi",
+          "en": "Mwandi",
+          "slug": "mwandi-zm110009"
+        }
+      },
+      {
+        "id": "ZM110009149",
+        "level": 3,
+        "name": {
+          "local": "Mwandi",
+          "en": "Mwandi",
+          "slug": "mwandi-zm110009149"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.075",
+      "lon": "24.404"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110009149003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kalundu",
+      "en": "Kalundu",
+      "slug": "kalundu"
+    },
+    "code": {
+      "id": "ZM110009149003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110009149",
+      "level": 3,
+      "name": {
+        "local": "Mwandi",
+        "en": "Mwandi",
+        "slug": "mwandi-zm110009149"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110009",
+        "level": 2,
+        "name": {
+          "local": "Mwandi",
+          "en": "Mwandi",
+          "slug": "mwandi-zm110009"
+        }
+      },
+      {
+        "id": "ZM110009149",
+        "level": 3,
+        "name": {
+          "local": "Mwandi",
+          "en": "Mwandi",
+          "slug": "mwandi-zm110009149"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.815",
+      "lon": "24.479"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110009149012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Loanja",
+      "en": "Loanja",
+      "slug": "loanja"
+    },
+    "code": {
+      "id": "ZM110009149012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110009149",
+      "level": 3,
+      "name": {
+        "local": "Mwandi",
+        "en": "Mwandi",
+        "slug": "mwandi-zm110009149"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110009",
+        "level": 2,
+        "name": {
+          "local": "Mwandi",
+          "en": "Mwandi",
+          "slug": "mwandi-zm110009"
+        }
+      },
+      {
+        "id": "ZM110009149",
+        "level": 3,
+        "name": {
+          "local": "Mwandi",
+          "en": "Mwandi",
+          "slug": "mwandi-zm110009149"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.233",
+      "lon": "24.658"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110009149007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lutaba",
+      "en": "Lutaba",
+      "slug": "lutaba"
+    },
+    "code": {
+      "id": "ZM110009149007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110009149",
+      "level": 3,
+      "name": {
+        "local": "Mwandi",
+        "en": "Mwandi",
+        "slug": "mwandi-zm110009149"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110009",
+        "level": 2,
+        "name": {
+          "local": "Mwandi",
+          "en": "Mwandi",
+          "slug": "mwandi-zm110009"
+        }
+      },
+      {
+        "id": "ZM110009149",
+        "level": 3,
+        "name": {
+          "local": "Mwandi",
+          "en": "Mwandi",
+          "slug": "mwandi-zm110009149"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.15",
+      "lon": "24.802"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110009149004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lwazamba",
+      "en": "Lwazamba",
+      "slug": "lwazamba"
+    },
+    "code": {
+      "id": "ZM110009149004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110009149",
+      "level": 3,
+      "name": {
+        "local": "Mwandi",
+        "en": "Mwandi",
+        "slug": "mwandi-zm110009149"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110009",
+        "level": 2,
+        "name": {
+          "local": "Mwandi",
+          "en": "Mwandi",
+          "slug": "mwandi-zm110009"
+        }
+      },
+      {
+        "id": "ZM110009149",
+        "level": 3,
+        "name": {
+          "local": "Mwandi",
+          "en": "Mwandi",
+          "slug": "mwandi-zm110009149"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.905",
+      "lon": "24.733"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110009149009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mabumbu",
+      "en": "Mabumbu",
+      "slug": "mabumbu"
+    },
+    "code": {
+      "id": "ZM110009149009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110009149",
+      "level": 3,
+      "name": {
+        "local": "Mwandi",
+        "en": "Mwandi",
+        "slug": "mwandi-zm110009149"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110009",
+        "level": 2,
+        "name": {
+          "local": "Mwandi",
+          "en": "Mwandi",
+          "slug": "mwandi-zm110009"
+        }
+      },
+      {
+        "id": "ZM110009149",
+        "level": 3,
+        "name": {
+          "local": "Mwandi",
+          "en": "Mwandi",
+          "slug": "mwandi-zm110009149"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.462",
+      "lon": "24.906"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110009149005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Magumwi",
+      "en": "Magumwi",
+      "slug": "magumwi"
+    },
+    "code": {
+      "id": "ZM110009149005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110009149",
+      "level": 3,
+      "name": {
+        "local": "Mwandi",
+        "en": "Mwandi",
+        "slug": "mwandi-zm110009149"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110009",
+        "level": 2,
+        "name": {
+          "local": "Mwandi",
+          "en": "Mwandi",
+          "slug": "mwandi-zm110009"
+        }
+      },
+      {
+        "id": "ZM110009149",
+        "level": 3,
+        "name": {
+          "local": "Mwandi",
+          "en": "Mwandi",
+          "slug": "mwandi-zm110009149"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.1",
+      "lon": "25.032"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110009149002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mushukula",
+      "en": "Mushukula",
+      "slug": "mushukula"
+    },
+    "code": {
+      "id": "ZM110009149002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110009149",
+      "level": 3,
+      "name": {
+        "local": "Mwandi",
+        "en": "Mwandi",
+        "slug": "mwandi-zm110009149"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110009",
+        "level": 2,
+        "name": {
+          "local": "Mwandi",
+          "en": "Mwandi",
+          "slug": "mwandi-zm110009"
+        }
+      },
+      {
+        "id": "ZM110009149",
+        "level": 3,
+        "name": {
+          "local": "Mwandi",
+          "en": "Mwandi",
+          "slug": "mwandi-zm110009149"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.018",
+      "lon": "24.472"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110009149010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwandi",
+      "en": "Mwandi",
+      "slug": "mwandi"
+    },
+    "code": {
+      "id": "ZM110009149010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110009149",
+      "level": 3,
+      "name": {
+        "local": "Mwandi",
+        "en": "Mwandi",
+        "slug": "mwandi-zm110009149"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110009",
+        "level": 2,
+        "name": {
+          "local": "Mwandi",
+          "en": "Mwandi",
+          "slug": "mwandi-zm110009"
+        }
+      },
+      {
+        "id": "ZM110009149",
+        "level": 3,
+        "name": {
+          "local": "Mwandi",
+          "en": "Mwandi",
+          "slug": "mwandi-zm110009149"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.499",
+      "lon": "24.825"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110009149008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sankolonga",
+      "en": "Sankolonga",
+      "slug": "sankolonga"
+    },
+    "code": {
+      "id": "ZM110009149008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110009149",
+      "level": 3,
+      "name": {
+        "local": "Mwandi",
+        "en": "Mwandi",
+        "slug": "mwandi-zm110009149"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110009",
+        "level": 2,
+        "name": {
+          "local": "Mwandi",
+          "en": "Mwandi",
+          "slug": "mwandi-zm110009"
+        }
+      },
+      {
+        "id": "ZM110009149",
+        "level": 3,
+        "name": {
+          "local": "Mwandi",
+          "en": "Mwandi",
+          "slug": "mwandi-zm110009149"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.292",
+      "lon": "24.93"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110009149011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Simungoma",
+      "en": "Simungoma",
+      "slug": "simungoma"
+    },
+    "code": {
+      "id": "ZM110009149011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110009149",
+      "level": 3,
+      "name": {
+        "local": "Mwandi",
+        "en": "Mwandi",
+        "slug": "mwandi-zm110009149"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110009",
+        "level": 2,
+        "name": {
+          "local": "Mwandi",
+          "en": "Mwandi",
+          "slug": "mwandi-zm110009"
+        }
+      },
+      {
+        "id": "ZM110009149",
+        "level": 3,
+        "name": {
+          "local": "Mwandi",
+          "en": "Mwandi",
+          "slug": "mwandi-zm110009149"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.429",
+      "lon": "24.715"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

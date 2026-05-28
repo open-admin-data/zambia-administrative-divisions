@@ -1,0 +1,632 @@
+[
+  {
+    "id": "ZM104011069010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chimana",
+      "en": "Chimana",
+      "slug": "chimana"
+    },
+    "code": {
+      "id": "ZM104011069010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104011069",
+      "level": 3,
+      "name": {
+        "local": "Bangweulu",
+        "en": "Bangweulu",
+        "slug": "bangweulu-zm104011069"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104011",
+        "level": 2,
+        "name": {
+          "local": "Samfya",
+          "en": "Samfya",
+          "slug": "samfya-zm104011"
+        }
+      },
+      {
+        "id": "ZM104011069",
+        "level": 3,
+        "name": {
+          "local": "Bangweulu",
+          "en": "Bangweulu",
+          "slug": "bangweulu-zm104011069"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.411",
+      "lon": "29.497"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104011069005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Isamba",
+      "en": "Isamba",
+      "slug": "isamba"
+    },
+    "code": {
+      "id": "ZM104011069005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104011069",
+      "level": 3,
+      "name": {
+        "local": "Bangweulu",
+        "en": "Bangweulu",
+        "slug": "bangweulu-zm104011069"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104011",
+        "level": 2,
+        "name": {
+          "local": "Samfya",
+          "en": "Samfya",
+          "slug": "samfya-zm104011"
+        }
+      },
+      {
+        "id": "ZM104011069",
+        "level": 3,
+        "name": {
+          "local": "Bangweulu",
+          "en": "Bangweulu",
+          "slug": "bangweulu-zm104011069"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.677",
+      "lon": "29.57"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104011069006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kapata",
+      "en": "Kapata",
+      "slug": "kapata"
+    },
+    "code": {
+      "id": "ZM104011069006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104011069",
+      "level": 3,
+      "name": {
+        "local": "Bangweulu",
+        "en": "Bangweulu",
+        "slug": "bangweulu-zm104011069"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104011",
+        "level": 2,
+        "name": {
+          "local": "Samfya",
+          "en": "Samfya",
+          "slug": "samfya-zm104011"
+        }
+      },
+      {
+        "id": "ZM104011069",
+        "level": 3,
+        "name": {
+          "local": "Bangweulu",
+          "en": "Bangweulu",
+          "slug": "bangweulu-zm104011069"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.688",
+      "lon": "29.708"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104011069002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kapilibila",
+      "en": "Kapilibila",
+      "slug": "kapilibila"
+    },
+    "code": {
+      "id": "ZM104011069002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104011069",
+      "level": 3,
+      "name": {
+        "local": "Bangweulu",
+        "en": "Bangweulu",
+        "slug": "bangweulu-zm104011069"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104011",
+        "level": 2,
+        "name": {
+          "local": "Samfya",
+          "en": "Samfya",
+          "slug": "samfya-zm104011"
+        }
+      },
+      {
+        "id": "ZM104011069",
+        "level": 3,
+        "name": {
+          "local": "Bangweulu",
+          "en": "Bangweulu",
+          "slug": "bangweulu-zm104011069"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.992",
+      "lon": "29.553"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104011069007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Katanshya",
+      "en": "Katanshya",
+      "slug": "katanshya"
+    },
+    "code": {
+      "id": "ZM104011069007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104011069",
+      "level": 3,
+      "name": {
+        "local": "Bangweulu",
+        "en": "Bangweulu",
+        "slug": "bangweulu-zm104011069"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104011",
+        "level": 2,
+        "name": {
+          "local": "Samfya",
+          "en": "Samfya",
+          "slug": "samfya-zm104011"
+        }
+      },
+      {
+        "id": "ZM104011069",
+        "level": 3,
+        "name": {
+          "local": "Bangweulu",
+          "en": "Bangweulu",
+          "slug": "bangweulu-zm104011069"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.507",
+      "lon": "29.763"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104011069003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lufwishi",
+      "en": "Lufwishi",
+      "slug": "lufwishi"
+    },
+    "code": {
+      "id": "ZM104011069003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104011069",
+      "level": 3,
+      "name": {
+        "local": "Bangweulu",
+        "en": "Bangweulu",
+        "slug": "bangweulu-zm104011069"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104011",
+        "level": 2,
+        "name": {
+          "local": "Samfya",
+          "en": "Samfya",
+          "slug": "samfya-zm104011"
+        }
+      },
+      {
+        "id": "ZM104011069",
+        "level": 3,
+        "name": {
+          "local": "Bangweulu",
+          "en": "Bangweulu",
+          "slug": "bangweulu-zm104011069"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.03",
+      "lon": "29.733"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104011069001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lumamya",
+      "en": "Lumamya",
+      "slug": "lumamya"
+    },
+    "code": {
+      "id": "ZM104011069001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104011069",
+      "level": 3,
+      "name": {
+        "local": "Bangweulu",
+        "en": "Bangweulu",
+        "slug": "bangweulu-zm104011069"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104011",
+        "level": 2,
+        "name": {
+          "local": "Samfya",
+          "en": "Samfya",
+          "slug": "samfya-zm104011"
+        }
+      },
+      {
+        "id": "ZM104011069",
+        "level": 3,
+        "name": {
+          "local": "Bangweulu",
+          "en": "Bangweulu",
+          "slug": "bangweulu-zm104011069"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.099",
+      "lon": "29.476"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104011069009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lupili",
+      "en": "Lupili",
+      "slug": "lupili"
+    },
+    "code": {
+      "id": "ZM104011069009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104011069",
+      "level": 3,
+      "name": {
+        "local": "Bangweulu",
+        "en": "Bangweulu",
+        "slug": "bangweulu-zm104011069"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104011",
+        "level": 2,
+        "name": {
+          "local": "Samfya",
+          "en": "Samfya",
+          "slug": "samfya-zm104011"
+        }
+      },
+      {
+        "id": "ZM104011069",
+        "level": 3,
+        "name": {
+          "local": "Bangweulu",
+          "en": "Bangweulu",
+          "slug": "bangweulu-zm104011069"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.396",
+      "lon": "29.529"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104011069008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mano",
+      "en": "Mano",
+      "slug": "mano"
+    },
+    "code": {
+      "id": "ZM104011069008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104011069",
+      "level": 3,
+      "name": {
+        "local": "Bangweulu",
+        "en": "Bangweulu",
+        "slug": "bangweulu-zm104011069"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104011",
+        "level": 2,
+        "name": {
+          "local": "Samfya",
+          "en": "Samfya",
+          "slug": "samfya-zm104011"
+        }
+      },
+      {
+        "id": "ZM104011069",
+        "level": 3,
+        "name": {
+          "local": "Bangweulu",
+          "en": "Bangweulu",
+          "slug": "bangweulu-zm104011069"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.51",
+      "lon": "29.621"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104011069004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Musaba",
+      "en": "Musaba",
+      "slug": "musaba"
+    },
+    "code": {
+      "id": "ZM104011069004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104011069",
+      "level": 3,
+      "name": {
+        "local": "Bangweulu",
+        "en": "Bangweulu",
+        "slug": "bangweulu-zm104011069"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104011",
+        "level": 2,
+        "name": {
+          "local": "Samfya",
+          "en": "Samfya",
+          "slug": "samfya-zm104011"
+        }
+      },
+      {
+        "id": "ZM104011069",
+        "level": 3,
+        "name": {
+          "local": "Bangweulu",
+          "en": "Bangweulu",
+          "slug": "bangweulu-zm104011069"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.822",
+      "lon": "29.595"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

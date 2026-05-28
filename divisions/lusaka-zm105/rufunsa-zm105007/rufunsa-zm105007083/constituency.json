@@ -1,0 +1,56 @@
+{
+  "id": "ZM105007083",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Rufunsa",
+    "en": "Rufunsa",
+    "slug": "rufunsa-zm105007083"
+  },
+  "code": {
+    "id": "ZM105007083",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM105007",
+    "level": 2,
+    "name": {
+      "local": "Rufunsa",
+      "en": "Rufunsa",
+      "slug": "rufunsa-zm105007"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM105",
+      "level": 1,
+      "name": {
+        "local": "Lusaka",
+        "en": "Lusaka",
+        "slug": "lusaka-zm105"
+      }
+    },
+    {
+      "id": "ZM105007",
+      "level": 2,
+      "name": {
+        "local": "Rufunsa",
+        "en": "Rufunsa",
+        "slug": "rufunsa-zm105007"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 12
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-15.164",
+    "lon": "29.465"
+  },
+  "metadata": {},
+  "source": {}
+}

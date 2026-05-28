@@ -1,0 +1,31 @@
+{
+  "id": "ZM103",
+  "level": 1,
+  "level_name": {
+    "local": "Province",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Eastern",
+    "en": "Eastern",
+    "slug": "eastern-zm103"
+  },
+  "code": {
+    "id": "ZM103",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 15,
+    "ward": 206,
+    "constituency": 20
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-12.659",
+    "lon": "32.557"
+  },
+  "metadata": {},
+  "source": {}
+}

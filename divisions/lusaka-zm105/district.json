@@ -1,0 +1,338 @@
+[
+  {
+    "id": "ZM105001",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chilanga",
+      "en": "Chilanga",
+      "slug": "chilanga-zm105001"
+    },
+    "code": {
+      "id": "ZM105001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105",
+      "level": 1,
+      "name": {
+        "local": "Lusaka",
+        "en": "Lusaka",
+        "slug": "lusaka-zm105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.451",
+      "lon": "28.088"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105002",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chirundu",
+      "en": "Chirundu",
+      "slug": "chirundu-zm105002"
+    },
+    "code": {
+      "id": "ZM105002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105",
+      "level": 1,
+      "name": {
+        "local": "Lusaka",
+        "en": "Lusaka",
+        "slug": "lusaka-zm105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.104",
+      "lon": "28.642"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105003",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chongwe",
+      "en": "Chongwe",
+      "slug": "chongwe-zm105003"
+    },
+    "code": {
+      "id": "ZM105003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105",
+      "level": 1,
+      "name": {
+        "local": "Lusaka",
+        "en": "Lusaka",
+        "slug": "lusaka-zm105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 21
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.39",
+      "lon": "28.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105004",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kafue",
+      "en": "Kafue",
+      "slug": "kafue-zm105004"
+    },
+    "code": {
+      "id": "ZM105004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105",
+      "level": 1,
+      "name": {
+        "local": "Lusaka",
+        "en": "Lusaka",
+        "slug": "lusaka-zm105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 18
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.723",
+      "lon": "28.677"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105005",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Luangwa",
+      "en": "Luangwa",
+      "slug": "luangwa-zm105005"
+    },
+    "code": {
+      "id": "ZM105005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105",
+      "level": 1,
+      "name": {
+        "local": "Lusaka",
+        "en": "Lusaka",
+        "slug": "lusaka-zm105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 17
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.353",
+      "lon": "30.068"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105006",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lusaka",
+      "en": "Lusaka",
+      "slug": "lusaka-zm105006"
+    },
+    "code": {
+      "id": "ZM105006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105",
+      "level": 1,
+      "name": {
+        "local": "Lusaka",
+        "en": "Lusaka",
+        "slug": "lusaka-zm105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 7,
+      "ward": 38
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.426",
+      "lon": "28.313"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105007",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Rufunsa",
+      "en": "Rufunsa",
+      "slug": "rufunsa-zm105007"
+    },
+    "code": {
+      "id": "ZM105007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105",
+      "level": 1,
+      "name": {
+        "local": "Lusaka",
+        "en": "Lusaka",
+        "slug": "lusaka-zm105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.164",
+      "lon": "29.465"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

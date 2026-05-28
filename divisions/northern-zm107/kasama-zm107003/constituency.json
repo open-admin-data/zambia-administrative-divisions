@@ -1,0 +1,114 @@
+[
+  {
+    "id": "ZM107003097",
+    "level": 3,
+    "level_name": {
+      "local": "Constituency",
+      "en": "Constituency"
+    },
+    "name": {
+      "local": "Kasama Central",
+      "en": "Kasama Central",
+      "slug": "kasama-central-zm107003097"
+    },
+    "code": {
+      "id": "ZM107003097",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107003",
+      "level": 2,
+      "name": {
+        "local": "Kasama",
+        "en": "Kasama",
+        "slug": "kasama-zm107003"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107003",
+        "level": 2,
+        "name": {
+          "local": "Kasama",
+          "en": "Kasama",
+          "slug": "kasama-zm107003"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.043",
+      "lon": "30.956"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107003098",
+    "level": 3,
+    "level_name": {
+      "local": "Constituency",
+      "en": "Constituency"
+    },
+    "name": {
+      "local": "Lukashya",
+      "en": "Lukashya",
+      "slug": "lukashya-zm107003098"
+    },
+    "code": {
+      "id": "ZM107003098",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107003",
+      "level": 2,
+      "name": {
+        "local": "Kasama",
+        "en": "Kasama",
+        "slug": "kasama-zm107003"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107003",
+        "level": 2,
+        "name": {
+          "local": "Kasama",
+          "en": "Kasama",
+          "slug": "kasama-zm107003"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.746",
+      "lon": "30.937"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

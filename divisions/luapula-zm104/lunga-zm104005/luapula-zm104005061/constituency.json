@@ -1,0 +1,56 @@
+{
+  "id": "ZM104005061",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Luapula",
+    "en": "Luapula",
+    "slug": "luapula-zm104005061"
+  },
+  "code": {
+    "id": "ZM104005061",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM104005",
+    "level": 2,
+    "name": {
+      "local": "Lunga",
+      "en": "Lunga",
+      "slug": "lunga-zm104005"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM104",
+      "level": 1,
+      "name": {
+        "local": "Luapula",
+        "en": "Luapula",
+        "slug": "luapula-zm104"
+      }
+    },
+    {
+      "id": "ZM104005",
+      "level": 2,
+      "name": {
+        "local": "Lunga",
+        "en": "Lunga",
+        "slug": "lunga-zm104005"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 10
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-11.57",
+    "lon": "30.123"
+  },
+  "metadata": {},
+  "source": {}
+}

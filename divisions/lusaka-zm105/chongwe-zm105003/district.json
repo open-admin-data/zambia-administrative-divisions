@@ -1,0 +1,48 @@
+{
+  "id": "ZM105003",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Chongwe",
+    "en": "Chongwe",
+    "slug": "chongwe-zm105003"
+  },
+  "code": {
+    "id": "ZM105003",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM105",
+    "level": 1,
+    "name": {
+      "local": "Lusaka",
+      "en": "Lusaka",
+      "slug": "lusaka-zm105"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM105",
+      "level": 1,
+      "name": {
+        "local": "Lusaka",
+        "en": "Lusaka",
+        "slug": "lusaka-zm105"
+      }
+    }
+  ],
+  "children_count": {
+    "constituency": 1,
+    "ward": 21
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-15.39",
+    "lon": "28.62"
+  },
+  "metadata": {},
+  "source": {}
+}

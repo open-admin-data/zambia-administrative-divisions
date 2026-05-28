@@ -1,0 +1,435 @@
+# Southern — Zambia Administrative Divisions
+
+> 14 districts, 19 constituencys, 242 wards
+> Code: ZM109
+> Coordinates: -16.68, 26.763
+> Last updated: 2026-05-28. License: CC-BY-4.0.
+
+## Districts
+
+### Chikankata
+
+Code: ZM109001, Coordinates: -16.032, 28.22
+Constituencys: 1, Wards: 14
+
+#### Chikankata
+
+Code: ZM109001120, Coordinates: -16.032, 28.22
+
+Wards:
+- Chakanza [ZM109001120014]
+- Chikani [ZM109001120006]
+- Chikombola [ZM109001120010]
+- Chitete [ZM109001120008]
+- Kasengo [ZM109001120001]
+- Mabwetuba [ZM109001120012]
+- Malala [ZM109001120009]
+- Munyomenzyi [ZM109001120011]
+- Musaya [ZM109001120005]
+- Namalundu [ZM109001120004]
+- Nansenga [ZM109001120002]
+- Nzingu [ZM109001120007]
+- Turnpike [ZM109001120003]
+- Upper Kaleya [ZM109001120013]
+
+### Choma
+
+Code: ZM109002, Coordinates: -16.86, 27.048
+Constituencys: 2, Wards: 28
+
+#### Choma Central
+
+Code: ZM109002121, Coordinates: -17.011, 27.081
+
+Wards:
+- Batoka [ZM109002121014]
+- Kulundana [ZM109002121010]
+- Masuku [ZM109002121002]
+- Moomba [ZM109002121015]
+- Mubula [ZM109002121007]
+- Mutandalike [ZM109002121006]
+- Nakeempa [ZM109002121005]
+- Namuswa [ZM109002121001]
+- Siamambo [ZM109002121012]
+- Siasikabole [ZM109002121003]
+- Sikalongo [ZM109002121013]
+- Sikalundu [ZM109002121008]
+- Simacheche [ZM109002121011]
+- Simamvwa [ZM109002121016]
+- Singani [ZM109002121004]
+- Stateland [ZM109002121009]
+
+#### Mbabala
+
+Code: ZM109002122, Coordinates: -16.416, 26.893
+
+Wards:
+- Chilalantambo [ZM109002122023]
+- Kabanze-Mayobo [ZM109002122021]
+- Kabimba [ZM109002122018]
+- Kalundu [ZM109002122025]
+- Macha [ZM109002122020]
+- Mang&#39;unza [ZM109002122027]
+- Mapanza [ZM109002122024]
+- Mbabala [ZM109002122028]
+- Mutanga [ZM109002122019]
+- Nchembe [ZM109002122026]
+- Ng&#39;onga [ZM109002122017]
+- Simaubi [ZM109002122022]
+
+### Gwembe
+
+Code: ZM109003, Coordinates: -16.661, 28.005
+Constituencys: 1, Wards: 16
+
+#### Gwembe
+
+Code: ZM109003123, Coordinates: -16.661, 28.005
+
+Wards:
+- Bbondo [ZM109003123005]
+- Chaamwe [ZM109003123006]
+- Chibuwe [ZM109003123011]
+- Chisanga [ZM109003123015]
+- Fumbo [ZM109003123002]
+- Jongola [ZM109003123001]
+- Jumbo Sompani [ZM109003123016]
+- Kkole [ZM109003123008]
+- Kkoma [ZM109003123013]
+- Kkota Kkota [ZM109003123010]
+- Lukonde [ZM109003123004]
+- Luumbo [ZM109003123007]
+- Makuyu [ZM109003123003]
+- Siampande [ZM109003123009]
+- Sinafala [ZM109003123014]
+- Syambabala [ZM109003123012]
+
+### Itezhi-Tezhi
+
+Code: ZM109014, Coordinates: -15.923, 25.873
+Constituencys: 1, Wards: 15
+
+#### Itezhi-Tezhi
+
+Code: ZM109014005, Coordinates: -15.923, 25.873
+
+Wards:
+- Babizhi [ZM109014005005]
+- Banamwaze [ZM109014005007]
+- Basanga [ZM109014005011]
+- Itezhi-Tezhi [ZM109014005001]
+- Itumbi [ZM109014005002]
+- Kaanzwa [ZM109014005003]
+- Kabulungwe [ZM109014005010]
+- Lubanda [ZM109014005006]
+- Luchena [ZM109014005015]
+- Luubwe [ZM109014005012]
+- Makunku [ZM109014005008]
+- Masemu [ZM109014005004]
+- Mbila [ZM109014005013]
+- Nyambo [ZM109014005009]
+- Shambala [ZM109014005014]
+
+### Kalomo
+
+Code: ZM109004, Coordinates: -16.843, 26.431
+Constituencys: 2, Wards: 20
+
+#### Dundumwezi
+
+Code: ZM109004124, Coordinates: -16.624, 26.355
+
+Wards:
+- Bbilili [ZM109004124003]
+- Chamuka [ZM109004124008]
+- Chikanta [ZM109004124007]
+- Kasukwe [ZM109004124001]
+- Katanda [ZM109004124004]
+- Mikata [ZM109004124006]
+- Naluja [ZM109004124002]
+- Omba [ZM109004124005]
+
+#### Kalomo Central
+
+Code: ZM109004125, Coordinates: -16.969, 26.511
+
+Wards:
+- Chawila [ZM109004125018]
+- Chifusa [ZM109004125009]
+- Chilesha [ZM109004125014]
+- Choonga [ZM109004125012]
+- Kalonda [ZM109004125011]
+- Mayoba [ZM109004125015]
+- Mwaata [ZM109004125013]
+- Nachikungu [ZM109004125020]
+- Namwianga [ZM109004125016]
+- Siachitema [ZM109004125010]
+- Simayakwe [ZM109004125019]
+- Sipatunyana [ZM109004125017]
+
+### Kazungula
+
+Code: ZM109005, Coordinates: -17.051, 25.695
+Constituencys: 1, Wards: 16
+
+#### Katombola
+
+Code: ZM109005126, Coordinates: -17.051, 25.695
+
+Wards:
+- Bombwe [ZM109005126006]
+- Chooma [ZM109005126002]
+- Kanchele [ZM109005126012]
+- Katapazi [ZM109005126015]
+- Kauwe [ZM109005126004]
+- Kazungula Central [ZM109005126008]
+- Mandia [ZM109005126009]
+- Moomba [ZM109005126001]
+- Mukuni [ZM109005126016]
+- Musokotwane [ZM109005126014]
+- Nguba [ZM109005126003]
+- Ngwezi [ZM109005126011]
+- Nyawa [ZM109005126005]
+- Sekute [ZM109005126010]
+- Sikaunzwe [ZM109005126007]
+- Simango [ZM109005126013]
+
+### Livingstone
+
+Code: ZM109006, Coordinates: -17.81, 25.825
+Constituencys: 1, Wards: 20
+
+#### Livingstone
+
+Code: ZM109006127, Coordinates: -17.81, 25.825
+
+Wards:
+- Akapelwa [ZM109006127003]
+- Dambwa Central [ZM109006127005]
+- Dr. Mubitana [ZM109006127009]
+- Freedom [ZM109006127001]
+- Kabila [ZM109006127013]
+- Kariba [ZM109006127016]
+- Kasiya [ZM109006127010]
+- Libuyu [ZM109006127012]
+- Lizuma [ZM109006127004]
+- Maramba [ZM109006127017]
+- Mulungushi [ZM109006127018]
+- Musi-Oa-Tunya [ZM109006127002]
+- Mwalibonena [ZM109006127019]
+- Nakatindi [ZM109006127007]
+- Namatama [ZM109006127020]
+- Nansanzu [ZM109006127015]
+- Shungu [ZM109006127014]
+- Simatobolo [ZM109006127011]
+- Simonga [ZM109006127008]
+- Zambezi [ZM109006127006]
+
+### Mazabuka
+
+Code: ZM109007, Coordinates: -15.894, 27.777
+Constituencys: 2, Wards: 20
+
+#### Magoye
+
+Code: ZM109007128, Coordinates: -15.894, 27.558
+
+Wards:
+- Chivuna [ZM109007128002]
+- Itebe [ZM109007128011]
+- Kalama [ZM109007128010]
+- Mbaya [ZM109007128003]
+- Munenga [ZM109007128009]
+- Munjile [ZM109007128005]
+- Musuma [ZM109007128004]
+- Mwanachingwala [ZM109007128008]
+- Nachipooma [ZM109007128007]
+- Ngwezi [ZM109007128006]
+- Nkonkola [ZM109007128001]
+
+#### Mazabuka Central
+
+Code: ZM109007129, Coordinates: -15.868, 27.878
+
+Wards:
+- Bennie Mwiinga [ZM109007129014]
+- Chizobo [ZM109007129015]
+- Kaonga [ZM109007129016]
+- Lubombo [ZM109007129019]
+- Mazabuka Central [ZM109007129013]
+- Mugoto [ZM109007129020]
+- Nakambala [ZM109007129017]
+- Nega Nega [ZM109007129018]
+- Siyoowi [ZM109007129012]
+
+### Monze
+
+Code: ZM109008, Coordinates: -16.129, 27.342
+Constituencys: 3, Wards: 25
+
+#### Bweengwa
+
+Code: ZM109008130, Coordinates: -16.03, 27.349
+
+Wards:
+- Bweengwa [ZM109008130007]
+- Choongo East [ZM109008130005]
+- Choongo West [ZM109008130006]
+- Hamangaba [ZM109008130008]
+- Hamusonde [ZM109008130002]
+- Kaila [ZM109008130003]
+- Keemba [ZM109008130004]
+- Malundu [ZM109008130001]
+
+#### Monze Central
+
+Code: ZM109008131, Coordinates: -16.356, 27.402
+
+Wards:
+- Bbombo [ZM109008131011]
+- Chipembele [ZM109008131018]
+- Chisekese [ZM109008131015]
+- Hamamvwa [ZM109008131009]
+- Hatontola [ZM109008131012]
+- Hufwa-Hamapande [ZM109008131013]
+- Katimba [ZM109008131010]
+- Manungu [ZM109008131019]
+- Mayaba [ZM109008131014]
+- Monze Urban [ZM109008131020]
+- Singonya [ZM109008131017]
+- Ufwenuka [ZM109008131016]
+
+#### Moomba
+
+Code: ZM109008132, Coordinates: -16.238, 27.679
+
+Wards:
+- Chona [ZM109008132024]
+- Moomba [ZM109008132025]
+- Mwanza Central [ZM109008132022]
+- Mwanza East [ZM109008132023]
+- Mwanza West [ZM109008132021]
+
+### Namwala
+
+Code: ZM109009, Coordinates: -15.957, 26.792
+Constituencys: 1, Wards: 16
+
+#### Namwala
+
+Code: ZM109009133, Coordinates: -15.957, 26.792
+
+Wards:
+- Baambwe [ZM109009133007]
+- Chitongo [ZM109009133015]
+- Ichila [ZM109009133004]
+- Itapa [ZM109009133003]
+- Kabulamwanda [ZM109009133010]
+- Kantengwa [ZM109009133011]
+- Maala [ZM109009133008]
+- Mandondo [ZM109009133012]
+- Mbeza [ZM109009133013]
+- Moobola [ZM109009133001]
+- Nakamboma [ZM109009133014]
+- Namakube [ZM109009133002]
+- Namusonde [ZM109009133009]
+- Namwala Central [ZM109009133006]
+- Ndema [ZM109009133016]
+- Ngabo [ZM109009133005]
+
+### Pemba
+
+Code: ZM109010, Coordinates: -16.756, 27.403
+Constituencys: 1, Wards: 12
+
+#### Pemba
+
+Code: ZM109010134, Coordinates: -16.756, 27.403
+
+Wards:
+- Demu [ZM109010134004]
+- Dobo [ZM109010134010]
+- Habunkululu [ZM109010134009]
+- Hamaundu [ZM109010134003]
+- Kasikili [ZM109010134005]
+- Kasiya [ZM109010134001]
+- Kauba [ZM109010134007]
+- Maambo [ZM109010134006]
+- Muzoka [ZM109010134012]
+- Nachibanga [ZM109010134011]
+- Pemba [ZM109010134002]
+- Yotam Muleya [ZM109010134008]
+
+### Siavonga
+
+Code: ZM109011, Coordinates: -16.408, 28.478
+Constituencys: 1, Wards: 12
+
+#### Siavonga
+
+Code: ZM109011135, Coordinates: -16.408, 28.478
+
+Wards:
+- Kariba [ZM109011135009]
+- Lusangazi [ZM109011135003]
+- Manchamvwa Inland [ZM109011135001]
+- Manchamvwa Lake Shore [ZM109011135012]
+- Mulimya [ZM109011135004]
+- Munyama [ZM109011135011]
+- Mutuba [ZM109011135005]
+- Nabuteezi [ZM109011135006]
+- Namuzunga [ZM109011135010]
+- Nanyanga [ZM109011135007]
+- Simamba [ZM109011135008]
+- Sinadambwe [ZM109011135002]
+
+### Sinazongwe
+
+Code: ZM109012, Coordinates: -17.457, 27.282
+Constituencys: 1, Wards: 16
+
+#### Sinazongwe
+
+Code: ZM109012136, Coordinates: -17.457, 27.282
+
+Wards:
+- Chiyabi [ZM109012136001]
+- Maamba [ZM109012136008]
+- Mabinga [ZM109012136016]
+- Malima [ZM109012136002]
+- Muchekwa [ZM109012136009]
+- Muuka [ZM109012136011]
+- Mweemba [ZM109012136010]
+- Mweenda [ZM109012136013]
+- Mweezya [ZM109012136007]
+- Namazambwe [ZM109012136015]
+- Nang&#39;ombe [ZM109012136004]
+- Nkandabbwe [ZM109012136005]
+- Siameja [ZM109012136014]
+- Sinazongwe [ZM109012136006]
+- Sinenge [ZM109012136003]
+- Tekelo [ZM109012136012]
+
+### Zimba
+
+Code: ZM109013, Coordinates: -17.667, 26.619
+Constituencys: 1, Wards: 12
+
+#### Mapatizya
+
+Code: ZM109013137, Coordinates: -17.667, 26.619
+
+Wards:
+- Chalimongela [ZM109013137011]
+- Chidi [ZM109013137006]
+- Chuundwe [ZM109013137003]
+- Kanyanga [ZM109013137012]
+- Luyaba [ZM109013137005]
+- Mafumba [ZM109013137004]
+- Mangonda [ZM109013137002]
+- Mbwiko [ZM109013137008]
+- Mulamfu [ZM109013137007]
+- Siamafumba [ZM109013137010]
+- Simwatachela [ZM109013137009]
+- Zimba [ZM109013137001]
+

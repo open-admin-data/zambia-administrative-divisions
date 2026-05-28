@@ -1,0 +1,56 @@
+{
+  "id": "ZM102009033",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Mufulira",
+    "en": "Mufulira",
+    "slug": "mufulira-zm102009033"
+  },
+  "code": {
+    "id": "ZM102009033",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM102009",
+    "level": 2,
+    "name": {
+      "local": "Mufulira",
+      "en": "Mufulira",
+      "slug": "mufulira-zm102009"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM102",
+      "level": 1,
+      "name": {
+        "local": "Copperbelt",
+        "en": "Copperbelt",
+        "slug": "copperbelt-zm102"
+      }
+    },
+    {
+      "id": "ZM102009",
+      "level": 2,
+      "name": {
+        "local": "Mufulira",
+        "en": "Mufulira",
+        "slug": "mufulira-zm102009"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 10
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-12.648",
+    "lon": "28.349"
+  },
+  "metadata": {},
+  "source": {}
+}

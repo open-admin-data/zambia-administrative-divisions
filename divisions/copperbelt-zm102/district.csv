@@ -1,0 +1,11 @@
+id,name.local,name.en,name.slug,code.id,children_count.constituency,children_count.ward,geo.lat,geo.lon
+ZM102001,Chililabombwe,Chililabombwe,chililabombwe-zm102001,ZM102001,1,24,-12.358,27.761
+ZM102002,Chingola,Chingola,chingola-zm102002,ZM102002,2,29,-12.504,27.788
+ZM102003,Kalulushi,Kalulushi,kalulushi-zm102003,ZM102003,1,24,-12.761,27.855
+ZM102004,Kitwe,Kitwe,kitwe-zm102004,ZM102004,5,32,-12.83,28.262
+ZM102005,Luanshya,Luanshya,luanshya-zm102005,ZM102005,2,30,-13.074,28.348
+ZM102006,Lufwanyama,Lufwanyama,lufwanyama-zm102006,ZM102006,1,20,-12.951,27.572
+ZM102007,Masaiti,Masaiti,masaiti-zm102007,ZM102007,2,19,-13.342,28.686
+ZM102008,Mpongwe,Mpongwe,mpongwe-zm102008,ZM102008,1,15,-13.574,27.635
+ZM102009,Mufulira,Mufulira,mufulira-zm102009,ZM102009,3,30,-12.561,28.254
+ZM102010,Ndola,Ndola,ndola-zm102010,ZM102010,4,30,-12.946,28.536

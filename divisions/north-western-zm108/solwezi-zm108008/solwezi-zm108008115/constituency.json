@@ -1,0 +1,56 @@
+{
+  "id": "ZM108008115",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Solwezi",
+    "en": "Solwezi",
+    "slug": "solwezi-zm108008115"
+  },
+  "code": {
+    "id": "ZM108008115",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM108008",
+    "level": 2,
+    "name": {
+      "local": "Solwezi",
+      "en": "Solwezi",
+      "slug": "solwezi-zm108008"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM108",
+      "level": 1,
+      "name": {
+        "local": "North-Western",
+        "en": "North-Western",
+        "slug": "north-western-zm108"
+      }
+    },
+    {
+      "id": "ZM108008",
+      "level": 2,
+      "name": {
+        "local": "Solwezi",
+        "en": "Solwezi",
+        "slug": "solwezi-zm108008"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 7
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-12.304",
+    "lon": "26.51"
+  },
+  "metadata": {},
+  "source": {}
+}

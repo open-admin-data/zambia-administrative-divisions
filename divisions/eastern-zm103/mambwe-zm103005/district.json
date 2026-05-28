@@ -1,0 +1,48 @@
+{
+  "id": "ZM103005",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Mambwe",
+    "en": "Mambwe",
+    "slug": "mambwe-zm103005"
+  },
+  "code": {
+    "id": "ZM103005",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM103",
+    "level": 1,
+    "name": {
+      "local": "Eastern",
+      "en": "Eastern",
+      "slug": "eastern-zm103"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM103",
+      "level": 1,
+      "name": {
+        "local": "Eastern",
+        "en": "Eastern",
+        "slug": "eastern-zm103"
+      }
+    }
+  ],
+  "children_count": {
+    "constituency": 1,
+    "ward": 15
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-13.357",
+    "lon": "32.024"
+  },
+  "metadata": {},
+  "source": {}
+}

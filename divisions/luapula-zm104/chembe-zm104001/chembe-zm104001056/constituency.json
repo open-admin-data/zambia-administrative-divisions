@@ -1,0 +1,56 @@
+{
+  "id": "ZM104001056",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Chembe",
+    "en": "Chembe",
+    "slug": "chembe-zm104001056"
+  },
+  "code": {
+    "id": "ZM104001056",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM104001",
+    "level": 2,
+    "name": {
+      "local": "Chembe",
+      "en": "Chembe",
+      "slug": "chembe-zm104001"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM104",
+      "level": 1,
+      "name": {
+        "local": "Luapula",
+        "en": "Luapula",
+        "slug": "luapula-zm104"
+      }
+    },
+    {
+      "id": "ZM104001",
+      "level": 2,
+      "name": {
+        "local": "Chembe",
+        "en": "Chembe",
+        "slug": "chembe-zm104001"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-11.746",
+    "lon": "28.642"
+  },
+  "metadata": {},
+  "source": {}
+}

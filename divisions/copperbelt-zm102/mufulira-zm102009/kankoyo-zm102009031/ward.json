@@ -1,0 +1,569 @@
+[
+  {
+    "id": "ZM102009031005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bufuke",
+      "en": "Bufuke",
+      "slug": "bufuke"
+    },
+    "code": {
+      "id": "ZM102009031005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102009031",
+      "level": 3,
+      "name": {
+        "local": "Kankoyo",
+        "en": "Kankoyo",
+        "slug": "kankoyo-zm102009031"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102009",
+        "level": 2,
+        "name": {
+          "local": "Mufulira",
+          "en": "Mufulira",
+          "slug": "mufulira-zm102009"
+        }
+      },
+      {
+        "id": "ZM102009031",
+        "level": 3,
+        "name": {
+          "local": "Kankoyo",
+          "en": "Kankoyo",
+          "slug": "kankoyo-zm102009031"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.52",
+      "lon": "28.199"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102009031007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Buntungwa",
+      "en": "Buntungwa",
+      "slug": "buntungwa"
+    },
+    "code": {
+      "id": "ZM102009031007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102009031",
+      "level": 3,
+      "name": {
+        "local": "Kankoyo",
+        "en": "Kankoyo",
+        "slug": "kankoyo-zm102009031"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102009",
+        "level": 2,
+        "name": {
+          "local": "Mufulira",
+          "en": "Mufulira",
+          "slug": "mufulira-zm102009"
+        }
+      },
+      {
+        "id": "ZM102009031",
+        "level": 3,
+        "name": {
+          "local": "Kankoyo",
+          "en": "Kankoyo",
+          "slug": "kankoyo-zm102009031"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.563",
+      "lon": "28.238"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102009031002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Butondo",
+      "en": "Butondo",
+      "slug": "butondo"
+    },
+    "code": {
+      "id": "ZM102009031002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102009031",
+      "level": 3,
+      "name": {
+        "local": "Kankoyo",
+        "en": "Kankoyo",
+        "slug": "kankoyo-zm102009031"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102009",
+        "level": 2,
+        "name": {
+          "local": "Mufulira",
+          "en": "Mufulira",
+          "slug": "mufulira-zm102009"
+        }
+      },
+      {
+        "id": "ZM102009031",
+        "level": 3,
+        "name": {
+          "local": "Kankoyo",
+          "en": "Kankoyo",
+          "slug": "kankoyo-zm102009031"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.482",
+      "lon": "28.23"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102009031004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Fibusa",
+      "en": "Fibusa",
+      "slug": "fibusa"
+    },
+    "code": {
+      "id": "ZM102009031004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102009031",
+      "level": 3,
+      "name": {
+        "local": "Kankoyo",
+        "en": "Kankoyo",
+        "slug": "kankoyo-zm102009031"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102009",
+        "level": 2,
+        "name": {
+          "local": "Mufulira",
+          "en": "Mufulira",
+          "slug": "mufulira-zm102009"
+        }
+      },
+      {
+        "id": "ZM102009031",
+        "level": 3,
+        "name": {
+          "local": "Kankoyo",
+          "en": "Kankoyo",
+          "slug": "kankoyo-zm102009031"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.524",
+      "lon": "28.219"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102009031008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "John Kampengele",
+      "en": "John Kampengele",
+      "slug": "john-kampengele"
+    },
+    "code": {
+      "id": "ZM102009031008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102009031",
+      "level": 3,
+      "name": {
+        "local": "Kankoyo",
+        "en": "Kankoyo",
+        "slug": "kankoyo-zm102009031"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102009",
+        "level": 2,
+        "name": {
+          "local": "Mufulira",
+          "en": "Mufulira",
+          "slug": "mufulira-zm102009"
+        }
+      },
+      {
+        "id": "ZM102009031",
+        "level": 3,
+        "name": {
+          "local": "Kankoyo",
+          "en": "Kankoyo",
+          "slug": "kankoyo-zm102009031"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.559",
+      "lon": "28.252"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102009031009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kangwa Nsuluka",
+      "en": "Kangwa Nsuluka",
+      "slug": "kangwa-nsuluka"
+    },
+    "code": {
+      "id": "ZM102009031009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102009031",
+      "level": 3,
+      "name": {
+        "local": "Kankoyo",
+        "en": "Kankoyo",
+        "slug": "kankoyo-zm102009031"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102009",
+        "level": 2,
+        "name": {
+          "local": "Mufulira",
+          "en": "Mufulira",
+          "slug": "mufulira-zm102009"
+        }
+      },
+      {
+        "id": "ZM102009031",
+        "level": 3,
+        "name": {
+          "local": "Kankoyo",
+          "en": "Kankoyo",
+          "slug": "kankoyo-zm102009031"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.547",
+      "lon": "28.165"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102009031006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kwacha",
+      "en": "Kwacha",
+      "slug": "kwacha"
+    },
+    "code": {
+      "id": "ZM102009031006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102009031",
+      "level": 3,
+      "name": {
+        "local": "Kankoyo",
+        "en": "Kankoyo",
+        "slug": "kankoyo-zm102009031"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102009",
+        "level": 2,
+        "name": {
+          "local": "Mufulira",
+          "en": "Mufulira",
+          "slug": "mufulira-zm102009"
+        }
+      },
+      {
+        "id": "ZM102009031",
+        "level": 3,
+        "name": {
+          "local": "Kankoyo",
+          "en": "Kankoyo",
+          "slug": "kankoyo-zm102009031"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.544",
+      "lon": "28.204"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102009031001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Luansobe",
+      "en": "Luansobe",
+      "slug": "luansobe"
+    },
+    "code": {
+      "id": "ZM102009031001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102009031",
+      "level": 3,
+      "name": {
+        "local": "Kankoyo",
+        "en": "Kankoyo",
+        "slug": "kankoyo-zm102009031"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102009",
+        "level": 2,
+        "name": {
+          "local": "Mufulira",
+          "en": "Mufulira",
+          "slug": "mufulira-zm102009"
+        }
+      },
+      {
+        "id": "ZM102009031",
+        "level": 3,
+        "name": {
+          "local": "Kankoyo",
+          "en": "Kankoyo",
+          "slug": "kankoyo-zm102009031"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.441",
+      "lon": "28.159"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102009031003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mpelembe",
+      "en": "Mpelembe",
+      "slug": "mpelembe"
+    },
+    "code": {
+      "id": "ZM102009031003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102009031",
+      "level": 3,
+      "name": {
+        "local": "Kankoyo",
+        "en": "Kankoyo",
+        "slug": "kankoyo-zm102009031"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102009",
+        "level": 2,
+        "name": {
+          "local": "Mufulira",
+          "en": "Mufulira",
+          "slug": "mufulira-zm102009"
+        }
+      },
+      {
+        "id": "ZM102009031",
+        "level": 3,
+        "name": {
+          "local": "Kankoyo",
+          "en": "Kankoyo",
+          "slug": "kankoyo-zm102009031"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.53",
+      "lon": "28.24"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

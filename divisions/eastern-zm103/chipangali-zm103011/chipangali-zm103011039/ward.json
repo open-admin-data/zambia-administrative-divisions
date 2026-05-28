@@ -1,0 +1,506 @@
+[
+  {
+    "id": "ZM103011039005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chipangali",
+      "en": "Chipangali",
+      "slug": "chipangali"
+    },
+    "code": {
+      "id": "ZM103011039005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103011039",
+      "level": 3,
+      "name": {
+        "local": "Chipangali",
+        "en": "Chipangali",
+        "slug": "chipangali-zm103011039"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103011",
+        "level": 2,
+        "name": {
+          "local": "Chipangali",
+          "en": "Chipangali",
+          "slug": "chipangali-zm103011"
+        }
+      },
+      {
+        "id": "ZM103011039",
+        "level": 3,
+        "name": {
+          "local": "Chipangali",
+          "en": "Chipangali",
+          "slug": "chipangali-zm103011039"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.287",
+      "lon": "32.793"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103011039007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kasenga",
+      "en": "Kasenga",
+      "slug": "kasenga"
+    },
+    "code": {
+      "id": "ZM103011039007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103011039",
+      "level": 3,
+      "name": {
+        "local": "Chipangali",
+        "en": "Chipangali",
+        "slug": "chipangali-zm103011039"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103011",
+        "level": 2,
+        "name": {
+          "local": "Chipangali",
+          "en": "Chipangali",
+          "slug": "chipangali-zm103011"
+        }
+      },
+      {
+        "id": "ZM103011039",
+        "level": 3,
+        "name": {
+          "local": "Chipangali",
+          "en": "Chipangali",
+          "slug": "chipangali-zm103011039"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.366",
+      "lon": "32.733"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103011039002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lunkhuswe",
+      "en": "Lunkhuswe",
+      "slug": "lunkhuswe"
+    },
+    "code": {
+      "id": "ZM103011039002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103011039",
+      "level": 3,
+      "name": {
+        "local": "Chipangali",
+        "en": "Chipangali",
+        "slug": "chipangali-zm103011039"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103011",
+        "level": 2,
+        "name": {
+          "local": "Chipangali",
+          "en": "Chipangali",
+          "slug": "chipangali-zm103011"
+        }
+      },
+      {
+        "id": "ZM103011039",
+        "level": 3,
+        "name": {
+          "local": "Chipangali",
+          "en": "Chipangali",
+          "slug": "chipangali-zm103011039"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.385",
+      "lon": "32.588"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103011039004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Madziatuba",
+      "en": "Madziatuba",
+      "slug": "madziatuba"
+    },
+    "code": {
+      "id": "ZM103011039004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103011039",
+      "level": 3,
+      "name": {
+        "local": "Chipangali",
+        "en": "Chipangali",
+        "slug": "chipangali-zm103011039"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103011",
+        "level": 2,
+        "name": {
+          "local": "Chipangali",
+          "en": "Chipangali",
+          "slug": "chipangali-zm103011"
+        }
+      },
+      {
+        "id": "ZM103011039",
+        "level": 3,
+        "name": {
+          "local": "Chipangali",
+          "en": "Chipangali",
+          "slug": "chipangali-zm103011039"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.116",
+      "lon": "32.633"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103011039008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Msandile",
+      "en": "Msandile",
+      "slug": "msandile"
+    },
+    "code": {
+      "id": "ZM103011039008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103011039",
+      "level": 3,
+      "name": {
+        "local": "Chipangali",
+        "en": "Chipangali",
+        "slug": "chipangali-zm103011039"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103011",
+        "level": 2,
+        "name": {
+          "local": "Chipangali",
+          "en": "Chipangali",
+          "slug": "chipangali-zm103011"
+        }
+      },
+      {
+        "id": "ZM103011039",
+        "level": 3,
+        "name": {
+          "local": "Chipangali",
+          "en": "Chipangali",
+          "slug": "chipangali-zm103011039"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.509",
+      "lon": "32.716"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103011039003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nthope",
+      "en": "Nthope",
+      "slug": "nthope"
+    },
+    "code": {
+      "id": "ZM103011039003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103011039",
+      "level": 3,
+      "name": {
+        "local": "Chipangali",
+        "en": "Chipangali",
+        "slug": "chipangali-zm103011039"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103011",
+        "level": 2,
+        "name": {
+          "local": "Chipangali",
+          "en": "Chipangali",
+          "slug": "chipangali-zm103011"
+        }
+      },
+      {
+        "id": "ZM103011039",
+        "level": 3,
+        "name": {
+          "local": "Chipangali",
+          "en": "Chipangali",
+          "slug": "chipangali-zm103011039"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.22",
+      "lon": "32.504"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103011039006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Rukuzye",
+      "en": "Rukuzye",
+      "slug": "rukuzye"
+    },
+    "code": {
+      "id": "ZM103011039006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103011039",
+      "level": 3,
+      "name": {
+        "local": "Chipangali",
+        "en": "Chipangali",
+        "slug": "chipangali-zm103011039"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103011",
+        "level": 2,
+        "name": {
+          "local": "Chipangali",
+          "en": "Chipangali",
+          "slug": "chipangali-zm103011"
+        }
+      },
+      {
+        "id": "ZM103011039",
+        "level": 3,
+        "name": {
+          "local": "Chipangali",
+          "en": "Chipangali",
+          "slug": "chipangali-zm103011039"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.38",
+      "lon": "32.887"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103011039001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sisinje",
+      "en": "Sisinje",
+      "slug": "sisinje"
+    },
+    "code": {
+      "id": "ZM103011039001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103011039",
+      "level": 3,
+      "name": {
+        "local": "Chipangali",
+        "en": "Chipangali",
+        "slug": "chipangali-zm103011039"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103011",
+        "level": 2,
+        "name": {
+          "local": "Chipangali",
+          "en": "Chipangali",
+          "slug": "chipangali-zm103011"
+        }
+      },
+      {
+        "id": "ZM103011039",
+        "level": 3,
+        "name": {
+          "local": "Chipangali",
+          "en": "Chipangali",
+          "slug": "chipangali-zm103011039"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.434",
+      "lon": "32.429"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

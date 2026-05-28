@@ -1,0 +1,48 @@
+{
+  "id": "ZM103012",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kasenengwa",
+    "en": "Kasenengwa",
+    "slug": "kasenengwa-zm103012"
+  },
+  "code": {
+    "id": "ZM103012",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM103",
+    "level": 1,
+    "name": {
+      "local": "Eastern",
+      "en": "Eastern",
+      "slug": "eastern-zm103"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM103",
+      "level": 1,
+      "name": {
+        "local": "Eastern",
+        "en": "Eastern",
+        "slug": "eastern-zm103"
+      }
+    }
+  ],
+  "children_count": {
+    "constituency": 1,
+    "ward": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-13.666",
+    "lon": "32.265"
+  },
+  "metadata": {},
+  "source": {}
+}

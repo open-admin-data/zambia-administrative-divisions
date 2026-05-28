@@ -1,0 +1,56 @@
+{
+  "id": "ZM105006078",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Kanyama",
+    "en": "Kanyama",
+    "slug": "kanyama-zm105006078"
+  },
+  "code": {
+    "id": "ZM105006078",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM105006",
+    "level": 2,
+    "name": {
+      "local": "Lusaka",
+      "en": "Lusaka",
+      "slug": "lusaka-zm105006"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM105",
+      "level": 1,
+      "name": {
+        "local": "Lusaka",
+        "en": "Lusaka",
+        "slug": "lusaka-zm105"
+      }
+    },
+    {
+      "id": "ZM105006",
+      "level": 2,
+      "name": {
+        "local": "Lusaka",
+        "en": "Lusaka",
+        "slug": "lusaka-zm105006"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 6
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-15.464",
+    "lon": "28.243"
+  },
+  "metadata": {},
+  "source": {}
+}

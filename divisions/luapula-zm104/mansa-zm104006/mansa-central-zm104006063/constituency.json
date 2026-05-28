@@ -1,0 +1,56 @@
+{
+  "id": "ZM104006063",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Mansa Central",
+    "en": "Mansa Central",
+    "slug": "mansa-central-zm104006063"
+  },
+  "code": {
+    "id": "ZM104006063",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM104006",
+    "level": 2,
+    "name": {
+      "local": "Mansa",
+      "en": "Mansa",
+      "slug": "mansa-zm104006"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM104",
+      "level": 1,
+      "name": {
+        "local": "Luapula",
+        "en": "Luapula",
+        "slug": "luapula-zm104"
+      }
+    },
+    {
+      "id": "ZM104006",
+      "level": 2,
+      "name": {
+        "local": "Mansa",
+        "en": "Mansa",
+        "slug": "mansa-zm104006"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 10
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-11.395",
+    "lon": "28.96"
+  },
+  "metadata": {},
+  "source": {}
+}

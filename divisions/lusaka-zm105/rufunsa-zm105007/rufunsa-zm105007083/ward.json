@@ -1,0 +1,758 @@
+[
+  {
+    "id": "ZM105007083002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bundabunda",
+      "en": "Bundabunda",
+      "slug": "bundabunda"
+    },
+    "code": {
+      "id": "ZM105007083002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105007083",
+      "level": 3,
+      "name": {
+        "local": "Rufunsa",
+        "en": "Rufunsa",
+        "slug": "rufunsa-zm105007083"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105007",
+        "level": 2,
+        "name": {
+          "local": "Rufunsa",
+          "en": "Rufunsa",
+          "slug": "rufunsa-zm105007"
+        }
+      },
+      {
+        "id": "ZM105007083",
+        "level": 3,
+        "name": {
+          "local": "Rufunsa",
+          "en": "Rufunsa",
+          "slug": "rufunsa-zm105007083"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.291",
+      "lon": "29.016"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105007083005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chamulimba",
+      "en": "Chamulimba",
+      "slug": "chamulimba"
+    },
+    "code": {
+      "id": "ZM105007083005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105007083",
+      "level": 3,
+      "name": {
+        "local": "Rufunsa",
+        "en": "Rufunsa",
+        "slug": "rufunsa-zm105007083"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105007",
+        "level": 2,
+        "name": {
+          "local": "Rufunsa",
+          "en": "Rufunsa",
+          "slug": "rufunsa-zm105007"
+        }
+      },
+      {
+        "id": "ZM105007083",
+        "level": 3,
+        "name": {
+          "local": "Rufunsa",
+          "en": "Rufunsa",
+          "slug": "rufunsa-zm105007083"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.341",
+      "lon": "28.859"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105007083012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chintimbwi",
+      "en": "Chintimbwi",
+      "slug": "chintimbwi"
+    },
+    "code": {
+      "id": "ZM105007083012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105007083",
+      "level": 3,
+      "name": {
+        "local": "Rufunsa",
+        "en": "Rufunsa",
+        "slug": "rufunsa-zm105007083"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105007",
+        "level": 2,
+        "name": {
+          "local": "Rufunsa",
+          "en": "Rufunsa",
+          "slug": "rufunsa-zm105007"
+        }
+      },
+      {
+        "id": "ZM105007083",
+        "level": 3,
+        "name": {
+          "local": "Rufunsa",
+          "en": "Rufunsa",
+          "slug": "rufunsa-zm105007083"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.19",
+      "lon": "29.856"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105007083001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kabuyu",
+      "en": "Kabuyu",
+      "slug": "kabuyu"
+    },
+    "code": {
+      "id": "ZM105007083001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105007083",
+      "level": 3,
+      "name": {
+        "local": "Rufunsa",
+        "en": "Rufunsa",
+        "slug": "rufunsa-zm105007083"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105007",
+        "level": 2,
+        "name": {
+          "local": "Rufunsa",
+          "en": "Rufunsa",
+          "slug": "rufunsa-zm105007"
+        }
+      },
+      {
+        "id": "ZM105007083",
+        "level": 3,
+        "name": {
+          "local": "Rufunsa",
+          "en": "Rufunsa",
+          "slug": "rufunsa-zm105007083"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.116",
+      "lon": "28.968"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105007083007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kankumba",
+      "en": "Kankumba",
+      "slug": "kankumba"
+    },
+    "code": {
+      "id": "ZM105007083007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105007083",
+      "level": 3,
+      "name": {
+        "local": "Rufunsa",
+        "en": "Rufunsa",
+        "slug": "rufunsa-zm105007083"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105007",
+        "level": 2,
+        "name": {
+          "local": "Rufunsa",
+          "en": "Rufunsa",
+          "slug": "rufunsa-zm105007"
+        }
+      },
+      {
+        "id": "ZM105007083",
+        "level": 3,
+        "name": {
+          "local": "Rufunsa",
+          "en": "Rufunsa",
+          "slug": "rufunsa-zm105007083"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.182",
+      "lon": "29.15"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105007083011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mankhanda",
+      "en": "Mankhanda",
+      "slug": "mankhanda"
+    },
+    "code": {
+      "id": "ZM105007083011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105007083",
+      "level": 3,
+      "name": {
+        "local": "Rufunsa",
+        "en": "Rufunsa",
+        "slug": "rufunsa-zm105007083"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105007",
+        "level": 2,
+        "name": {
+          "local": "Rufunsa",
+          "en": "Rufunsa",
+          "slug": "rufunsa-zm105007"
+        }
+      },
+      {
+        "id": "ZM105007083",
+        "level": 3,
+        "name": {
+          "local": "Rufunsa",
+          "en": "Rufunsa",
+          "slug": "rufunsa-zm105007083"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.008",
+      "lon": "29.984"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105007083008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mulamba",
+      "en": "Mulamba",
+      "slug": "mulamba"
+    },
+    "code": {
+      "id": "ZM105007083008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105007083",
+      "level": 3,
+      "name": {
+        "local": "Rufunsa",
+        "en": "Rufunsa",
+        "slug": "rufunsa-zm105007083"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105007",
+        "level": 2,
+        "name": {
+          "local": "Rufunsa",
+          "en": "Rufunsa",
+          "slug": "rufunsa-zm105007"
+        }
+      },
+      {
+        "id": "ZM105007083",
+        "level": 3,
+        "name": {
+          "local": "Rufunsa",
+          "en": "Rufunsa",
+          "slug": "rufunsa-zm105007083"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.212",
+      "lon": "29.381"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105007083004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwachilele",
+      "en": "Mwachilele",
+      "slug": "mwachilele"
+    },
+    "code": {
+      "id": "ZM105007083004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105007083",
+      "level": 3,
+      "name": {
+        "local": "Rufunsa",
+        "en": "Rufunsa",
+        "slug": "rufunsa-zm105007083"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105007",
+        "level": 2,
+        "name": {
+          "local": "Rufunsa",
+          "en": "Rufunsa",
+          "slug": "rufunsa-zm105007"
+        }
+      },
+      {
+        "id": "ZM105007083",
+        "level": 3,
+        "name": {
+          "local": "Rufunsa",
+          "en": "Rufunsa",
+          "slug": "rufunsa-zm105007083"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.429",
+      "lon": "28.939"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105007083003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyamanongo",
+      "en": "Nyamanongo",
+      "slug": "nyamanongo"
+    },
+    "code": {
+      "id": "ZM105007083003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105007083",
+      "level": 3,
+      "name": {
+        "local": "Rufunsa",
+        "en": "Rufunsa",
+        "slug": "rufunsa-zm105007083"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105007",
+        "level": 2,
+        "name": {
+          "local": "Rufunsa",
+          "en": "Rufunsa",
+          "slug": "rufunsa-zm105007"
+        }
+      },
+      {
+        "id": "ZM105007083",
+        "level": 3,
+        "name": {
+          "local": "Rufunsa",
+          "en": "Rufunsa",
+          "slug": "rufunsa-zm105007083"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.511",
+      "lon": "29.231"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105007083006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyangwena",
+      "en": "Nyangwena",
+      "slug": "nyangwena"
+    },
+    "code": {
+      "id": "ZM105007083006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105007083",
+      "level": 3,
+      "name": {
+        "local": "Rufunsa",
+        "en": "Rufunsa",
+        "slug": "rufunsa-zm105007083"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105007",
+        "level": 2,
+        "name": {
+          "local": "Rufunsa",
+          "en": "Rufunsa",
+          "slug": "rufunsa-zm105007"
+        }
+      },
+      {
+        "id": "ZM105007083",
+        "level": 3,
+        "name": {
+          "local": "Rufunsa",
+          "en": "Rufunsa",
+          "slug": "rufunsa-zm105007083"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.213",
+      "lon": "28.892"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105007083009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Rufunsa",
+      "en": "Rufunsa",
+      "slug": "rufunsa"
+    },
+    "code": {
+      "id": "ZM105007083009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105007083",
+      "level": 3,
+      "name": {
+        "local": "Rufunsa",
+        "en": "Rufunsa",
+        "slug": "rufunsa-zm105007083"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105007",
+        "level": 2,
+        "name": {
+          "local": "Rufunsa",
+          "en": "Rufunsa",
+          "slug": "rufunsa-zm105007"
+        }
+      },
+      {
+        "id": "ZM105007083",
+        "level": 3,
+        "name": {
+          "local": "Rufunsa",
+          "en": "Rufunsa",
+          "slug": "rufunsa-zm105007083"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.229",
+      "lon": "29.665"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105007083010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Shikabeta",
+      "en": "Shikabeta",
+      "slug": "shikabeta"
+    },
+    "code": {
+      "id": "ZM105007083010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105007083",
+      "level": 3,
+      "name": {
+        "local": "Rufunsa",
+        "en": "Rufunsa",
+        "slug": "rufunsa-zm105007083"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105007",
+        "level": 2,
+        "name": {
+          "local": "Rufunsa",
+          "en": "Rufunsa",
+          "slug": "rufunsa-zm105007"
+        }
+      },
+      {
+        "id": "ZM105007083",
+        "level": 3,
+        "name": {
+          "local": "Rufunsa",
+          "en": "Rufunsa",
+          "slug": "rufunsa-zm105007083"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.866",
+      "lon": "29.758"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

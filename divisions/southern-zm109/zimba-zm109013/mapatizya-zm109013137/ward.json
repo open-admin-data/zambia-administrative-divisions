@@ -1,0 +1,758 @@
+[
+  {
+    "id": "ZM109013137011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chalimongela",
+      "en": "Chalimongela",
+      "slug": "chalimongela"
+    },
+    "code": {
+      "id": "ZM109013137011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109013137",
+      "level": 3,
+      "name": {
+        "local": "Mapatizya",
+        "en": "Mapatizya",
+        "slug": "mapatizya-zm109013137"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109013",
+        "level": 2,
+        "name": {
+          "local": "Zimba",
+          "en": "Zimba",
+          "slug": "zimba-zm109013"
+        }
+      },
+      {
+        "id": "ZM109013137",
+        "level": 3,
+        "name": {
+          "local": "Mapatizya",
+          "en": "Mapatizya",
+          "slug": "mapatizya-zm109013137"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.866",
+      "lon": "26.643"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109013137006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chidi",
+      "en": "Chidi",
+      "slug": "chidi"
+    },
+    "code": {
+      "id": "ZM109013137006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109013137",
+      "level": 3,
+      "name": {
+        "local": "Mapatizya",
+        "en": "Mapatizya",
+        "slug": "mapatizya-zm109013137"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109013",
+        "level": 2,
+        "name": {
+          "local": "Zimba",
+          "en": "Zimba",
+          "slug": "zimba-zm109013"
+        }
+      },
+      {
+        "id": "ZM109013137",
+        "level": 3,
+        "name": {
+          "local": "Mapatizya",
+          "en": "Mapatizya",
+          "slug": "mapatizya-zm109013137"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.387",
+      "lon": "26.801"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109013137003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chuundwe",
+      "en": "Chuundwe",
+      "slug": "chuundwe"
+    },
+    "code": {
+      "id": "ZM109013137003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109013137",
+      "level": 3,
+      "name": {
+        "local": "Mapatizya",
+        "en": "Mapatizya",
+        "slug": "mapatizya-zm109013137"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109013",
+        "level": 2,
+        "name": {
+          "local": "Zimba",
+          "en": "Zimba",
+          "slug": "zimba-zm109013"
+        }
+      },
+      {
+        "id": "ZM109013137",
+        "level": 3,
+        "name": {
+          "local": "Mapatizya",
+          "en": "Mapatizya",
+          "slug": "mapatizya-zm109013137"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.405",
+      "lon": "26.453"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109013137012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kanyanga",
+      "en": "Kanyanga",
+      "slug": "kanyanga"
+    },
+    "code": {
+      "id": "ZM109013137012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109013137",
+      "level": 3,
+      "name": {
+        "local": "Mapatizya",
+        "en": "Mapatizya",
+        "slug": "mapatizya-zm109013137"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109013",
+        "level": 2,
+        "name": {
+          "local": "Zimba",
+          "en": "Zimba",
+          "slug": "zimba-zm109013"
+        }
+      },
+      {
+        "id": "ZM109013137",
+        "level": 3,
+        "name": {
+          "local": "Mapatizya",
+          "en": "Mapatizya",
+          "slug": "mapatizya-zm109013137"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.756",
+      "lon": "26.375"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109013137005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Luyaba",
+      "en": "Luyaba",
+      "slug": "luyaba"
+    },
+    "code": {
+      "id": "ZM109013137005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109013137",
+      "level": 3,
+      "name": {
+        "local": "Mapatizya",
+        "en": "Mapatizya",
+        "slug": "mapatizya-zm109013137"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109013",
+        "level": 2,
+        "name": {
+          "local": "Zimba",
+          "en": "Zimba",
+          "slug": "zimba-zm109013"
+        }
+      },
+      {
+        "id": "ZM109013137",
+        "level": 3,
+        "name": {
+          "local": "Mapatizya",
+          "en": "Mapatizya",
+          "slug": "mapatizya-zm109013137"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.472",
+      "lon": "26.546"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109013137004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mafumba",
+      "en": "Mafumba",
+      "slug": "mafumba"
+    },
+    "code": {
+      "id": "ZM109013137004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109013137",
+      "level": 3,
+      "name": {
+        "local": "Mapatizya",
+        "en": "Mapatizya",
+        "slug": "mapatizya-zm109013137"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109013",
+        "level": 2,
+        "name": {
+          "local": "Zimba",
+          "en": "Zimba",
+          "slug": "zimba-zm109013"
+        }
+      },
+      {
+        "id": "ZM109013137",
+        "level": 3,
+        "name": {
+          "local": "Mapatizya",
+          "en": "Mapatizya",
+          "slug": "mapatizya-zm109013137"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.36",
+      "lon": "26.63"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109013137002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mangonda",
+      "en": "Mangonda",
+      "slug": "mangonda"
+    },
+    "code": {
+      "id": "ZM109013137002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109013137",
+      "level": 3,
+      "name": {
+        "local": "Mapatizya",
+        "en": "Mapatizya",
+        "slug": "mapatizya-zm109013137"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109013",
+        "level": 2,
+        "name": {
+          "local": "Zimba",
+          "en": "Zimba",
+          "slug": "zimba-zm109013"
+        }
+      },
+      {
+        "id": "ZM109013137",
+        "level": 3,
+        "name": {
+          "local": "Mapatizya",
+          "en": "Mapatizya",
+          "slug": "mapatizya-zm109013137"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.484",
+      "lon": "26.317"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109013137008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbwiko",
+      "en": "Mbwiko",
+      "slug": "mbwiko"
+    },
+    "code": {
+      "id": "ZM109013137008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109013137",
+      "level": 3,
+      "name": {
+        "local": "Mapatizya",
+        "en": "Mapatizya",
+        "slug": "mapatizya-zm109013137"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109013",
+        "level": 2,
+        "name": {
+          "local": "Zimba",
+          "en": "Zimba",
+          "slug": "zimba-zm109013"
+        }
+      },
+      {
+        "id": "ZM109013137",
+        "level": 3,
+        "name": {
+          "local": "Mapatizya",
+          "en": "Mapatizya",
+          "slug": "mapatizya-zm109013137"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.665",
+      "lon": "26.897"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109013137007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mulamfu",
+      "en": "Mulamfu",
+      "slug": "mulamfu"
+    },
+    "code": {
+      "id": "ZM109013137007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109013137",
+      "level": 3,
+      "name": {
+        "local": "Mapatizya",
+        "en": "Mapatizya",
+        "slug": "mapatizya-zm109013137"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109013",
+        "level": 2,
+        "name": {
+          "local": "Zimba",
+          "en": "Zimba",
+          "slug": "zimba-zm109013"
+        }
+      },
+      {
+        "id": "ZM109013137",
+        "level": 3,
+        "name": {
+          "local": "Mapatizya",
+          "en": "Mapatizya",
+          "slug": "mapatizya-zm109013137"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.504",
+      "lon": "26.912"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109013137010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Siamafumba",
+      "en": "Siamafumba",
+      "slug": "siamafumba"
+    },
+    "code": {
+      "id": "ZM109013137010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109013137",
+      "level": 3,
+      "name": {
+        "local": "Mapatizya",
+        "en": "Mapatizya",
+        "slug": "mapatizya-zm109013137"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109013",
+        "level": 2,
+        "name": {
+          "local": "Zimba",
+          "en": "Zimba",
+          "slug": "zimba-zm109013"
+        }
+      },
+      {
+        "id": "ZM109013137",
+        "level": 3,
+        "name": {
+          "local": "Mapatizya",
+          "en": "Mapatizya",
+          "slug": "mapatizya-zm109013137"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.614",
+      "lon": "26.573"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109013137009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Simwatachela",
+      "en": "Simwatachela",
+      "slug": "simwatachela"
+    },
+    "code": {
+      "id": "ZM109013137009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109013137",
+      "level": 3,
+      "name": {
+        "local": "Mapatizya",
+        "en": "Mapatizya",
+        "slug": "mapatizya-zm109013137"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109013",
+        "level": 2,
+        "name": {
+          "local": "Zimba",
+          "en": "Zimba",
+          "slug": "zimba-zm109013"
+        }
+      },
+      {
+        "id": "ZM109013137",
+        "level": 3,
+        "name": {
+          "local": "Mapatizya",
+          "en": "Mapatizya",
+          "slug": "mapatizya-zm109013137"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.601",
+      "lon": "26.735"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109013137001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Zimba",
+      "en": "Zimba",
+      "slug": "zimba"
+    },
+    "code": {
+      "id": "ZM109013137001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109013137",
+      "level": 3,
+      "name": {
+        "local": "Mapatizya",
+        "en": "Mapatizya",
+        "slug": "mapatizya-zm109013137"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109013",
+        "level": 2,
+        "name": {
+          "local": "Zimba",
+          "en": "Zimba",
+          "slug": "zimba-zm109013"
+        }
+      },
+      {
+        "id": "ZM109013137",
+        "level": 3,
+        "name": {
+          "local": "Mapatizya",
+          "en": "Mapatizya",
+          "slug": "mapatizya-zm109013137"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.411",
+      "lon": "26.146"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

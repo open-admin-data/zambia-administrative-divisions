@@ -1,0 +1,1073 @@
+[
+  {
+    "id": "ZM107009107004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chishela",
+      "en": "Chishela",
+      "slug": "chishela"
+    },
+    "code": {
+      "id": "ZM107009107004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107009107",
+      "level": 3,
+      "name": {
+        "local": "Chimbamilonga",
+        "en": "Chimbamilonga",
+        "slug": "chimbamilonga-zm107009107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107009",
+        "level": 2,
+        "name": {
+          "local": "Nsama",
+          "en": "Nsama",
+          "slug": "nsama-zm107009"
+        }
+      },
+      {
+        "id": "ZM107009107",
+        "level": 3,
+        "name": {
+          "local": "Chimbamilonga",
+          "en": "Chimbamilonga",
+          "slug": "chimbamilonga-zm107009107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.568",
+      "lon": "30.121"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107009107013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chishi",
+      "en": "Chishi",
+      "slug": "chishi"
+    },
+    "code": {
+      "id": "ZM107009107013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107009107",
+      "level": 3,
+      "name": {
+        "local": "Chimbamilonga",
+        "en": "Chimbamilonga",
+        "slug": "chimbamilonga-zm107009107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107009",
+        "level": 2,
+        "name": {
+          "local": "Nsama",
+          "en": "Nsama",
+          "slug": "nsama-zm107009"
+        }
+      },
+      {
+        "id": "ZM107009107",
+        "level": 3,
+        "name": {
+          "local": "Chimbamilonga",
+          "en": "Chimbamilonga",
+          "slug": "chimbamilonga-zm107009107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.94",
+      "lon": "29.809"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107009107012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chubo",
+      "en": "Chubo",
+      "slug": "chubo"
+    },
+    "code": {
+      "id": "ZM107009107012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107009107",
+      "level": 3,
+      "name": {
+        "local": "Chimbamilonga",
+        "en": "Chimbamilonga",
+        "slug": "chimbamilonga-zm107009107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107009",
+        "level": 2,
+        "name": {
+          "local": "Nsama",
+          "en": "Nsama",
+          "slug": "nsama-zm107009"
+        }
+      },
+      {
+        "id": "ZM107009107",
+        "level": 3,
+        "name": {
+          "local": "Chimbamilonga",
+          "en": "Chimbamilonga",
+          "slug": "chimbamilonga-zm107009107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.201",
+      "lon": "30.166"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107009107010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Fungwe",
+      "en": "Fungwe",
+      "slug": "fungwe"
+    },
+    "code": {
+      "id": "ZM107009107010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107009107",
+      "level": 3,
+      "name": {
+        "local": "Chimbamilonga",
+        "en": "Chimbamilonga",
+        "slug": "chimbamilonga-zm107009107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107009",
+        "level": 2,
+        "name": {
+          "local": "Nsama",
+          "en": "Nsama",
+          "slug": "nsama-zm107009"
+        }
+      },
+      {
+        "id": "ZM107009107",
+        "level": 3,
+        "name": {
+          "local": "Chimbamilonga",
+          "en": "Chimbamilonga",
+          "slug": "chimbamilonga-zm107009107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.938",
+      "lon": "29.918"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107009107014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kakoma",
+      "en": "Kakoma",
+      "slug": "kakoma"
+    },
+    "code": {
+      "id": "ZM107009107014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107009107",
+      "level": 3,
+      "name": {
+        "local": "Chimbamilonga",
+        "en": "Chimbamilonga",
+        "slug": "chimbamilonga-zm107009107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107009",
+        "level": 2,
+        "name": {
+          "local": "Nsama",
+          "en": "Nsama",
+          "slug": "nsama-zm107009"
+        }
+      },
+      {
+        "id": "ZM107009107",
+        "level": 3,
+        "name": {
+          "local": "Chimbamilonga",
+          "en": "Chimbamilonga",
+          "slug": "chimbamilonga-zm107009107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.082",
+      "lon": "29.764"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107009107017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kakusu",
+      "en": "Kakusu",
+      "slug": "kakusu"
+    },
+    "code": {
+      "id": "ZM107009107017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107009107",
+      "level": 3,
+      "name": {
+        "local": "Chimbamilonga",
+        "en": "Chimbamilonga",
+        "slug": "chimbamilonga-zm107009107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107009",
+        "level": 2,
+        "name": {
+          "local": "Nsama",
+          "en": "Nsama",
+          "slug": "nsama-zm107009"
+        }
+      },
+      {
+        "id": "ZM107009107",
+        "level": 3,
+        "name": {
+          "local": "Chimbamilonga",
+          "en": "Chimbamilonga",
+          "slug": "chimbamilonga-zm107009107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.824",
+      "lon": "29.735"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107009107007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kampinda",
+      "en": "Kampinda",
+      "slug": "kampinda"
+    },
+    "code": {
+      "id": "ZM107009107007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107009107",
+      "level": 3,
+      "name": {
+        "local": "Chimbamilonga",
+        "en": "Chimbamilonga",
+        "slug": "chimbamilonga-zm107009107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107009",
+        "level": 2,
+        "name": {
+          "local": "Nsama",
+          "en": "Nsama",
+          "slug": "nsama-zm107009"
+        }
+      },
+      {
+        "id": "ZM107009107",
+        "level": 3,
+        "name": {
+          "local": "Chimbamilonga",
+          "en": "Chimbamilonga",
+          "slug": "chimbamilonga-zm107009107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.732",
+      "lon": "29.743"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107009107001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kapisha",
+      "en": "Kapisha",
+      "slug": "kapisha"
+    },
+    "code": {
+      "id": "ZM107009107001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107009107",
+      "level": 3,
+      "name": {
+        "local": "Chimbamilonga",
+        "en": "Chimbamilonga",
+        "slug": "chimbamilonga-zm107009107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107009",
+        "level": 2,
+        "name": {
+          "local": "Nsama",
+          "en": "Nsama",
+          "slug": "nsama-zm107009"
+        }
+      },
+      {
+        "id": "ZM107009107",
+        "level": 3,
+        "name": {
+          "local": "Chimbamilonga",
+          "en": "Chimbamilonga",
+          "slug": "chimbamilonga-zm107009107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.362",
+      "lon": "30.476"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107009107016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kashikishi",
+      "en": "Kashikishi",
+      "slug": "kashikishi"
+    },
+    "code": {
+      "id": "ZM107009107016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107009107",
+      "level": 3,
+      "name": {
+        "local": "Chimbamilonga",
+        "en": "Chimbamilonga",
+        "slug": "chimbamilonga-zm107009107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107009",
+        "level": 2,
+        "name": {
+          "local": "Nsama",
+          "en": "Nsama",
+          "slug": "nsama-zm107009"
+        }
+      },
+      {
+        "id": "ZM107009107",
+        "level": 3,
+        "name": {
+          "local": "Chimbamilonga",
+          "en": "Chimbamilonga",
+          "slug": "chimbamilonga-zm107009107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.887",
+      "lon": "29.653"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107009107003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Katwatwa",
+      "en": "Katwatwa",
+      "slug": "katwatwa"
+    },
+    "code": {
+      "id": "ZM107009107003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107009107",
+      "level": 3,
+      "name": {
+        "local": "Chimbamilonga",
+        "en": "Chimbamilonga",
+        "slug": "chimbamilonga-zm107009107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107009",
+        "level": 2,
+        "name": {
+          "local": "Nsama",
+          "en": "Nsama",
+          "slug": "nsama-zm107009"
+        }
+      },
+      {
+        "id": "ZM107009107",
+        "level": 3,
+        "name": {
+          "local": "Chimbamilonga",
+          "en": "Chimbamilonga",
+          "slug": "chimbamilonga-zm107009107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.457",
+      "lon": "30.253"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107009107009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lunsangwe",
+      "en": "Lunsangwe",
+      "slug": "lunsangwe"
+    },
+    "code": {
+      "id": "ZM107009107009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107009107",
+      "level": 3,
+      "name": {
+        "local": "Chimbamilonga",
+        "en": "Chimbamilonga",
+        "slug": "chimbamilonga-zm107009107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107009",
+        "level": 2,
+        "name": {
+          "local": "Nsama",
+          "en": "Nsama",
+          "slug": "nsama-zm107009"
+        }
+      },
+      {
+        "id": "ZM107009107",
+        "level": 3,
+        "name": {
+          "local": "Chimbamilonga",
+          "en": "Chimbamilonga",
+          "slug": "chimbamilonga-zm107009107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.852",
+      "lon": "30.022"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107009107006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mikose",
+      "en": "Mikose",
+      "slug": "mikose"
+    },
+    "code": {
+      "id": "ZM107009107006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107009107",
+      "level": 3,
+      "name": {
+        "local": "Chimbamilonga",
+        "en": "Chimbamilonga",
+        "slug": "chimbamilonga-zm107009107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107009",
+        "level": 2,
+        "name": {
+          "local": "Nsama",
+          "en": "Nsama",
+          "slug": "nsama-zm107009"
+        }
+      },
+      {
+        "id": "ZM107009107",
+        "level": 3,
+        "name": {
+          "local": "Chimbamilonga",
+          "en": "Chimbamilonga",
+          "slug": "chimbamilonga-zm107009107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.654",
+      "lon": "29.865"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107009107015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mukubwe",
+      "en": "Mukubwe",
+      "slug": "mukubwe"
+    },
+    "code": {
+      "id": "ZM107009107015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107009107",
+      "level": 3,
+      "name": {
+        "local": "Chimbamilonga",
+        "en": "Chimbamilonga",
+        "slug": "chimbamilonga-zm107009107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107009",
+        "level": 2,
+        "name": {
+          "local": "Nsama",
+          "en": "Nsama",
+          "slug": "nsama-zm107009"
+        }
+      },
+      {
+        "id": "ZM107009107",
+        "level": 3,
+        "name": {
+          "local": "Chimbamilonga",
+          "en": "Chimbamilonga",
+          "slug": "chimbamilonga-zm107009107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.003",
+      "lon": "29.576"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107009107008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mululu",
+      "en": "Mululu",
+      "slug": "mululu"
+    },
+    "code": {
+      "id": "ZM107009107008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107009107",
+      "level": 3,
+      "name": {
+        "local": "Chimbamilonga",
+        "en": "Chimbamilonga",
+        "slug": "chimbamilonga-zm107009107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107009",
+        "level": 2,
+        "name": {
+          "local": "Nsama",
+          "en": "Nsama",
+          "slug": "nsama-zm107009"
+        }
+      },
+      {
+        "id": "ZM107009107",
+        "level": 3,
+        "name": {
+          "local": "Chimbamilonga",
+          "en": "Chimbamilonga",
+          "slug": "chimbamilonga-zm107009107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.748",
+      "lon": "30.07"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107009107005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Munwa",
+      "en": "Munwa",
+      "slug": "munwa"
+    },
+    "code": {
+      "id": "ZM107009107005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107009107",
+      "level": 3,
+      "name": {
+        "local": "Chimbamilonga",
+        "en": "Chimbamilonga",
+        "slug": "chimbamilonga-zm107009107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107009",
+        "level": 2,
+        "name": {
+          "local": "Nsama",
+          "en": "Nsama",
+          "slug": "nsama-zm107009"
+        }
+      },
+      {
+        "id": "ZM107009107",
+        "level": 3,
+        "name": {
+          "local": "Chimbamilonga",
+          "en": "Chimbamilonga",
+          "slug": "chimbamilonga-zm107009107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.609",
+      "lon": "29.99"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107009107011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwambeshi",
+      "en": "Mwambeshi",
+      "slug": "mwambeshi"
+    },
+    "code": {
+      "id": "ZM107009107011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107009107",
+      "level": 3,
+      "name": {
+        "local": "Chimbamilonga",
+        "en": "Chimbamilonga",
+        "slug": "chimbamilonga-zm107009107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107009",
+        "level": 2,
+        "name": {
+          "local": "Nsama",
+          "en": "Nsama",
+          "slug": "nsama-zm107009"
+        }
+      },
+      {
+        "id": "ZM107009107",
+        "level": 3,
+        "name": {
+          "local": "Chimbamilonga",
+          "en": "Chimbamilonga",
+          "slug": "chimbamilonga-zm107009107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9",
+      "lon": "30.093"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107009107002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nsumbu",
+      "en": "Nsumbu",
+      "slug": "nsumbu"
+    },
+    "code": {
+      "id": "ZM107009107002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107009107",
+      "level": 3,
+      "name": {
+        "local": "Chimbamilonga",
+        "en": "Chimbamilonga",
+        "slug": "chimbamilonga-zm107009107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107009",
+        "level": 2,
+        "name": {
+          "local": "Nsama",
+          "en": "Nsama",
+          "slug": "nsama-zm107009"
+        }
+      },
+      {
+        "id": "ZM107009107",
+        "level": 3,
+        "name": {
+          "local": "Chimbamilonga",
+          "en": "Chimbamilonga",
+          "slug": "chimbamilonga-zm107009107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.528",
+      "lon": "30.459"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

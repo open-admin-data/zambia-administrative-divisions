@@ -1,0 +1,632 @@
+[
+  {
+    "id": "ZM101003004006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chalilo",
+      "en": "Chalilo",
+      "slug": "chalilo"
+    },
+    "code": {
+      "id": "ZM101003004006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101003004",
+      "level": 3,
+      "name": {
+        "local": "Chitambo",
+        "en": "Chitambo",
+        "slug": "chitambo-zm101003004"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101003",
+        "level": 2,
+        "name": {
+          "local": "Chitambo",
+          "en": "Chitambo",
+          "slug": "chitambo-zm101003"
+        }
+      },
+      {
+        "id": "ZM101003004",
+        "level": 3,
+        "name": {
+          "local": "Chitambo",
+          "en": "Chitambo",
+          "slug": "chitambo-zm101003004"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.555",
+      "lon": "30.478"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101003004005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chipundu",
+      "en": "Chipundu",
+      "slug": "chipundu"
+    },
+    "code": {
+      "id": "ZM101003004005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101003004",
+      "level": 3,
+      "name": {
+        "local": "Chitambo",
+        "en": "Chitambo",
+        "slug": "chitambo-zm101003004"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101003",
+        "level": 2,
+        "name": {
+          "local": "Chitambo",
+          "en": "Chitambo",
+          "slug": "chitambo-zm101003"
+        }
+      },
+      {
+        "id": "ZM101003004",
+        "level": 3,
+        "name": {
+          "local": "Chitambo",
+          "en": "Chitambo",
+          "slug": "chitambo-zm101003004"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.347",
+      "lon": "30.365"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101003004009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chitambo",
+      "en": "Chitambo",
+      "slug": "chitambo"
+    },
+    "code": {
+      "id": "ZM101003004009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101003004",
+      "level": 3,
+      "name": {
+        "local": "Chitambo",
+        "en": "Chitambo",
+        "slug": "chitambo-zm101003004"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101003",
+        "level": 2,
+        "name": {
+          "local": "Chitambo",
+          "en": "Chitambo",
+          "slug": "chitambo-zm101003"
+        }
+      },
+      {
+        "id": "ZM101003004",
+        "level": 3,
+        "name": {
+          "local": "Chitambo",
+          "en": "Chitambo",
+          "slug": "chitambo-zm101003004"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.839",
+      "lon": "30.568"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101003004002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Katonga",
+      "en": "Katonga",
+      "slug": "katonga"
+    },
+    "code": {
+      "id": "ZM101003004002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101003004",
+      "level": 3,
+      "name": {
+        "local": "Chitambo",
+        "en": "Chitambo",
+        "slug": "chitambo-zm101003004"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101003",
+        "level": 2,
+        "name": {
+          "local": "Chitambo",
+          "en": "Chitambo",
+          "slug": "chitambo-zm101003"
+        }
+      },
+      {
+        "id": "ZM101003004",
+        "level": 3,
+        "name": {
+          "local": "Chitambo",
+          "en": "Chitambo",
+          "slug": "chitambo-zm101003004"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.331",
+      "lon": "29.942"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101003004003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lulimala",
+      "en": "Lulimala",
+      "slug": "lulimala"
+    },
+    "code": {
+      "id": "ZM101003004003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101003004",
+      "level": 3,
+      "name": {
+        "local": "Chitambo",
+        "en": "Chitambo",
+        "slug": "chitambo-zm101003004"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101003",
+        "level": 2,
+        "name": {
+          "local": "Chitambo",
+          "en": "Chitambo",
+          "slug": "chitambo-zm101003"
+        }
+      },
+      {
+        "id": "ZM101003004",
+        "level": 3,
+        "name": {
+          "local": "Chitambo",
+          "en": "Chitambo",
+          "slug": "chitambo-zm101003004"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.163",
+      "lon": "30.022"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101003004001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Luombwa",
+      "en": "Luombwa",
+      "slug": "luombwa"
+    },
+    "code": {
+      "id": "ZM101003004001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101003004",
+      "level": 3,
+      "name": {
+        "local": "Chitambo",
+        "en": "Chitambo",
+        "slug": "chitambo-zm101003004"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101003",
+        "level": 2,
+        "name": {
+          "local": "Chitambo",
+          "en": "Chitambo",
+          "slug": "chitambo-zm101003"
+        }
+      },
+      {
+        "id": "ZM101003004",
+        "level": 3,
+        "name": {
+          "local": "Chitambo",
+          "en": "Chitambo",
+          "slug": "chitambo-zm101003004"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.569",
+      "lon": "29.962"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101003004007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lusenga",
+      "en": "Lusenga",
+      "slug": "lusenga"
+    },
+    "code": {
+      "id": "ZM101003004007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101003004",
+      "level": 3,
+      "name": {
+        "local": "Chitambo",
+        "en": "Chitambo",
+        "slug": "chitambo-zm101003004"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101003",
+        "level": 2,
+        "name": {
+          "local": "Chitambo",
+          "en": "Chitambo",
+          "slug": "chitambo-zm101003"
+        }
+      },
+      {
+        "id": "ZM101003004",
+        "level": 3,
+        "name": {
+          "local": "Chitambo",
+          "en": "Chitambo",
+          "slug": "chitambo-zm101003004"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.68",
+      "lon": "30.318"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101003004004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mpelembe",
+      "en": "Mpelembe",
+      "slug": "mpelembe"
+    },
+    "code": {
+      "id": "ZM101003004004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101003004",
+      "level": 3,
+      "name": {
+        "local": "Chitambo",
+        "en": "Chitambo",
+        "slug": "chitambo-zm101003004"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101003",
+        "level": 2,
+        "name": {
+          "local": "Chitambo",
+          "en": "Chitambo",
+          "slug": "chitambo-zm101003"
+        }
+      },
+      {
+        "id": "ZM101003004",
+        "level": 3,
+        "name": {
+          "local": "Chitambo",
+          "en": "Chitambo",
+          "slug": "chitambo-zm101003004"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.379",
+      "lon": "30.16"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101003004008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Muchinka",
+      "en": "Muchinka",
+      "slug": "muchinka"
+    },
+    "code": {
+      "id": "ZM101003004008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101003004",
+      "level": 3,
+      "name": {
+        "local": "Chitambo",
+        "en": "Chitambo",
+        "slug": "chitambo-zm101003004"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101003",
+        "level": 2,
+        "name": {
+          "local": "Chitambo",
+          "en": "Chitambo",
+          "slug": "chitambo-zm101003"
+        }
+      },
+      {
+        "id": "ZM101003004",
+        "level": 3,
+        "name": {
+          "local": "Chitambo",
+          "en": "Chitambo",
+          "slug": "chitambo-zm101003004"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.938",
+      "lon": "30.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101003004010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nakatambo",
+      "en": "Nakatambo",
+      "slug": "nakatambo"
+    },
+    "code": {
+      "id": "ZM101003004010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101003004",
+      "level": 3,
+      "name": {
+        "local": "Chitambo",
+        "en": "Chitambo",
+        "slug": "chitambo-zm101003004"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101003",
+        "level": 2,
+        "name": {
+          "local": "Chitambo",
+          "en": "Chitambo",
+          "slug": "chitambo-zm101003"
+        }
+      },
+      {
+        "id": "ZM101003004",
+        "level": 3,
+        "name": {
+          "local": "Chitambo",
+          "en": "Chitambo",
+          "slug": "chitambo-zm101003004"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.771",
+      "lon": "30.679"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

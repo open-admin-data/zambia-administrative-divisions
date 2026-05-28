@@ -1,0 +1,1010 @@
+[
+  {
+    "id": "ZM102005025001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Baluba",
+      "en": "Baluba",
+      "slug": "baluba"
+    },
+    "code": {
+      "id": "ZM102005025001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102005025",
+      "level": 3,
+      "name": {
+        "local": "Luanshya",
+        "en": "Luanshya",
+        "slug": "luanshya-zm102005025"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102005",
+        "level": 2,
+        "name": {
+          "local": "Luanshya",
+          "en": "Luanshya",
+          "slug": "luanshya-zm102005"
+        }
+      },
+      {
+        "id": "ZM102005025",
+        "level": 3,
+        "name": {
+          "local": "Luanshya",
+          "en": "Luanshya",
+          "slug": "luanshya-zm102005025"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.001",
+      "lon": "28.488"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102005025005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Buntungwa",
+      "en": "Buntungwa",
+      "slug": "buntungwa"
+    },
+    "code": {
+      "id": "ZM102005025005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102005025",
+      "level": 3,
+      "name": {
+        "local": "Luanshya",
+        "en": "Luanshya",
+        "slug": "luanshya-zm102005025"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102005",
+        "level": 2,
+        "name": {
+          "local": "Luanshya",
+          "en": "Luanshya",
+          "slug": "luanshya-zm102005"
+        }
+      },
+      {
+        "id": "ZM102005025",
+        "level": 3,
+        "name": {
+          "local": "Luanshya",
+          "en": "Luanshya",
+          "slug": "luanshya-zm102005025"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.195",
+      "lon": "28.451"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102005025014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Buteko",
+      "en": "Buteko",
+      "slug": "buteko"
+    },
+    "code": {
+      "id": "ZM102005025014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102005025",
+      "level": 3,
+      "name": {
+        "local": "Luanshya",
+        "en": "Luanshya",
+        "slug": "luanshya-zm102005025"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102005",
+        "level": 2,
+        "name": {
+          "local": "Luanshya",
+          "en": "Luanshya",
+          "slug": "luanshya-zm102005"
+        }
+      },
+      {
+        "id": "ZM102005025",
+        "level": 3,
+        "name": {
+          "local": "Luanshya",
+          "en": "Luanshya",
+          "slug": "luanshya-zm102005025"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.114",
+      "lon": "28.445"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102005025016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chawama",
+      "en": "Chawama",
+      "slug": "chawama"
+    },
+    "code": {
+      "id": "ZM102005025016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102005025",
+      "level": 3,
+      "name": {
+        "local": "Luanshya",
+        "en": "Luanshya",
+        "slug": "luanshya-zm102005025"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102005",
+        "level": 2,
+        "name": {
+          "local": "Luanshya",
+          "en": "Luanshya",
+          "slug": "luanshya-zm102005"
+        }
+      },
+      {
+        "id": "ZM102005025",
+        "level": 3,
+        "name": {
+          "local": "Luanshya",
+          "en": "Luanshya",
+          "slug": "luanshya-zm102005025"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.067",
+      "lon": "28.417"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102005025003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chitwi",
+      "en": "Chitwi",
+      "slug": "chitwi"
+    },
+    "code": {
+      "id": "ZM102005025003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102005025",
+      "level": 3,
+      "name": {
+        "local": "Luanshya",
+        "en": "Luanshya",
+        "slug": "luanshya-zm102005025"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102005",
+        "level": 2,
+        "name": {
+          "local": "Luanshya",
+          "en": "Luanshya",
+          "slug": "luanshya-zm102005"
+        }
+      },
+      {
+        "id": "ZM102005025",
+        "level": 3,
+        "name": {
+          "local": "Luanshya",
+          "en": "Luanshya",
+          "slug": "luanshya-zm102005025"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.163",
+      "lon": "28.533"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102005025002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Fisenge",
+      "en": "Fisenge",
+      "slug": "fisenge"
+    },
+    "code": {
+      "id": "ZM102005025002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102005025",
+      "level": 3,
+      "name": {
+        "local": "Luanshya",
+        "en": "Luanshya",
+        "slug": "luanshya-zm102005025"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102005",
+        "level": 2,
+        "name": {
+          "local": "Luanshya",
+          "en": "Luanshya",
+          "slug": "luanshya-zm102005"
+        }
+      },
+      {
+        "id": "ZM102005025",
+        "level": 3,
+        "name": {
+          "local": "Luanshya",
+          "en": "Luanshya",
+          "slug": "luanshya-zm102005025"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.07",
+      "lon": "28.481"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102005025013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "James Phiri",
+      "en": "James Phiri",
+      "slug": "james-phiri"
+    },
+    "code": {
+      "id": "ZM102005025013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102005025",
+      "level": 3,
+      "name": {
+        "local": "Luanshya",
+        "en": "Luanshya",
+        "slug": "luanshya-zm102005025"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102005",
+        "level": 2,
+        "name": {
+          "local": "Luanshya",
+          "en": "Luanshya",
+          "slug": "luanshya-zm102005"
+        }
+      },
+      {
+        "id": "ZM102005025",
+        "level": 3,
+        "name": {
+          "local": "Luanshya",
+          "en": "Luanshya",
+          "slug": "luanshya-zm102005025"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.138",
+      "lon": "28.421"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102005025006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kamuchanga",
+      "en": "Kamuchanga",
+      "slug": "kamuchanga"
+    },
+    "code": {
+      "id": "ZM102005025006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102005025",
+      "level": 3,
+      "name": {
+        "local": "Luanshya",
+        "en": "Luanshya",
+        "slug": "luanshya-zm102005025"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102005",
+        "level": 2,
+        "name": {
+          "local": "Luanshya",
+          "en": "Luanshya",
+          "slug": "luanshya-zm102005"
+        }
+      },
+      {
+        "id": "ZM102005025",
+        "level": 3,
+        "name": {
+          "local": "Luanshya",
+          "en": "Luanshya",
+          "slug": "luanshya-zm102005025"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.205",
+      "lon": "28.414"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102005025011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Levi Chito",
+      "en": "Levi Chito",
+      "slug": "levi-chito"
+    },
+    "code": {
+      "id": "ZM102005025011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102005025",
+      "level": 3,
+      "name": {
+        "local": "Luanshya",
+        "en": "Luanshya",
+        "slug": "luanshya-zm102005025"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102005",
+        "level": 2,
+        "name": {
+          "local": "Luanshya",
+          "en": "Luanshya",
+          "slug": "luanshya-zm102005"
+        }
+      },
+      {
+        "id": "ZM102005025",
+        "level": 3,
+        "name": {
+          "local": "Luanshya",
+          "en": "Luanshya",
+          "slug": "luanshya-zm102005025"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.147",
+      "lon": "28.427"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102005025010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mikomfwa",
+      "en": "Mikomfwa",
+      "slug": "mikomfwa"
+    },
+    "code": {
+      "id": "ZM102005025010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102005025",
+      "level": 3,
+      "name": {
+        "local": "Luanshya",
+        "en": "Luanshya",
+        "slug": "luanshya-zm102005025"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102005",
+        "level": 2,
+        "name": {
+          "local": "Luanshya",
+          "en": "Luanshya",
+          "slug": "luanshya-zm102005"
+        }
+      },
+      {
+        "id": "ZM102005025",
+        "level": 3,
+        "name": {
+          "local": "Luanshya",
+          "en": "Luanshya",
+          "slug": "luanshya-zm102005025"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.154",
+      "lon": "28.429"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102005025012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mipundu",
+      "en": "Mipundu",
+      "slug": "mipundu"
+    },
+    "code": {
+      "id": "ZM102005025012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102005025",
+      "level": 3,
+      "name": {
+        "local": "Luanshya",
+        "en": "Luanshya",
+        "slug": "luanshya-zm102005025"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102005",
+        "level": 2,
+        "name": {
+          "local": "Luanshya",
+          "en": "Luanshya",
+          "slug": "luanshya-zm102005"
+        }
+      },
+      {
+        "id": "ZM102005025",
+        "level": 3,
+        "name": {
+          "local": "Luanshya",
+          "en": "Luanshya",
+          "slug": "luanshya-zm102005025"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.153",
+      "lon": "28.406"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102005025015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mpelembe",
+      "en": "Mpelembe",
+      "slug": "mpelembe"
+    },
+    "code": {
+      "id": "ZM102005025015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102005025",
+      "level": 3,
+      "name": {
+        "local": "Luanshya",
+        "en": "Luanshya",
+        "slug": "luanshya-zm102005025"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102005",
+        "level": 2,
+        "name": {
+          "local": "Luanshya",
+          "en": "Luanshya",
+          "slug": "luanshya-zm102005"
+        }
+      },
+      {
+        "id": "ZM102005025",
+        "level": 3,
+        "name": {
+          "local": "Luanshya",
+          "en": "Luanshya",
+          "slug": "luanshya-zm102005025"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.123",
+      "lon": "28.409"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102005025008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mulungushi",
+      "en": "Mulungushi",
+      "slug": "mulungushi"
+    },
+    "code": {
+      "id": "ZM102005025008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102005025",
+      "level": 3,
+      "name": {
+        "local": "Luanshya",
+        "en": "Luanshya",
+        "slug": "luanshya-zm102005025"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102005",
+        "level": 2,
+        "name": {
+          "local": "Luanshya",
+          "en": "Luanshya",
+          "slug": "luanshya-zm102005"
+        }
+      },
+      {
+        "id": "ZM102005025",
+        "level": 3,
+        "name": {
+          "local": "Luanshya",
+          "en": "Luanshya",
+          "slug": "luanshya-zm102005025"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.16",
+      "lon": "28.415"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102005025007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwaiseni",
+      "en": "Mwaiseni",
+      "slug": "mwaiseni"
+    },
+    "code": {
+      "id": "ZM102005025007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102005025",
+      "level": 3,
+      "name": {
+        "local": "Luanshya",
+        "en": "Luanshya",
+        "slug": "luanshya-zm102005025"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102005",
+        "level": 2,
+        "name": {
+          "local": "Luanshya",
+          "en": "Luanshya",
+          "slug": "luanshya-zm102005"
+        }
+      },
+      {
+        "id": "ZM102005025",
+        "level": 3,
+        "name": {
+          "local": "Luanshya",
+          "en": "Luanshya",
+          "slug": "luanshya-zm102005025"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.172",
+      "lon": "28.401"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102005025004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Twashuka",
+      "en": "Twashuka",
+      "slug": "twashuka"
+    },
+    "code": {
+      "id": "ZM102005025004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102005025",
+      "level": 3,
+      "name": {
+        "local": "Luanshya",
+        "en": "Luanshya",
+        "slug": "luanshya-zm102005025"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102005",
+        "level": 2,
+        "name": {
+          "local": "Luanshya",
+          "en": "Luanshya",
+          "slug": "luanshya-zm102005"
+        }
+      },
+      {
+        "id": "ZM102005025",
+        "level": 3,
+        "name": {
+          "local": "Luanshya",
+          "en": "Luanshya",
+          "slug": "luanshya-zm102005025"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.145",
+      "lon": "28.466"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102005025009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Zambezi",
+      "en": "Zambezi",
+      "slug": "zambezi"
+    },
+    "code": {
+      "id": "ZM102005025009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102005025",
+      "level": 3,
+      "name": {
+        "local": "Luanshya",
+        "en": "Luanshya",
+        "slug": "luanshya-zm102005025"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102005",
+        "level": 2,
+        "name": {
+          "local": "Luanshya",
+          "en": "Luanshya",
+          "slug": "luanshya-zm102005"
+        }
+      },
+      {
+        "id": "ZM102005025",
+        "level": 3,
+        "name": {
+          "local": "Luanshya",
+          "en": "Luanshya",
+          "slug": "luanshya-zm102005025"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.16",
+      "lon": "28.424"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

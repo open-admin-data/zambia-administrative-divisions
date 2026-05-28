@@ -1,0 +1,1262 @@
+[
+  {
+    "id": "ZM109006127003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Akapelwa",
+      "en": "Akapelwa",
+      "slug": "akapelwa"
+    },
+    "code": {
+      "id": "ZM109006127003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109006127",
+      "level": 3,
+      "name": {
+        "local": "Livingstone",
+        "en": "Livingstone",
+        "slug": "livingstone-zm109006127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109006",
+        "level": 2,
+        "name": {
+          "local": "Livingstone",
+          "en": "Livingstone",
+          "slug": "livingstone-zm109006"
+        }
+      },
+      {
+        "id": "ZM109006127",
+        "level": 3,
+        "name": {
+          "local": "Livingstone",
+          "en": "Livingstone",
+          "slug": "livingstone-zm109006127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.846",
+      "lon": "25.856"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109006127005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Dambwa Central",
+      "en": "Dambwa Central",
+      "slug": "dambwa-central"
+    },
+    "code": {
+      "id": "ZM109006127005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109006127",
+      "level": 3,
+      "name": {
+        "local": "Livingstone",
+        "en": "Livingstone",
+        "slug": "livingstone-zm109006127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109006",
+        "level": 2,
+        "name": {
+          "local": "Livingstone",
+          "en": "Livingstone",
+          "slug": "livingstone-zm109006"
+        }
+      },
+      {
+        "id": "ZM109006127",
+        "level": 3,
+        "name": {
+          "local": "Livingstone",
+          "en": "Livingstone",
+          "slug": "livingstone-zm109006127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.859",
+      "lon": "25.847"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109006127009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Dr. Mubitana",
+      "en": "Dr. Mubitana",
+      "slug": "dr-mubitana"
+    },
+    "code": {
+      "id": "ZM109006127009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109006127",
+      "level": 3,
+      "name": {
+        "local": "Livingstone",
+        "en": "Livingstone",
+        "slug": "livingstone-zm109006127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109006",
+        "level": 2,
+        "name": {
+          "local": "Livingstone",
+          "en": "Livingstone",
+          "slug": "livingstone-zm109006"
+        }
+      },
+      {
+        "id": "ZM109006127",
+        "level": 3,
+        "name": {
+          "local": "Livingstone",
+          "en": "Livingstone",
+          "slug": "livingstone-zm109006127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.751",
+      "lon": "25.827"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109006127001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Freedom",
+      "en": "Freedom",
+      "slug": "freedom"
+    },
+    "code": {
+      "id": "ZM109006127001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109006127",
+      "level": 3,
+      "name": {
+        "local": "Livingstone",
+        "en": "Livingstone",
+        "slug": "livingstone-zm109006127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109006",
+        "level": 2,
+        "name": {
+          "local": "Livingstone",
+          "en": "Livingstone",
+          "slug": "livingstone-zm109006"
+        }
+      },
+      {
+        "id": "ZM109006127",
+        "level": 3,
+        "name": {
+          "local": "Livingstone",
+          "en": "Livingstone",
+          "slug": "livingstone-zm109006127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.83",
+      "lon": "25.826"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109006127013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kabila",
+      "en": "Kabila",
+      "slug": "kabila"
+    },
+    "code": {
+      "id": "ZM109006127013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109006127",
+      "level": 3,
+      "name": {
+        "local": "Livingstone",
+        "en": "Livingstone",
+        "slug": "livingstone-zm109006127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109006",
+        "level": 2,
+        "name": {
+          "local": "Livingstone",
+          "en": "Livingstone",
+          "slug": "livingstone-zm109006"
+        }
+      },
+      {
+        "id": "ZM109006127",
+        "level": 3,
+        "name": {
+          "local": "Livingstone",
+          "en": "Livingstone",
+          "slug": "livingstone-zm109006127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.874",
+      "lon": "25.902"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109006127016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kariba",
+      "en": "Kariba",
+      "slug": "kariba"
+    },
+    "code": {
+      "id": "ZM109006127016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109006127",
+      "level": 3,
+      "name": {
+        "local": "Livingstone",
+        "en": "Livingstone",
+        "slug": "livingstone-zm109006127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109006",
+        "level": 2,
+        "name": {
+          "local": "Livingstone",
+          "en": "Livingstone",
+          "slug": "livingstone-zm109006"
+        }
+      },
+      {
+        "id": "ZM109006127",
+        "level": 3,
+        "name": {
+          "local": "Livingstone",
+          "en": "Livingstone",
+          "slug": "livingstone-zm109006127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.856",
+      "lon": "25.859"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109006127010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kasiya",
+      "en": "Kasiya",
+      "slug": "kasiya"
+    },
+    "code": {
+      "id": "ZM109006127010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109006127",
+      "level": 3,
+      "name": {
+        "local": "Livingstone",
+        "en": "Livingstone",
+        "slug": "livingstone-zm109006127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109006",
+        "level": 2,
+        "name": {
+          "local": "Livingstone",
+          "en": "Livingstone",
+          "slug": "livingstone-zm109006"
+        }
+      },
+      {
+        "id": "ZM109006127",
+        "level": 3,
+        "name": {
+          "local": "Livingstone",
+          "en": "Livingstone",
+          "slug": "livingstone-zm109006127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.744",
+      "lon": "25.937"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109006127012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Libuyu",
+      "en": "Libuyu",
+      "slug": "libuyu"
+    },
+    "code": {
+      "id": "ZM109006127012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109006127",
+      "level": 3,
+      "name": {
+        "local": "Livingstone",
+        "en": "Livingstone",
+        "slug": "livingstone-zm109006127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109006",
+        "level": 2,
+        "name": {
+          "local": "Livingstone",
+          "en": "Livingstone",
+          "slug": "livingstone-zm109006"
+        }
+      },
+      {
+        "id": "ZM109006127",
+        "level": 3,
+        "name": {
+          "local": "Livingstone",
+          "en": "Livingstone",
+          "slug": "livingstone-zm109006127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.856",
+      "lon": "25.884"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109006127004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lizuma",
+      "en": "Lizuma",
+      "slug": "lizuma"
+    },
+    "code": {
+      "id": "ZM109006127004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109006127",
+      "level": 3,
+      "name": {
+        "local": "Livingstone",
+        "en": "Livingstone",
+        "slug": "livingstone-zm109006127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109006",
+        "level": 2,
+        "name": {
+          "local": "Livingstone",
+          "en": "Livingstone",
+          "slug": "livingstone-zm109006"
+        }
+      },
+      {
+        "id": "ZM109006127",
+        "level": 3,
+        "name": {
+          "local": "Livingstone",
+          "en": "Livingstone",
+          "slug": "livingstone-zm109006127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.849",
+      "lon": "25.842"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109006127017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Maramba",
+      "en": "Maramba",
+      "slug": "maramba"
+    },
+    "code": {
+      "id": "ZM109006127017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109006127",
+      "level": 3,
+      "name": {
+        "local": "Livingstone",
+        "en": "Livingstone",
+        "slug": "livingstone-zm109006127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109006",
+        "level": 2,
+        "name": {
+          "local": "Livingstone",
+          "en": "Livingstone",
+          "slug": "livingstone-zm109006"
+        }
+      },
+      {
+        "id": "ZM109006127",
+        "level": 3,
+        "name": {
+          "local": "Livingstone",
+          "en": "Livingstone",
+          "slug": "livingstone-zm109006127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.848",
+      "lon": "25.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109006127018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mulungushi",
+      "en": "Mulungushi",
+      "slug": "mulungushi"
+    },
+    "code": {
+      "id": "ZM109006127018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109006127",
+      "level": 3,
+      "name": {
+        "local": "Livingstone",
+        "en": "Livingstone",
+        "slug": "livingstone-zm109006127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109006",
+        "level": 2,
+        "name": {
+          "local": "Livingstone",
+          "en": "Livingstone",
+          "slug": "livingstone-zm109006"
+        }
+      },
+      {
+        "id": "ZM109006127",
+        "level": 3,
+        "name": {
+          "local": "Livingstone",
+          "en": "Livingstone",
+          "slug": "livingstone-zm109006127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.842",
+      "lon": "25.875"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109006127002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Musi-Oa-Tunya",
+      "en": "Musi-Oa-Tunya",
+      "slug": "musi-oa-tunya"
+    },
+    "code": {
+      "id": "ZM109006127002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109006127",
+      "level": 3,
+      "name": {
+        "local": "Livingstone",
+        "en": "Livingstone",
+        "slug": "livingstone-zm109006127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109006",
+        "level": 2,
+        "name": {
+          "local": "Livingstone",
+          "en": "Livingstone",
+          "slug": "livingstone-zm109006"
+        }
+      },
+      {
+        "id": "ZM109006127",
+        "level": 3,
+        "name": {
+          "local": "Livingstone",
+          "en": "Livingstone",
+          "slug": "livingstone-zm109006127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.838",
+      "lon": "25.853"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109006127019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwalibonena",
+      "en": "Mwalibonena",
+      "slug": "mwalibonena"
+    },
+    "code": {
+      "id": "ZM109006127019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109006127",
+      "level": 3,
+      "name": {
+        "local": "Livingstone",
+        "en": "Livingstone",
+        "slug": "livingstone-zm109006127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109006",
+        "level": 2,
+        "name": {
+          "local": "Livingstone",
+          "en": "Livingstone",
+          "slug": "livingstone-zm109006"
+        }
+      },
+      {
+        "id": "ZM109006127",
+        "level": 3,
+        "name": {
+          "local": "Livingstone",
+          "en": "Livingstone",
+          "slug": "livingstone-zm109006127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.842",
+      "lon": "25.88"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109006127007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nakatindi",
+      "en": "Nakatindi",
+      "slug": "nakatindi"
+    },
+    "code": {
+      "id": "ZM109006127007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109006127",
+      "level": 3,
+      "name": {
+        "local": "Livingstone",
+        "en": "Livingstone",
+        "slug": "livingstone-zm109006127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109006",
+        "level": 2,
+        "name": {
+          "local": "Livingstone",
+          "en": "Livingstone",
+          "slug": "livingstone-zm109006"
+        }
+      },
+      {
+        "id": "ZM109006127",
+        "level": 3,
+        "name": {
+          "local": "Livingstone",
+          "en": "Livingstone",
+          "slug": "livingstone-zm109006127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.874",
+      "lon": "25.816"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109006127020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Namatama",
+      "en": "Namatama",
+      "slug": "namatama"
+    },
+    "code": {
+      "id": "ZM109006127020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109006127",
+      "level": 3,
+      "name": {
+        "local": "Livingstone",
+        "en": "Livingstone",
+        "slug": "livingstone-zm109006127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109006",
+        "level": 2,
+        "name": {
+          "local": "Livingstone",
+          "en": "Livingstone",
+          "slug": "livingstone-zm109006"
+        }
+      },
+      {
+        "id": "ZM109006127",
+        "level": 3,
+        "name": {
+          "local": "Livingstone",
+          "en": "Livingstone",
+          "slug": "livingstone-zm109006127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.829",
+      "lon": "25.897"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109006127015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nansanzu",
+      "en": "Nansanzu",
+      "slug": "nansanzu"
+    },
+    "code": {
+      "id": "ZM109006127015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109006127",
+      "level": 3,
+      "name": {
+        "local": "Livingstone",
+        "en": "Livingstone",
+        "slug": "livingstone-zm109006127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109006",
+        "level": 2,
+        "name": {
+          "local": "Livingstone",
+          "en": "Livingstone",
+          "slug": "livingstone-zm109006"
+        }
+      },
+      {
+        "id": "ZM109006127",
+        "level": 3,
+        "name": {
+          "local": "Livingstone",
+          "en": "Livingstone",
+          "slug": "livingstone-zm109006127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.871",
+      "lon": "25.869"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109006127014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Shungu",
+      "en": "Shungu",
+      "slug": "shungu"
+    },
+    "code": {
+      "id": "ZM109006127014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109006127",
+      "level": 3,
+      "name": {
+        "local": "Livingstone",
+        "en": "Livingstone",
+        "slug": "livingstone-zm109006127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109006",
+        "level": 2,
+        "name": {
+          "local": "Livingstone",
+          "en": "Livingstone",
+          "slug": "livingstone-zm109006"
+        }
+      },
+      {
+        "id": "ZM109006127",
+        "level": 3,
+        "name": {
+          "local": "Livingstone",
+          "en": "Livingstone",
+          "slug": "livingstone-zm109006127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.928",
+      "lon": "25.883"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109006127011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Simatobolo",
+      "en": "Simatobolo",
+      "slug": "simatobolo"
+    },
+    "code": {
+      "id": "ZM109006127011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109006127",
+      "level": 3,
+      "name": {
+        "local": "Livingstone",
+        "en": "Livingstone",
+        "slug": "livingstone-zm109006127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109006",
+        "level": 2,
+        "name": {
+          "local": "Livingstone",
+          "en": "Livingstone",
+          "slug": "livingstone-zm109006"
+        }
+      },
+      {
+        "id": "ZM109006127",
+        "level": 3,
+        "name": {
+          "local": "Livingstone",
+          "en": "Livingstone",
+          "slug": "livingstone-zm109006127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.848",
+      "lon": "25.897"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109006127008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Simonga",
+      "en": "Simonga",
+      "slug": "simonga"
+    },
+    "code": {
+      "id": "ZM109006127008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109006127",
+      "level": 3,
+      "name": {
+        "local": "Livingstone",
+        "en": "Livingstone",
+        "slug": "livingstone-zm109006127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109006",
+        "level": 2,
+        "name": {
+          "local": "Livingstone",
+          "en": "Livingstone",
+          "slug": "livingstone-zm109006"
+        }
+      },
+      {
+        "id": "ZM109006127",
+        "level": 3,
+        "name": {
+          "local": "Livingstone",
+          "en": "Livingstone",
+          "slug": "livingstone-zm109006127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.802",
+      "lon": "25.696"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109006127006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Zambezi",
+      "en": "Zambezi",
+      "slug": "zambezi"
+    },
+    "code": {
+      "id": "ZM109006127006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109006127",
+      "level": 3,
+      "name": {
+        "local": "Livingstone",
+        "en": "Livingstone",
+        "slug": "livingstone-zm109006127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109006",
+        "level": 2,
+        "name": {
+          "local": "Livingstone",
+          "en": "Livingstone",
+          "slug": "livingstone-zm109006"
+        }
+      },
+      {
+        "id": "ZM109006127",
+        "level": 3,
+        "name": {
+          "local": "Livingstone",
+          "en": "Livingstone",
+          "slug": "livingstone-zm109006127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.878",
+      "lon": "25.848"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

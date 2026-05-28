@@ -1,0 +1,56 @@
+{
+  "id": "ZM102004024",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Wusakile",
+    "en": "Wusakile",
+    "slug": "wusakile-zm102004024"
+  },
+  "code": {
+    "id": "ZM102004024",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM102004",
+    "level": 2,
+    "name": {
+      "local": "Kitwe",
+      "en": "Kitwe",
+      "slug": "kitwe-zm102004"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM102",
+      "level": 1,
+      "name": {
+        "local": "Copperbelt",
+        "en": "Copperbelt",
+        "slug": "copperbelt-zm102"
+      }
+    },
+    {
+      "id": "ZM102004",
+      "level": 2,
+      "name": {
+        "local": "Kitwe",
+        "en": "Kitwe",
+        "slug": "kitwe-zm102004"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 6
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-12.924",
+    "lon": "28.225"
+  },
+  "metadata": {},
+  "source": {}
+}

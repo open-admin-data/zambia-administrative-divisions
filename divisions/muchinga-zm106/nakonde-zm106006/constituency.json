@@ -1,0 +1,58 @@
+[
+  {
+    "id": "ZM106006093",
+    "level": 3,
+    "level_name": {
+      "local": "Constituency",
+      "en": "Constituency"
+    },
+    "name": {
+      "local": "Nakonde",
+      "en": "Nakonde",
+      "slug": "nakonde-zm106006093"
+    },
+    "code": {
+      "id": "ZM106006093",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106006",
+      "level": 2,
+      "name": {
+        "local": "Nakonde",
+        "en": "Nakonde",
+        "slug": "nakonde-zm106006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106006",
+        "level": 2,
+        "name": {
+          "local": "Nakonde",
+          "en": "Nakonde",
+          "slug": "nakonde-zm106006"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 15
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.465",
+      "lon": "32.609"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,632 @@
+[
+  {
+    "id": "ZM107003098011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chiba",
+      "en": "Chiba",
+      "slug": "chiba"
+    },
+    "code": {
+      "id": "ZM107003098011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107003098",
+      "level": 3,
+      "name": {
+        "local": "Lukashya",
+        "en": "Lukashya",
+        "slug": "lukashya-zm107003098"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107003",
+        "level": 2,
+        "name": {
+          "local": "Kasama",
+          "en": "Kasama",
+          "slug": "kasama-zm107003"
+        }
+      },
+      {
+        "id": "ZM107003098",
+        "level": 3,
+        "name": {
+          "local": "Lukashya",
+          "en": "Lukashya",
+          "slug": "lukashya-zm107003098"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.288",
+      "lon": "31.148"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107003098014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chibundu",
+      "en": "Chibundu",
+      "slug": "chibundu"
+    },
+    "code": {
+      "id": "ZM107003098014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107003098",
+      "level": 3,
+      "name": {
+        "local": "Lukashya",
+        "en": "Lukashya",
+        "slug": "lukashya-zm107003098"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107003",
+        "level": 2,
+        "name": {
+          "local": "Kasama",
+          "en": "Kasama",
+          "slug": "kasama-zm107003"
+        }
+      },
+      {
+        "id": "ZM107003098",
+        "level": 3,
+        "name": {
+          "local": "Lukashya",
+          "en": "Lukashya",
+          "slug": "lukashya-zm107003098"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.673",
+      "lon": "31.227"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107003098015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chumba",
+      "en": "Chumba",
+      "slug": "chumba"
+    },
+    "code": {
+      "id": "ZM107003098015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107003098",
+      "level": 3,
+      "name": {
+        "local": "Lukashya",
+        "en": "Lukashya",
+        "slug": "lukashya-zm107003098"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107003",
+        "level": 2,
+        "name": {
+          "local": "Kasama",
+          "en": "Kasama",
+          "slug": "kasama-zm107003"
+        }
+      },
+      {
+        "id": "ZM107003098",
+        "level": 3,
+        "name": {
+          "local": "Lukashya",
+          "en": "Lukashya",
+          "slug": "lukashya-zm107003098"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.694",
+      "lon": "31.024"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107003098019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kapanda",
+      "en": "Kapanda",
+      "slug": "kapanda"
+    },
+    "code": {
+      "id": "ZM107003098019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107003098",
+      "level": 3,
+      "name": {
+        "local": "Lukashya",
+        "en": "Lukashya",
+        "slug": "lukashya-zm107003098"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107003",
+        "level": 2,
+        "name": {
+          "local": "Kasama",
+          "en": "Kasama",
+          "slug": "kasama-zm107003"
+        }
+      },
+      {
+        "id": "ZM107003098",
+        "level": 3,
+        "name": {
+          "local": "Lukashya",
+          "en": "Lukashya",
+          "slug": "lukashya-zm107003098"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.4",
+      "lon": "30.464"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107003098013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kapongolo",
+      "en": "Kapongolo",
+      "slug": "kapongolo"
+    },
+    "code": {
+      "id": "ZM107003098013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107003098",
+      "level": 3,
+      "name": {
+        "local": "Lukashya",
+        "en": "Lukashya",
+        "slug": "lukashya-zm107003098"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107003",
+        "level": 2,
+        "name": {
+          "local": "Kasama",
+          "en": "Kasama",
+          "slug": "kasama-zm107003"
+        }
+      },
+      {
+        "id": "ZM107003098",
+        "level": 3,
+        "name": {
+          "local": "Lukashya",
+          "en": "Lukashya",
+          "slug": "lukashya-zm107003098"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.388",
+      "lon": "31.375"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107003098010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kupumaula",
+      "en": "Kupumaula",
+      "slug": "kupumaula"
+    },
+    "code": {
+      "id": "ZM107003098010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107003098",
+      "level": 3,
+      "name": {
+        "local": "Lukashya",
+        "en": "Lukashya",
+        "slug": "lukashya-zm107003098"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107003",
+        "level": 2,
+        "name": {
+          "local": "Kasama",
+          "en": "Kasama",
+          "slug": "kasama-zm107003"
+        }
+      },
+      {
+        "id": "ZM107003098",
+        "level": 3,
+        "name": {
+          "local": "Lukashya",
+          "en": "Lukashya",
+          "slug": "lukashya-zm107003098"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.252",
+      "lon": "31.211"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107003098012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lualuo",
+      "en": "Lualuo",
+      "slug": "lualuo"
+    },
+    "code": {
+      "id": "ZM107003098012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107003098",
+      "level": 3,
+      "name": {
+        "local": "Lukashya",
+        "en": "Lukashya",
+        "slug": "lukashya-zm107003098"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107003",
+        "level": 2,
+        "name": {
+          "local": "Kasama",
+          "en": "Kasama",
+          "slug": "kasama-zm107003"
+        }
+      },
+      {
+        "id": "ZM107003098",
+        "level": 3,
+        "name": {
+          "local": "Lukashya",
+          "en": "Lukashya",
+          "slug": "lukashya-zm107003098"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.345",
+      "lon": "31.068"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107003098018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lusenga",
+      "en": "Lusenga",
+      "slug": "lusenga"
+    },
+    "code": {
+      "id": "ZM107003098018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107003098",
+      "level": 3,
+      "name": {
+        "local": "Lukashya",
+        "en": "Lukashya",
+        "slug": "lukashya-zm107003098"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107003",
+        "level": 2,
+        "name": {
+          "local": "Kasama",
+          "en": "Kasama",
+          "slug": "kasama-zm107003"
+        }
+      },
+      {
+        "id": "ZM107003098",
+        "level": 3,
+        "name": {
+          "local": "Lukashya",
+          "en": "Lukashya",
+          "slug": "lukashya-zm107003098"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.408",
+      "lon": "30.661"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107003098017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mukanga",
+      "en": "Mukanga",
+      "slug": "mukanga"
+    },
+    "code": {
+      "id": "ZM107003098017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107003098",
+      "level": 3,
+      "name": {
+        "local": "Lukashya",
+        "en": "Lukashya",
+        "slug": "lukashya-zm107003098"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107003",
+        "level": 2,
+        "name": {
+          "local": "Kasama",
+          "en": "Kasama",
+          "slug": "kasama-zm107003"
+        }
+      },
+      {
+        "id": "ZM107003098",
+        "level": 3,
+        "name": {
+          "local": "Lukashya",
+          "en": "Lukashya",
+          "slug": "lukashya-zm107003098"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.442",
+      "lon": "30.838"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107003098016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Musowa",
+      "en": "Musowa",
+      "slug": "musowa"
+    },
+    "code": {
+      "id": "ZM107003098016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107003098",
+      "level": 3,
+      "name": {
+        "local": "Lukashya",
+        "en": "Lukashya",
+        "slug": "lukashya-zm107003098"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107003",
+        "level": 2,
+        "name": {
+          "local": "Kasama",
+          "en": "Kasama",
+          "slug": "kasama-zm107003"
+        }
+      },
+      {
+        "id": "ZM107003098",
+        "level": 3,
+        "name": {
+          "local": "Lukashya",
+          "en": "Lukashya",
+          "slug": "lukashya-zm107003098"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.945",
+      "lon": "30.823"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

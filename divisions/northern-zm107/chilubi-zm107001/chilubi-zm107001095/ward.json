@@ -1,0 +1,1514 @@
+[
+  {
+    "id": "ZM107001095016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bulilo",
+      "en": "Bulilo",
+      "slug": "bulilo"
+    },
+    "code": {
+      "id": "ZM107001095016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107001095",
+      "level": 3,
+      "name": {
+        "local": "Chilubi",
+        "en": "Chilubi",
+        "slug": "chilubi-zm107001095"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107001",
+        "level": 2,
+        "name": {
+          "local": "Chilubi",
+          "en": "Chilubi",
+          "slug": "chilubi-zm107001"
+        }
+      },
+      {
+        "id": "ZM107001095",
+        "level": 3,
+        "name": {
+          "local": "Chilubi",
+          "en": "Chilubi",
+          "slug": "chilubi-zm107001095"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.859",
+      "lon": "30.33"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107001095023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bumba",
+      "en": "Bumba",
+      "slug": "bumba"
+    },
+    "code": {
+      "id": "ZM107001095023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107001095",
+      "level": 3,
+      "name": {
+        "local": "Chilubi",
+        "en": "Chilubi",
+        "slug": "chilubi-zm107001095"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107001",
+        "level": 2,
+        "name": {
+          "local": "Chilubi",
+          "en": "Chilubi",
+          "slug": "chilubi-zm107001"
+        }
+      },
+      {
+        "id": "ZM107001095",
+        "level": 3,
+        "name": {
+          "local": "Chilubi",
+          "en": "Chilubi",
+          "slug": "chilubi-zm107001095"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.267",
+      "lon": "30.475"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107001095015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chifwenge",
+      "en": "Chifwenge",
+      "slug": "chifwenge"
+    },
+    "code": {
+      "id": "ZM107001095015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107001095",
+      "level": 3,
+      "name": {
+        "local": "Chilubi",
+        "en": "Chilubi",
+        "slug": "chilubi-zm107001095"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107001",
+        "level": 2,
+        "name": {
+          "local": "Chilubi",
+          "en": "Chilubi",
+          "slug": "chilubi-zm107001"
+        }
+      },
+      {
+        "id": "ZM107001095",
+        "level": 3,
+        "name": {
+          "local": "Chilubi",
+          "en": "Chilubi",
+          "slug": "chilubi-zm107001095"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.83",
+      "lon": "30.187"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107001095018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chiloba",
+      "en": "Chiloba",
+      "slug": "chiloba"
+    },
+    "code": {
+      "id": "ZM107001095018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107001095",
+      "level": 3,
+      "name": {
+        "local": "Chilubi",
+        "en": "Chilubi",
+        "slug": "chilubi-zm107001095"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107001",
+        "level": 2,
+        "name": {
+          "local": "Chilubi",
+          "en": "Chilubi",
+          "slug": "chilubi-zm107001"
+        }
+      },
+      {
+        "id": "ZM107001095",
+        "level": 3,
+        "name": {
+          "local": "Chilubi",
+          "en": "Chilubi",
+          "slug": "chilubi-zm107001095"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.136",
+      "lon": "30.245"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107001095001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chinkundu",
+      "en": "Chinkundu",
+      "slug": "chinkundu"
+    },
+    "code": {
+      "id": "ZM107001095001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107001095",
+      "level": 3,
+      "name": {
+        "local": "Chilubi",
+        "en": "Chilubi",
+        "slug": "chilubi-zm107001095"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107001",
+        "level": 2,
+        "name": {
+          "local": "Chilubi",
+          "en": "Chilubi",
+          "slug": "chilubi-zm107001"
+        }
+      },
+      {
+        "id": "ZM107001095",
+        "level": 3,
+        "name": {
+          "local": "Chilubi",
+          "en": "Chilubi",
+          "slug": "chilubi-zm107001095"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.151",
+      "lon": "30.124"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107001095022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chishiba",
+      "en": "Chishiba",
+      "slug": "chishiba"
+    },
+    "code": {
+      "id": "ZM107001095022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107001095",
+      "level": 3,
+      "name": {
+        "local": "Chilubi",
+        "en": "Chilubi",
+        "slug": "chilubi-zm107001095"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107001",
+        "level": 2,
+        "name": {
+          "local": "Chilubi",
+          "en": "Chilubi",
+          "slug": "chilubi-zm107001"
+        }
+      },
+      {
+        "id": "ZM107001095",
+        "level": 3,
+        "name": {
+          "local": "Chilubi",
+          "en": "Chilubi",
+          "slug": "chilubi-zm107001095"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.152",
+      "lon": "30.596"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107001095020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chisupa",
+      "en": "Chisupa",
+      "slug": "chisupa"
+    },
+    "code": {
+      "id": "ZM107001095020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107001095",
+      "level": 3,
+      "name": {
+        "local": "Chilubi",
+        "en": "Chilubi",
+        "slug": "chilubi-zm107001095"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107001",
+        "level": 2,
+        "name": {
+          "local": "Chilubi",
+          "en": "Chilubi",
+          "slug": "chilubi-zm107001"
+        }
+      },
+      {
+        "id": "ZM107001095",
+        "level": 3,
+        "name": {
+          "local": "Chilubi",
+          "en": "Chilubi",
+          "slug": "chilubi-zm107001095"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.903",
+      "lon": "30.467"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107001095010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kambashi",
+      "en": "Kambashi",
+      "slug": "kambashi"
+    },
+    "code": {
+      "id": "ZM107001095010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107001095",
+      "level": 3,
+      "name": {
+        "local": "Chilubi",
+        "en": "Chilubi",
+        "slug": "chilubi-zm107001095"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107001",
+        "level": 2,
+        "name": {
+          "local": "Chilubi",
+          "en": "Chilubi",
+          "slug": "chilubi-zm107001"
+        }
+      },
+      {
+        "id": "ZM107001095",
+        "level": 3,
+        "name": {
+          "local": "Chilubi",
+          "en": "Chilubi",
+          "slug": "chilubi-zm107001095"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.12",
+      "lon": "30.044"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107001095002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kanama",
+      "en": "Kanama",
+      "slug": "kanama"
+    },
+    "code": {
+      "id": "ZM107001095002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107001095",
+      "level": 3,
+      "name": {
+        "local": "Chilubi",
+        "en": "Chilubi",
+        "slug": "chilubi-zm107001095"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107001",
+        "level": 2,
+        "name": {
+          "local": "Chilubi",
+          "en": "Chilubi",
+          "slug": "chilubi-zm107001"
+        }
+      },
+      {
+        "id": "ZM107001095",
+        "level": 3,
+        "name": {
+          "local": "Chilubi",
+          "en": "Chilubi",
+          "slug": "chilubi-zm107001095"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.223",
+      "lon": "30.127"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107001095007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kanchindi",
+      "en": "Kanchindi",
+      "slug": "kanchindi"
+    },
+    "code": {
+      "id": "ZM107001095007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107001095",
+      "level": 3,
+      "name": {
+        "local": "Chilubi",
+        "en": "Chilubi",
+        "slug": "chilubi-zm107001095"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107001",
+        "level": 2,
+        "name": {
+          "local": "Chilubi",
+          "en": "Chilubi",
+          "slug": "chilubi-zm107001"
+        }
+      },
+      {
+        "id": "ZM107001095",
+        "level": 3,
+        "name": {
+          "local": "Chilubi",
+          "en": "Chilubi",
+          "slug": "chilubi-zm107001095"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.146",
+      "lon": "29.91"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107001095006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kapoka",
+      "en": "Kapoka",
+      "slug": "kapoka"
+    },
+    "code": {
+      "id": "ZM107001095006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107001095",
+      "level": 3,
+      "name": {
+        "local": "Chilubi",
+        "en": "Chilubi",
+        "slug": "chilubi-zm107001095"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107001",
+        "level": 2,
+        "name": {
+          "local": "Chilubi",
+          "en": "Chilubi",
+          "slug": "chilubi-zm107001"
+        }
+      },
+      {
+        "id": "ZM107001095",
+        "level": 3,
+        "name": {
+          "local": "Chilubi",
+          "en": "Chilubi",
+          "slug": "chilubi-zm107001095"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.287",
+      "lon": "29.896"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107001095009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kashitu",
+      "en": "Kashitu",
+      "slug": "kashitu"
+    },
+    "code": {
+      "id": "ZM107001095009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107001095",
+      "level": 3,
+      "name": {
+        "local": "Chilubi",
+        "en": "Chilubi",
+        "slug": "chilubi-zm107001095"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107001",
+        "level": 2,
+        "name": {
+          "local": "Chilubi",
+          "en": "Chilubi",
+          "slug": "chilubi-zm107001"
+        }
+      },
+      {
+        "id": "ZM107001095",
+        "level": 3,
+        "name": {
+          "local": "Chilubi",
+          "en": "Chilubi",
+          "slug": "chilubi-zm107001095"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.093",
+      "lon": "29.997"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107001095012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Katamba",
+      "en": "Katamba",
+      "slug": "katamba"
+    },
+    "code": {
+      "id": "ZM107001095012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107001095",
+      "level": 3,
+      "name": {
+        "local": "Chilubi",
+        "en": "Chilubi",
+        "slug": "chilubi-zm107001095"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107001",
+        "level": 2,
+        "name": {
+          "local": "Chilubi",
+          "en": "Chilubi",
+          "slug": "chilubi-zm107001"
+        }
+      },
+      {
+        "id": "ZM107001095",
+        "level": 3,
+        "name": {
+          "local": "Chilubi",
+          "en": "Chilubi",
+          "slug": "chilubi-zm107001095"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.98",
+      "lon": "30.075"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107001095004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kawena",
+      "en": "Kawena",
+      "slug": "kawena"
+    },
+    "code": {
+      "id": "ZM107001095004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107001095",
+      "level": 3,
+      "name": {
+        "local": "Chilubi",
+        "en": "Chilubi",
+        "slug": "chilubi-zm107001095"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107001",
+        "level": 2,
+        "name": {
+          "local": "Chilubi",
+          "en": "Chilubi",
+          "slug": "chilubi-zm107001"
+        }
+      },
+      {
+        "id": "ZM107001095",
+        "level": 3,
+        "name": {
+          "local": "Chilubi",
+          "en": "Chilubi",
+          "slug": "chilubi-zm107001095"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.209",
+      "lon": "30.021"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107001095024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Luangwa",
+      "en": "Luangwa",
+      "slug": "luangwa"
+    },
+    "code": {
+      "id": "ZM107001095024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107001095",
+      "level": 3,
+      "name": {
+        "local": "Chilubi",
+        "en": "Chilubi",
+        "slug": "chilubi-zm107001095"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107001",
+        "level": 2,
+        "name": {
+          "local": "Chilubi",
+          "en": "Chilubi",
+          "slug": "chilubi-zm107001"
+        }
+      },
+      {
+        "id": "ZM107001095",
+        "level": 3,
+        "name": {
+          "local": "Chilubi",
+          "en": "Chilubi",
+          "slug": "chilubi-zm107001095"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.369",
+      "lon": "30.441"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107001095021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lumfwi",
+      "en": "Lumfwi",
+      "slug": "lumfwi"
+    },
+    "code": {
+      "id": "ZM107001095021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107001095",
+      "level": 3,
+      "name": {
+        "local": "Chilubi",
+        "en": "Chilubi",
+        "slug": "chilubi-zm107001095"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107001",
+        "level": 2,
+        "name": {
+          "local": "Chilubi",
+          "en": "Chilubi",
+          "slug": "chilubi-zm107001"
+        }
+      },
+      {
+        "id": "ZM107001095",
+        "level": 3,
+        "name": {
+          "local": "Chilubi",
+          "en": "Chilubi",
+          "slug": "chilubi-zm107001095"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.088",
+      "lon": "30.48"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107001095017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lwenda",
+      "en": "Lwenda",
+      "slug": "lwenda"
+    },
+    "code": {
+      "id": "ZM107001095017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107001095",
+      "level": 3,
+      "name": {
+        "local": "Chilubi",
+        "en": "Chilubi",
+        "slug": "chilubi-zm107001095"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107001",
+        "level": 2,
+        "name": {
+          "local": "Chilubi",
+          "en": "Chilubi",
+          "slug": "chilubi-zm107001"
+        }
+      },
+      {
+        "id": "ZM107001095",
+        "level": 3,
+        "name": {
+          "local": "Chilubi",
+          "en": "Chilubi",
+          "slug": "chilubi-zm107001095"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.007",
+      "lon": "30.273"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107001095019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mofu",
+      "en": "Mofu",
+      "slug": "mofu"
+    },
+    "code": {
+      "id": "ZM107001095019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107001095",
+      "level": 3,
+      "name": {
+        "local": "Chilubi",
+        "en": "Chilubi",
+        "slug": "chilubi-zm107001095"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107001",
+        "level": 2,
+        "name": {
+          "local": "Chilubi",
+          "en": "Chilubi",
+          "slug": "chilubi-zm107001"
+        }
+      },
+      {
+        "id": "ZM107001095",
+        "level": 3,
+        "name": {
+          "local": "Chilubi",
+          "en": "Chilubi",
+          "slug": "chilubi-zm107001095"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.058",
+      "lon": "30.342"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107001095008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mpanshya",
+      "en": "Mpanshya",
+      "slug": "mpanshya"
+    },
+    "code": {
+      "id": "ZM107001095008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107001095",
+      "level": 3,
+      "name": {
+        "local": "Chilubi",
+        "en": "Chilubi",
+        "slug": "chilubi-zm107001095"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107001",
+        "level": 2,
+        "name": {
+          "local": "Chilubi",
+          "en": "Chilubi",
+          "slug": "chilubi-zm107001"
+        }
+      },
+      {
+        "id": "ZM107001095",
+        "level": 3,
+        "name": {
+          "local": "Chilubi",
+          "en": "Chilubi",
+          "slug": "chilubi-zm107001095"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.029",
+      "lon": "29.976"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107001095003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mubemba",
+      "en": "Mubemba",
+      "slug": "mubemba"
+    },
+    "code": {
+      "id": "ZM107001095003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107001095",
+      "level": 3,
+      "name": {
+        "local": "Chilubi",
+        "en": "Chilubi",
+        "slug": "chilubi-zm107001095"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107001",
+        "level": 2,
+        "name": {
+          "local": "Chilubi",
+          "en": "Chilubi",
+          "slug": "chilubi-zm107001"
+        }
+      },
+      {
+        "id": "ZM107001095",
+        "level": 3,
+        "name": {
+          "local": "Chilubi",
+          "en": "Chilubi",
+          "slug": "chilubi-zm107001095"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.215",
+      "lon": "30.072"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107001095014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mulanda",
+      "en": "Mulanda",
+      "slug": "mulanda"
+    },
+    "code": {
+      "id": "ZM107001095014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107001095",
+      "level": 3,
+      "name": {
+        "local": "Chilubi",
+        "en": "Chilubi",
+        "slug": "chilubi-zm107001095"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107001",
+        "level": 2,
+        "name": {
+          "local": "Chilubi",
+          "en": "Chilubi",
+          "slug": "chilubi-zm107001"
+        }
+      },
+      {
+        "id": "ZM107001095",
+        "level": 3,
+        "name": {
+          "local": "Chilubi",
+          "en": "Chilubi",
+          "slug": "chilubi-zm107001095"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.768",
+      "lon": "30.059"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107001095011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Muteka",
+      "en": "Muteka",
+      "slug": "muteka"
+    },
+    "code": {
+      "id": "ZM107001095011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107001095",
+      "level": 3,
+      "name": {
+        "local": "Chilubi",
+        "en": "Chilubi",
+        "slug": "chilubi-zm107001095"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107001",
+        "level": 2,
+        "name": {
+          "local": "Chilubi",
+          "en": "Chilubi",
+          "slug": "chilubi-zm107001"
+        }
+      },
+      {
+        "id": "ZM107001095",
+        "level": 3,
+        "name": {
+          "local": "Chilubi",
+          "en": "Chilubi",
+          "slug": "chilubi-zm107001095"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11",
+      "lon": "30.172"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107001095013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ndela",
+      "en": "Ndela",
+      "slug": "ndela"
+    },
+    "code": {
+      "id": "ZM107001095013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107001095",
+      "level": 3,
+      "name": {
+        "local": "Chilubi",
+        "en": "Chilubi",
+        "slug": "chilubi-zm107001095"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107001",
+        "level": 2,
+        "name": {
+          "local": "Chilubi",
+          "en": "Chilubi",
+          "slug": "chilubi-zm107001"
+        }
+      },
+      {
+        "id": "ZM107001095",
+        "level": 3,
+        "name": {
+          "local": "Chilubi",
+          "en": "Chilubi",
+          "slug": "chilubi-zm107001095"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.902",
+      "lon": "30.03"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107001095005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nguni",
+      "en": "Nguni",
+      "slug": "nguni"
+    },
+    "code": {
+      "id": "ZM107001095005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107001095",
+      "level": 3,
+      "name": {
+        "local": "Chilubi",
+        "en": "Chilubi",
+        "slug": "chilubi-zm107001095"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107001",
+        "level": 2,
+        "name": {
+          "local": "Chilubi",
+          "en": "Chilubi",
+          "slug": "chilubi-zm107001"
+        }
+      },
+      {
+        "id": "ZM107001095",
+        "level": 3,
+        "name": {
+          "local": "Chilubi",
+          "en": "Chilubi",
+          "slug": "chilubi-zm107001095"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.177",
+      "lon": "30.004"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

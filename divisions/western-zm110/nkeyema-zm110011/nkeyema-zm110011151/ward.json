@@ -1,0 +1,506 @@
+[
+  {
+    "id": "ZM110011151008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Litoya",
+      "en": "Litoya",
+      "slug": "litoya"
+    },
+    "code": {
+      "id": "ZM110011151008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110011151",
+      "level": 3,
+      "name": {
+        "local": "Nkeyema",
+        "en": "Nkeyema",
+        "slug": "nkeyema-zm110011151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110011",
+        "level": 2,
+        "name": {
+          "local": "Nkeyema",
+          "en": "Nkeyema",
+          "slug": "nkeyema-zm110011"
+        }
+      },
+      {
+        "id": "ZM110011151",
+        "level": 3,
+        "name": {
+          "local": "Nkeyema",
+          "en": "Nkeyema",
+          "slug": "nkeyema-zm110011151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.042",
+      "lon": "25.286"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110011151005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lombelombe",
+      "en": "Lombelombe",
+      "slug": "lombelombe"
+    },
+    "code": {
+      "id": "ZM110011151005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110011151",
+      "level": 3,
+      "name": {
+        "local": "Nkeyema",
+        "en": "Nkeyema",
+        "slug": "nkeyema-zm110011151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110011",
+        "level": 2,
+        "name": {
+          "local": "Nkeyema",
+          "en": "Nkeyema",
+          "slug": "nkeyema-zm110011"
+        }
+      },
+      {
+        "id": "ZM110011151",
+        "level": 3,
+        "name": {
+          "local": "Nkeyema",
+          "en": "Nkeyema",
+          "slug": "nkeyema-zm110011151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.669",
+      "lon": "25.381"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110011151001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Maloba",
+      "en": "Maloba",
+      "slug": "maloba"
+    },
+    "code": {
+      "id": "ZM110011151001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110011151",
+      "level": 3,
+      "name": {
+        "local": "Nkeyema",
+        "en": "Nkeyema",
+        "slug": "nkeyema-zm110011151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110011",
+        "level": 2,
+        "name": {
+          "local": "Nkeyema",
+          "en": "Nkeyema",
+          "slug": "nkeyema-zm110011"
+        }
+      },
+      {
+        "id": "ZM110011151",
+        "level": 3,
+        "name": {
+          "local": "Nkeyema",
+          "en": "Nkeyema",
+          "slug": "nkeyema-zm110011151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.984",
+      "lon": "24.963"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110011151004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Munkuye",
+      "en": "Munkuye",
+      "slug": "munkuye"
+    },
+    "code": {
+      "id": "ZM110011151004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110011151",
+      "level": 3,
+      "name": {
+        "local": "Nkeyema",
+        "en": "Nkeyema",
+        "slug": "nkeyema-zm110011151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110011",
+        "level": 2,
+        "name": {
+          "local": "Nkeyema",
+          "en": "Nkeyema",
+          "slug": "nkeyema-zm110011"
+        }
+      },
+      {
+        "id": "ZM110011151",
+        "level": 3,
+        "name": {
+          "local": "Nkeyema",
+          "en": "Nkeyema",
+          "slug": "nkeyema-zm110011151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.77",
+      "lon": "25.23"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110011151003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Namilangi",
+      "en": "Namilangi",
+      "slug": "namilangi"
+    },
+    "code": {
+      "id": "ZM110011151003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110011151",
+      "level": 3,
+      "name": {
+        "local": "Nkeyema",
+        "en": "Nkeyema",
+        "slug": "nkeyema-zm110011151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110011",
+        "level": 2,
+        "name": {
+          "local": "Nkeyema",
+          "en": "Nkeyema",
+          "slug": "nkeyema-zm110011"
+        }
+      },
+      {
+        "id": "ZM110011151",
+        "level": 3,
+        "name": {
+          "local": "Nkeyema",
+          "en": "Nkeyema",
+          "slug": "nkeyema-zm110011151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.816",
+      "lon": "25.093"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110011151006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nkeyema",
+      "en": "Nkeyema",
+      "slug": "nkeyema"
+    },
+    "code": {
+      "id": "ZM110011151006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110011151",
+      "level": 3,
+      "name": {
+        "local": "Nkeyema",
+        "en": "Nkeyema",
+        "slug": "nkeyema-zm110011151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110011",
+        "level": 2,
+        "name": {
+          "local": "Nkeyema",
+          "en": "Nkeyema",
+          "slug": "nkeyema-zm110011"
+        }
+      },
+      {
+        "id": "ZM110011151",
+        "level": 3,
+        "name": {
+          "local": "Nkeyema",
+          "en": "Nkeyema",
+          "slug": "nkeyema-zm110011151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.816",
+      "lon": "25.351"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110011151007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Shimano",
+      "en": "Shimano",
+      "slug": "shimano"
+    },
+    "code": {
+      "id": "ZM110011151007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110011151",
+      "level": 3,
+      "name": {
+        "local": "Nkeyema",
+        "en": "Nkeyema",
+        "slug": "nkeyema-zm110011151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110011",
+        "level": 2,
+        "name": {
+          "local": "Nkeyema",
+          "en": "Nkeyema",
+          "slug": "nkeyema-zm110011"
+        }
+      },
+      {
+        "id": "ZM110011151",
+        "level": 3,
+        "name": {
+          "local": "Nkeyema",
+          "en": "Nkeyema",
+          "slug": "nkeyema-zm110011151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.923",
+      "lon": "25.197"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110011151002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Shishamba",
+      "en": "Shishamba",
+      "slug": "shishamba"
+    },
+    "code": {
+      "id": "ZM110011151002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110011151",
+      "level": 3,
+      "name": {
+        "local": "Nkeyema",
+        "en": "Nkeyema",
+        "slug": "nkeyema-zm110011151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110011",
+        "level": 2,
+        "name": {
+          "local": "Nkeyema",
+          "en": "Nkeyema",
+          "slug": "nkeyema-zm110011"
+        }
+      },
+      {
+        "id": "ZM110011151",
+        "level": 3,
+        "name": {
+          "local": "Nkeyema",
+          "en": "Nkeyema",
+          "slug": "nkeyema-zm110011151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.74",
+      "lon": "25.034"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

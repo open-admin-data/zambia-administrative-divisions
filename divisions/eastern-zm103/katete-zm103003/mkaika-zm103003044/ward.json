@@ -1,0 +1,632 @@
+[
+  {
+    "id": "ZM103003044003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chavuka",
+      "en": "Chavuka",
+      "slug": "chavuka"
+    },
+    "code": {
+      "id": "ZM103003044003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103003044",
+      "level": 3,
+      "name": {
+        "local": "Mkaika",
+        "en": "Mkaika",
+        "slug": "mkaika-zm103003044"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103003",
+        "level": 2,
+        "name": {
+          "local": "Katete",
+          "en": "Katete",
+          "slug": "katete-zm103003"
+        }
+      },
+      {
+        "id": "ZM103003044",
+        "level": 3,
+        "name": {
+          "local": "Mkaika",
+          "en": "Mkaika",
+          "slug": "mkaika-zm103003044"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.071",
+      "lon": "31.982"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103003044006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chilongamabwe",
+      "en": "Chilongamabwe",
+      "slug": "chilongamabwe"
+    },
+    "code": {
+      "id": "ZM103003044006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103003044",
+      "level": 3,
+      "name": {
+        "local": "Mkaika",
+        "en": "Mkaika",
+        "slug": "mkaika-zm103003044"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103003",
+        "level": 2,
+        "name": {
+          "local": "Katete",
+          "en": "Katete",
+          "slug": "katete-zm103003"
+        }
+      },
+      {
+        "id": "ZM103003044",
+        "level": 3,
+        "name": {
+          "local": "Mkaika",
+          "en": "Mkaika",
+          "slug": "mkaika-zm103003044"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.893",
+      "lon": "32.018"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103003044004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chimtende",
+      "en": "Chimtende",
+      "slug": "chimtende"
+    },
+    "code": {
+      "id": "ZM103003044004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103003044",
+      "level": 3,
+      "name": {
+        "local": "Mkaika",
+        "en": "Mkaika",
+        "slug": "mkaika-zm103003044"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103003",
+        "level": 2,
+        "name": {
+          "local": "Katete",
+          "en": "Katete",
+          "slug": "katete-zm103003"
+        }
+      },
+      {
+        "id": "ZM103003044",
+        "level": 3,
+        "name": {
+          "local": "Mkaika",
+          "en": "Mkaika",
+          "slug": "mkaika-zm103003044"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.966",
+      "lon": "31.874"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103003044002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kadula",
+      "en": "Kadula",
+      "slug": "kadula"
+    },
+    "code": {
+      "id": "ZM103003044002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103003044",
+      "level": 3,
+      "name": {
+        "local": "Mkaika",
+        "en": "Mkaika",
+        "slug": "mkaika-zm103003044"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103003",
+        "level": 2,
+        "name": {
+          "local": "Katete",
+          "en": "Katete",
+          "slug": "katete-zm103003"
+        }
+      },
+      {
+        "id": "ZM103003044",
+        "level": 3,
+        "name": {
+          "local": "Mkaika",
+          "en": "Mkaika",
+          "slug": "mkaika-zm103003044"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.083",
+      "lon": "31.932"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103003044008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kamiza",
+      "en": "Kamiza",
+      "slug": "kamiza"
+    },
+    "code": {
+      "id": "ZM103003044008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103003044",
+      "level": 3,
+      "name": {
+        "local": "Mkaika",
+        "en": "Mkaika",
+        "slug": "mkaika-zm103003044"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103003",
+        "level": 2,
+        "name": {
+          "local": "Katete",
+          "en": "Katete",
+          "slug": "katete-zm103003"
+        }
+      },
+      {
+        "id": "ZM103003044",
+        "level": 3,
+        "name": {
+          "local": "Mkaika",
+          "en": "Mkaika",
+          "slug": "mkaika-zm103003044"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.823",
+      "lon": "32.062"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103003044005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lukweta",
+      "en": "Lukweta",
+      "slug": "lukweta"
+    },
+    "code": {
+      "id": "ZM103003044005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103003044",
+      "level": 3,
+      "name": {
+        "local": "Mkaika",
+        "en": "Mkaika",
+        "slug": "mkaika-zm103003044"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103003",
+        "level": 2,
+        "name": {
+          "local": "Katete",
+          "en": "Katete",
+          "slug": "katete-zm103003"
+        }
+      },
+      {
+        "id": "ZM103003044",
+        "level": 3,
+        "name": {
+          "local": "Mkaika",
+          "en": "Mkaika",
+          "slug": "mkaika-zm103003044"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.835",
+      "lon": "31.908"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103003044009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Matunga",
+      "en": "Matunga",
+      "slug": "matunga"
+    },
+    "code": {
+      "id": "ZM103003044009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103003044",
+      "level": 3,
+      "name": {
+        "local": "Mkaika",
+        "en": "Mkaika",
+        "slug": "mkaika-zm103003044"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103003",
+        "level": 2,
+        "name": {
+          "local": "Katete",
+          "en": "Katete",
+          "slug": "katete-zm103003"
+        }
+      },
+      {
+        "id": "ZM103003044",
+        "level": 3,
+        "name": {
+          "local": "Mkaika",
+          "en": "Mkaika",
+          "slug": "mkaika-zm103003044"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.941",
+      "lon": "32.142"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103003044007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mkaika",
+      "en": "Mkaika",
+      "slug": "mkaika"
+    },
+    "code": {
+      "id": "ZM103003044007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103003044",
+      "level": 3,
+      "name": {
+        "local": "Mkaika",
+        "en": "Mkaika",
+        "slug": "mkaika-zm103003044"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103003",
+        "level": 2,
+        "name": {
+          "local": "Katete",
+          "en": "Katete",
+          "slug": "katete-zm103003"
+        }
+      },
+      {
+        "id": "ZM103003044",
+        "level": 3,
+        "name": {
+          "local": "Mkaika",
+          "en": "Mkaika",
+          "slug": "mkaika-zm103003044"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.995",
+      "lon": "32.07"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103003044010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mphangwe",
+      "en": "Mphangwe",
+      "slug": "mphangwe"
+    },
+    "code": {
+      "id": "ZM103003044010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103003044",
+      "level": 3,
+      "name": {
+        "local": "Mkaika",
+        "en": "Mkaika",
+        "slug": "mkaika-zm103003044"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103003",
+        "level": 2,
+        "name": {
+          "local": "Katete",
+          "en": "Katete",
+          "slug": "katete-zm103003"
+        }
+      },
+      {
+        "id": "ZM103003044",
+        "level": 3,
+        "name": {
+          "local": "Mkaika",
+          "en": "Mkaika",
+          "slug": "mkaika-zm103003044"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.073",
+      "lon": "32.079"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103003044001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Vulamkoko",
+      "en": "Vulamkoko",
+      "slug": "vulamkoko"
+    },
+    "code": {
+      "id": "ZM103003044001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103003044",
+      "level": 3,
+      "name": {
+        "local": "Mkaika",
+        "en": "Mkaika",
+        "slug": "mkaika-zm103003044"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103003",
+        "level": 2,
+        "name": {
+          "local": "Katete",
+          "en": "Katete",
+          "slug": "katete-zm103003"
+        }
+      },
+      {
+        "id": "ZM103003044",
+        "level": 3,
+        "name": {
+          "local": "Mkaika",
+          "en": "Mkaika",
+          "slug": "mkaika-zm103003044"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.103",
+      "lon": "31.832"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

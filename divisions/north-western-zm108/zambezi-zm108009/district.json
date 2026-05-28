@@ -1,0 +1,48 @@
+{
+  "id": "ZM108009",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Zambezi",
+    "en": "Zambezi",
+    "slug": "zambezi-zm108009"
+  },
+  "code": {
+    "id": "ZM108009",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM108",
+    "level": 1,
+    "name": {
+      "local": "North-Western",
+      "en": "North-Western",
+      "slug": "north-western-zm108"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM108",
+      "level": 1,
+      "name": {
+        "local": "North-Western",
+        "en": "North-Western",
+        "slug": "north-western-zm108"
+      }
+    }
+  ],
+  "children_count": {
+    "constituency": 2,
+    "ward": 16
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-13.599",
+    "lon": "22.832"
+  },
+  "metadata": {},
+  "source": {}
+}

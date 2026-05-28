@@ -1,0 +1,1136 @@
+[
+  {
+    "id": "ZM101006008008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chang'ondo",
+      "en": "Chang'ondo",
+      "slug": "changondo"
+    },
+    "code": {
+      "id": "ZM101006008008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101006008",
+      "level": 3,
+      "name": {
+        "local": "Kapiri Mposhi",
+        "en": "Kapiri Mposhi",
+        "slug": "kapiri-mposhi-zm101006008"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101006",
+        "level": 2,
+        "name": {
+          "local": "Kapiri Mposhi",
+          "en": "Kapiri Mposhi",
+          "slug": "kapiri-mposhi-zm101006"
+        }
+      },
+      {
+        "id": "ZM101006008",
+        "level": 3,
+        "name": {
+          "local": "Kapiri Mposhi",
+          "en": "Kapiri Mposhi",
+          "slug": "kapiri-mposhi-zm101006008"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.206",
+      "lon": "28.788"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101006008013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chibwelelo",
+      "en": "Chibwelelo",
+      "slug": "chibwelelo"
+    },
+    "code": {
+      "id": "ZM101006008013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101006008",
+      "level": 3,
+      "name": {
+        "local": "Kapiri Mposhi",
+        "en": "Kapiri Mposhi",
+        "slug": "kapiri-mposhi-zm101006008"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101006",
+        "level": 2,
+        "name": {
+          "local": "Kapiri Mposhi",
+          "en": "Kapiri Mposhi",
+          "slug": "kapiri-mposhi-zm101006"
+        }
+      },
+      {
+        "id": "ZM101006008",
+        "level": 3,
+        "name": {
+          "local": "Kapiri Mposhi",
+          "en": "Kapiri Mposhi",
+          "slug": "kapiri-mposhi-zm101006008"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.075",
+      "lon": "28.605"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101006008015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Imansa",
+      "en": "Imansa",
+      "slug": "imansa"
+    },
+    "code": {
+      "id": "ZM101006008015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101006008",
+      "level": 3,
+      "name": {
+        "local": "Kapiri Mposhi",
+        "en": "Kapiri Mposhi",
+        "slug": "kapiri-mposhi-zm101006008"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101006",
+        "level": 2,
+        "name": {
+          "local": "Kapiri Mposhi",
+          "en": "Kapiri Mposhi",
+          "slug": "kapiri-mposhi-zm101006"
+        }
+      },
+      {
+        "id": "ZM101006008",
+        "level": 3,
+        "name": {
+          "local": "Kapiri Mposhi",
+          "en": "Kapiri Mposhi",
+          "slug": "kapiri-mposhi-zm101006008"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.143",
+      "lon": "28.359"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101006008014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kabwale",
+      "en": "Kabwale",
+      "slug": "kabwale"
+    },
+    "code": {
+      "id": "ZM101006008014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101006008",
+      "level": 3,
+      "name": {
+        "local": "Kapiri Mposhi",
+        "en": "Kapiri Mposhi",
+        "slug": "kapiri-mposhi-zm101006008"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101006",
+        "level": 2,
+        "name": {
+          "local": "Kapiri Mposhi",
+          "en": "Kapiri Mposhi",
+          "slug": "kapiri-mposhi-zm101006"
+        }
+      },
+      {
+        "id": "ZM101006008",
+        "level": 3,
+        "name": {
+          "local": "Kapiri Mposhi",
+          "en": "Kapiri Mposhi",
+          "slug": "kapiri-mposhi-zm101006008"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.965",
+      "lon": "28.421"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101006008009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kakwelesa",
+      "en": "Kakwelesa",
+      "slug": "kakwelesa"
+    },
+    "code": {
+      "id": "ZM101006008009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101006008",
+      "level": 3,
+      "name": {
+        "local": "Kapiri Mposhi",
+        "en": "Kapiri Mposhi",
+        "slug": "kapiri-mposhi-zm101006008"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101006",
+        "level": 2,
+        "name": {
+          "local": "Kapiri Mposhi",
+          "en": "Kapiri Mposhi",
+          "slug": "kapiri-mposhi-zm101006"
+        }
+      },
+      {
+        "id": "ZM101006008",
+        "level": 3,
+        "name": {
+          "local": "Kapiri Mposhi",
+          "en": "Kapiri Mposhi",
+          "slug": "kapiri-mposhi-zm101006008"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.34",
+      "lon": "28.706"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101006008011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kampumba",
+      "en": "Kampumba",
+      "slug": "kampumba"
+    },
+    "code": {
+      "id": "ZM101006008011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101006008",
+      "level": 3,
+      "name": {
+        "local": "Kapiri Mposhi",
+        "en": "Kapiri Mposhi",
+        "slug": "kapiri-mposhi-zm101006008"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101006",
+        "level": 2,
+        "name": {
+          "local": "Kapiri Mposhi",
+          "en": "Kapiri Mposhi",
+          "slug": "kapiri-mposhi-zm101006"
+        }
+      },
+      {
+        "id": "ZM101006008",
+        "level": 3,
+        "name": {
+          "local": "Kapiri Mposhi",
+          "en": "Kapiri Mposhi",
+          "slug": "kapiri-mposhi-zm101006008"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.575",
+      "lon": "28.988"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101006008004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kapiri Mposhi",
+      "en": "Kapiri Mposhi",
+      "slug": "kapiri-mposhi"
+    },
+    "code": {
+      "id": "ZM101006008004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101006008",
+      "level": 3,
+      "name": {
+        "local": "Kapiri Mposhi",
+        "en": "Kapiri Mposhi",
+        "slug": "kapiri-mposhi-zm101006008"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101006",
+        "level": 2,
+        "name": {
+          "local": "Kapiri Mposhi",
+          "en": "Kapiri Mposhi",
+          "slug": "kapiri-mposhi-zm101006"
+        }
+      },
+      {
+        "id": "ZM101006008",
+        "level": 3,
+        "name": {
+          "local": "Kapiri Mposhi",
+          "en": "Kapiri Mposhi",
+          "slug": "kapiri-mposhi-zm101006008"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.954",
+      "lon": "28.68"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101006008002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kasanta",
+      "en": "Kasanta",
+      "slug": "kasanta"
+    },
+    "code": {
+      "id": "ZM101006008002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101006008",
+      "level": 3,
+      "name": {
+        "local": "Kapiri Mposhi",
+        "en": "Kapiri Mposhi",
+        "slug": "kapiri-mposhi-zm101006008"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101006",
+        "level": 2,
+        "name": {
+          "local": "Kapiri Mposhi",
+          "en": "Kapiri Mposhi",
+          "slug": "kapiri-mposhi-zm101006"
+        }
+      },
+      {
+        "id": "ZM101006008",
+        "level": 3,
+        "name": {
+          "local": "Kapiri Mposhi",
+          "en": "Kapiri Mposhi",
+          "slug": "kapiri-mposhi-zm101006008"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.863",
+      "lon": "28.757"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101006008001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kashitu",
+      "en": "Kashitu",
+      "slug": "kashitu"
+    },
+    "code": {
+      "id": "ZM101006008001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101006008",
+      "level": 3,
+      "name": {
+        "local": "Kapiri Mposhi",
+        "en": "Kapiri Mposhi",
+        "slug": "kapiri-mposhi-zm101006008"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101006",
+        "level": 2,
+        "name": {
+          "local": "Kapiri Mposhi",
+          "en": "Kapiri Mposhi",
+          "slug": "kapiri-mposhi-zm101006"
+        }
+      },
+      {
+        "id": "ZM101006008",
+        "level": 3,
+        "name": {
+          "local": "Kapiri Mposhi",
+          "en": "Kapiri Mposhi",
+          "slug": "kapiri-mposhi-zm101006008"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.75",
+      "lon": "28.752"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101006008016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lukanga",
+      "en": "Lukanga",
+      "slug": "lukanga"
+    },
+    "code": {
+      "id": "ZM101006008016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101006008",
+      "level": 3,
+      "name": {
+        "local": "Kapiri Mposhi",
+        "en": "Kapiri Mposhi",
+        "slug": "kapiri-mposhi-zm101006008"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101006",
+        "level": 2,
+        "name": {
+          "local": "Kapiri Mposhi",
+          "en": "Kapiri Mposhi",
+          "slug": "kapiri-mposhi-zm101006"
+        }
+      },
+      {
+        "id": "ZM101006008",
+        "level": 3,
+        "name": {
+          "local": "Kapiri Mposhi",
+          "en": "Kapiri Mposhi",
+          "slug": "kapiri-mposhi-zm101006008"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.075",
+      "lon": "28.033"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101006008006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lunchu",
+      "en": "Lunchu",
+      "slug": "lunchu"
+    },
+    "code": {
+      "id": "ZM101006008006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101006008",
+      "level": 3,
+      "name": {
+        "local": "Kapiri Mposhi",
+        "en": "Kapiri Mposhi",
+        "slug": "kapiri-mposhi-zm101006008"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101006",
+        "level": 2,
+        "name": {
+          "local": "Kapiri Mposhi",
+          "en": "Kapiri Mposhi",
+          "slug": "kapiri-mposhi-zm101006"
+        }
+      },
+      {
+        "id": "ZM101006008",
+        "level": 3,
+        "name": {
+          "local": "Kapiri Mposhi",
+          "en": "Kapiri Mposhi",
+          "slug": "kapiri-mposhi-zm101006008"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.964",
+      "lon": "28.999"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101006008007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lunsemfwa",
+      "en": "Lunsemfwa",
+      "slug": "lunsemfwa"
+    },
+    "code": {
+      "id": "ZM101006008007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101006008",
+      "level": 3,
+      "name": {
+        "local": "Kapiri Mposhi",
+        "en": "Kapiri Mposhi",
+        "slug": "kapiri-mposhi-zm101006008"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101006",
+        "level": 2,
+        "name": {
+          "local": "Kapiri Mposhi",
+          "en": "Kapiri Mposhi",
+          "slug": "kapiri-mposhi-zm101006"
+        }
+      },
+      {
+        "id": "ZM101006008",
+        "level": 3,
+        "name": {
+          "local": "Kapiri Mposhi",
+          "en": "Kapiri Mposhi",
+          "slug": "kapiri-mposhi-zm101006008"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.186",
+      "lon": "28.99"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101006008017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mpunde",
+      "en": "Mpunde",
+      "slug": "mpunde"
+    },
+    "code": {
+      "id": "ZM101006008017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101006008",
+      "level": 3,
+      "name": {
+        "local": "Kapiri Mposhi",
+        "en": "Kapiri Mposhi",
+        "slug": "kapiri-mposhi-zm101006008"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101006",
+        "level": 2,
+        "name": {
+          "local": "Kapiri Mposhi",
+          "en": "Kapiri Mposhi",
+          "slug": "kapiri-mposhi-zm101006"
+        }
+      },
+      {
+        "id": "ZM101006008",
+        "level": 3,
+        "name": {
+          "local": "Kapiri Mposhi",
+          "en": "Kapiri Mposhi",
+          "slug": "kapiri-mposhi-zm101006008"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.284",
+      "lon": "28.116"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101006008010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mubofwe",
+      "en": "Mubofwe",
+      "slug": "mubofwe"
+    },
+    "code": {
+      "id": "ZM101006008010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101006008",
+      "level": 3,
+      "name": {
+        "local": "Kapiri Mposhi",
+        "en": "Kapiri Mposhi",
+        "slug": "kapiri-mposhi-zm101006008"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101006",
+        "level": 2,
+        "name": {
+          "local": "Kapiri Mposhi",
+          "en": "Kapiri Mposhi",
+          "slug": "kapiri-mposhi-zm101006"
+        }
+      },
+      {
+        "id": "ZM101006008",
+        "level": 3,
+        "name": {
+          "local": "Kapiri Mposhi",
+          "en": "Kapiri Mposhi",
+          "slug": "kapiri-mposhi-zm101006008"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.45",
+      "lon": "28.846"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101006008018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Munga",
+      "en": "Munga",
+      "slug": "munga"
+    },
+    "code": {
+      "id": "ZM101006008018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101006008",
+      "level": 3,
+      "name": {
+        "local": "Kapiri Mposhi",
+        "en": "Kapiri Mposhi",
+        "slug": "kapiri-mposhi-zm101006008"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101006",
+        "level": 2,
+        "name": {
+          "local": "Kapiri Mposhi",
+          "en": "Kapiri Mposhi",
+          "slug": "kapiri-mposhi-zm101006"
+        }
+      },
+      {
+        "id": "ZM101006008",
+        "level": 3,
+        "name": {
+          "local": "Kapiri Mposhi",
+          "en": "Kapiri Mposhi",
+          "slug": "kapiri-mposhi-zm101006008"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.47",
+      "lon": "28.095"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101006008003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mushimbili",
+      "en": "Mushimbili",
+      "slug": "mushimbili"
+    },
+    "code": {
+      "id": "ZM101006008003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101006008",
+      "level": 3,
+      "name": {
+        "local": "Kapiri Mposhi",
+        "en": "Kapiri Mposhi",
+        "slug": "kapiri-mposhi-zm101006008"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101006",
+        "level": 2,
+        "name": {
+          "local": "Kapiri Mposhi",
+          "en": "Kapiri Mposhi",
+          "slug": "kapiri-mposhi-zm101006"
+        }
+      },
+      {
+        "id": "ZM101006008",
+        "level": 3,
+        "name": {
+          "local": "Kapiri Mposhi",
+          "en": "Kapiri Mposhi",
+          "slug": "kapiri-mposhi-zm101006008"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.852",
+      "lon": "28.91"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101006008005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Muteteshi",
+      "en": "Muteteshi",
+      "slug": "muteteshi"
+    },
+    "code": {
+      "id": "ZM101006008005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101006008",
+      "level": 3,
+      "name": {
+        "local": "Kapiri Mposhi",
+        "en": "Kapiri Mposhi",
+        "slug": "kapiri-mposhi-zm101006008"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101006",
+        "level": 2,
+        "name": {
+          "local": "Kapiri Mposhi",
+          "en": "Kapiri Mposhi",
+          "slug": "kapiri-mposhi-zm101006"
+        }
+      },
+      {
+        "id": "ZM101006008",
+        "level": 3,
+        "name": {
+          "local": "Kapiri Mposhi",
+          "en": "Kapiri Mposhi",
+          "slug": "kapiri-mposhi-zm101006008"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.038",
+      "lon": "28.783"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101006008012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nchembwe",
+      "en": "Nchembwe",
+      "slug": "nchembwe"
+    },
+    "code": {
+      "id": "ZM101006008012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101006008",
+      "level": 3,
+      "name": {
+        "local": "Kapiri Mposhi",
+        "en": "Kapiri Mposhi",
+        "slug": "kapiri-mposhi-zm101006008"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101006",
+        "level": 2,
+        "name": {
+          "local": "Kapiri Mposhi",
+          "en": "Kapiri Mposhi",
+          "slug": "kapiri-mposhi-zm101006"
+        }
+      },
+      {
+        "id": "ZM101006008",
+        "level": 3,
+        "name": {
+          "local": "Kapiri Mposhi",
+          "en": "Kapiri Mposhi",
+          "slug": "kapiri-mposhi-zm101006008"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.226",
+      "lon": "28.512"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

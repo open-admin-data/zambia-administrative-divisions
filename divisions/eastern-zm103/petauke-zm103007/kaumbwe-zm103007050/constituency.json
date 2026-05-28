@@ -1,0 +1,56 @@
+{
+  "id": "ZM103007050",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Kaumbwe",
+    "en": "Kaumbwe",
+    "slug": "kaumbwe-zm103007050"
+  },
+  "code": {
+    "id": "ZM103007050",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM103007",
+    "level": 2,
+    "name": {
+      "local": "Petauke",
+      "en": "Petauke",
+      "slug": "petauke-zm103007"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM103",
+      "level": 1,
+      "name": {
+        "local": "Eastern",
+        "en": "Eastern",
+        "slug": "eastern-zm103"
+      }
+    },
+    {
+      "id": "ZM103007",
+      "level": 2,
+      "name": {
+        "local": "Petauke",
+        "en": "Petauke",
+        "slug": "petauke-zm103007"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-14.604",
+    "lon": "31.268"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,56 @@
+{
+  "id": "ZM106005092",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Mpika",
+    "en": "Mpika",
+    "slug": "mpika-zm106005092"
+  },
+  "code": {
+    "id": "ZM106005092",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM106005",
+    "level": 2,
+    "name": {
+      "local": "Mpika",
+      "en": "Mpika",
+      "slug": "mpika-zm106005"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM106",
+      "level": 1,
+      "name": {
+        "local": "Muchinga",
+        "en": "Muchinga",
+        "slug": "muchinga-zm106"
+      }
+    },
+    {
+      "id": "ZM106005",
+      "level": 2,
+      "name": {
+        "local": "Mpika",
+        "en": "Mpika",
+        "slug": "mpika-zm106005"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 12
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-12.05",
+    "lon": "31.764"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,884 @@
+[
+  {
+    "id": "ZM110015155007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Licha",
+      "en": "Licha",
+      "slug": "licha"
+    },
+    "code": {
+      "id": "ZM110015155007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110015155",
+      "level": 3,
+      "name": {
+        "local": "Sikongo",
+        "en": "Sikongo",
+        "slug": "sikongo-zm110015155"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110015",
+        "level": 2,
+        "name": {
+          "local": "Sikongo",
+          "en": "Sikongo",
+          "slug": "sikongo-zm110015"
+        }
+      },
+      {
+        "id": "ZM110015155",
+        "level": 3,
+        "name": {
+          "local": "Sikongo",
+          "en": "Sikongo",
+          "slug": "sikongo-zm110015155"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.921",
+      "lon": "22.064"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110015155009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Liumena",
+      "en": "Liumena",
+      "slug": "liumena"
+    },
+    "code": {
+      "id": "ZM110015155009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110015155",
+      "level": 3,
+      "name": {
+        "local": "Sikongo",
+        "en": "Sikongo",
+        "slug": "sikongo-zm110015155"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110015",
+        "level": 2,
+        "name": {
+          "local": "Sikongo",
+          "en": "Sikongo",
+          "slug": "sikongo-zm110015"
+        }
+      },
+      {
+        "id": "ZM110015155",
+        "level": 3,
+        "name": {
+          "local": "Sikongo",
+          "en": "Sikongo",
+          "slug": "sikongo-zm110015155"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.051",
+      "lon": "22.369"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110015155004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lubuta",
+      "en": "Lubuta",
+      "slug": "lubuta"
+    },
+    "code": {
+      "id": "ZM110015155004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110015155",
+      "level": 3,
+      "name": {
+        "local": "Sikongo",
+        "en": "Sikongo",
+        "slug": "sikongo-zm110015155"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110015",
+        "level": 2,
+        "name": {
+          "local": "Sikongo",
+          "en": "Sikongo",
+          "slug": "sikongo-zm110015"
+        }
+      },
+      {
+        "id": "ZM110015155",
+        "level": 3,
+        "name": {
+          "local": "Sikongo",
+          "en": "Sikongo",
+          "slug": "sikongo-zm110015155"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.898",
+      "lon": "22.33"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110015155013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lueti",
+      "en": "Lueti",
+      "slug": "lueti"
+    },
+    "code": {
+      "id": "ZM110015155013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110015155",
+      "level": 3,
+      "name": {
+        "local": "Sikongo",
+        "en": "Sikongo",
+        "slug": "sikongo-zm110015155"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110015",
+        "level": 2,
+        "name": {
+          "local": "Sikongo",
+          "en": "Sikongo",
+          "slug": "sikongo-zm110015"
+        }
+      },
+      {
+        "id": "ZM110015155",
+        "level": 3,
+        "name": {
+          "local": "Sikongo",
+          "en": "Sikongo",
+          "slug": "sikongo-zm110015155"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.562",
+      "lon": "22.273"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110015155012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lumbamba",
+      "en": "Lumbamba",
+      "slug": "lumbamba"
+    },
+    "code": {
+      "id": "ZM110015155012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110015155",
+      "level": 3,
+      "name": {
+        "local": "Sikongo",
+        "en": "Sikongo",
+        "slug": "sikongo-zm110015155"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110015",
+        "level": 2,
+        "name": {
+          "local": "Sikongo",
+          "en": "Sikongo",
+          "slug": "sikongo-zm110015"
+        }
+      },
+      {
+        "id": "ZM110015155",
+        "level": 3,
+        "name": {
+          "local": "Sikongo",
+          "en": "Sikongo",
+          "slug": "sikongo-zm110015155"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.263",
+      "lon": "22.134"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110015155005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lwambi",
+      "en": "Lwambi",
+      "slug": "lwambi"
+    },
+    "code": {
+      "id": "ZM110015155005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110015155",
+      "level": 3,
+      "name": {
+        "local": "Sikongo",
+        "en": "Sikongo",
+        "slug": "sikongo-zm110015155"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110015",
+        "level": 2,
+        "name": {
+          "local": "Sikongo",
+          "en": "Sikongo",
+          "slug": "sikongo-zm110015"
+        }
+      },
+      {
+        "id": "ZM110015155",
+        "level": 3,
+        "name": {
+          "local": "Sikongo",
+          "en": "Sikongo",
+          "slug": "sikongo-zm110015155"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.759",
+      "lon": "22.14"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110015155008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Maala",
+      "en": "Maala",
+      "slug": "maala"
+    },
+    "code": {
+      "id": "ZM110015155008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110015155",
+      "level": 3,
+      "name": {
+        "local": "Sikongo",
+        "en": "Sikongo",
+        "slug": "sikongo-zm110015155"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110015",
+        "level": 2,
+        "name": {
+          "local": "Sikongo",
+          "en": "Sikongo",
+          "slug": "sikongo-zm110015"
+        }
+      },
+      {
+        "id": "ZM110015155",
+        "level": 3,
+        "name": {
+          "local": "Sikongo",
+          "en": "Sikongo",
+          "slug": "sikongo-zm110015155"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.061",
+      "lon": "22.139"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110015155011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Malamo",
+      "en": "Malamo",
+      "slug": "malamo"
+    },
+    "code": {
+      "id": "ZM110015155011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110015155",
+      "level": 3,
+      "name": {
+        "local": "Sikongo",
+        "en": "Sikongo",
+        "slug": "sikongo-zm110015155"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110015",
+        "level": 2,
+        "name": {
+          "local": "Sikongo",
+          "en": "Sikongo",
+          "slug": "sikongo-zm110015"
+        }
+      },
+      {
+        "id": "ZM110015155",
+        "level": 3,
+        "name": {
+          "local": "Sikongo",
+          "en": "Sikongo",
+          "slug": "sikongo-zm110015155"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.34",
+      "lon": "22.365"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110015155002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mutala",
+      "en": "Mutala",
+      "slug": "mutala"
+    },
+    "code": {
+      "id": "ZM110015155002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110015155",
+      "level": 3,
+      "name": {
+        "local": "Sikongo",
+        "en": "Sikongo",
+        "slug": "sikongo-zm110015155"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110015",
+        "level": 2,
+        "name": {
+          "local": "Sikongo",
+          "en": "Sikongo",
+          "slug": "sikongo-zm110015"
+        }
+      },
+      {
+        "id": "ZM110015155",
+        "level": 3,
+        "name": {
+          "local": "Sikongo",
+          "en": "Sikongo",
+          "slug": "sikongo-zm110015155"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.671",
+      "lon": "22.249"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110015155003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwenyi",
+      "en": "Mwenyi",
+      "slug": "mwenyi"
+    },
+    "code": {
+      "id": "ZM110015155003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110015155",
+      "level": 3,
+      "name": {
+        "local": "Sikongo",
+        "en": "Sikongo",
+        "slug": "sikongo-zm110015155"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110015",
+        "level": 2,
+        "name": {
+          "local": "Sikongo",
+          "en": "Sikongo",
+          "slug": "sikongo-zm110015"
+        }
+      },
+      {
+        "id": "ZM110015155",
+        "level": 3,
+        "name": {
+          "local": "Sikongo",
+          "en": "Sikongo",
+          "slug": "sikongo-zm110015155"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.86",
+      "lon": "22.485"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110015155006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Natalui",
+      "en": "Natalui",
+      "slug": "natalui"
+    },
+    "code": {
+      "id": "ZM110015155006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110015155",
+      "level": 3,
+      "name": {
+        "local": "Sikongo",
+        "en": "Sikongo",
+        "slug": "sikongo-zm110015155"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110015",
+        "level": 2,
+        "name": {
+          "local": "Sikongo",
+          "en": "Sikongo",
+          "slug": "sikongo-zm110015"
+        }
+      },
+      {
+        "id": "ZM110015155",
+        "level": 3,
+        "name": {
+          "local": "Sikongo",
+          "en": "Sikongo",
+          "slug": "sikongo-zm110015155"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.949",
+      "lon": "22.167"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110015155001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nengu",
+      "en": "Nengu",
+      "slug": "nengu"
+    },
+    "code": {
+      "id": "ZM110015155001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110015155",
+      "level": 3,
+      "name": {
+        "local": "Sikongo",
+        "en": "Sikongo",
+        "slug": "sikongo-zm110015155"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110015",
+        "level": 2,
+        "name": {
+          "local": "Sikongo",
+          "en": "Sikongo",
+          "slug": "sikongo-zm110015"
+        }
+      },
+      {
+        "id": "ZM110015155",
+        "level": 3,
+        "name": {
+          "local": "Sikongo",
+          "en": "Sikongo",
+          "slug": "sikongo-zm110015155"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.563",
+      "lon": "22.062"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110015155014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ng'umbele",
+      "en": "Ng'umbele",
+      "slug": "ngumbele"
+    },
+    "code": {
+      "id": "ZM110015155014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110015155",
+      "level": 3,
+      "name": {
+        "local": "Sikongo",
+        "en": "Sikongo",
+        "slug": "sikongo-zm110015155"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110015",
+        "level": 2,
+        "name": {
+          "local": "Sikongo",
+          "en": "Sikongo",
+          "slug": "sikongo-zm110015"
+        }
+      },
+      {
+        "id": "ZM110015155",
+        "level": 3,
+        "name": {
+          "local": "Sikongo",
+          "en": "Sikongo",
+          "slug": "sikongo-zm110015155"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.891",
+      "lon": "22.144"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110015155010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Tuuwa",
+      "en": "Tuuwa",
+      "slug": "tuuwa"
+    },
+    "code": {
+      "id": "ZM110015155010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110015155",
+      "level": 3,
+      "name": {
+        "local": "Sikongo",
+        "en": "Sikongo",
+        "slug": "sikongo-zm110015155"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110015",
+        "level": 2,
+        "name": {
+          "local": "Sikongo",
+          "en": "Sikongo",
+          "slug": "sikongo-zm110015"
+        }
+      },
+      {
+        "id": "ZM110015155",
+        "level": 3,
+        "name": {
+          "local": "Sikongo",
+          "en": "Sikongo",
+          "slug": "sikongo-zm110015155"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.187",
+      "lon": "22.326"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

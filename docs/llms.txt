@@ -1,0 +1,74 @@
+# Zambia Administrative Divisions
+
+> Open dataset of Zambia's administrative hierarchy:
+> 10 provinces, 116 districts, 156 constituencys, 1,853 wards.
+> CC-BY-4.0 licensed.
+
+## Quick Reference
+
+- Total provinces: 10
+- Total districts: 116
+- Total constituencys: 156
+- Total wards: 1,853
+- Coordinates: included (all levels)
+- Last updated: 2026-05-28
+- License: CC-BY-4.0
+
+## Aggregate Data Files
+
+- [All provinces (JSON)](https://raw.githubusercontent.com/open-admin-data/zambia-administrative-divisions/main/data/all-province.json)
+- [All districts (JSON)](https://raw.githubusercontent.com/open-admin-data/zambia-administrative-divisions/main/data/all-district.json)
+- [All constituencys (JSON)](https://raw.githubusercontent.com/open-admin-data/zambia-administrative-divisions/main/data/all-constituency.json)
+- [All wards (JSON)](https://raw.githubusercontent.com/open-admin-data/zambia-administrative-divisions/main/data/all-ward.json)
+- [Flat array (NDJSON)](https://raw.githubusercontent.com/open-admin-data/zambia-administrative-divisions/main/data/all-flat.ndjson)
+- [Hierarchy tree (JSON)](https://raw.githubusercontent.com/open-admin-data/zambia-administrative-divisions/main/data/hierarchy.json)
+- [JSON Schema](https://raw.githubusercontent.com/open-admin-data/zambia-administrative-divisions/main/data/schema.json)
+
+## Browse by Province
+
+- [Central](https://github.com/open-admin-data/zambia-administrative-divisions/tree/main/divisions/central-zm101/) — 11 districts, 15 constituencys, 180 wards
+- [Copperbelt](https://github.com/open-admin-data/zambia-administrative-divisions/tree/main/divisions/copperbelt-zm102/) — 10 districts, 22 constituencys, 253 wards
+- [Eastern](https://github.com/open-admin-data/zambia-administrative-divisions/tree/main/divisions/eastern-zm103/) — 15 districts, 20 constituencys, 206 wards
+- [Luapula](https://github.com/open-admin-data/zambia-administrative-divisions/tree/main/divisions/luapula-zm104/) — 12 districts, 15 constituencys, 169 wards
+- [Lusaka](https://github.com/open-admin-data/zambia-administrative-divisions/tree/main/divisions/lusaka-zm105/) — 7 districts, 13 constituencys, 130 wards
+- [Muchinga](https://github.com/open-admin-data/zambia-administrative-divisions/tree/main/divisions/muchinga-zm106/) — 8 districts, 8 constituencys, 104 wards
+- [Northern](https://github.com/open-admin-data/zambia-administrative-divisions/tree/main/divisions/northern-zm107/) — 12 districts, 13 constituencys, 180 wards
+- [North-Western](https://github.com/open-admin-data/zambia-administrative-divisions/tree/main/divisions/north-western-zm108/) — 11 districts, 12 constituencys, 162 wards
+- [Southern](https://github.com/open-admin-data/zambia-administrative-divisions/tree/main/divisions/southern-zm109/) — 14 districts, 19 constituencys, 242 wards
+- [Western](https://github.com/open-admin-data/zambia-administrative-divisions/tree/main/divisions/western-zm110/) — 16 districts, 19 constituencys, 227 wards
+
+## Per-Province Full Data
+
+- [Central](https://raw.githubusercontent.com/open-admin-data/zambia-administrative-divisions/main/docs/llms-full/central-zm101.txt)
+- [Copperbelt](https://raw.githubusercontent.com/open-admin-data/zambia-administrative-divisions/main/docs/llms-full/copperbelt-zm102.txt)
+- [Eastern](https://raw.githubusercontent.com/open-admin-data/zambia-administrative-divisions/main/docs/llms-full/eastern-zm103.txt)
+- [Luapula](https://raw.githubusercontent.com/open-admin-data/zambia-administrative-divisions/main/docs/llms-full/luapula-zm104.txt)
+- [Lusaka](https://raw.githubusercontent.com/open-admin-data/zambia-administrative-divisions/main/docs/llms-full/lusaka-zm105.txt)
+- [Muchinga](https://raw.githubusercontent.com/open-admin-data/zambia-administrative-divisions/main/docs/llms-full/muchinga-zm106.txt)
+- [Northern](https://raw.githubusercontent.com/open-admin-data/zambia-administrative-divisions/main/docs/llms-full/northern-zm107.txt)
+- [North-Western](https://raw.githubusercontent.com/open-admin-data/zambia-administrative-divisions/main/docs/llms-full/north-western-zm108.txt)
+- [Southern](https://raw.githubusercontent.com/open-admin-data/zambia-administrative-divisions/main/docs/llms-full/southern-zm109.txt)
+- [Western](https://raw.githubusercontent.com/open-admin-data/zambia-administrative-divisions/main/docs/llms-full/western-zm110.txt)
+
+## Schema Fields
+
+- id: Unique identifier
+- level: 1 (province), 2 (district), 3 (constituency), 4 (ward)
+- name: Local and English names with URL slug
+- code: Government codes
+- parent: Reference to parent division
+- ancestors: Full chain to root
+- children_count: Count of children per level
+- zip_codes: Postal codes (where available)
+- geo: Geographic coordinates (lat/lon, WGS84, all levels)
+
+## Citation
+
+Zambia Administrative Divisions Dataset (CC-BY-4.0)
+URL: https://github.com/open-admin-data/zambia-administrative-divisions
+
+## Related
+
+- [ListBase](https://www.listbase.org) — Structured reference data for every country
+- [open-admin-data](https://github.com/open-admin-data) — Open admin data for ASEAN
+- [thailand-administrative-divisions](https://github.com/open-admin-data/thailand-administrative-divisions)

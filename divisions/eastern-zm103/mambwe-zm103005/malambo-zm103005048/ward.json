@@ -1,0 +1,947 @@
+[
+  {
+    "id": "ZM103005048011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chikowa",
+      "en": "Chikowa",
+      "slug": "chikowa"
+    },
+    "code": {
+      "id": "ZM103005048011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103005048",
+      "level": 3,
+      "name": {
+        "local": "Malambo",
+        "en": "Malambo",
+        "slug": "malambo-zm103005048"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103005",
+        "level": 2,
+        "name": {
+          "local": "Mambwe",
+          "en": "Mambwe",
+          "slug": "mambwe-zm103005"
+        }
+      },
+      {
+        "id": "ZM103005048",
+        "level": 3,
+        "name": {
+          "local": "Malambo",
+          "en": "Malambo",
+          "slug": "malambo-zm103005048"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.438",
+      "lon": "32.049"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103005048004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chipako",
+      "en": "Chipako",
+      "slug": "chipako"
+    },
+    "code": {
+      "id": "ZM103005048004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103005048",
+      "level": 3,
+      "name": {
+        "local": "Malambo",
+        "en": "Malambo",
+        "slug": "malambo-zm103005048"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103005",
+        "level": 2,
+        "name": {
+          "local": "Mambwe",
+          "en": "Mambwe",
+          "slug": "mambwe-zm103005"
+        }
+      },
+      {
+        "id": "ZM103005048",
+        "level": 3,
+        "name": {
+          "local": "Malambo",
+          "en": "Malambo",
+          "slug": "malambo-zm103005048"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.425",
+      "lon": "31.866"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103005048008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chipapa",
+      "en": "Chipapa",
+      "slug": "chipapa"
+    },
+    "code": {
+      "id": "ZM103005048008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103005048",
+      "level": 3,
+      "name": {
+        "local": "Malambo",
+        "en": "Malambo",
+        "slug": "malambo-zm103005048"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103005",
+        "level": 2,
+        "name": {
+          "local": "Mambwe",
+          "en": "Mambwe",
+          "slug": "mambwe-zm103005"
+        }
+      },
+      {
+        "id": "ZM103005048",
+        "level": 3,
+        "name": {
+          "local": "Malambo",
+          "en": "Malambo",
+          "slug": "malambo-zm103005048"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.186",
+      "lon": "32.192"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103005048009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chisengu",
+      "en": "Chisengu",
+      "slug": "chisengu"
+    },
+    "code": {
+      "id": "ZM103005048009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103005048",
+      "level": 3,
+      "name": {
+        "local": "Malambo",
+        "en": "Malambo",
+        "slug": "malambo-zm103005048"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103005",
+        "level": 2,
+        "name": {
+          "local": "Mambwe",
+          "en": "Mambwe",
+          "slug": "mambwe-zm103005"
+        }
+      },
+      {
+        "id": "ZM103005048",
+        "level": 3,
+        "name": {
+          "local": "Malambo",
+          "en": "Malambo",
+          "slug": "malambo-zm103005048"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.232",
+      "lon": "32.268"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103005048007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Jumbe",
+      "en": "Jumbe",
+      "slug": "jumbe"
+    },
+    "code": {
+      "id": "ZM103005048007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103005048",
+      "level": 3,
+      "name": {
+        "local": "Malambo",
+        "en": "Malambo",
+        "slug": "malambo-zm103005048"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103005",
+        "level": 2,
+        "name": {
+          "local": "Mambwe",
+          "en": "Mambwe",
+          "slug": "mambwe-zm103005"
+        }
+      },
+      {
+        "id": "ZM103005048",
+        "level": 3,
+        "name": {
+          "local": "Malambo",
+          "en": "Malambo",
+          "slug": "malambo-zm103005048"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.167",
+      "lon": "32.083"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103005048006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kakumbi",
+      "en": "Kakumbi",
+      "slug": "kakumbi"
+    },
+    "code": {
+      "id": "ZM103005048006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103005048",
+      "level": 3,
+      "name": {
+        "local": "Malambo",
+        "en": "Malambo",
+        "slug": "malambo-zm103005048"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103005",
+        "level": 2,
+        "name": {
+          "local": "Mambwe",
+          "en": "Mambwe",
+          "slug": "mambwe-zm103005"
+        }
+      },
+      {
+        "id": "ZM103005048",
+        "level": 3,
+        "name": {
+          "local": "Malambo",
+          "en": "Malambo",
+          "slug": "malambo-zm103005048"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.216",
+      "lon": "31.772"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103005048014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kasamanda",
+      "en": "Kasamanda",
+      "slug": "kasamanda"
+    },
+    "code": {
+      "id": "ZM103005048014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103005048",
+      "level": 3,
+      "name": {
+        "local": "Malambo",
+        "en": "Malambo",
+        "slug": "malambo-zm103005048"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103005",
+        "level": 2,
+        "name": {
+          "local": "Mambwe",
+          "en": "Mambwe",
+          "slug": "mambwe-zm103005"
+        }
+      },
+      {
+        "id": "ZM103005048",
+        "level": 3,
+        "name": {
+          "local": "Malambo",
+          "en": "Malambo",
+          "slug": "malambo-zm103005048"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.758",
+      "lon": "31.942"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103005048005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Malama",
+      "en": "Malama",
+      "slug": "malama"
+    },
+    "code": {
+      "id": "ZM103005048005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103005048",
+      "level": 3,
+      "name": {
+        "local": "Malambo",
+        "en": "Malambo",
+        "slug": "malambo-zm103005048"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103005",
+        "level": 2,
+        "name": {
+          "local": "Mambwe",
+          "en": "Mambwe",
+          "slug": "mambwe-zm103005"
+        }
+      },
+      {
+        "id": "ZM103005048",
+        "level": 3,
+        "name": {
+          "local": "Malambo",
+          "en": "Malambo",
+          "slug": "malambo-zm103005048"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.461",
+      "lon": "31.669"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103005048015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mdima",
+      "en": "Mdima",
+      "slug": "mdima"
+    },
+    "code": {
+      "id": "ZM103005048015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103005048",
+      "level": 3,
+      "name": {
+        "local": "Malambo",
+        "en": "Malambo",
+        "slug": "malambo-zm103005048"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103005",
+        "level": 2,
+        "name": {
+          "local": "Mambwe",
+          "en": "Mambwe",
+          "slug": "mambwe-zm103005"
+        }
+      },
+      {
+        "id": "ZM103005048",
+        "level": 3,
+        "name": {
+          "local": "Malambo",
+          "en": "Malambo",
+          "slug": "malambo-zm103005048"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.647",
+      "lon": "31.789"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103005048002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mnkhanya",
+      "en": "Mnkhanya",
+      "slug": "mnkhanya"
+    },
+    "code": {
+      "id": "ZM103005048002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103005048",
+      "level": 3,
+      "name": {
+        "local": "Malambo",
+        "en": "Malambo",
+        "slug": "malambo-zm103005048"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103005",
+        "level": 2,
+        "name": {
+          "local": "Mambwe",
+          "en": "Mambwe",
+          "slug": "mambwe-zm103005"
+        }
+      },
+      {
+        "id": "ZM103005048",
+        "level": 3,
+        "name": {
+          "local": "Malambo",
+          "en": "Malambo",
+          "slug": "malambo-zm103005048"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.221",
+      "lon": "31.914"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103005048010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mphomwa",
+      "en": "Mphomwa",
+      "slug": "mphomwa"
+    },
+    "code": {
+      "id": "ZM103005048010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103005048",
+      "level": 3,
+      "name": {
+        "local": "Malambo",
+        "en": "Malambo",
+        "slug": "malambo-zm103005048"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103005",
+        "level": 2,
+        "name": {
+          "local": "Mambwe",
+          "en": "Mambwe",
+          "slug": "mambwe-zm103005"
+        }
+      },
+      {
+        "id": "ZM103005048",
+        "level": 3,
+        "name": {
+          "local": "Malambo",
+          "en": "Malambo",
+          "slug": "malambo-zm103005048"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.354",
+      "lon": "32.413"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103005048012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Msoro",
+      "en": "Msoro",
+      "slug": "msoro"
+    },
+    "code": {
+      "id": "ZM103005048012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103005048",
+      "level": 3,
+      "name": {
+        "local": "Malambo",
+        "en": "Malambo",
+        "slug": "malambo-zm103005048"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103005",
+        "level": 2,
+        "name": {
+          "local": "Mambwe",
+          "en": "Mambwe",
+          "slug": "mambwe-zm103005"
+        }
+      },
+      {
+        "id": "ZM103005048",
+        "level": 3,
+        "name": {
+          "local": "Malambo",
+          "en": "Malambo",
+          "slug": "malambo-zm103005048"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.631",
+      "lon": "31.924"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103005048003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ncheka",
+      "en": "Ncheka",
+      "slug": "ncheka"
+    },
+    "code": {
+      "id": "ZM103005048003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103005048",
+      "level": 3,
+      "name": {
+        "local": "Malambo",
+        "en": "Malambo",
+        "slug": "malambo-zm103005048"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103005",
+        "level": 2,
+        "name": {
+          "local": "Mambwe",
+          "en": "Mambwe",
+          "slug": "mambwe-zm103005"
+        }
+      },
+      {
+        "id": "ZM103005048",
+        "level": 3,
+        "name": {
+          "local": "Malambo",
+          "en": "Malambo",
+          "slug": "malambo-zm103005048"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.297",
+      "lon": "31.879"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103005048001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nsefu",
+      "en": "Nsefu",
+      "slug": "nsefu"
+    },
+    "code": {
+      "id": "ZM103005048001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103005048",
+      "level": 3,
+      "name": {
+        "local": "Malambo",
+        "en": "Malambo",
+        "slug": "malambo-zm103005048"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103005",
+        "level": 2,
+        "name": {
+          "local": "Mambwe",
+          "en": "Mambwe",
+          "slug": "mambwe-zm103005"
+        }
+      },
+      {
+        "id": "ZM103005048",
+        "level": 3,
+        "name": {
+          "local": "Malambo",
+          "en": "Malambo",
+          "slug": "malambo-zm103005048"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.068",
+      "lon": "31.953"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103005048013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyakatokoli",
+      "en": "Nyakatokoli",
+      "slug": "nyakatokoli"
+    },
+    "code": {
+      "id": "ZM103005048013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103005048",
+      "level": 3,
+      "name": {
+        "local": "Malambo",
+        "en": "Malambo",
+        "slug": "malambo-zm103005048"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103005",
+        "level": 2,
+        "name": {
+          "local": "Mambwe",
+          "en": "Mambwe",
+          "slug": "mambwe-zm103005"
+        }
+      },
+      {
+        "id": "ZM103005048",
+        "level": 3,
+        "name": {
+          "local": "Malambo",
+          "en": "Malambo",
+          "slug": "malambo-zm103005048"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.599",
+      "lon": "32.139"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

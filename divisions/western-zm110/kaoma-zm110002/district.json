@@ -1,0 +1,48 @@
+{
+  "id": "ZM110002",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kaoma",
+    "en": "Kaoma",
+    "slug": "kaoma-zm110002"
+  },
+  "code": {
+    "id": "ZM110002",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM110",
+    "level": 1,
+    "name": {
+      "local": "Western",
+      "en": "Western",
+      "slug": "western-zm110"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM110",
+      "level": 1,
+      "name": {
+        "local": "Western",
+        "en": "Western",
+        "slug": "western-zm110"
+      }
+    }
+  ],
+  "children_count": {
+    "constituency": 2,
+    "ward": 18
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-14.518",
+    "lon": "24.621"
+  },
+  "metadata": {},
+  "source": {}
+}

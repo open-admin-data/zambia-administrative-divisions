@@ -1,0 +1,443 @@
+[
+  {
+    "id": "ZM102004022013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bulangililo",
+      "en": "Bulangililo",
+      "slug": "bulangililo"
+    },
+    "code": {
+      "id": "ZM102004022013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102004022",
+      "level": 3,
+      "name": {
+        "local": "Kwacha",
+        "en": "Kwacha",
+        "slug": "kwacha-zm102004022"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102004",
+        "level": 2,
+        "name": {
+          "local": "Kitwe",
+          "en": "Kitwe",
+          "slug": "kitwe-zm102004"
+        }
+      },
+      {
+        "id": "ZM102004022",
+        "level": 3,
+        "name": {
+          "local": "Kwacha",
+          "en": "Kwacha",
+          "slug": "kwacha-zm102004022"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.776",
+      "lon": "28.231"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102004022015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chantete",
+      "en": "Chantete",
+      "slug": "chantete"
+    },
+    "code": {
+      "id": "ZM102004022015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102004022",
+      "level": 3,
+      "name": {
+        "local": "Kwacha",
+        "en": "Kwacha",
+        "slug": "kwacha-zm102004022"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102004",
+        "level": 2,
+        "name": {
+          "local": "Kitwe",
+          "en": "Kitwe",
+          "slug": "kitwe-zm102004"
+        }
+      },
+      {
+        "id": "ZM102004022",
+        "level": 3,
+        "name": {
+          "local": "Kwacha",
+          "en": "Kwacha",
+          "slug": "kwacha-zm102004022"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.758",
+      "lon": "28.34"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102004022014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ipusukilo",
+      "en": "Ipusukilo",
+      "slug": "ipusukilo"
+    },
+    "code": {
+      "id": "ZM102004022014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102004022",
+      "level": 3,
+      "name": {
+        "local": "Kwacha",
+        "en": "Kwacha",
+        "slug": "kwacha-zm102004022"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102004",
+        "level": 2,
+        "name": {
+          "local": "Kitwe",
+          "en": "Kitwe",
+          "slug": "kitwe-zm102004"
+        }
+      },
+      {
+        "id": "ZM102004022",
+        "level": 3,
+        "name": {
+          "local": "Kwacha",
+          "en": "Kwacha",
+          "slug": "kwacha-zm102004022"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.777",
+      "lon": "28.245"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102004022012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kwacha",
+      "en": "Kwacha",
+      "slug": "kwacha"
+    },
+    "code": {
+      "id": "ZM102004022012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102004022",
+      "level": 3,
+      "name": {
+        "local": "Kwacha",
+        "en": "Kwacha",
+        "slug": "kwacha-zm102004022"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102004",
+        "level": 2,
+        "name": {
+          "local": "Kitwe",
+          "en": "Kitwe",
+          "slug": "kitwe-zm102004"
+        }
+      },
+      {
+        "id": "ZM102004022",
+        "level": 3,
+        "name": {
+          "local": "Kwacha",
+          "en": "Kwacha",
+          "slug": "kwacha-zm102004022"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.778",
+      "lon": "28.221"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102004022018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lubwa",
+      "en": "Lubwa",
+      "slug": "lubwa"
+    },
+    "code": {
+      "id": "ZM102004022018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102004022",
+      "level": 3,
+      "name": {
+        "local": "Kwacha",
+        "en": "Kwacha",
+        "slug": "kwacha-zm102004022"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102004",
+        "level": 2,
+        "name": {
+          "local": "Kitwe",
+          "en": "Kitwe",
+          "slug": "kitwe-zm102004"
+        }
+      },
+      {
+        "id": "ZM102004022",
+        "level": 3,
+        "name": {
+          "local": "Kwacha",
+          "en": "Kwacha",
+          "slug": "kwacha-zm102004022"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.826",
+      "lon": "28.236"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102004022016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Musonda",
+      "en": "Musonda",
+      "slug": "musonda"
+    },
+    "code": {
+      "id": "ZM102004022016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102004022",
+      "level": 3,
+      "name": {
+        "local": "Kwacha",
+        "en": "Kwacha",
+        "slug": "kwacha-zm102004022"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102004",
+        "level": 2,
+        "name": {
+          "local": "Kitwe",
+          "en": "Kitwe",
+          "slug": "kitwe-zm102004"
+        }
+      },
+      {
+        "id": "ZM102004022",
+        "level": 3,
+        "name": {
+          "local": "Kwacha",
+          "en": "Kwacha",
+          "slug": "kwacha-zm102004022"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.796",
+      "lon": "28.258"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102004022017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Riverside",
+      "en": "Riverside",
+      "slug": "riverside"
+    },
+    "code": {
+      "id": "ZM102004022017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102004022",
+      "level": 3,
+      "name": {
+        "local": "Kwacha",
+        "en": "Kwacha",
+        "slug": "kwacha-zm102004022"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102004",
+        "level": 2,
+        "name": {
+          "local": "Kitwe",
+          "en": "Kitwe",
+          "slug": "kitwe-zm102004"
+        }
+      },
+      {
+        "id": "ZM102004022",
+        "level": 3,
+        "name": {
+          "local": "Kwacha",
+          "en": "Kwacha",
+          "slug": "kwacha-zm102004022"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.795",
+      "lon": "28.241"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

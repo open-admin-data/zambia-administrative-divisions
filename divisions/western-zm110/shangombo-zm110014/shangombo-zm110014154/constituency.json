@@ -1,0 +1,56 @@
+{
+  "id": "ZM110014154",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Shangombo",
+    "en": "Shangombo",
+    "slug": "shangombo-zm110014154"
+  },
+  "code": {
+    "id": "ZM110014154",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM110014",
+    "level": 2,
+    "name": {
+      "local": "Shangombo",
+      "en": "Shangombo",
+      "slug": "shangombo-zm110014"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM110",
+      "level": 1,
+      "name": {
+        "local": "Western",
+        "en": "Western",
+        "slug": "western-zm110"
+      }
+    },
+    {
+      "id": "ZM110014",
+      "level": 2,
+      "name": {
+        "local": "Shangombo",
+        "en": "Shangombo",
+        "slug": "shangombo-zm110014"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 12
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-16.495",
+    "lon": "22.485"
+  },
+  "metadata": {},
+  "source": {}
+}

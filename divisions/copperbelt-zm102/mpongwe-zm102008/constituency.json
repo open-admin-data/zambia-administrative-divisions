@@ -1,0 +1,58 @@
+[
+  {
+    "id": "ZM102008030",
+    "level": 3,
+    "level_name": {
+      "local": "Constituency",
+      "en": "Constituency"
+    },
+    "name": {
+      "local": "Mpongwe",
+      "en": "Mpongwe",
+      "slug": "mpongwe-zm102008030"
+    },
+    "code": {
+      "id": "ZM102008030",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102008",
+      "level": 2,
+      "name": {
+        "local": "Mpongwe",
+        "en": "Mpongwe",
+        "slug": "mpongwe-zm102008"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102008",
+        "level": 2,
+        "name": {
+          "local": "Mpongwe",
+          "en": "Mpongwe",
+          "slug": "mpongwe-zm102008"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 15
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.574",
+      "lon": "27.635"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

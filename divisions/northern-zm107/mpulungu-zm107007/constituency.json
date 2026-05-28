@@ -1,0 +1,58 @@
+[
+  {
+    "id": "ZM107007105",
+    "level": 3,
+    "level_name": {
+      "local": "Constituency",
+      "en": "Constituency"
+    },
+    "name": {
+      "local": "Mpulungu",
+      "en": "Mpulungu",
+      "slug": "mpulungu-zm107007105"
+    },
+    "code": {
+      "id": "ZM107007105",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107007",
+      "level": 2,
+      "name": {
+        "local": "Mpulungu",
+        "en": "Mpulungu",
+        "slug": "mpulungu-zm107007"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107007",
+        "level": 2,
+        "name": {
+          "local": "Mpulungu",
+          "en": "Mpulungu",
+          "slug": "mpulungu-zm107007"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 17
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.983",
+      "lon": "30.717"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

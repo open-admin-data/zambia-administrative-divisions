@@ -1,0 +1,695 @@
+[
+  {
+    "id": "ZM102007029011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chilulu",
+      "en": "Chilulu",
+      "slug": "chilulu"
+    },
+    "code": {
+      "id": "ZM102007029011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102007029",
+      "level": 3,
+      "name": {
+        "local": "Masaiti",
+        "en": "Masaiti",
+        "slug": "masaiti-zm102007029"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102007",
+        "level": 2,
+        "name": {
+          "local": "Masaiti",
+          "en": "Masaiti",
+          "slug": "masaiti-zm102007"
+        }
+      },
+      {
+        "id": "ZM102007029",
+        "level": 3,
+        "name": {
+          "local": "Masaiti",
+          "en": "Masaiti",
+          "slug": "masaiti-zm102007029"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.266",
+      "lon": "28.387"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102007029017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chinondo",
+      "en": "Chinondo",
+      "slug": "chinondo"
+    },
+    "code": {
+      "id": "ZM102007029017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102007029",
+      "level": 3,
+      "name": {
+        "local": "Masaiti",
+        "en": "Masaiti",
+        "slug": "masaiti-zm102007029"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102007",
+        "level": 2,
+        "name": {
+          "local": "Masaiti",
+          "en": "Masaiti",
+          "slug": "masaiti-zm102007"
+        }
+      },
+      {
+        "id": "ZM102007029",
+        "level": 3,
+        "name": {
+          "local": "Masaiti",
+          "en": "Masaiti",
+          "slug": "masaiti-zm102007029"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.459",
+      "lon": "28.582"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102007029009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kamifungo",
+      "en": "Kamifungo",
+      "slug": "kamifungo"
+    },
+    "code": {
+      "id": "ZM102007029009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102007029",
+      "level": 3,
+      "name": {
+        "local": "Masaiti",
+        "en": "Masaiti",
+        "slug": "masaiti-zm102007029"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102007",
+        "level": 2,
+        "name": {
+          "local": "Masaiti",
+          "en": "Masaiti",
+          "slug": "masaiti-zm102007"
+        }
+      },
+      {
+        "id": "ZM102007029",
+        "level": 3,
+        "name": {
+          "local": "Masaiti",
+          "en": "Masaiti",
+          "slug": "masaiti-zm102007029"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.197",
+      "lon": "28.187"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102007029018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kashitu",
+      "en": "Kashitu",
+      "slug": "kashitu"
+    },
+    "code": {
+      "id": "ZM102007029018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102007029",
+      "level": 3,
+      "name": {
+        "local": "Masaiti",
+        "en": "Masaiti",
+        "slug": "masaiti-zm102007029"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102007",
+        "level": 2,
+        "name": {
+          "local": "Masaiti",
+          "en": "Masaiti",
+          "slug": "masaiti-zm102007"
+        }
+      },
+      {
+        "id": "ZM102007029",
+        "level": 3,
+        "name": {
+          "local": "Masaiti",
+          "en": "Masaiti",
+          "slug": "masaiti-zm102007029"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.682",
+      "lon": "28.654"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102007029013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Katuba",
+      "en": "Katuba",
+      "slug": "katuba"
+    },
+    "code": {
+      "id": "ZM102007029013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102007029",
+      "level": 3,
+      "name": {
+        "local": "Masaiti",
+        "en": "Masaiti",
+        "slug": "masaiti-zm102007029"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102007",
+        "level": 2,
+        "name": {
+          "local": "Masaiti",
+          "en": "Masaiti",
+          "slug": "masaiti-zm102007"
+        }
+      },
+      {
+        "id": "ZM102007029",
+        "level": 3,
+        "name": {
+          "local": "Masaiti",
+          "en": "Masaiti",
+          "slug": "masaiti-zm102007029"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.268",
+      "lon": "28.574"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102007029019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Luansobe",
+      "en": "Luansobe",
+      "slug": "luansobe"
+    },
+    "code": {
+      "id": "ZM102007029019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102007029",
+      "level": 3,
+      "name": {
+        "local": "Masaiti",
+        "en": "Masaiti",
+        "slug": "masaiti-zm102007029"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102007",
+        "level": 2,
+        "name": {
+          "local": "Masaiti",
+          "en": "Masaiti",
+          "slug": "masaiti-zm102007"
+        }
+      },
+      {
+        "id": "ZM102007029",
+        "level": 3,
+        "name": {
+          "local": "Masaiti",
+          "en": "Masaiti",
+          "slug": "masaiti-zm102007029"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.617",
+      "lon": "28.542"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102007029014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lumano",
+      "en": "Lumano",
+      "slug": "lumano"
+    },
+    "code": {
+      "id": "ZM102007029014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102007029",
+      "level": 3,
+      "name": {
+        "local": "Masaiti",
+        "en": "Masaiti",
+        "slug": "masaiti-zm102007029"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102007",
+        "level": 2,
+        "name": {
+          "local": "Masaiti",
+          "en": "Masaiti",
+          "slug": "masaiti-zm102007"
+        }
+      },
+      {
+        "id": "ZM102007029",
+        "level": 3,
+        "name": {
+          "local": "Masaiti",
+          "en": "Masaiti",
+          "slug": "masaiti-zm102007029"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.161",
+      "lon": "28.665"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102007029015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Masangano",
+      "en": "Masangano",
+      "slug": "masangano"
+    },
+    "code": {
+      "id": "ZM102007029015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102007029",
+      "level": 3,
+      "name": {
+        "local": "Masaiti",
+        "en": "Masaiti",
+        "slug": "masaiti-zm102007029"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102007",
+        "level": 2,
+        "name": {
+          "local": "Masaiti",
+          "en": "Masaiti",
+          "slug": "masaiti-zm102007"
+        }
+      },
+      {
+        "id": "ZM102007029",
+        "level": 3,
+        "name": {
+          "local": "Masaiti",
+          "en": "Masaiti",
+          "slug": "masaiti-zm102007029"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.242",
+      "lon": "28.704"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102007029010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Miputu",
+      "en": "Miputu",
+      "slug": "miputu"
+    },
+    "code": {
+      "id": "ZM102007029010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102007029",
+      "level": 3,
+      "name": {
+        "local": "Masaiti",
+        "en": "Masaiti",
+        "slug": "masaiti-zm102007029"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102007",
+        "level": 2,
+        "name": {
+          "local": "Masaiti",
+          "en": "Masaiti",
+          "slug": "masaiti-zm102007"
+        }
+      },
+      {
+        "id": "ZM102007029",
+        "level": 3,
+        "name": {
+          "local": "Masaiti",
+          "en": "Masaiti",
+          "slug": "masaiti-zm102007029"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.225",
+      "lon": "28.316"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102007029016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mishikishi",
+      "en": "Mishikishi",
+      "slug": "mishikishi"
+    },
+    "code": {
+      "id": "ZM102007029016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102007029",
+      "level": 3,
+      "name": {
+        "local": "Masaiti",
+        "en": "Masaiti",
+        "slug": "masaiti-zm102007029"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102007",
+        "level": 2,
+        "name": {
+          "local": "Masaiti",
+          "en": "Masaiti",
+          "slug": "masaiti-zm102007"
+        }
+      },
+      {
+        "id": "ZM102007029",
+        "level": 3,
+        "name": {
+          "local": "Masaiti",
+          "en": "Masaiti",
+          "slug": "masaiti-zm102007029"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.378",
+      "lon": "28.649"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102007029012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Shimibanga",
+      "en": "Shimibanga",
+      "slug": "shimibanga"
+    },
+    "code": {
+      "id": "ZM102007029012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102007029",
+      "level": 3,
+      "name": {
+        "local": "Masaiti",
+        "en": "Masaiti",
+        "slug": "masaiti-zm102007029"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102007",
+        "level": 2,
+        "name": {
+          "local": "Masaiti",
+          "en": "Masaiti",
+          "slug": "masaiti-zm102007"
+        }
+      },
+      {
+        "id": "ZM102007029",
+        "level": 3,
+        "name": {
+          "local": "Masaiti",
+          "en": "Masaiti",
+          "slug": "masaiti-zm102007029"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.319",
+      "lon": "28.454"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

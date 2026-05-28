@@ -1,0 +1,569 @@
+[
+  {
+    "id": "ZM110008148005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kabanga",
+      "en": "Kabanga",
+      "slug": "kabanga"
+    },
+    "code": {
+      "id": "ZM110008148005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110008148",
+      "level": 3,
+      "name": {
+        "local": "Mulobezi",
+        "en": "Mulobezi",
+        "slug": "mulobezi-zm110008148"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110008",
+        "level": 2,
+        "name": {
+          "local": "Mulobezi",
+          "en": "Mulobezi",
+          "slug": "mulobezi-zm110008"
+        }
+      },
+      {
+        "id": "ZM110008148",
+        "level": 3,
+        "name": {
+          "local": "Mulobezi",
+          "en": "Mulobezi",
+          "slug": "mulobezi-zm110008148"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.667",
+      "lon": "24.77"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110008148002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kamanga",
+      "en": "Kamanga",
+      "slug": "kamanga"
+    },
+    "code": {
+      "id": "ZM110008148002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110008148",
+      "level": 3,
+      "name": {
+        "local": "Mulobezi",
+        "en": "Mulobezi",
+        "slug": "mulobezi-zm110008148"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110008",
+        "level": 2,
+        "name": {
+          "local": "Mulobezi",
+          "en": "Mulobezi",
+          "slug": "mulobezi-zm110008"
+        }
+      },
+      {
+        "id": "ZM110008148",
+        "level": 3,
+        "name": {
+          "local": "Mulobezi",
+          "en": "Mulobezi",
+          "slug": "mulobezi-zm110008148"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.092",
+      "lon": "24.907"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110008148001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kasompa",
+      "en": "Kasompa",
+      "slug": "kasompa"
+    },
+    "code": {
+      "id": "ZM110008148001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110008148",
+      "level": 3,
+      "name": {
+        "local": "Mulobezi",
+        "en": "Mulobezi",
+        "slug": "mulobezi-zm110008148"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110008",
+        "level": 2,
+        "name": {
+          "local": "Mulobezi",
+          "en": "Mulobezi",
+          "slug": "mulobezi-zm110008"
+        }
+      },
+      {
+        "id": "ZM110008148",
+        "level": 3,
+        "name": {
+          "local": "Mulobezi",
+          "en": "Mulobezi",
+          "slug": "mulobezi-zm110008148"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.944",
+      "lon": "24.396"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110008148003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Luamuloba",
+      "en": "Luamuloba",
+      "slug": "luamuloba"
+    },
+    "code": {
+      "id": "ZM110008148003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110008148",
+      "level": 3,
+      "name": {
+        "local": "Mulobezi",
+        "en": "Mulobezi",
+        "slug": "mulobezi-zm110008148"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110008",
+        "level": 2,
+        "name": {
+          "local": "Mulobezi",
+          "en": "Mulobezi",
+          "slug": "mulobezi-zm110008"
+        }
+      },
+      {
+        "id": "ZM110008148",
+        "level": 3,
+        "name": {
+          "local": "Mulobezi",
+          "en": "Mulobezi",
+          "slug": "mulobezi-zm110008148"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.331",
+      "lon": "25.076"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110008148008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Machile",
+      "en": "Machile",
+      "slug": "machile"
+    },
+    "code": {
+      "id": "ZM110008148008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110008148",
+      "level": 3,
+      "name": {
+        "local": "Mulobezi",
+        "en": "Mulobezi",
+        "slug": "mulobezi-zm110008148"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110008",
+        "level": 2,
+        "name": {
+          "local": "Mulobezi",
+          "en": "Mulobezi",
+          "slug": "mulobezi-zm110008"
+        }
+      },
+      {
+        "id": "ZM110008148",
+        "level": 3,
+        "name": {
+          "local": "Mulobezi",
+          "en": "Mulobezi",
+          "slug": "mulobezi-zm110008148"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.927",
+      "lon": "25.09"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110008148007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mulobezi",
+      "en": "Mulobezi",
+      "slug": "mulobezi"
+    },
+    "code": {
+      "id": "ZM110008148007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110008148",
+      "level": 3,
+      "name": {
+        "local": "Mulobezi",
+        "en": "Mulobezi",
+        "slug": "mulobezi-zm110008148"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110008",
+        "level": 2,
+        "name": {
+          "local": "Mulobezi",
+          "en": "Mulobezi",
+          "slug": "mulobezi-zm110008"
+        }
+      },
+      {
+        "id": "ZM110008148",
+        "level": 3,
+        "name": {
+          "local": "Mulobezi",
+          "en": "Mulobezi",
+          "slug": "mulobezi-zm110008148"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.83",
+      "lon": "25.182"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110008148004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nawinda",
+      "en": "Nawinda",
+      "slug": "nawinda"
+    },
+    "code": {
+      "id": "ZM110008148004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110008148",
+      "level": 3,
+      "name": {
+        "local": "Mulobezi",
+        "en": "Mulobezi",
+        "slug": "mulobezi-zm110008148"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110008",
+        "level": 2,
+        "name": {
+          "local": "Mulobezi",
+          "en": "Mulobezi",
+          "slug": "mulobezi-zm110008"
+        }
+      },
+      {
+        "id": "ZM110008148",
+        "level": 3,
+        "name": {
+          "local": "Mulobezi",
+          "en": "Mulobezi",
+          "slug": "mulobezi-zm110008148"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.477",
+      "lon": "24.59"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110008148009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Salumbwe",
+      "en": "Salumbwe",
+      "slug": "salumbwe"
+    },
+    "code": {
+      "id": "ZM110008148009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110008148",
+      "level": 3,
+      "name": {
+        "local": "Mulobezi",
+        "en": "Mulobezi",
+        "slug": "mulobezi-zm110008148"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110008",
+        "level": 2,
+        "name": {
+          "local": "Mulobezi",
+          "en": "Mulobezi",
+          "slug": "mulobezi-zm110008"
+        }
+      },
+      {
+        "id": "ZM110008148",
+        "level": 3,
+        "name": {
+          "local": "Mulobezi",
+          "en": "Mulobezi",
+          "slug": "mulobezi-zm110008148"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.933",
+      "lon": "24.921"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110008148006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sichili",
+      "en": "Sichili",
+      "slug": "sichili"
+    },
+    "code": {
+      "id": "ZM110008148006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110008148",
+      "level": 3,
+      "name": {
+        "local": "Mulobezi",
+        "en": "Mulobezi",
+        "slug": "mulobezi-zm110008148"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110008",
+        "level": 2,
+        "name": {
+          "local": "Mulobezi",
+          "en": "Mulobezi",
+          "slug": "mulobezi-zm110008"
+        }
+      },
+      {
+        "id": "ZM110008148",
+        "level": 3,
+        "name": {
+          "local": "Mulobezi",
+          "en": "Mulobezi",
+          "slug": "mulobezi-zm110008148"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.68",
+      "lon": "24.997"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

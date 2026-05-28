@@ -1,0 +1,48 @@
+{
+  "id": "ZM105005",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Luangwa",
+    "en": "Luangwa",
+    "slug": "luangwa-zm105005"
+  },
+  "code": {
+    "id": "ZM105005",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM105",
+    "level": 1,
+    "name": {
+      "local": "Lusaka",
+      "en": "Lusaka",
+      "slug": "lusaka-zm105"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM105",
+      "level": 1,
+      "name": {
+        "local": "Lusaka",
+        "en": "Lusaka",
+        "slug": "lusaka-zm105"
+      }
+    }
+  ],
+  "children_count": {
+    "constituency": 1,
+    "ward": 17
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-15.353",
+    "lon": "30.068"
+  },
+  "metadata": {},
+  "source": {}
+}

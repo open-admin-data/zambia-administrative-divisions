@@ -1,0 +1,58 @@
+[
+  {
+    "id": "ZM109011135",
+    "level": 3,
+    "level_name": {
+      "local": "Constituency",
+      "en": "Constituency"
+    },
+    "name": {
+      "local": "Siavonga",
+      "en": "Siavonga",
+      "slug": "siavonga-zm109011135"
+    },
+    "code": {
+      "id": "ZM109011135",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109011",
+      "level": 2,
+      "name": {
+        "local": "Siavonga",
+        "en": "Siavonga",
+        "slug": "siavonga-zm109011"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109011",
+        "level": 2,
+        "name": {
+          "local": "Siavonga",
+          "en": "Siavonga",
+          "slug": "siavonga-zm109011"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.408",
+      "lon": "28.478"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

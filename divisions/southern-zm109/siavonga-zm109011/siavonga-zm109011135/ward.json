@@ -1,0 +1,758 @@
+[
+  {
+    "id": "ZM109011135009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kariba",
+      "en": "Kariba",
+      "slug": "kariba"
+    },
+    "code": {
+      "id": "ZM109011135009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109011135",
+      "level": 3,
+      "name": {
+        "local": "Siavonga",
+        "en": "Siavonga",
+        "slug": "siavonga-zm109011135"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109011",
+        "level": 2,
+        "name": {
+          "local": "Siavonga",
+          "en": "Siavonga",
+          "slug": "siavonga-zm109011"
+        }
+      },
+      {
+        "id": "ZM109011135",
+        "level": 3,
+        "name": {
+          "local": "Siavonga",
+          "en": "Siavonga",
+          "slug": "siavonga-zm109011135"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.478",
+      "lon": "28.778"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109011135003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lusangazi",
+      "en": "Lusangazi",
+      "slug": "lusangazi"
+    },
+    "code": {
+      "id": "ZM109011135003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109011135",
+      "level": 3,
+      "name": {
+        "local": "Siavonga",
+        "en": "Siavonga",
+        "slug": "siavonga-zm109011135"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109011",
+        "level": 2,
+        "name": {
+          "local": "Siavonga",
+          "en": "Siavonga",
+          "slug": "siavonga-zm109011"
+        }
+      },
+      {
+        "id": "ZM109011135",
+        "level": 3,
+        "name": {
+          "local": "Siavonga",
+          "en": "Siavonga",
+          "slug": "siavonga-zm109011135"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.37",
+      "lon": "28.216"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109011135001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Manchamvwa Inland",
+      "en": "Manchamvwa Inland",
+      "slug": "manchamvwa-inland"
+    },
+    "code": {
+      "id": "ZM109011135001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109011135",
+      "level": 3,
+      "name": {
+        "local": "Siavonga",
+        "en": "Siavonga",
+        "slug": "siavonga-zm109011135"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109011",
+        "level": 2,
+        "name": {
+          "local": "Siavonga",
+          "en": "Siavonga",
+          "slug": "siavonga-zm109011"
+        }
+      },
+      {
+        "id": "ZM109011135",
+        "level": 3,
+        "name": {
+          "local": "Siavonga",
+          "en": "Siavonga",
+          "slug": "siavonga-zm109011135"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.422",
+      "lon": "28.44"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109011135012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Manchamvwa Lake Shore",
+      "en": "Manchamvwa Lake Shore",
+      "slug": "manchamvwa-lake-shore"
+    },
+    "code": {
+      "id": "ZM109011135012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109011135",
+      "level": 3,
+      "name": {
+        "local": "Siavonga",
+        "en": "Siavonga",
+        "slug": "siavonga-zm109011135"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109011",
+        "level": 2,
+        "name": {
+          "local": "Siavonga",
+          "en": "Siavonga",
+          "slug": "siavonga-zm109011"
+        }
+      },
+      {
+        "id": "ZM109011135",
+        "level": 3,
+        "name": {
+          "local": "Siavonga",
+          "en": "Siavonga",
+          "slug": "siavonga-zm109011135"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.52",
+      "lon": "28.347"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109011135004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mulimya",
+      "en": "Mulimya",
+      "slug": "mulimya"
+    },
+    "code": {
+      "id": "ZM109011135004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109011135",
+      "level": 3,
+      "name": {
+        "local": "Siavonga",
+        "en": "Siavonga",
+        "slug": "siavonga-zm109011135"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109011",
+        "level": 2,
+        "name": {
+          "local": "Siavonga",
+          "en": "Siavonga",
+          "slug": "siavonga-zm109011"
+        }
+      },
+      {
+        "id": "ZM109011135",
+        "level": 3,
+        "name": {
+          "local": "Siavonga",
+          "en": "Siavonga",
+          "slug": "siavonga-zm109011135"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.302",
+      "lon": "28.415"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109011135011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Munyama",
+      "en": "Munyama",
+      "slug": "munyama"
+    },
+    "code": {
+      "id": "ZM109011135011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109011135",
+      "level": 3,
+      "name": {
+        "local": "Siavonga",
+        "en": "Siavonga",
+        "slug": "siavonga-zm109011135"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109011",
+        "level": 2,
+        "name": {
+          "local": "Siavonga",
+          "en": "Siavonga",
+          "slug": "siavonga-zm109011"
+        }
+      },
+      {
+        "id": "ZM109011135",
+        "level": 3,
+        "name": {
+          "local": "Siavonga",
+          "en": "Siavonga",
+          "slug": "siavonga-zm109011135"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.55",
+      "lon": "28.447"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109011135005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mutuba",
+      "en": "Mutuba",
+      "slug": "mutuba"
+    },
+    "code": {
+      "id": "ZM109011135005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109011135",
+      "level": 3,
+      "name": {
+        "local": "Siavonga",
+        "en": "Siavonga",
+        "slug": "siavonga-zm109011135"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109011",
+        "level": 2,
+        "name": {
+          "local": "Siavonga",
+          "en": "Siavonga",
+          "slug": "siavonga-zm109011"
+        }
+      },
+      {
+        "id": "ZM109011135",
+        "level": 3,
+        "name": {
+          "local": "Siavonga",
+          "en": "Siavonga",
+          "slug": "siavonga-zm109011135"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.281",
+      "lon": "28.525"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109011135006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nabuteezi",
+      "en": "Nabuteezi",
+      "slug": "nabuteezi"
+    },
+    "code": {
+      "id": "ZM109011135006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109011135",
+      "level": 3,
+      "name": {
+        "local": "Siavonga",
+        "en": "Siavonga",
+        "slug": "siavonga-zm109011135"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109011",
+        "level": 2,
+        "name": {
+          "local": "Siavonga",
+          "en": "Siavonga",
+          "slug": "siavonga-zm109011"
+        }
+      },
+      {
+        "id": "ZM109011135",
+        "level": 3,
+        "name": {
+          "local": "Siavonga",
+          "en": "Siavonga",
+          "slug": "siavonga-zm109011135"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.445",
+      "lon": "28.529"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109011135010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Namuzunga",
+      "en": "Namuzunga",
+      "slug": "namuzunga"
+    },
+    "code": {
+      "id": "ZM109011135010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109011135",
+      "level": 3,
+      "name": {
+        "local": "Siavonga",
+        "en": "Siavonga",
+        "slug": "siavonga-zm109011135"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109011",
+        "level": 2,
+        "name": {
+          "local": "Siavonga",
+          "en": "Siavonga",
+          "slug": "siavonga-zm109011"
+        }
+      },
+      {
+        "id": "ZM109011135",
+        "level": 3,
+        "name": {
+          "local": "Siavonga",
+          "en": "Siavonga",
+          "slug": "siavonga-zm109011135"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.515",
+      "lon": "28.612"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109011135007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nanyanga",
+      "en": "Nanyanga",
+      "slug": "nanyanga"
+    },
+    "code": {
+      "id": "ZM109011135007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109011135",
+      "level": 3,
+      "name": {
+        "local": "Siavonga",
+        "en": "Siavonga",
+        "slug": "siavonga-zm109011135"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109011",
+        "level": 2,
+        "name": {
+          "local": "Siavonga",
+          "en": "Siavonga",
+          "slug": "siavonga-zm109011"
+        }
+      },
+      {
+        "id": "ZM109011135",
+        "level": 3,
+        "name": {
+          "local": "Siavonga",
+          "en": "Siavonga",
+          "slug": "siavonga-zm109011135"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.345",
+      "lon": "28.782"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109011135008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Simamba",
+      "en": "Simamba",
+      "slug": "simamba"
+    },
+    "code": {
+      "id": "ZM109011135008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109011135",
+      "level": 3,
+      "name": {
+        "local": "Siavonga",
+        "en": "Siavonga",
+        "slug": "siavonga-zm109011135"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109011",
+        "level": 2,
+        "name": {
+          "local": "Siavonga",
+          "en": "Siavonga",
+          "slug": "siavonga-zm109011"
+        }
+      },
+      {
+        "id": "ZM109011135",
+        "level": 3,
+        "name": {
+          "local": "Siavonga",
+          "en": "Siavonga",
+          "slug": "siavonga-zm109011135"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.402",
+      "lon": "28.656"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109011135002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sinadambwe",
+      "en": "Sinadambwe",
+      "slug": "sinadambwe"
+    },
+    "code": {
+      "id": "ZM109011135002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109011135",
+      "level": 3,
+      "name": {
+        "local": "Siavonga",
+        "en": "Siavonga",
+        "slug": "siavonga-zm109011135"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109011",
+        "level": 2,
+        "name": {
+          "local": "Siavonga",
+          "en": "Siavonga",
+          "slug": "siavonga-zm109011"
+        }
+      },
+      {
+        "id": "ZM109011135",
+        "level": 3,
+        "name": {
+          "local": "Siavonga",
+          "en": "Siavonga",
+          "slug": "siavonga-zm109011135"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.428",
+      "lon": "28.299"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

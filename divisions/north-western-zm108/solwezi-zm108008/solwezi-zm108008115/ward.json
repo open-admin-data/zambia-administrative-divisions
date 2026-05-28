@@ -1,0 +1,443 @@
+[
+  {
+    "id": "ZM108008115002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kamalamba",
+      "en": "Kamalamba",
+      "slug": "kamalamba"
+    },
+    "code": {
+      "id": "ZM108008115002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108008115",
+      "level": 3,
+      "name": {
+        "local": "Solwezi",
+        "en": "Solwezi",
+        "slug": "solwezi-zm108008115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108008",
+        "level": 2,
+        "name": {
+          "local": "Solwezi",
+          "en": "Solwezi",
+          "slug": "solwezi-zm108008"
+        }
+      },
+      {
+        "id": "ZM108008115",
+        "level": 3,
+        "name": {
+          "local": "Solwezi",
+          "en": "Solwezi",
+          "slug": "solwezi-zm108008115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.058",
+      "lon": "26.372"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108008115003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kapijimpanga",
+      "en": "Kapijimpanga",
+      "slug": "kapijimpanga"
+    },
+    "code": {
+      "id": "ZM108008115003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108008115",
+      "level": 3,
+      "name": {
+        "local": "Solwezi",
+        "en": "Solwezi",
+        "slug": "solwezi-zm108008115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108008",
+        "level": 2,
+        "name": {
+          "local": "Solwezi",
+          "en": "Solwezi",
+          "slug": "solwezi-zm108008"
+        }
+      },
+      {
+        "id": "ZM108008115",
+        "level": 3,
+        "name": {
+          "local": "Solwezi",
+          "en": "Solwezi",
+          "slug": "solwezi-zm108008115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.308",
+      "lon": "26.552"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108008115001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kimasala",
+      "en": "Kimasala",
+      "slug": "kimasala"
+    },
+    "code": {
+      "id": "ZM108008115001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108008115",
+      "level": 3,
+      "name": {
+        "local": "Solwezi",
+        "en": "Solwezi",
+        "slug": "solwezi-zm108008115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108008",
+        "level": 2,
+        "name": {
+          "local": "Solwezi",
+          "en": "Solwezi",
+          "slug": "solwezi-zm108008"
+        }
+      },
+      {
+        "id": "ZM108008115",
+        "level": 3,
+        "name": {
+          "local": "Solwezi",
+          "en": "Solwezi",
+          "slug": "solwezi-zm108008115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.112",
+      "lon": "26.335"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108008115005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kyalalankuba",
+      "en": "Kyalalankuba",
+      "slug": "kyalalankuba"
+    },
+    "code": {
+      "id": "ZM108008115005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108008115",
+      "level": 3,
+      "name": {
+        "local": "Solwezi",
+        "en": "Solwezi",
+        "slug": "solwezi-zm108008115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108008",
+        "level": 2,
+        "name": {
+          "local": "Solwezi",
+          "en": "Solwezi",
+          "slug": "solwezi-zm108008"
+        }
+      },
+      {
+        "id": "ZM108008115",
+        "level": 3,
+        "name": {
+          "local": "Solwezi",
+          "en": "Solwezi",
+          "slug": "solwezi-zm108008115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.229",
+      "lon": "26.366"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108008115006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Rodwell Mwepu",
+      "en": "Rodwell Mwepu",
+      "slug": "rodwell-mwepu"
+    },
+    "code": {
+      "id": "ZM108008115006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108008115",
+      "level": 3,
+      "name": {
+        "local": "Solwezi",
+        "en": "Solwezi",
+        "slug": "solwezi-zm108008115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108008",
+        "level": 2,
+        "name": {
+          "local": "Solwezi",
+          "en": "Solwezi",
+          "slug": "solwezi-zm108008"
+        }
+      },
+      {
+        "id": "ZM108008115",
+        "level": 3,
+        "name": {
+          "local": "Solwezi",
+          "en": "Solwezi",
+          "slug": "solwezi-zm108008115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.182",
+      "lon": "26.379"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108008115004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sandang'ombe",
+      "en": "Sandang'ombe",
+      "slug": "sandangombe"
+    },
+    "code": {
+      "id": "ZM108008115004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108008115",
+      "level": 3,
+      "name": {
+        "local": "Solwezi",
+        "en": "Solwezi",
+        "slug": "solwezi-zm108008115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108008",
+        "level": 2,
+        "name": {
+          "local": "Solwezi",
+          "en": "Solwezi",
+          "slug": "solwezi-zm108008"
+        }
+      },
+      {
+        "id": "ZM108008115",
+        "level": 3,
+        "name": {
+          "local": "Solwezi",
+          "en": "Solwezi",
+          "slug": "solwezi-zm108008115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.395",
+      "lon": "26.353"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108008115007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Tumvwang'anai",
+      "en": "Tumvwang'anai",
+      "slug": "tumvwanganai"
+    },
+    "code": {
+      "id": "ZM108008115007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108008115",
+      "level": 3,
+      "name": {
+        "local": "Solwezi",
+        "en": "Solwezi",
+        "slug": "solwezi-zm108008115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108008",
+        "level": 2,
+        "name": {
+          "local": "Solwezi",
+          "en": "Solwezi",
+          "slug": "solwezi-zm108008"
+        }
+      },
+      {
+        "id": "ZM108008115",
+        "level": 3,
+        "name": {
+          "local": "Solwezi",
+          "en": "Solwezi",
+          "slug": "solwezi-zm108008115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.189",
+      "lon": "26.395"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,48 @@
+{
+  "id": "ZM110009",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Mwandi",
+    "en": "Mwandi",
+    "slug": "mwandi-zm110009"
+  },
+  "code": {
+    "id": "ZM110009",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM110",
+    "level": 1,
+    "name": {
+      "local": "Western",
+      "en": "Western",
+      "slug": "western-zm110"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM110",
+      "level": 1,
+      "name": {
+        "local": "Western",
+        "en": "Western",
+        "slug": "western-zm110"
+      }
+    }
+  ],
+  "children_count": {
+    "constituency": 1,
+    "ward": 12
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-17.112",
+    "lon": "24.684"
+  },
+  "metadata": {},
+  "source": {}
+}

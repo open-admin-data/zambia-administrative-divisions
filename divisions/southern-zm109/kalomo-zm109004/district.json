@@ -1,0 +1,48 @@
+{
+  "id": "ZM109004",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kalomo",
+    "en": "Kalomo",
+    "slug": "kalomo-zm109004"
+  },
+  "code": {
+    "id": "ZM109004",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM109",
+    "level": 1,
+    "name": {
+      "local": "Southern",
+      "en": "Southern",
+      "slug": "southern-zm109"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM109",
+      "level": 1,
+      "name": {
+        "local": "Southern",
+        "en": "Southern",
+        "slug": "southern-zm109"
+      }
+    }
+  ],
+  "children_count": {
+    "constituency": 2,
+    "ward": 20
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-16.843",
+    "lon": "26.431"
+  },
+  "metadata": {},
+  "source": {}
+}

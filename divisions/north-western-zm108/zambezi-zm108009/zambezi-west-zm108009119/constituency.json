@@ -1,0 +1,56 @@
+{
+  "id": "ZM108009119",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Zambezi West",
+    "en": "Zambezi West",
+    "slug": "zambezi-west-zm108009119"
+  },
+  "code": {
+    "id": "ZM108009119",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM108009",
+    "level": 2,
+    "name": {
+      "local": "Zambezi",
+      "en": "Zambezi",
+      "slug": "zambezi-zm108009"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM108",
+      "level": 1,
+      "name": {
+        "local": "North-Western",
+        "en": "North-Western",
+        "slug": "north-western-zm108"
+      }
+    },
+    {
+      "id": "ZM108009",
+      "level": 2,
+      "name": {
+        "local": "Zambezi",
+        "en": "Zambezi",
+        "slug": "zambezi-zm108009"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 6
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-13.665",
+    "lon": "22.568"
+  },
+  "metadata": {},
+  "source": {}
+}

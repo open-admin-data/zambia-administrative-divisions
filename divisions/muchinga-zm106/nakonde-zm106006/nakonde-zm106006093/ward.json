@@ -1,0 +1,947 @@
+[
+  {
+    "id": "ZM106006093014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chiwanza",
+      "en": "Chiwanza",
+      "slug": "chiwanza"
+    },
+    "code": {
+      "id": "ZM106006093014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106006093",
+      "level": 3,
+      "name": {
+        "local": "Nakonde",
+        "en": "Nakonde",
+        "slug": "nakonde-zm106006093"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106006",
+        "level": 2,
+        "name": {
+          "local": "Nakonde",
+          "en": "Nakonde",
+          "slug": "nakonde-zm106006"
+        }
+      },
+      {
+        "id": "ZM106006093",
+        "level": 3,
+        "name": {
+          "local": "Nakonde",
+          "en": "Nakonde",
+          "slug": "nakonde-zm106006093"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.667",
+      "lon": "32.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106006093007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ikumbi",
+      "en": "Ikumbi",
+      "slug": "ikumbi"
+    },
+    "code": {
+      "id": "ZM106006093007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106006093",
+      "level": 3,
+      "name": {
+        "local": "Nakonde",
+        "en": "Nakonde",
+        "slug": "nakonde-zm106006093"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106006",
+        "level": 2,
+        "name": {
+          "local": "Nakonde",
+          "en": "Nakonde",
+          "slug": "nakonde-zm106006"
+        }
+      },
+      {
+        "id": "ZM106006093",
+        "level": 3,
+        "name": {
+          "local": "Nakonde",
+          "en": "Nakonde",
+          "slug": "nakonde-zm106006093"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.302",
+      "lon": "32.738"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106006093015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ilonda",
+      "en": "Ilonda",
+      "slug": "ilonda"
+    },
+    "code": {
+      "id": "ZM106006093015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106006093",
+      "level": 3,
+      "name": {
+        "local": "Nakonde",
+        "en": "Nakonde",
+        "slug": "nakonde-zm106006093"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106006",
+        "level": 2,
+        "name": {
+          "local": "Nakonde",
+          "en": "Nakonde",
+          "slug": "nakonde-zm106006"
+        }
+      },
+      {
+        "id": "ZM106006093",
+        "level": 3,
+        "name": {
+          "local": "Nakonde",
+          "en": "Nakonde",
+          "slug": "nakonde-zm106006093"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.546",
+      "lon": "32.663"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106006093009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Isunda",
+      "en": "Isunda",
+      "slug": "isunda"
+    },
+    "code": {
+      "id": "ZM106006093009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106006093",
+      "level": 3,
+      "name": {
+        "local": "Nakonde",
+        "en": "Nakonde",
+        "slug": "nakonde-zm106006093"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106006",
+        "level": 2,
+        "name": {
+          "local": "Nakonde",
+          "en": "Nakonde",
+          "slug": "nakonde-zm106006"
+        }
+      },
+      {
+        "id": "ZM106006093",
+        "level": 3,
+        "name": {
+          "local": "Nakonde",
+          "en": "Nakonde",
+          "slug": "nakonde-zm106006093"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.465",
+      "lon": "32.751"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106006093003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Luchinde",
+      "en": "Luchinde",
+      "slug": "luchinde"
+    },
+    "code": {
+      "id": "ZM106006093003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106006093",
+      "level": 3,
+      "name": {
+        "local": "Nakonde",
+        "en": "Nakonde",
+        "slug": "nakonde-zm106006093"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106006",
+        "level": 2,
+        "name": {
+          "local": "Nakonde",
+          "en": "Nakonde",
+          "slug": "nakonde-zm106006"
+        }
+      },
+      {
+        "id": "ZM106006093",
+        "level": 3,
+        "name": {
+          "local": "Nakonde",
+          "en": "Nakonde",
+          "slug": "nakonde-zm106006093"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.271",
+      "lon": "32.394"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106006093012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mpande",
+      "en": "Mpande",
+      "slug": "mpande"
+    },
+    "code": {
+      "id": "ZM106006093012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106006093",
+      "level": 3,
+      "name": {
+        "local": "Nakonde",
+        "en": "Nakonde",
+        "slug": "nakonde-zm106006093"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106006",
+        "level": 2,
+        "name": {
+          "local": "Nakonde",
+          "en": "Nakonde",
+          "slug": "nakonde-zm106006"
+        }
+      },
+      {
+        "id": "ZM106006093",
+        "level": 3,
+        "name": {
+          "local": "Nakonde",
+          "en": "Nakonde",
+          "slug": "nakonde-zm106006093"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.597",
+      "lon": "32.888"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106006093013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mukulika",
+      "en": "Mukulika",
+      "slug": "mukulika"
+    },
+    "code": {
+      "id": "ZM106006093013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106006093",
+      "level": 3,
+      "name": {
+        "local": "Nakonde",
+        "en": "Nakonde",
+        "slug": "nakonde-zm106006093"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106006",
+        "level": 2,
+        "name": {
+          "local": "Nakonde",
+          "en": "Nakonde",
+          "slug": "nakonde-zm106006"
+        }
+      },
+      {
+        "id": "ZM106006093",
+        "level": 3,
+        "name": {
+          "local": "Nakonde",
+          "en": "Nakonde",
+          "slug": "nakonde-zm106006093"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.748",
+      "lon": "32.971"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106006093002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mulalo",
+      "en": "Mulalo",
+      "slug": "mulalo"
+    },
+    "code": {
+      "id": "ZM106006093002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106006093",
+      "level": 3,
+      "name": {
+        "local": "Nakonde",
+        "en": "Nakonde",
+        "slug": "nakonde-zm106006093"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106006",
+        "level": 2,
+        "name": {
+          "local": "Nakonde",
+          "en": "Nakonde",
+          "slug": "nakonde-zm106006"
+        }
+      },
+      {
+        "id": "ZM106006093",
+        "level": 3,
+        "name": {
+          "local": "Nakonde",
+          "en": "Nakonde",
+          "slug": "nakonde-zm106006093"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.194",
+      "lon": "32.245"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106006093011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Musele",
+      "en": "Musele",
+      "slug": "musele"
+    },
+    "code": {
+      "id": "ZM106006093011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106006093",
+      "level": 3,
+      "name": {
+        "local": "Nakonde",
+        "en": "Nakonde",
+        "slug": "nakonde-zm106006093"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106006",
+        "level": 2,
+        "name": {
+          "local": "Nakonde",
+          "en": "Nakonde",
+          "slug": "nakonde-zm106006"
+        }
+      },
+      {
+        "id": "ZM106006093",
+        "level": 3,
+        "name": {
+          "local": "Nakonde",
+          "en": "Nakonde",
+          "slug": "nakonde-zm106006093"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.466",
+      "lon": "32.881"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106006093006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Musyani",
+      "en": "Musyani",
+      "slug": "musyani"
+    },
+    "code": {
+      "id": "ZM106006093006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106006093",
+      "level": 3,
+      "name": {
+        "local": "Nakonde",
+        "en": "Nakonde",
+        "slug": "nakonde-zm106006093"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106006",
+        "level": 2,
+        "name": {
+          "local": "Nakonde",
+          "en": "Nakonde",
+          "slug": "nakonde-zm106006"
+        }
+      },
+      {
+        "id": "ZM106006093",
+        "level": 3,
+        "name": {
+          "local": "Nakonde",
+          "en": "Nakonde",
+          "slug": "nakonde-zm106006093"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.326",
+      "lon": "32.671"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106006093001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwanga",
+      "en": "Mwanga",
+      "slug": "mwanga"
+    },
+    "code": {
+      "id": "ZM106006093001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106006093",
+      "level": 3,
+      "name": {
+        "local": "Nakonde",
+        "en": "Nakonde",
+        "slug": "nakonde-zm106006093"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106006",
+        "level": 2,
+        "name": {
+          "local": "Nakonde",
+          "en": "Nakonde",
+          "slug": "nakonde-zm106006"
+        }
+      },
+      {
+        "id": "ZM106006093",
+        "level": 3,
+        "name": {
+          "local": "Nakonde",
+          "en": "Nakonde",
+          "slug": "nakonde-zm106006093"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.473",
+      "lon": "32.321"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106006093008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nakonde",
+      "en": "Nakonde",
+      "slug": "nakonde"
+    },
+    "code": {
+      "id": "ZM106006093008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106006093",
+      "level": 3,
+      "name": {
+        "local": "Nakonde",
+        "en": "Nakonde",
+        "slug": "nakonde-zm106006093"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106006",
+        "level": 2,
+        "name": {
+          "local": "Nakonde",
+          "en": "Nakonde",
+          "slug": "nakonde-zm106006"
+        }
+      },
+      {
+        "id": "ZM106006093",
+        "level": 3,
+        "name": {
+          "local": "Nakonde",
+          "en": "Nakonde",
+          "slug": "nakonde-zm106006093"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.349",
+      "lon": "32.741"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106006093004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ng'umba",
+      "en": "Ng'umba",
+      "slug": "ngumba"
+    },
+    "code": {
+      "id": "ZM106006093004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106006093",
+      "level": 3,
+      "name": {
+        "local": "Nakonde",
+        "en": "Nakonde",
+        "slug": "nakonde-zm106006093"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106006",
+        "level": 2,
+        "name": {
+          "local": "Nakonde",
+          "en": "Nakonde",
+          "slug": "nakonde-zm106006"
+        }
+      },
+      {
+        "id": "ZM106006093",
+        "level": 3,
+        "name": {
+          "local": "Nakonde",
+          "en": "Nakonde",
+          "slug": "nakonde-zm106006093"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.266",
+      "lon": "32.502"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106006093010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Old Fife",
+      "en": "Old Fife",
+      "slug": "old-fife"
+    },
+    "code": {
+      "id": "ZM106006093010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106006093",
+      "level": 3,
+      "name": {
+        "local": "Nakonde",
+        "en": "Nakonde",
+        "slug": "nakonde-zm106006093"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106006",
+        "level": 2,
+        "name": {
+          "local": "Nakonde",
+          "en": "Nakonde",
+          "slug": "nakonde-zm106006"
+        }
+      },
+      {
+        "id": "ZM106006093",
+        "level": 3,
+        "name": {
+          "local": "Nakonde",
+          "en": "Nakonde",
+          "slug": "nakonde-zm106006093"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.377",
+      "lon": "32.813"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106006093005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Popomozi",
+      "en": "Popomozi",
+      "slug": "popomozi"
+    },
+    "code": {
+      "id": "ZM106006093005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106006093",
+      "level": 3,
+      "name": {
+        "local": "Nakonde",
+        "en": "Nakonde",
+        "slug": "nakonde-zm106006093"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106006",
+        "level": 2,
+        "name": {
+          "local": "Nakonde",
+          "en": "Nakonde",
+          "slug": "nakonde-zm106006"
+        }
+      },
+      {
+        "id": "ZM106006093",
+        "level": 3,
+        "name": {
+          "local": "Nakonde",
+          "en": "Nakonde",
+          "slug": "nakonde-zm106006093"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.422",
+      "lon": "32.514"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

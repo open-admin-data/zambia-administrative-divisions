@@ -1,0 +1,58 @@
+[
+  {
+    "id": "ZM103014051",
+    "level": 3,
+    "level_name": {
+      "local": "Constituency",
+      "en": "Constituency"
+    },
+    "name": {
+      "local": "Msanzala",
+      "en": "Msanzala",
+      "slug": "msanzala-zm103014051"
+    },
+    "code": {
+      "id": "ZM103014051",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103014",
+      "level": 2,
+      "name": {
+        "local": "Lusangazi",
+        "en": "Lusangazi",
+        "slug": "lusangazi-zm103014"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103014",
+        "level": 2,
+        "name": {
+          "local": "Lusangazi",
+          "en": "Lusangazi",
+          "slug": "lusangazi-zm103014"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.775",
+      "lon": "31.409"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

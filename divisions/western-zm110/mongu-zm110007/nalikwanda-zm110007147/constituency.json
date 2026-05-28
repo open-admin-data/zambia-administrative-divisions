@@ -1,0 +1,56 @@
+{
+  "id": "ZM110007147",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Nalikwanda",
+    "en": "Nalikwanda",
+    "slug": "nalikwanda-zm110007147"
+  },
+  "code": {
+    "id": "ZM110007147",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM110007",
+    "level": 2,
+    "name": {
+      "local": "Mongu",
+      "en": "Mongu",
+      "slug": "mongu-zm110007"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM110",
+      "level": 1,
+      "name": {
+        "local": "Western",
+        "en": "Western",
+        "slug": "western-zm110"
+      }
+    },
+    {
+      "id": "ZM110007",
+      "level": 2,
+      "name": {
+        "local": "Mongu",
+        "en": "Mongu",
+        "slug": "mongu-zm110007"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 11
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-15.433",
+    "lon": "23.717"
+  },
+  "metadata": {},
+  "source": {}
+}

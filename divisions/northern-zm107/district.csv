@@ -1,0 +1,13 @@
+id,name.local,name.en,name.slug,code.id,children_count.constituency,children_count.ward,geo.lat,geo.lon
+ZM107001,Chilubi,Chilubi,chilubi-zm107001,ZM107001,1,24,-11.09,30.295
+ZM107002,Kaputa,Kaputa,kaputa-zm107002,ZM107002,1,17,-8.814,29.464
+ZM107003,Kasama,Kasama,kasama-zm107003,ZM107003,2,19,-10.551,31.029
+ZM107011,Lunte,Lunte,lunte-zm107011,ZM107011,1,14,-9.828,30.257
+ZM107012,Lupososhi,Lupososhi,lupososhi-zm107012,ZM107012,1,13,-10.656,29.599
+ZM107004,Luwingu,Luwingu,luwingu-zm107004,ZM107004,1,13,-10.552,30.182
+ZM107005,Mbala,Mbala,mbala-zm107005,ZM107005,1,9,-8.964,31.472
+ZM107006,Mporokoso,Mporokoso,mporokoso-zm107006,ZM107006,1,12,-9.463,29.931
+ZM107007,Mpulungu,Mpulungu,mpulungu-zm107007,ZM107007,1,17,-8.983,30.717
+ZM107008,Mungwi,Mungwi,mungwi-zm107008,ZM107008,1,15,-9.992,31.684
+ZM107009,Nsama,Nsama,nsama-zm107009,ZM107009,1,17,-8.814,29.948
+ZM107010,Senga Hill,Senga Hill,senga-hill-zm107010,ZM107010,1,10,-9.277,31.826

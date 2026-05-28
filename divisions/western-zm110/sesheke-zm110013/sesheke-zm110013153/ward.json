@@ -1,0 +1,632 @@
+[
+  {
+    "id": "ZM110013153005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Imusho",
+      "en": "Imusho",
+      "slug": "imusho"
+    },
+    "code": {
+      "id": "ZM110013153005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110013153",
+      "level": 3,
+      "name": {
+        "local": "Sesheke",
+        "en": "Sesheke",
+        "slug": "sesheke-zm110013153"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110013",
+        "level": 2,
+        "name": {
+          "local": "Sesheke",
+          "en": "Sesheke",
+          "slug": "sesheke-zm110013"
+        }
+      },
+      {
+        "id": "ZM110013153",
+        "level": 3,
+        "name": {
+          "local": "Sesheke",
+          "en": "Sesheke",
+          "slug": "sesheke-zm110013153"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.324",
+      "lon": "23.393"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110013153006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kalobelelwa",
+      "en": "Kalobelelwa",
+      "slug": "kalobelelwa"
+    },
+    "code": {
+      "id": "ZM110013153006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110013153",
+      "level": 3,
+      "name": {
+        "local": "Sesheke",
+        "en": "Sesheke",
+        "slug": "sesheke-zm110013153"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110013",
+        "level": 2,
+        "name": {
+          "local": "Sesheke",
+          "en": "Sesheke",
+          "slug": "sesheke-zm110013"
+        }
+      },
+      {
+        "id": "ZM110013153",
+        "level": 3,
+        "name": {
+          "local": "Sesheke",
+          "en": "Sesheke",
+          "slug": "sesheke-zm110013153"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.161",
+      "lon": "23.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110013153004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Katima",
+      "en": "Katima",
+      "slug": "katima"
+    },
+    "code": {
+      "id": "ZM110013153004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110013153",
+      "level": 3,
+      "name": {
+        "local": "Sesheke",
+        "en": "Sesheke",
+        "slug": "sesheke-zm110013153"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110013",
+        "level": 2,
+        "name": {
+          "local": "Sesheke",
+          "en": "Sesheke",
+          "slug": "sesheke-zm110013"
+        }
+      },
+      {
+        "id": "ZM110013153",
+        "level": 3,
+        "name": {
+          "local": "Sesheke",
+          "en": "Sesheke",
+          "slug": "sesheke-zm110013153"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.44",
+      "lon": "24.007"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110013153009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Luampungu",
+      "en": "Luampungu",
+      "slug": "luampungu"
+    },
+    "code": {
+      "id": "ZM110013153009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110013153",
+      "level": 3,
+      "name": {
+        "local": "Sesheke",
+        "en": "Sesheke",
+        "slug": "sesheke-zm110013153"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110013",
+        "level": 2,
+        "name": {
+          "local": "Sesheke",
+          "en": "Sesheke",
+          "slug": "sesheke-zm110013"
+        }
+      },
+      {
+        "id": "ZM110013153",
+        "level": 3,
+        "name": {
+          "local": "Sesheke",
+          "en": "Sesheke",
+          "slug": "sesheke-zm110013153"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.584",
+      "lon": "24.285"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110013153010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lusu",
+      "en": "Lusu",
+      "slug": "lusu"
+    },
+    "code": {
+      "id": "ZM110013153010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110013153",
+      "level": 3,
+      "name": {
+        "local": "Sesheke",
+        "en": "Sesheke",
+        "slug": "sesheke-zm110013153"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110013",
+        "level": 2,
+        "name": {
+          "local": "Sesheke",
+          "en": "Sesheke",
+          "slug": "sesheke-zm110013"
+        }
+      },
+      {
+        "id": "ZM110013153",
+        "level": 3,
+        "name": {
+          "local": "Sesheke",
+          "en": "Sesheke",
+          "slug": "sesheke-zm110013153"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.13",
+      "lon": "24.162"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110013153001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Maondo",
+      "en": "Maondo",
+      "slug": "maondo"
+    },
+    "code": {
+      "id": "ZM110013153001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110013153",
+      "level": 3,
+      "name": {
+        "local": "Sesheke",
+        "en": "Sesheke",
+        "slug": "sesheke-zm110013153"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110013",
+        "level": 2,
+        "name": {
+          "local": "Sesheke",
+          "en": "Sesheke",
+          "slug": "sesheke-zm110013"
+        }
+      },
+      {
+        "id": "ZM110013153",
+        "level": 3,
+        "name": {
+          "local": "Sesheke",
+          "en": "Sesheke",
+          "slug": "sesheke-zm110013153"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.399",
+      "lon": "24.52"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110013153003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mulimambango",
+      "en": "Mulimambango",
+      "slug": "mulimambango"
+    },
+    "code": {
+      "id": "ZM110013153003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110013153",
+      "level": 3,
+      "name": {
+        "local": "Sesheke",
+        "en": "Sesheke",
+        "slug": "sesheke-zm110013153"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110013",
+        "level": 2,
+        "name": {
+          "local": "Sesheke",
+          "en": "Sesheke",
+          "slug": "sesheke-zm110013"
+        }
+      },
+      {
+        "id": "ZM110013153",
+        "level": 3,
+        "name": {
+          "local": "Sesheke",
+          "en": "Sesheke",
+          "slug": "sesheke-zm110013153"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.403",
+      "lon": "24.236"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110013153002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nakatindi",
+      "en": "Nakatindi",
+      "slug": "nakatindi"
+    },
+    "code": {
+      "id": "ZM110013153002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110013153",
+      "level": 3,
+      "name": {
+        "local": "Sesheke",
+        "en": "Sesheke",
+        "slug": "sesheke-zm110013153"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110013",
+        "level": 2,
+        "name": {
+          "local": "Sesheke",
+          "en": "Sesheke",
+          "slug": "sesheke-zm110013"
+        }
+      },
+      {
+        "id": "ZM110013153",
+        "level": 3,
+        "name": {
+          "local": "Sesheke",
+          "en": "Sesheke",
+          "slug": "sesheke-zm110013153"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.368",
+      "lon": "24.346"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110013153008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nangombe",
+      "en": "Nangombe",
+      "slug": "nangombe"
+    },
+    "code": {
+      "id": "ZM110013153008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110013153",
+      "level": 3,
+      "name": {
+        "local": "Sesheke",
+        "en": "Sesheke",
+        "slug": "sesheke-zm110013153"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110013",
+        "level": 2,
+        "name": {
+          "local": "Sesheke",
+          "en": "Sesheke",
+          "slug": "sesheke-zm110013"
+        }
+      },
+      {
+        "id": "ZM110013153",
+        "level": 3,
+        "name": {
+          "local": "Sesheke",
+          "en": "Sesheke",
+          "slug": "sesheke-zm110013153"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.667",
+      "lon": "23.948"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110013153007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Silumbu",
+      "en": "Silumbu",
+      "slug": "silumbu"
+    },
+    "code": {
+      "id": "ZM110013153007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110013153",
+      "level": 3,
+      "name": {
+        "local": "Sesheke",
+        "en": "Sesheke",
+        "slug": "sesheke-zm110013153"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110013",
+        "level": 2,
+        "name": {
+          "local": "Sesheke",
+          "en": "Sesheke",
+          "slug": "sesheke-zm110013"
+        }
+      },
+      {
+        "id": "ZM110013153",
+        "level": 3,
+        "name": {
+          "local": "Sesheke",
+          "en": "Sesheke",
+          "slug": "sesheke-zm110013153"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.941",
+      "lon": "23.686"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

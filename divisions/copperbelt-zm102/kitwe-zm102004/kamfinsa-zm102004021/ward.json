@@ -1,0 +1,254 @@
+[
+  {
+    "id": "ZM102004021008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bupe",
+      "en": "Bupe",
+      "slug": "bupe"
+    },
+    "code": {
+      "id": "ZM102004021008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102004021",
+      "level": 3,
+      "name": {
+        "local": "Kamfinsa",
+        "en": "Kamfinsa",
+        "slug": "kamfinsa-zm102004021"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102004",
+        "level": 2,
+        "name": {
+          "local": "Kitwe",
+          "en": "Kitwe",
+          "slug": "kitwe-zm102004"
+        }
+      },
+      {
+        "id": "ZM102004021",
+        "level": 3,
+        "name": {
+          "local": "Kamfinsa",
+          "en": "Kamfinsa",
+          "slug": "kamfinsa-zm102004021"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.844",
+      "lon": "28.236"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102004021010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kafue",
+      "en": "Kafue",
+      "slug": "kafue"
+    },
+    "code": {
+      "id": "ZM102004021010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102004021",
+      "level": 3,
+      "name": {
+        "local": "Kamfinsa",
+        "en": "Kamfinsa",
+        "slug": "kamfinsa-zm102004021"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102004",
+        "level": 2,
+        "name": {
+          "local": "Kitwe",
+          "en": "Kitwe",
+          "slug": "kitwe-zm102004"
+        }
+      },
+      {
+        "id": "ZM102004021",
+        "level": 3,
+        "name": {
+          "local": "Kamfinsa",
+          "en": "Kamfinsa",
+          "slug": "kamfinsa-zm102004021"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.823",
+      "lon": "28.309"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102004021011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kamfinsa",
+      "en": "Kamfinsa",
+      "slug": "kamfinsa"
+    },
+    "code": {
+      "id": "ZM102004021011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102004021",
+      "level": 3,
+      "name": {
+        "local": "Kamfinsa",
+        "en": "Kamfinsa",
+        "slug": "kamfinsa-zm102004021"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102004",
+        "level": 2,
+        "name": {
+          "local": "Kitwe",
+          "en": "Kitwe",
+          "slug": "kitwe-zm102004"
+        }
+      },
+      {
+        "id": "ZM102004021",
+        "level": 3,
+        "name": {
+          "local": "Kamfinsa",
+          "en": "Kamfinsa",
+          "slug": "kamfinsa-zm102004021"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.863",
+      "lon": "28.36"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102004021009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ndeke",
+      "en": "Ndeke",
+      "slug": "ndeke"
+    },
+    "code": {
+      "id": "ZM102004021009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102004021",
+      "level": 3,
+      "name": {
+        "local": "Kamfinsa",
+        "en": "Kamfinsa",
+        "slug": "kamfinsa-zm102004021"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102004",
+        "level": 2,
+        "name": {
+          "local": "Kitwe",
+          "en": "Kitwe",
+          "slug": "kitwe-zm102004"
+        }
+      },
+      {
+        "id": "ZM102004021",
+        "level": 3,
+        "name": {
+          "local": "Kamfinsa",
+          "en": "Kamfinsa",
+          "slug": "kamfinsa-zm102004021"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.859",
+      "lon": "28.246"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

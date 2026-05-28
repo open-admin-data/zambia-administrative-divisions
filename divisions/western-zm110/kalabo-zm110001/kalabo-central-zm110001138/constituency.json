@@ -1,0 +1,56 @@
+{
+  "id": "ZM110001138",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Kalabo Central",
+    "en": "Kalabo Central",
+    "slug": "kalabo-central-zm110001138"
+  },
+  "code": {
+    "id": "ZM110001138",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM110001",
+    "level": 2,
+    "name": {
+      "local": "Kalabo",
+      "en": "Kalabo",
+      "slug": "kalabo-zm110001"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM110",
+      "level": 1,
+      "name": {
+        "local": "Western",
+        "en": "Western",
+        "slug": "western-zm110"
+      }
+    },
+    {
+      "id": "ZM110001",
+      "level": 2,
+      "name": {
+        "local": "Kalabo",
+        "en": "Kalabo",
+        "slug": "kalabo-zm110001"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 14
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-15.328",
+    "lon": "22.69"
+  },
+  "metadata": {},
+  "source": {}
+}

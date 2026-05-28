@@ -1,0 +1,12 @@
+id,name.local,name.en,name.slug,code.id,children_count.constituency,children_count.ward,geo.lat,geo.lon
+ZM101001,Chibombo,Chibombo,chibombo-zm101001,ZM101001,2,21,-14.857,27.64
+ZM101002,Chisamba,Chisamba,chisamba-zm101002,ZM101002,1,12,-14.772,28.459
+ZM101003,Chitambo,Chitambo,chitambo-zm101003,ZM101003,1,10,-12.543,30.4
+ZM101005,Kabwe,Kabwe,kabwe-zm101005,ZM101005,2,29,-14.458,28.4
+ZM101006,Kapiri Mposhi,Kapiri Mposhi,kapiri-mposhi-zm101006,ZM101006,1,18,-14.196,28.487
+ZM101007,Luano,Luano,luano-zm101007,ZM101007,1,12,-14.461,29.568
+ZM101008,Mkushi,Mkushi,mkushi-zm101008,ZM101008,1,16,-13.765,29.483
+ZM101009,Mumbwa,Mumbwa,mumbwa-zm101009,ZM101009,2,21,-14.957,26.469
+ZM101010,Ngabwe,Ngabwe,ngabwe-zm101010,ZM101010,1,8,-14.095,27.378
+ZM101011,Serenje,Serenje,serenje-zm101011,ZM101011,2,21,-13.189,30.598
+ZM101012,Shibuyunji,Shibuyunji,shibuyunji-zm101012,ZM101012,1,12,-15.332,27.683

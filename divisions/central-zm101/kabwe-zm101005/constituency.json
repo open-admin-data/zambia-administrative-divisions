@@ -1,0 +1,114 @@
+[
+  {
+    "id": "ZM101005006",
+    "level": 3,
+    "level_name": {
+      "local": "Constituency",
+      "en": "Constituency"
+    },
+    "name": {
+      "local": "Bwacha",
+      "en": "Bwacha",
+      "slug": "bwacha-zm101005006"
+    },
+    "code": {
+      "id": "ZM101005006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101005",
+      "level": 2,
+      "name": {
+        "local": "Kabwe",
+        "en": "Kabwe",
+        "slug": "kabwe-zm101005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101005",
+        "level": 2,
+        "name": {
+          "local": "Kabwe",
+          "en": "Kabwe",
+          "slug": "kabwe-zm101005"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 15
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.458",
+      "lon": "28.32"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101005007",
+    "level": 3,
+    "level_name": {
+      "local": "Constituency",
+      "en": "Constituency"
+    },
+    "name": {
+      "local": "Kabwe Central",
+      "en": "Kabwe Central",
+      "slug": "kabwe-central-zm101005007"
+    },
+    "code": {
+      "id": "ZM101005007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101005",
+      "level": 2,
+      "name": {
+        "local": "Kabwe",
+        "en": "Kabwe",
+        "slug": "kabwe-zm101005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101005",
+        "level": 2,
+        "name": {
+          "local": "Kabwe",
+          "en": "Kabwe",
+          "slug": "kabwe-zm101005"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 14
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.413",
+      "lon": "28.49"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

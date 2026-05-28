@@ -1,0 +1,56 @@
+{
+  "id": "ZM102004021",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Kamfinsa",
+    "en": "Kamfinsa",
+    "slug": "kamfinsa-zm102004021"
+  },
+  "code": {
+    "id": "ZM102004021",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM102004",
+    "level": 2,
+    "name": {
+      "local": "Kitwe",
+      "en": "Kitwe",
+      "slug": "kitwe-zm102004"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM102",
+      "level": 1,
+      "name": {
+        "local": "Copperbelt",
+        "en": "Copperbelt",
+        "slug": "copperbelt-zm102"
+      }
+    },
+    {
+      "id": "ZM102004",
+      "level": 2,
+      "name": {
+        "local": "Kitwe",
+        "en": "Kitwe",
+        "slug": "kitwe-zm102004"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-12.833",
+    "lon": "28.328"
+  },
+  "metadata": {},
+  "source": {}
+}

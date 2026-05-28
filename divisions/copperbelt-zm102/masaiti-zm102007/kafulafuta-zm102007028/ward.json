@@ -1,0 +1,506 @@
+[
+  {
+    "id": "ZM102007028004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chondwe",
+      "en": "Chondwe",
+      "slug": "chondwe"
+    },
+    "code": {
+      "id": "ZM102007028004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102007028",
+      "level": 3,
+      "name": {
+        "local": "Kafulafuta",
+        "en": "Kafulafuta",
+        "slug": "kafulafuta-zm102007028"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102007",
+        "level": 2,
+        "name": {
+          "local": "Masaiti",
+          "en": "Masaiti",
+          "slug": "masaiti-zm102007"
+        }
+      },
+      {
+        "id": "ZM102007028",
+        "level": 3,
+        "name": {
+          "local": "Kafulafuta",
+          "en": "Kafulafuta",
+          "slug": "kafulafuta-zm102007028"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.179",
+      "lon": "28.829"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102007028007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ishitwe",
+      "en": "Ishitwe",
+      "slug": "ishitwe"
+    },
+    "code": {
+      "id": "ZM102007028007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102007028",
+      "level": 3,
+      "name": {
+        "local": "Kafulafuta",
+        "en": "Kafulafuta",
+        "slug": "kafulafuta-zm102007028"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102007",
+        "level": 2,
+        "name": {
+          "local": "Masaiti",
+          "en": "Masaiti",
+          "slug": "masaiti-zm102007"
+        }
+      },
+      {
+        "id": "ZM102007028",
+        "level": 3,
+        "name": {
+          "local": "Kafulafuta",
+          "en": "Kafulafuta",
+          "slug": "kafulafuta-zm102007028"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.503",
+      "lon": "28.843"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102007028006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Katonte",
+      "en": "Katonte",
+      "slug": "katonte"
+    },
+    "code": {
+      "id": "ZM102007028006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102007028",
+      "level": 3,
+      "name": {
+        "local": "Kafulafuta",
+        "en": "Kafulafuta",
+        "slug": "kafulafuta-zm102007028"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102007",
+        "level": 2,
+        "name": {
+          "local": "Masaiti",
+          "en": "Masaiti",
+          "slug": "masaiti-zm102007"
+        }
+      },
+      {
+        "id": "ZM102007028",
+        "level": 3,
+        "name": {
+          "local": "Kafulafuta",
+          "en": "Kafulafuta",
+          "slug": "kafulafuta-zm102007028"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.439",
+      "lon": "28.961"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102007028003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Majaliwa",
+      "en": "Majaliwa",
+      "slug": "majaliwa"
+    },
+    "code": {
+      "id": "ZM102007028003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102007028",
+      "level": 3,
+      "name": {
+        "local": "Kafulafuta",
+        "en": "Kafulafuta",
+        "slug": "kafulafuta-zm102007028"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102007",
+        "level": 2,
+        "name": {
+          "local": "Masaiti",
+          "en": "Masaiti",
+          "slug": "masaiti-zm102007"
+        }
+      },
+      {
+        "id": "ZM102007028",
+        "level": 3,
+        "name": {
+          "local": "Kafulafuta",
+          "en": "Kafulafuta",
+          "slug": "kafulafuta-zm102007028"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.042",
+      "lon": "28.804"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102007028001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mapalo",
+      "en": "Mapalo",
+      "slug": "mapalo"
+    },
+    "code": {
+      "id": "ZM102007028001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102007028",
+      "level": 3,
+      "name": {
+        "local": "Kafulafuta",
+        "en": "Kafulafuta",
+        "slug": "kafulafuta-zm102007028"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102007",
+        "level": 2,
+        "name": {
+          "local": "Masaiti",
+          "en": "Masaiti",
+          "slug": "masaiti-zm102007"
+        }
+      },
+      {
+        "id": "ZM102007028",
+        "level": 3,
+        "name": {
+          "local": "Kafulafuta",
+          "en": "Kafulafuta",
+          "slug": "kafulafuta-zm102007028"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.893",
+      "lon": "28.693"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102007028008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Miengwe",
+      "en": "Miengwe",
+      "slug": "miengwe"
+    },
+    "code": {
+      "id": "ZM102007028008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102007028",
+      "level": 3,
+      "name": {
+        "local": "Kafulafuta",
+        "en": "Kafulafuta",
+        "slug": "kafulafuta-zm102007028"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102007",
+        "level": 2,
+        "name": {
+          "local": "Masaiti",
+          "en": "Masaiti",
+          "slug": "masaiti-zm102007"
+        }
+      },
+      {
+        "id": "ZM102007028",
+        "level": 3,
+        "name": {
+          "local": "Kafulafuta",
+          "en": "Kafulafuta",
+          "slug": "kafulafuta-zm102007028"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.432",
+      "lon": "28.724"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102007028005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mutaba",
+      "en": "Mutaba",
+      "slug": "mutaba"
+    },
+    "code": {
+      "id": "ZM102007028005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102007028",
+      "level": 3,
+      "name": {
+        "local": "Kafulafuta",
+        "en": "Kafulafuta",
+        "slug": "kafulafuta-zm102007028"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102007",
+        "level": 2,
+        "name": {
+          "local": "Masaiti",
+          "en": "Masaiti",
+          "slug": "masaiti-zm102007"
+        }
+      },
+      {
+        "id": "ZM102007028",
+        "level": 3,
+        "name": {
+          "local": "Kafulafuta",
+          "en": "Kafulafuta",
+          "slug": "kafulafuta-zm102007028"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.323",
+      "lon": "28.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102007028002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwatishi",
+      "en": "Mwatishi",
+      "slug": "mwatishi"
+    },
+    "code": {
+      "id": "ZM102007028002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102007028",
+      "level": 3,
+      "name": {
+        "local": "Kafulafuta",
+        "en": "Kafulafuta",
+        "slug": "kafulafuta-zm102007028"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102007",
+        "level": 2,
+        "name": {
+          "local": "Masaiti",
+          "en": "Masaiti",
+          "slug": "masaiti-zm102007"
+        }
+      },
+      {
+        "id": "ZM102007028",
+        "level": 3,
+        "name": {
+          "local": "Kafulafuta",
+          "en": "Kafulafuta",
+          "slug": "kafulafuta-zm102007028"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.96",
+      "lon": "28.736"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

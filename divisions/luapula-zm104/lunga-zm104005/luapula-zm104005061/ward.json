@@ -1,0 +1,632 @@
+[
+  {
+    "id": "ZM104005061007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chumbwe",
+      "en": "Chumbwe",
+      "slug": "chumbwe"
+    },
+    "code": {
+      "id": "ZM104005061007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104005061",
+      "level": 3,
+      "name": {
+        "local": "Luapula",
+        "en": "Luapula",
+        "slug": "luapula-zm104005061"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104005",
+        "level": 2,
+        "name": {
+          "local": "Lunga",
+          "en": "Lunga",
+          "slug": "lunga-zm104005"
+        }
+      },
+      {
+        "id": "ZM104005061",
+        "level": 3,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104005061"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.707",
+      "lon": "30.179"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104005061003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Itala",
+      "en": "Itala",
+      "slug": "itala"
+    },
+    "code": {
+      "id": "ZM104005061003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104005061",
+      "level": 3,
+      "name": {
+        "local": "Luapula",
+        "en": "Luapula",
+        "slug": "luapula-zm104005061"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104005",
+        "level": 2,
+        "name": {
+          "local": "Lunga",
+          "en": "Lunga",
+          "slug": "lunga-zm104005"
+        }
+      },
+      {
+        "id": "ZM104005061",
+        "level": 3,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104005061"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.521",
+      "lon": "30.165"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104005061005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lubale",
+      "en": "Lubale",
+      "slug": "lubale"
+    },
+    "code": {
+      "id": "ZM104005061005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104005061",
+      "level": 3,
+      "name": {
+        "local": "Luapula",
+        "en": "Luapula",
+        "slug": "luapula-zm104005061"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104005",
+        "level": 2,
+        "name": {
+          "local": "Lunga",
+          "en": "Lunga",
+          "slug": "lunga-zm104005"
+        }
+      },
+      {
+        "id": "ZM104005061",
+        "level": 3,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104005061"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.674",
+      "lon": "30.357"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104005061002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lunga",
+      "en": "Lunga",
+      "slug": "lunga"
+    },
+    "code": {
+      "id": "ZM104005061002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104005061",
+      "level": 3,
+      "name": {
+        "local": "Luapula",
+        "en": "Luapula",
+        "slug": "luapula-zm104005061"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104005",
+        "level": 2,
+        "name": {
+          "local": "Lunga",
+          "en": "Lunga",
+          "slug": "lunga-zm104005"
+        }
+      },
+      {
+        "id": "ZM104005061",
+        "level": 3,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104005061"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.383",
+      "lon": "30.222"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104005061004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mashiba",
+      "en": "Mashiba",
+      "slug": "mashiba"
+    },
+    "code": {
+      "id": "ZM104005061004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104005061",
+      "level": 3,
+      "name": {
+        "local": "Luapula",
+        "en": "Luapula",
+        "slug": "luapula-zm104005061"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104005",
+        "level": 2,
+        "name": {
+          "local": "Lunga",
+          "en": "Lunga",
+          "slug": "lunga-zm104005"
+        }
+      },
+      {
+        "id": "ZM104005061",
+        "level": 3,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104005061"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.481",
+      "lon": "30.266"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104005061001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mweshi",
+      "en": "Mweshi",
+      "slug": "mweshi"
+    },
+    "code": {
+      "id": "ZM104005061001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104005061",
+      "level": 3,
+      "name": {
+        "local": "Luapula",
+        "en": "Luapula",
+        "slug": "luapula-zm104005061"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104005",
+        "level": 2,
+        "name": {
+          "local": "Lunga",
+          "en": "Lunga",
+          "slug": "lunga-zm104005"
+        }
+      },
+      {
+        "id": "ZM104005061",
+        "level": 3,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104005061"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.328",
+      "lon": "30.104"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104005061009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ncheta",
+      "en": "Ncheta",
+      "slug": "ncheta"
+    },
+    "code": {
+      "id": "ZM104005061009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104005061",
+      "level": 3,
+      "name": {
+        "local": "Luapula",
+        "en": "Luapula",
+        "slug": "luapula-zm104005061"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104005",
+        "level": 2,
+        "name": {
+          "local": "Lunga",
+          "en": "Lunga",
+          "slug": "lunga-zm104005"
+        }
+      },
+      {
+        "id": "ZM104005061",
+        "level": 3,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104005061"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.756",
+      "lon": "29.852"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104005061010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nkutila",
+      "en": "Nkutila",
+      "slug": "nkutila"
+    },
+    "code": {
+      "id": "ZM104005061010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104005061",
+      "level": 3,
+      "name": {
+        "local": "Luapula",
+        "en": "Luapula",
+        "slug": "luapula-zm104005061"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104005",
+        "level": 2,
+        "name": {
+          "local": "Lunga",
+          "en": "Lunga",
+          "slug": "lunga-zm104005"
+        }
+      },
+      {
+        "id": "ZM104005061",
+        "level": 3,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104005061"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.488",
+      "lon": "29.959"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104005061006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nsalushi",
+      "en": "Nsalushi",
+      "slug": "nsalushi"
+    },
+    "code": {
+      "id": "ZM104005061006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104005061",
+      "level": 3,
+      "name": {
+        "local": "Luapula",
+        "en": "Luapula",
+        "slug": "luapula-zm104005061"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104005",
+        "level": 2,
+        "name": {
+          "local": "Lunga",
+          "en": "Lunga",
+          "slug": "lunga-zm104005"
+        }
+      },
+      {
+        "id": "ZM104005061",
+        "level": 3,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104005061"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.627",
+      "lon": "30.261"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104005061008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Shinga",
+      "en": "Shinga",
+      "slug": "shinga"
+    },
+    "code": {
+      "id": "ZM104005061008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104005061",
+      "level": 3,
+      "name": {
+        "local": "Luapula",
+        "en": "Luapula",
+        "slug": "luapula-zm104005061"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104005",
+        "level": 2,
+        "name": {
+          "local": "Lunga",
+          "en": "Lunga",
+          "slug": "lunga-zm104005"
+        }
+      },
+      {
+        "id": "ZM104005061",
+        "level": 3,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104005061"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.795",
+      "lon": "30.001"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

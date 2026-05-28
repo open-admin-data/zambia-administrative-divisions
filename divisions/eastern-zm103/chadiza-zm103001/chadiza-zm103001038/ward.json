@@ -1,0 +1,1262 @@
+[
+  {
+    "id": "ZM103001038020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ambidzi",
+      "en": "Ambidzi",
+      "slug": "ambidzi"
+    },
+    "code": {
+      "id": "ZM103001038020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103001038",
+      "level": 3,
+      "name": {
+        "local": "Chadiza",
+        "en": "Chadiza",
+        "slug": "chadiza-zm103001038"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103001",
+        "level": 2,
+        "name": {
+          "local": "Chadiza",
+          "en": "Chadiza",
+          "slug": "chadiza-zm103001"
+        }
+      },
+      {
+        "id": "ZM103001038",
+        "level": 3,
+        "name": {
+          "local": "Chadiza",
+          "en": "Chadiza",
+          "slug": "chadiza-zm103001038"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.224",
+      "lon": "32.484"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103001038008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bwanunkha",
+      "en": "Bwanunkha",
+      "slug": "bwanunkha"
+    },
+    "code": {
+      "id": "ZM103001038008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103001038",
+      "level": 3,
+      "name": {
+        "local": "Chadiza",
+        "en": "Chadiza",
+        "slug": "chadiza-zm103001038"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103001",
+        "level": 2,
+        "name": {
+          "local": "Chadiza",
+          "en": "Chadiza",
+          "slug": "chadiza-zm103001"
+        }
+      },
+      {
+        "id": "ZM103001038",
+        "level": 3,
+        "name": {
+          "local": "Chadiza",
+          "en": "Chadiza",
+          "slug": "chadiza-zm103001038"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.977",
+      "lon": "32.577"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103001038005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chadiza",
+      "en": "Chadiza",
+      "slug": "chadiza"
+    },
+    "code": {
+      "id": "ZM103001038005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103001038",
+      "level": 3,
+      "name": {
+        "local": "Chadiza",
+        "en": "Chadiza",
+        "slug": "chadiza-zm103001038"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103001",
+        "level": 2,
+        "name": {
+          "local": "Chadiza",
+          "en": "Chadiza",
+          "slug": "chadiza-zm103001"
+        }
+      },
+      {
+        "id": "ZM103001038",
+        "level": 3,
+        "name": {
+          "local": "Chadiza",
+          "en": "Chadiza",
+          "slug": "chadiza-zm103001038"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.07",
+      "lon": "32.433"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103001038017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chamandala",
+      "en": "Chamandala",
+      "slug": "chamandala"
+    },
+    "code": {
+      "id": "ZM103001038017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103001038",
+      "level": 3,
+      "name": {
+        "local": "Chadiza",
+        "en": "Chadiza",
+        "slug": "chadiza-zm103001038"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103001",
+        "level": 2,
+        "name": {
+          "local": "Chadiza",
+          "en": "Chadiza",
+          "slug": "chadiza-zm103001"
+        }
+      },
+      {
+        "id": "ZM103001038",
+        "level": 3,
+        "name": {
+          "local": "Chadiza",
+          "en": "Chadiza",
+          "slug": "chadiza-zm103001038"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.187",
+      "lon": "32.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103001038004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chanjowe",
+      "en": "Chanjowe",
+      "slug": "chanjowe"
+    },
+    "code": {
+      "id": "ZM103001038004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103001038",
+      "level": 3,
+      "name": {
+        "local": "Chadiza",
+        "en": "Chadiza",
+        "slug": "chadiza-zm103001038"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103001",
+        "level": 2,
+        "name": {
+          "local": "Chadiza",
+          "en": "Chadiza",
+          "slug": "chadiza-zm103001"
+        }
+      },
+      {
+        "id": "ZM103001038",
+        "level": 3,
+        "name": {
+          "local": "Chadiza",
+          "en": "Chadiza",
+          "slug": "chadiza-zm103001038"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.993",
+      "lon": "32.442"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103001038015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chilenga",
+      "en": "Chilenga",
+      "slug": "chilenga"
+    },
+    "code": {
+      "id": "ZM103001038015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103001038",
+      "level": 3,
+      "name": {
+        "local": "Chadiza",
+        "en": "Chadiza",
+        "slug": "chadiza-zm103001038"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103001",
+        "level": 2,
+        "name": {
+          "local": "Chadiza",
+          "en": "Chadiza",
+          "slug": "chadiza-zm103001"
+        }
+      },
+      {
+        "id": "ZM103001038",
+        "level": 3,
+        "name": {
+          "local": "Chadiza",
+          "en": "Chadiza",
+          "slug": "chadiza-zm103001038"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.112",
+      "lon": "32.368"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103001038013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kabvumo",
+      "en": "Kabvumo",
+      "slug": "kabvumo"
+    },
+    "code": {
+      "id": "ZM103001038013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103001038",
+      "level": 3,
+      "name": {
+        "local": "Chadiza",
+        "en": "Chadiza",
+        "slug": "chadiza-zm103001038"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103001",
+        "level": 2,
+        "name": {
+          "local": "Chadiza",
+          "en": "Chadiza",
+          "slug": "chadiza-zm103001"
+        }
+      },
+      {
+        "id": "ZM103001038",
+        "level": 3,
+        "name": {
+          "local": "Chadiza",
+          "en": "Chadiza",
+          "slug": "chadiza-zm103001038"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.132",
+      "lon": "32.502"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103001038009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kaluma",
+      "en": "Kaluma",
+      "slug": "kaluma"
+    },
+    "code": {
+      "id": "ZM103001038009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103001038",
+      "level": 3,
+      "name": {
+        "local": "Chadiza",
+        "en": "Chadiza",
+        "slug": "chadiza-zm103001038"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103001",
+        "level": 2,
+        "name": {
+          "local": "Chadiza",
+          "en": "Chadiza",
+          "slug": "chadiza-zm103001"
+        }
+      },
+      {
+        "id": "ZM103001038",
+        "level": 3,
+        "name": {
+          "local": "Chadiza",
+          "en": "Chadiza",
+          "slug": "chadiza-zm103001038"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.061",
+      "lon": "32.527"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103001038018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kampini",
+      "en": "Kampini",
+      "slug": "kampini"
+    },
+    "code": {
+      "id": "ZM103001038018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103001038",
+      "level": 3,
+      "name": {
+        "local": "Chadiza",
+        "en": "Chadiza",
+        "slug": "chadiza-zm103001038"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103001",
+        "level": 2,
+        "name": {
+          "local": "Chadiza",
+          "en": "Chadiza",
+          "slug": "chadiza-zm103001"
+        }
+      },
+      {
+        "id": "ZM103001038",
+        "level": 3,
+        "name": {
+          "local": "Chadiza",
+          "en": "Chadiza",
+          "slug": "chadiza-zm103001038"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.255",
+      "lon": "32.342"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103001038014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kandabwako",
+      "en": "Kandabwako",
+      "slug": "kandabwako"
+    },
+    "code": {
+      "id": "ZM103001038014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103001038",
+      "level": 3,
+      "name": {
+        "local": "Chadiza",
+        "en": "Chadiza",
+        "slug": "chadiza-zm103001038"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103001",
+        "level": 2,
+        "name": {
+          "local": "Chadiza",
+          "en": "Chadiza",
+          "slug": "chadiza-zm103001"
+        }
+      },
+      {
+        "id": "ZM103001038",
+        "level": 3,
+        "name": {
+          "local": "Chadiza",
+          "en": "Chadiza",
+          "slug": "chadiza-zm103001038"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.112",
+      "lon": "32.423"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103001038006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kapachi",
+      "en": "Kapachi",
+      "slug": "kapachi"
+    },
+    "code": {
+      "id": "ZM103001038006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103001038",
+      "level": 3,
+      "name": {
+        "local": "Chadiza",
+        "en": "Chadiza",
+        "slug": "chadiza-zm103001038"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103001",
+        "level": 2,
+        "name": {
+          "local": "Chadiza",
+          "en": "Chadiza",
+          "slug": "chadiza-zm103001"
+        }
+      },
+      {
+        "id": "ZM103001038",
+        "level": 3,
+        "name": {
+          "local": "Chadiza",
+          "en": "Chadiza",
+          "slug": "chadiza-zm103001038"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.037",
+      "lon": "32.462"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103001038010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Khumba",
+      "en": "Khumba",
+      "slug": "khumba"
+    },
+    "code": {
+      "id": "ZM103001038010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103001038",
+      "level": 3,
+      "name": {
+        "local": "Chadiza",
+        "en": "Chadiza",
+        "slug": "chadiza-zm103001038"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103001",
+        "level": 2,
+        "name": {
+          "local": "Chadiza",
+          "en": "Chadiza",
+          "slug": "chadiza-zm103001"
+        }
+      },
+      {
+        "id": "ZM103001038",
+        "level": 3,
+        "name": {
+          "local": "Chadiza",
+          "en": "Chadiza",
+          "slug": "chadiza-zm103001038"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.023",
+      "lon": "32.615"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103001038002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mangwe",
+      "en": "Mangwe",
+      "slug": "mangwe"
+    },
+    "code": {
+      "id": "ZM103001038002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103001038",
+      "level": 3,
+      "name": {
+        "local": "Chadiza",
+        "en": "Chadiza",
+        "slug": "chadiza-zm103001038"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103001",
+        "level": 2,
+        "name": {
+          "local": "Chadiza",
+          "en": "Chadiza",
+          "slug": "chadiza-zm103001"
+        }
+      },
+      {
+        "id": "ZM103001038",
+        "level": 3,
+        "name": {
+          "local": "Chadiza",
+          "en": "Chadiza",
+          "slug": "chadiza-zm103001038"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.005",
+      "lon": "32.315"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103001038007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Manje",
+      "en": "Manje",
+      "slug": "manje"
+    },
+    "code": {
+      "id": "ZM103001038007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103001038",
+      "level": 3,
+      "name": {
+        "local": "Chadiza",
+        "en": "Chadiza",
+        "slug": "chadiza-zm103001038"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103001",
+        "level": 2,
+        "name": {
+          "local": "Chadiza",
+          "en": "Chadiza",
+          "slug": "chadiza-zm103001"
+        }
+      },
+      {
+        "id": "ZM103001038",
+        "level": 3,
+        "name": {
+          "local": "Chadiza",
+          "en": "Chadiza",
+          "slug": "chadiza-zm103001038"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.974",
+      "lon": "32.523"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103001038012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwangazi",
+      "en": "Mwangazi",
+      "slug": "mwangazi"
+    },
+    "code": {
+      "id": "ZM103001038012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103001038",
+      "level": 3,
+      "name": {
+        "local": "Chadiza",
+        "en": "Chadiza",
+        "slug": "chadiza-zm103001038"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103001",
+        "level": 2,
+        "name": {
+          "local": "Chadiza",
+          "en": "Chadiza",
+          "slug": "chadiza-zm103001"
+        }
+      },
+      {
+        "id": "ZM103001038",
+        "level": 3,
+        "name": {
+          "local": "Chadiza",
+          "en": "Chadiza",
+          "slug": "chadiza-zm103001038"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.177",
+      "lon": "32.59"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103001038016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Naviluri",
+      "en": "Naviluri",
+      "slug": "naviluri"
+    },
+    "code": {
+      "id": "ZM103001038016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103001038",
+      "level": 3,
+      "name": {
+        "local": "Chadiza",
+        "en": "Chadiza",
+        "slug": "chadiza-zm103001038"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103001",
+        "level": 2,
+        "name": {
+          "local": "Chadiza",
+          "en": "Chadiza",
+          "slug": "chadiza-zm103001"
+        }
+      },
+      {
+        "id": "ZM103001038",
+        "level": 3,
+        "name": {
+          "local": "Chadiza",
+          "en": "Chadiza",
+          "slug": "chadiza-zm103001038"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.14",
+      "lon": "32.313"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103001038011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ngala",
+      "en": "Ngala",
+      "slug": "ngala"
+    },
+    "code": {
+      "id": "ZM103001038011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103001038",
+      "level": 3,
+      "name": {
+        "local": "Chadiza",
+        "en": "Chadiza",
+        "slug": "chadiza-zm103001038"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103001",
+        "level": 2,
+        "name": {
+          "local": "Chadiza",
+          "en": "Chadiza",
+          "slug": "chadiza-zm103001"
+        }
+      },
+      {
+        "id": "ZM103001038",
+        "level": 3,
+        "name": {
+          "local": "Chadiza",
+          "en": "Chadiza",
+          "slug": "chadiza-zm103001038"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.083",
+      "lon": "32.672"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103001038003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nsadzu",
+      "en": "Nsadzu",
+      "slug": "nsadzu"
+    },
+    "code": {
+      "id": "ZM103001038003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103001038",
+      "level": 3,
+      "name": {
+        "local": "Chadiza",
+        "en": "Chadiza",
+        "slug": "chadiza-zm103001038"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103001",
+        "level": 2,
+        "name": {
+          "local": "Chadiza",
+          "en": "Chadiza",
+          "slug": "chadiza-zm103001"
+        }
+      },
+      {
+        "id": "ZM103001038",
+        "level": 3,
+        "name": {
+          "local": "Chadiza",
+          "en": "Chadiza",
+          "slug": "chadiza-zm103001038"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.995",
+      "lon": "32.365"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103001038019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Taferansoni",
+      "en": "Taferansoni",
+      "slug": "taferansoni"
+    },
+    "code": {
+      "id": "ZM103001038019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103001038",
+      "level": 3,
+      "name": {
+        "local": "Chadiza",
+        "en": "Chadiza",
+        "slug": "chadiza-zm103001038"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103001",
+        "level": 2,
+        "name": {
+          "local": "Chadiza",
+          "en": "Chadiza",
+          "slug": "chadiza-zm103001"
+        }
+      },
+      {
+        "id": "ZM103001038",
+        "level": 3,
+        "name": {
+          "local": "Chadiza",
+          "en": "Chadiza",
+          "slug": "chadiza-zm103001038"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.238",
+      "lon": "32.41"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103001038001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Tikondane",
+      "en": "Tikondane",
+      "slug": "tikondane"
+    },
+    "code": {
+      "id": "ZM103001038001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103001038",
+      "level": 3,
+      "name": {
+        "local": "Chadiza",
+        "en": "Chadiza",
+        "slug": "chadiza-zm103001038"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103001",
+        "level": 2,
+        "name": {
+          "local": "Chadiza",
+          "en": "Chadiza",
+          "slug": "chadiza-zm103001"
+        }
+      },
+      {
+        "id": "ZM103001038",
+        "level": 3,
+        "name": {
+          "local": "Chadiza",
+          "en": "Chadiza",
+          "slug": "chadiza-zm103001038"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.025",
+      "lon": "32.222"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

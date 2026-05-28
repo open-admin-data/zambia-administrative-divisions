@@ -1,0 +1,1136 @@
+[
+  {
+    "id": "ZM102002017016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chabanyama",
+      "en": "Chabanyama",
+      "slug": "chabanyama"
+    },
+    "code": {
+      "id": "ZM102002017016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102002017",
+      "level": 3,
+      "name": {
+        "local": "Chingola",
+        "en": "Chingola",
+        "slug": "chingola-zm102002017"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102002",
+        "level": 2,
+        "name": {
+          "local": "Chingola",
+          "en": "Chingola",
+          "slug": "chingola-zm102002"
+        }
+      },
+      {
+        "id": "ZM102002017",
+        "level": 3,
+        "name": {
+          "local": "Chingola",
+          "en": "Chingola",
+          "slug": "chingola-zm102002017"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.56",
+      "lon": "27.841"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102002017007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chikola",
+      "en": "Chikola",
+      "slug": "chikola"
+    },
+    "code": {
+      "id": "ZM102002017007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102002017",
+      "level": 3,
+      "name": {
+        "local": "Chingola",
+        "en": "Chingola",
+        "slug": "chingola-zm102002017"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102002",
+        "level": 2,
+        "name": {
+          "local": "Chingola",
+          "en": "Chingola",
+          "slug": "chingola-zm102002"
+        }
+      },
+      {
+        "id": "ZM102002017",
+        "level": 3,
+        "name": {
+          "local": "Chingola",
+          "en": "Chingola",
+          "slug": "chingola-zm102002017"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.552",
+      "lon": "27.849"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102002017008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chingola",
+      "en": "Chingola",
+      "slug": "chingola"
+    },
+    "code": {
+      "id": "ZM102002017008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102002017",
+      "level": 3,
+      "name": {
+        "local": "Chingola",
+        "en": "Chingola",
+        "slug": "chingola-zm102002017"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102002",
+        "level": 2,
+        "name": {
+          "local": "Chingola",
+          "en": "Chingola",
+          "slug": "chingola-zm102002"
+        }
+      },
+      {
+        "id": "ZM102002017",
+        "level": 3,
+        "name": {
+          "local": "Chingola",
+          "en": "Chingola",
+          "slug": "chingola-zm102002017"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.552",
+      "lon": "27.877"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102002017015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chitimukulu",
+      "en": "Chitimukulu",
+      "slug": "chitimukulu"
+    },
+    "code": {
+      "id": "ZM102002017015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102002017",
+      "level": 3,
+      "name": {
+        "local": "Chingola",
+        "en": "Chingola",
+        "slug": "chingola-zm102002017"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102002",
+        "level": 2,
+        "name": {
+          "local": "Chingola",
+          "en": "Chingola",
+          "slug": "chingola-zm102002"
+        }
+      },
+      {
+        "id": "ZM102002017",
+        "level": 3,
+        "name": {
+          "local": "Chingola",
+          "en": "Chingola",
+          "slug": "chingola-zm102002017"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.555",
+      "lon": "27.835"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102002017006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chiwempala",
+      "en": "Chiwempala",
+      "slug": "chiwempala"
+    },
+    "code": {
+      "id": "ZM102002017006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102002017",
+      "level": 3,
+      "name": {
+        "local": "Chingola",
+        "en": "Chingola",
+        "slug": "chingola-zm102002017"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102002",
+        "level": 2,
+        "name": {
+          "local": "Chingola",
+          "en": "Chingola",
+          "slug": "chingola-zm102002"
+        }
+      },
+      {
+        "id": "ZM102002017",
+        "level": 3,
+        "name": {
+          "local": "Chingola",
+          "en": "Chingola",
+          "slug": "chingola-zm102002017"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.545",
+      "lon": "27.843"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102002017018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Gibson Chimfwembe",
+      "en": "Gibson Chimfwembe",
+      "slug": "gibson-chimfwembe"
+    },
+    "code": {
+      "id": "ZM102002017018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102002017",
+      "level": 3,
+      "name": {
+        "local": "Chingola",
+        "en": "Chingola",
+        "slug": "chingola-zm102002017"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102002",
+        "level": 2,
+        "name": {
+          "local": "Chingola",
+          "en": "Chingola",
+          "slug": "chingola-zm102002"
+        }
+      },
+      {
+        "id": "ZM102002017",
+        "level": 3,
+        "name": {
+          "local": "Chingola",
+          "en": "Chingola",
+          "slug": "chingola-zm102002017"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.569",
+      "lon": "27.838"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102002017003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ipafu",
+      "en": "Ipafu",
+      "slug": "ipafu"
+    },
+    "code": {
+      "id": "ZM102002017003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102002017",
+      "level": 3,
+      "name": {
+        "local": "Chingola",
+        "en": "Chingola",
+        "slug": "chingola-zm102002017"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102002",
+        "level": 2,
+        "name": {
+          "local": "Chingola",
+          "en": "Chingola",
+          "slug": "chingola-zm102002"
+        }
+      },
+      {
+        "id": "ZM102002017",
+        "level": 3,
+        "name": {
+          "local": "Chingola",
+          "en": "Chingola",
+          "slug": "chingola-zm102002017"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.571",
+      "lon": "27.731"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102002017005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kabungo",
+      "en": "Kabungo",
+      "slug": "kabungo"
+    },
+    "code": {
+      "id": "ZM102002017005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102002017",
+      "level": 3,
+      "name": {
+        "local": "Chingola",
+        "en": "Chingola",
+        "slug": "chingola-zm102002017"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102002",
+        "level": 2,
+        "name": {
+          "local": "Chingola",
+          "en": "Chingola",
+          "slug": "chingola-zm102002"
+        }
+      },
+      {
+        "id": "ZM102002017",
+        "level": 3,
+        "name": {
+          "local": "Chingola",
+          "en": "Chingola",
+          "slug": "chingola-zm102002017"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.512",
+      "lon": "27.854"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102002017004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kalilo",
+      "en": "Kalilo",
+      "slug": "kalilo"
+    },
+    "code": {
+      "id": "ZM102002017004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102002017",
+      "level": 3,
+      "name": {
+        "local": "Chingola",
+        "en": "Chingola",
+        "slug": "chingola-zm102002017"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102002",
+        "level": 2,
+        "name": {
+          "local": "Chingola",
+          "en": "Chingola",
+          "slug": "chingola-zm102002"
+        }
+      },
+      {
+        "id": "ZM102002017",
+        "level": 3,
+        "name": {
+          "local": "Chingola",
+          "en": "Chingola",
+          "slug": "chingola-zm102002017"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.468",
+      "lon": "27.764"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102002017013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kamuchanga",
+      "en": "Kamuchanga",
+      "slug": "kamuchanga"
+    },
+    "code": {
+      "id": "ZM102002017013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102002017",
+      "level": 3,
+      "name": {
+        "local": "Chingola",
+        "en": "Chingola",
+        "slug": "chingola-zm102002017"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102002",
+        "level": 2,
+        "name": {
+          "local": "Chingola",
+          "en": "Chingola",
+          "slug": "chingola-zm102002"
+        }
+      },
+      {
+        "id": "ZM102002017",
+        "level": 3,
+        "name": {
+          "local": "Chingola",
+          "en": "Chingola",
+          "slug": "chingola-zm102002017"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.605",
+      "lon": "27.821"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102002017009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kasompe",
+      "en": "Kasompe",
+      "slug": "kasompe"
+    },
+    "code": {
+      "id": "ZM102002017009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102002017",
+      "level": 3,
+      "name": {
+        "local": "Chingola",
+        "en": "Chingola",
+        "slug": "chingola-zm102002017"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102002",
+        "level": 2,
+        "name": {
+          "local": "Chingola",
+          "en": "Chingola",
+          "slug": "chingola-zm102002"
+        }
+      },
+      {
+        "id": "ZM102002017",
+        "level": 3,
+        "name": {
+          "local": "Chingola",
+          "en": "Chingola",
+          "slug": "chingola-zm102002017"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.664",
+      "lon": "27.916"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102002017012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lulamba",
+      "en": "Lulamba",
+      "slug": "lulamba"
+    },
+    "code": {
+      "id": "ZM102002017012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102002017",
+      "level": 3,
+      "name": {
+        "local": "Chingola",
+        "en": "Chingola",
+        "slug": "chingola-zm102002017"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102002",
+        "level": 2,
+        "name": {
+          "local": "Chingola",
+          "en": "Chingola",
+          "slug": "chingola-zm102002"
+        }
+      },
+      {
+        "id": "ZM102002017",
+        "level": 3,
+        "name": {
+          "local": "Chingola",
+          "en": "Chingola",
+          "slug": "chingola-zm102002017"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.573",
+      "lon": "27.846"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102002017014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Maiteneke",
+      "en": "Maiteneke",
+      "slug": "maiteneke"
+    },
+    "code": {
+      "id": "ZM102002017014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102002017",
+      "level": 3,
+      "name": {
+        "local": "Chingola",
+        "en": "Chingola",
+        "slug": "chingola-zm102002017"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102002",
+        "level": 2,
+        "name": {
+          "local": "Chingola",
+          "en": "Chingola",
+          "slug": "chingola-zm102002"
+        }
+      },
+      {
+        "id": "ZM102002017",
+        "level": 3,
+        "name": {
+          "local": "Chingola",
+          "en": "Chingola",
+          "slug": "chingola-zm102002017"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.565",
+      "lon": "27.83"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102002017011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mimbula",
+      "en": "Mimbula",
+      "slug": "mimbula"
+    },
+    "code": {
+      "id": "ZM102002017011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102002017",
+      "level": 3,
+      "name": {
+        "local": "Chingola",
+        "en": "Chingola",
+        "slug": "chingola-zm102002017"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102002",
+        "level": 2,
+        "name": {
+          "local": "Chingola",
+          "en": "Chingola",
+          "slug": "chingola-zm102002"
+        }
+      },
+      {
+        "id": "ZM102002017",
+        "level": 3,
+        "name": {
+          "local": "Chingola",
+          "en": "Chingola",
+          "slug": "chingola-zm102002017"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.661",
+      "lon": "27.834"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102002017002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Muchinshi",
+      "en": "Muchinshi",
+      "slug": "muchinshi"
+    },
+    "code": {
+      "id": "ZM102002017002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102002017",
+      "level": 3,
+      "name": {
+        "local": "Chingola",
+        "en": "Chingola",
+        "slug": "chingola-zm102002017"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102002",
+        "level": 2,
+        "name": {
+          "local": "Chingola",
+          "en": "Chingola",
+          "slug": "chingola-zm102002"
+        }
+      },
+      {
+        "id": "ZM102002017",
+        "level": 3,
+        "name": {
+          "local": "Chingola",
+          "en": "Chingola",
+          "slug": "chingola-zm102002017"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.477",
+      "lon": "27.532"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102002017010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Musenga",
+      "en": "Musenga",
+      "slug": "musenga"
+    },
+    "code": {
+      "id": "ZM102002017010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102002017",
+      "level": 3,
+      "name": {
+        "local": "Chingola",
+        "en": "Chingola",
+        "slug": "chingola-zm102002017"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102002",
+        "level": 2,
+        "name": {
+          "local": "Chingola",
+          "en": "Chingola",
+          "slug": "chingola-zm102002"
+        }
+      },
+      {
+        "id": "ZM102002017",
+        "level": 3,
+        "name": {
+          "local": "Chingola",
+          "en": "Chingola",
+          "slug": "chingola-zm102002017"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.62",
+      "lon": "27.957"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102002017001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mutenda",
+      "en": "Mutenda",
+      "slug": "mutenda"
+    },
+    "code": {
+      "id": "ZM102002017001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102002017",
+      "level": 3,
+      "name": {
+        "local": "Chingola",
+        "en": "Chingola",
+        "slug": "chingola-zm102002017"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102002",
+        "level": 2,
+        "name": {
+          "local": "Chingola",
+          "en": "Chingola",
+          "slug": "chingola-zm102002"
+        }
+      },
+      {
+        "id": "ZM102002017",
+        "level": 3,
+        "name": {
+          "local": "Chingola",
+          "en": "Chingola",
+          "slug": "chingola-zm102002017"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.355",
+      "lon": "27.416"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102002017017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Twatasha",
+      "en": "Twatasha",
+      "slug": "twatasha"
+    },
+    "code": {
+      "id": "ZM102002017017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102002017",
+      "level": 3,
+      "name": {
+        "local": "Chingola",
+        "en": "Chingola",
+        "slug": "chingola-zm102002017"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102002",
+        "level": 2,
+        "name": {
+          "local": "Chingola",
+          "en": "Chingola",
+          "slug": "chingola-zm102002"
+        }
+      },
+      {
+        "id": "ZM102002017",
+        "level": 3,
+        "name": {
+          "local": "Chingola",
+          "en": "Chingola",
+          "slug": "chingola-zm102002017"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.563",
+      "lon": "27.849"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

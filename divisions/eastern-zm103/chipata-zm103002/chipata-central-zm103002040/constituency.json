@@ -1,0 +1,56 @@
+{
+  "id": "ZM103002040",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Chipata Central",
+    "en": "Chipata Central",
+    "slug": "chipata-central-zm103002040"
+  },
+  "code": {
+    "id": "ZM103002040",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM103002",
+    "level": 2,
+    "name": {
+      "local": "Chipata",
+      "en": "Chipata",
+      "slug": "chipata-zm103002"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM103",
+      "level": 1,
+      "name": {
+        "local": "Eastern",
+        "en": "Eastern",
+        "slug": "eastern-zm103"
+      }
+    },
+    {
+      "id": "ZM103002",
+      "level": 2,
+      "name": {
+        "local": "Chipata",
+        "en": "Chipata",
+        "slug": "chipata-zm103002"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-13.61",
+    "lon": "32.612"
+  },
+  "metadata": {},
+  "source": {}
+}

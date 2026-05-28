@@ -1,0 +1,695 @@
+[
+  {
+    "id": "ZM103008053010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chamakuwi",
+      "en": "Chamakuwi",
+      "slug": "chamakuwi"
+    },
+    "code": {
+      "id": "ZM103008053010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103008053",
+      "level": 3,
+      "name": {
+        "local": "Kapoche",
+        "en": "Kapoche",
+        "slug": "kapoche-zm103008053"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103008",
+        "level": 2,
+        "name": {
+          "local": "Sinda",
+          "en": "Sinda",
+          "slug": "sinda-zm103008"
+        }
+      },
+      {
+        "id": "ZM103008053",
+        "level": 3,
+        "name": {
+          "local": "Kapoche",
+          "en": "Kapoche",
+          "slug": "kapoche-zm103008053"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.252",
+      "lon": "31.993"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103008053013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ching'ombe",
+      "en": "Ching'ombe",
+      "slug": "chingombe"
+    },
+    "code": {
+      "id": "ZM103008053013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103008053",
+      "level": 3,
+      "name": {
+        "local": "Kapoche",
+        "en": "Kapoche",
+        "slug": "kapoche-zm103008053"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103008",
+        "level": 2,
+        "name": {
+          "local": "Sinda",
+          "en": "Sinda",
+          "slug": "sinda-zm103008"
+        }
+      },
+      {
+        "id": "ZM103008053",
+        "level": 3,
+        "name": {
+          "local": "Kapoche",
+          "en": "Kapoche",
+          "slug": "kapoche-zm103008053"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.402",
+      "lon": "31.813"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103008053012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kamwaza",
+      "en": "Kamwaza",
+      "slug": "kamwaza"
+    },
+    "code": {
+      "id": "ZM103008053012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103008053",
+      "level": 3,
+      "name": {
+        "local": "Kapoche",
+        "en": "Kapoche",
+        "slug": "kapoche-zm103008053"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103008",
+        "level": 2,
+        "name": {
+          "local": "Sinda",
+          "en": "Sinda",
+          "slug": "sinda-zm103008"
+        }
+      },
+      {
+        "id": "ZM103008053",
+        "level": 3,
+        "name": {
+          "local": "Kapoche",
+          "en": "Kapoche",
+          "slug": "kapoche-zm103008053"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.398",
+      "lon": "31.949"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103008053015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kapoche",
+      "en": "Kapoche",
+      "slug": "kapoche"
+    },
+    "code": {
+      "id": "ZM103008053015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103008053",
+      "level": 3,
+      "name": {
+        "local": "Kapoche",
+        "en": "Kapoche",
+        "slug": "kapoche-zm103008053"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103008",
+        "level": 2,
+        "name": {
+          "local": "Sinda",
+          "en": "Sinda",
+          "slug": "sinda-zm103008"
+        }
+      },
+      {
+        "id": "ZM103008053",
+        "level": 3,
+        "name": {
+          "local": "Kapoche",
+          "en": "Kapoche",
+          "slug": "kapoche-zm103008053"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.278",
+      "lon": "31.753"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103008053019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kapungwe",
+      "en": "Kapungwe",
+      "slug": "kapungwe"
+    },
+    "code": {
+      "id": "ZM103008053019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103008053",
+      "level": 3,
+      "name": {
+        "local": "Kapoche",
+        "en": "Kapoche",
+        "slug": "kapoche-zm103008053"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103008",
+        "level": 2,
+        "name": {
+          "local": "Sinda",
+          "en": "Sinda",
+          "slug": "sinda-zm103008"
+        }
+      },
+      {
+        "id": "ZM103008053",
+        "level": 3,
+        "name": {
+          "local": "Kapoche",
+          "en": "Kapoche",
+          "slug": "kapoche-zm103008053"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.426",
+      "lon": "31.507"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103008053009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Luandazi",
+      "en": "Luandazi",
+      "slug": "luandazi"
+    },
+    "code": {
+      "id": "ZM103008053009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103008053",
+      "level": 3,
+      "name": {
+        "local": "Kapoche",
+        "en": "Kapoche",
+        "slug": "kapoche-zm103008053"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103008",
+        "level": 2,
+        "name": {
+          "local": "Sinda",
+          "en": "Sinda",
+          "slug": "sinda-zm103008"
+        }
+      },
+      {
+        "id": "ZM103008053",
+        "level": 3,
+        "name": {
+          "local": "Kapoche",
+          "en": "Kapoche",
+          "slug": "kapoche-zm103008053"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.234",
+      "lon": "31.918"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103008053018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Matambazi",
+      "en": "Matambazi",
+      "slug": "matambazi"
+    },
+    "code": {
+      "id": "ZM103008053018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103008053",
+      "level": 3,
+      "name": {
+        "local": "Kapoche",
+        "en": "Kapoche",
+        "slug": "kapoche-zm103008053"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103008",
+        "level": 2,
+        "name": {
+          "local": "Sinda",
+          "en": "Sinda",
+          "slug": "sinda-zm103008"
+        }
+      },
+      {
+        "id": "ZM103008053",
+        "level": 3,
+        "name": {
+          "local": "Kapoche",
+          "en": "Kapoche",
+          "slug": "kapoche-zm103008053"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.409",
+      "lon": "31.577"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103008053016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwangaila",
+      "en": "Mwangaila",
+      "slug": "mwangaila"
+    },
+    "code": {
+      "id": "ZM103008053016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103008053",
+      "level": 3,
+      "name": {
+        "local": "Kapoche",
+        "en": "Kapoche",
+        "slug": "kapoche-zm103008053"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103008",
+        "level": 2,
+        "name": {
+          "local": "Sinda",
+          "en": "Sinda",
+          "slug": "sinda-zm103008"
+        }
+      },
+      {
+        "id": "ZM103008053",
+        "level": 3,
+        "name": {
+          "local": "Kapoche",
+          "en": "Kapoche",
+          "slug": "kapoche-zm103008053"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.297",
+      "lon": "31.683"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103008053017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nchembwe",
+      "en": "Nchembwe",
+      "slug": "nchembwe"
+    },
+    "code": {
+      "id": "ZM103008053017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103008053",
+      "level": 3,
+      "name": {
+        "local": "Kapoche",
+        "en": "Kapoche",
+        "slug": "kapoche-zm103008053"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103008",
+        "level": 2,
+        "name": {
+          "local": "Sinda",
+          "en": "Sinda",
+          "slug": "sinda-zm103008"
+        }
+      },
+      {
+        "id": "ZM103008053",
+        "level": 3,
+        "name": {
+          "local": "Kapoche",
+          "en": "Kapoche",
+          "slug": "kapoche-zm103008053"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.429",
+      "lon": "31.699"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103008053011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nchingilizya",
+      "en": "Nchingilizya",
+      "slug": "nchingilizya"
+    },
+    "code": {
+      "id": "ZM103008053011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103008053",
+      "level": 3,
+      "name": {
+        "local": "Kapoche",
+        "en": "Kapoche",
+        "slug": "kapoche-zm103008053"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103008",
+        "level": 2,
+        "name": {
+          "local": "Sinda",
+          "en": "Sinda",
+          "slug": "sinda-zm103008"
+        }
+      },
+      {
+        "id": "ZM103008053",
+        "level": 3,
+        "name": {
+          "local": "Kapoche",
+          "en": "Kapoche",
+          "slug": "kapoche-zm103008053"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.323",
+      "lon": "31.934"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103008053014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Siwva",
+      "en": "Siwva",
+      "slug": "siwva"
+    },
+    "code": {
+      "id": "ZM103008053014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103008053",
+      "level": 3,
+      "name": {
+        "local": "Kapoche",
+        "en": "Kapoche",
+        "slug": "kapoche-zm103008053"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103008",
+        "level": 2,
+        "name": {
+          "local": "Sinda",
+          "en": "Sinda",
+          "slug": "sinda-zm103008"
+        }
+      },
+      {
+        "id": "ZM103008053",
+        "level": 3,
+        "name": {
+          "local": "Kapoche",
+          "en": "Kapoche",
+          "slug": "kapoche-zm103008053"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.31",
+      "lon": "31.83"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

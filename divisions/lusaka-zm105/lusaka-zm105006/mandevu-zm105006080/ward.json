@@ -1,0 +1,506 @@
+[
+  {
+    "id": "ZM105006080023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chaisa",
+      "en": "Chaisa",
+      "slug": "chaisa"
+    },
+    "code": {
+      "id": "ZM105006080023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105006080",
+      "level": 3,
+      "name": {
+        "local": "Mandevu",
+        "en": "Mandevu",
+        "slug": "mandevu-zm105006080"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105006",
+        "level": 2,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105006"
+        }
+      },
+      {
+        "id": "ZM105006080",
+        "level": 3,
+        "name": {
+          "local": "Mandevu",
+          "en": "Mandevu",
+          "slug": "mandevu-zm105006080"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.38",
+      "lon": "28.284"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105006080024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Justine Kabwe",
+      "en": "Justine Kabwe",
+      "slug": "justine-kabwe"
+    },
+    "code": {
+      "id": "ZM105006080024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105006080",
+      "level": 3,
+      "name": {
+        "local": "Mandevu",
+        "en": "Mandevu",
+        "slug": "mandevu-zm105006080"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105006",
+        "level": 2,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105006"
+        }
+      },
+      {
+        "id": "ZM105006080",
+        "level": 3,
+        "name": {
+          "local": "Mandevu",
+          "en": "Mandevu",
+          "slug": "mandevu-zm105006080"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.372",
+      "lon": "28.285"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105006080027",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kabanana",
+      "en": "Kabanana",
+      "slug": "kabanana"
+    },
+    "code": {
+      "id": "ZM105006080027",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105006080",
+      "level": 3,
+      "name": {
+        "local": "Mandevu",
+        "en": "Mandevu",
+        "slug": "mandevu-zm105006080"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105006",
+        "level": 2,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105006"
+        }
+      },
+      {
+        "id": "ZM105006080",
+        "level": 3,
+        "name": {
+          "local": "Mandevu",
+          "en": "Mandevu",
+          "slug": "mandevu-zm105006080"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.345",
+      "lon": "28.301"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105006080026",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mpulungu",
+      "en": "Mpulungu",
+      "slug": "mpulungu"
+    },
+    "code": {
+      "id": "ZM105006080026",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105006080",
+      "level": 3,
+      "name": {
+        "local": "Mandevu",
+        "en": "Mandevu",
+        "slug": "mandevu-zm105006080"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105006",
+        "level": 2,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105006"
+        }
+      },
+      {
+        "id": "ZM105006080",
+        "level": 3,
+        "name": {
+          "local": "Mandevu",
+          "en": "Mandevu",
+          "slug": "mandevu-zm105006080"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.33",
+      "lon": "28.3"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105006080021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mulungushi",
+      "en": "Mulungushi",
+      "slug": "mulungushi"
+    },
+    "code": {
+      "id": "ZM105006080021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105006080",
+      "level": 3,
+      "name": {
+        "local": "Mandevu",
+        "en": "Mandevu",
+        "slug": "mandevu-zm105006080"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105006",
+        "level": 2,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105006"
+        }
+      },
+      {
+        "id": "ZM105006080",
+        "level": 3,
+        "name": {
+          "local": "Mandevu",
+          "en": "Mandevu",
+          "slug": "mandevu-zm105006080"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.386",
+      "lon": "28.315"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105006080022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ngwerere",
+      "en": "Ngwerere",
+      "slug": "ngwerere"
+    },
+    "code": {
+      "id": "ZM105006080022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105006080",
+      "level": 3,
+      "name": {
+        "local": "Mandevu",
+        "en": "Mandevu",
+        "slug": "mandevu-zm105006080"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105006",
+        "level": 2,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105006"
+        }
+      },
+      {
+        "id": "ZM105006080",
+        "level": 3,
+        "name": {
+          "local": "Mandevu",
+          "en": "Mandevu",
+          "slug": "mandevu-zm105006080"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.387",
+      "lon": "28.293"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105006080025",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Raphael Chota",
+      "en": "Raphael Chota",
+      "slug": "raphael-chota"
+    },
+    "code": {
+      "id": "ZM105006080025",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105006080",
+      "level": 3,
+      "name": {
+        "local": "Mandevu",
+        "en": "Mandevu",
+        "slug": "mandevu-zm105006080"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105006",
+        "level": 2,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105006"
+        }
+      },
+      {
+        "id": "ZM105006080",
+        "level": 3,
+        "name": {
+          "local": "Mandevu",
+          "en": "Mandevu",
+          "slug": "mandevu-zm105006080"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.362",
+      "lon": "28.29"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM105006080020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Roma",
+      "en": "Roma",
+      "slug": "roma"
+    },
+    "code": {
+      "id": "ZM105006080020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM105006080",
+      "level": 3,
+      "name": {
+        "local": "Mandevu",
+        "en": "Mandevu",
+        "slug": "mandevu-zm105006080"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM105",
+        "level": 1,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105"
+        }
+      },
+      {
+        "id": "ZM105006",
+        "level": 2,
+        "name": {
+          "local": "Lusaka",
+          "en": "Lusaka",
+          "slug": "lusaka-zm105006"
+        }
+      },
+      {
+        "id": "ZM105006080",
+        "level": 3,
+        "name": {
+          "local": "Mandevu",
+          "en": "Mandevu",
+          "slug": "mandevu-zm105006080"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.351",
+      "lon": "28.324"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

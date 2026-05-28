@@ -1,0 +1,506 @@
+[
+  {
+    "id": "ZM108011116006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kalilele",
+      "en": "Kalilele",
+      "slug": "kalilele"
+    },
+    "code": {
+      "id": "ZM108011116006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108011116",
+      "level": 3,
+      "name": {
+        "local": "Mushindamo",
+        "en": "Mushindamo",
+        "slug": "mushindamo-zm108011116"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108011",
+        "level": 2,
+        "name": {
+          "local": "Mushindamo",
+          "en": "Mushindamo",
+          "slug": "mushindamo-zm108011"
+        }
+      },
+      {
+        "id": "ZM108011116",
+        "level": 3,
+        "name": {
+          "local": "Mushindamo",
+          "en": "Mushindamo",
+          "slug": "mushindamo-zm108011116"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.376",
+      "lon": "26.968"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108011116005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kangwena",
+      "en": "Kangwena",
+      "slug": "kangwena"
+    },
+    "code": {
+      "id": "ZM108011116005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108011116",
+      "level": 3,
+      "name": {
+        "local": "Mushindamo",
+        "en": "Mushindamo",
+        "slug": "mushindamo-zm108011116"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108011",
+        "level": 2,
+        "name": {
+          "local": "Mushindamo",
+          "en": "Mushindamo",
+          "slug": "mushindamo-zm108011"
+        }
+      },
+      {
+        "id": "ZM108011116",
+        "level": 3,
+        "name": {
+          "local": "Mushindamo",
+          "en": "Mushindamo",
+          "slug": "mushindamo-zm108011116"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.258",
+      "lon": "27.231"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108011116004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kikola",
+      "en": "Kikola",
+      "slug": "kikola"
+    },
+    "code": {
+      "id": "ZM108011116004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108011116",
+      "level": 3,
+      "name": {
+        "local": "Mushindamo",
+        "en": "Mushindamo",
+        "slug": "mushindamo-zm108011116"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108011",
+        "level": 2,
+        "name": {
+          "local": "Mushindamo",
+          "en": "Mushindamo",
+          "slug": "mushindamo-zm108011"
+        }
+      },
+      {
+        "id": "ZM108011116",
+        "level": 3,
+        "name": {
+          "local": "Mushindamo",
+          "en": "Mushindamo",
+          "slug": "mushindamo-zm108011116"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.07",
+      "lon": "27.225"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108011116001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kilumba",
+      "en": "Kilumba",
+      "slug": "kilumba"
+    },
+    "code": {
+      "id": "ZM108011116001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108011116",
+      "level": 3,
+      "name": {
+        "local": "Mushindamo",
+        "en": "Mushindamo",
+        "slug": "mushindamo-zm108011116"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108011",
+        "level": 2,
+        "name": {
+          "local": "Mushindamo",
+          "en": "Mushindamo",
+          "slug": "mushindamo-zm108011"
+        }
+      },
+      {
+        "id": "ZM108011116",
+        "level": 3,
+        "name": {
+          "local": "Mushindamo",
+          "en": "Mushindamo",
+          "slug": "mushindamo-zm108011116"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.461",
+      "lon": "26.701"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108011116007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mapunga",
+      "en": "Mapunga",
+      "slug": "mapunga"
+    },
+    "code": {
+      "id": "ZM108011116007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108011116",
+      "level": 3,
+      "name": {
+        "local": "Mushindamo",
+        "en": "Mushindamo",
+        "slug": "mushindamo-zm108011116"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108011",
+        "level": 2,
+        "name": {
+          "local": "Mushindamo",
+          "en": "Mushindamo",
+          "slug": "mushindamo-zm108011"
+        }
+      },
+      {
+        "id": "ZM108011116",
+        "level": 3,
+        "name": {
+          "local": "Mushindamo",
+          "en": "Mushindamo",
+          "slug": "mushindamo-zm108011116"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.031",
+      "lon": "26.843"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108011116008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mujimanzovu",
+      "en": "Mujimanzovu",
+      "slug": "mujimanzovu"
+    },
+    "code": {
+      "id": "ZM108011116008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108011116",
+      "level": 3,
+      "name": {
+        "local": "Mushindamo",
+        "en": "Mushindamo",
+        "slug": "mushindamo-zm108011116"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108011",
+        "level": 2,
+        "name": {
+          "local": "Mushindamo",
+          "en": "Mushindamo",
+          "slug": "mushindamo-zm108011"
+        }
+      },
+      {
+        "id": "ZM108011116",
+        "level": 3,
+        "name": {
+          "local": "Mushindamo",
+          "en": "Mushindamo",
+          "slug": "mushindamo-zm108011116"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.816",
+      "lon": "26.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108011116002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mulonga",
+      "en": "Mulonga",
+      "slug": "mulonga"
+    },
+    "code": {
+      "id": "ZM108011116002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108011116",
+      "level": 3,
+      "name": {
+        "local": "Mushindamo",
+        "en": "Mushindamo",
+        "slug": "mushindamo-zm108011116"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108011",
+        "level": 2,
+        "name": {
+          "local": "Mushindamo",
+          "en": "Mushindamo",
+          "slug": "mushindamo-zm108011"
+        }
+      },
+      {
+        "id": "ZM108011116",
+        "level": 3,
+        "name": {
+          "local": "Mushindamo",
+          "en": "Mushindamo",
+          "slug": "mushindamo-zm108011116"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.078",
+      "lon": "26.841"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM108011116003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Musaka",
+      "en": "Musaka",
+      "slug": "musaka"
+    },
+    "code": {
+      "id": "ZM108011116003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM108011116",
+      "level": 3,
+      "name": {
+        "local": "Mushindamo",
+        "en": "Mushindamo",
+        "slug": "mushindamo-zm108011116"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM108",
+        "level": 1,
+        "name": {
+          "local": "North-Western",
+          "en": "North-Western",
+          "slug": "north-western-zm108"
+        }
+      },
+      {
+        "id": "ZM108011",
+        "level": 2,
+        "name": {
+          "local": "Mushindamo",
+          "en": "Mushindamo",
+          "slug": "mushindamo-zm108011"
+        }
+      },
+      {
+        "id": "ZM108011116",
+        "level": 3,
+        "name": {
+          "local": "Mushindamo",
+          "en": "Mushindamo",
+          "slug": "mushindamo-zm108011116"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.788",
+      "lon": "27.121"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

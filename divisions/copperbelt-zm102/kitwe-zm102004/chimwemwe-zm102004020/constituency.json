@@ -1,0 +1,56 @@
+{
+  "id": "ZM102004020",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Chimwemwe",
+    "en": "Chimwemwe",
+    "slug": "chimwemwe-zm102004020"
+  },
+  "code": {
+    "id": "ZM102004020",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM102004",
+    "level": 2,
+    "name": {
+      "local": "Kitwe",
+      "en": "Kitwe",
+      "slug": "kitwe-zm102004"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM102",
+      "level": 1,
+      "name": {
+        "local": "Copperbelt",
+        "en": "Copperbelt",
+        "slug": "copperbelt-zm102"
+      }
+    },
+    {
+      "id": "ZM102004",
+      "level": 2,
+      "name": {
+        "local": "Kitwe",
+        "en": "Kitwe",
+        "slug": "kitwe-zm102004"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 7
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-12.715",
+    "lon": "28.178"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,758 @@
+[
+  {
+    "id": "ZM110016156001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kalongola",
+      "en": "Kalongola",
+      "slug": "kalongola"
+    },
+    "code": {
+      "id": "ZM110016156001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110016156",
+      "level": 3,
+      "name": {
+        "local": "Sioma",
+        "en": "Sioma",
+        "slug": "sioma-zm110016156"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110016",
+        "level": 2,
+        "name": {
+          "local": "Sioma",
+          "en": "Sioma",
+          "slug": "sioma-zm110016"
+        }
+      },
+      {
+        "id": "ZM110016156",
+        "level": 3,
+        "name": {
+          "local": "Sioma",
+          "en": "Sioma",
+          "slug": "sioma-zm110016156"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.189",
+      "lon": "23.122"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110016156011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lipaneno",
+      "en": "Lipaneno",
+      "slug": "lipaneno"
+    },
+    "code": {
+      "id": "ZM110016156011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110016156",
+      "level": 3,
+      "name": {
+        "local": "Sioma",
+        "en": "Sioma",
+        "slug": "sioma-zm110016156"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110016",
+        "level": 2,
+        "name": {
+          "local": "Sioma",
+          "en": "Sioma",
+          "slug": "sioma-zm110016"
+        }
+      },
+      {
+        "id": "ZM110016156",
+        "level": 3,
+        "name": {
+          "local": "Sioma",
+          "en": "Sioma",
+          "slug": "sioma-zm110016156"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.182",
+      "lon": "22.988"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110016156010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Liwandamo",
+      "en": "Liwandamo",
+      "slug": "liwandamo"
+    },
+    "code": {
+      "id": "ZM110016156010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110016156",
+      "level": 3,
+      "name": {
+        "local": "Sioma",
+        "en": "Sioma",
+        "slug": "sioma-zm110016156"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110016",
+        "level": 2,
+        "name": {
+          "local": "Sioma",
+          "en": "Sioma",
+          "slug": "sioma-zm110016"
+        }
+      },
+      {
+        "id": "ZM110016156",
+        "level": 3,
+        "name": {
+          "local": "Sioma",
+          "en": "Sioma",
+          "slug": "sioma-zm110016156"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.969",
+      "lon": "22.982"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110016156005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbeta",
+      "en": "Mbeta",
+      "slug": "mbeta"
+    },
+    "code": {
+      "id": "ZM110016156005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110016156",
+      "level": 3,
+      "name": {
+        "local": "Sioma",
+        "en": "Sioma",
+        "slug": "sioma-zm110016156"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110016",
+        "level": 2,
+        "name": {
+          "local": "Sioma",
+          "en": "Sioma",
+          "slug": "sioma-zm110016"
+        }
+      },
+      {
+        "id": "ZM110016156",
+        "level": 3,
+        "name": {
+          "local": "Sioma",
+          "en": "Sioma",
+          "slug": "sioma-zm110016156"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.426",
+      "lon": "23.387"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110016156007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbume",
+      "en": "Mbume",
+      "slug": "mbume"
+    },
+    "code": {
+      "id": "ZM110016156007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110016156",
+      "level": 3,
+      "name": {
+        "local": "Sioma",
+        "en": "Sioma",
+        "slug": "sioma-zm110016156"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110016",
+        "level": 2,
+        "name": {
+          "local": "Sioma",
+          "en": "Sioma",
+          "slug": "sioma-zm110016"
+        }
+      },
+      {
+        "id": "ZM110016156",
+        "level": 3,
+        "name": {
+          "local": "Sioma",
+          "en": "Sioma",
+          "slug": "sioma-zm110016156"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.664",
+      "lon": "23.307"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110016156012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mulamba",
+      "en": "Mulamba",
+      "slug": "mulamba"
+    },
+    "code": {
+      "id": "ZM110016156012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110016156",
+      "level": 3,
+      "name": {
+        "local": "Sioma",
+        "en": "Sioma",
+        "slug": "sioma-zm110016156"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110016",
+        "level": 2,
+        "name": {
+          "local": "Sioma",
+          "en": "Sioma",
+          "slug": "sioma-zm110016"
+        }
+      },
+      {
+        "id": "ZM110016156",
+        "level": 3,
+        "name": {
+          "local": "Sioma",
+          "en": "Sioma",
+          "slug": "sioma-zm110016156"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.298",
+      "lon": "23.054"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110016156009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mutomena",
+      "en": "Mutomena",
+      "slug": "mutomena"
+    },
+    "code": {
+      "id": "ZM110016156009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110016156",
+      "level": 3,
+      "name": {
+        "local": "Sioma",
+        "en": "Sioma",
+        "slug": "sioma-zm110016156"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110016",
+        "level": 2,
+        "name": {
+          "local": "Sioma",
+          "en": "Sioma",
+          "slug": "sioma-zm110016"
+        }
+      },
+      {
+        "id": "ZM110016156",
+        "level": 3,
+        "name": {
+          "local": "Sioma",
+          "en": "Sioma",
+          "slug": "sioma-zm110016156"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.891",
+      "lon": "23.353"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110016156003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nalwashi",
+      "en": "Nalwashi",
+      "slug": "nalwashi"
+    },
+    "code": {
+      "id": "ZM110016156003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110016156",
+      "level": 3,
+      "name": {
+        "local": "Sioma",
+        "en": "Sioma",
+        "slug": "sioma-zm110016156"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110016",
+        "level": 2,
+        "name": {
+          "local": "Sioma",
+          "en": "Sioma",
+          "slug": "sioma-zm110016"
+        }
+      },
+      {
+        "id": "ZM110016156",
+        "level": 3,
+        "name": {
+          "local": "Sioma",
+          "en": "Sioma",
+          "slug": "sioma-zm110016156"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.35",
+      "lon": "22.771"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110016156004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nangweshi",
+      "en": "Nangweshi",
+      "slug": "nangweshi"
+    },
+    "code": {
+      "id": "ZM110016156004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110016156",
+      "level": 3,
+      "name": {
+        "local": "Sioma",
+        "en": "Sioma",
+        "slug": "sioma-zm110016156"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110016",
+        "level": 2,
+        "name": {
+          "local": "Sioma",
+          "en": "Sioma",
+          "slug": "sioma-zm110016"
+        }
+      },
+      {
+        "id": "ZM110016156",
+        "level": 3,
+        "name": {
+          "local": "Sioma",
+          "en": "Sioma",
+          "slug": "sioma-zm110016156"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.438",
+      "lon": "23.32"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110016156008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sikabenga",
+      "en": "Sikabenga",
+      "slug": "sikabenga"
+    },
+    "code": {
+      "id": "ZM110016156008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110016156",
+      "level": 3,
+      "name": {
+        "local": "Sioma",
+        "en": "Sioma",
+        "slug": "sioma-zm110016156"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110016",
+        "level": 2,
+        "name": {
+          "local": "Sioma",
+          "en": "Sioma",
+          "slug": "sioma-zm110016"
+        }
+      },
+      {
+        "id": "ZM110016156",
+        "level": 3,
+        "name": {
+          "local": "Sioma",
+          "en": "Sioma",
+          "slug": "sioma-zm110016156"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.57",
+      "lon": "23.04"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110016156006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sioma",
+      "en": "Sioma",
+      "slug": "sioma"
+    },
+    "code": {
+      "id": "ZM110016156006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110016156",
+      "level": 3,
+      "name": {
+        "local": "Sioma",
+        "en": "Sioma",
+        "slug": "sioma-zm110016156"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110016",
+        "level": 2,
+        "name": {
+          "local": "Sioma",
+          "en": "Sioma",
+          "slug": "sioma-zm110016"
+        }
+      },
+      {
+        "id": "ZM110016156",
+        "level": 3,
+        "name": {
+          "local": "Sioma",
+          "en": "Sioma",
+          "slug": "sioma-zm110016156"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.669",
+      "lon": "23.519"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM110016156002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Watembo",
+      "en": "Watembo",
+      "slug": "watembo"
+    },
+    "code": {
+      "id": "ZM110016156002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM110016156",
+      "level": 3,
+      "name": {
+        "local": "Sioma",
+        "en": "Sioma",
+        "slug": "sioma-zm110016156"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM110",
+        "level": 1,
+        "name": {
+          "local": "Western",
+          "en": "Western",
+          "slug": "western-zm110"
+        }
+      },
+      {
+        "id": "ZM110016",
+        "level": 2,
+        "name": {
+          "local": "Sioma",
+          "en": "Sioma",
+          "slug": "sioma-zm110016"
+        }
+      },
+      {
+        "id": "ZM110016156",
+        "level": 3,
+        "name": {
+          "local": "Sioma",
+          "en": "Sioma",
+          "slug": "sioma-zm110016156"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.331",
+      "lon": "23.092"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

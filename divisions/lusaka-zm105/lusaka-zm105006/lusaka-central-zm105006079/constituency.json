@@ -1,0 +1,56 @@
+{
+  "id": "ZM105006079",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Lusaka Central",
+    "en": "Lusaka Central",
+    "slug": "lusaka-central-zm105006079"
+  },
+  "code": {
+    "id": "ZM105006079",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM105006",
+    "level": 2,
+    "name": {
+      "local": "Lusaka",
+      "en": "Lusaka",
+      "slug": "lusaka-zm105006"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM105",
+      "level": 1,
+      "name": {
+        "local": "Lusaka",
+        "en": "Lusaka",
+        "slug": "lusaka-zm105"
+      }
+    },
+    {
+      "id": "ZM105006",
+      "level": 2,
+      "name": {
+        "local": "Lusaka",
+        "en": "Lusaka",
+        "slug": "lusaka-zm105006"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-15.444",
+    "lon": "28.385"
+  },
+  "metadata": {},
+  "source": {}
+}

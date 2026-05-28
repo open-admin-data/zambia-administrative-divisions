@@ -1,0 +1,695 @@
+[
+  {
+    "id": "ZM109007128002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chivuna",
+      "en": "Chivuna",
+      "slug": "chivuna"
+    },
+    "code": {
+      "id": "ZM109007128002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109007128",
+      "level": 3,
+      "name": {
+        "local": "Magoye",
+        "en": "Magoye",
+        "slug": "magoye-zm109007128"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109007",
+        "level": 2,
+        "name": {
+          "local": "Mazabuka",
+          "en": "Mazabuka",
+          "slug": "mazabuka-zm109007"
+        }
+      },
+      {
+        "id": "ZM109007128",
+        "level": 3,
+        "name": {
+          "local": "Magoye",
+          "en": "Magoye",
+          "slug": "magoye-zm109007128"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.204",
+      "lon": "27.813"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109007128011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Itebe",
+      "en": "Itebe",
+      "slug": "itebe"
+    },
+    "code": {
+      "id": "ZM109007128011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109007128",
+      "level": 3,
+      "name": {
+        "local": "Magoye",
+        "en": "Magoye",
+        "slug": "magoye-zm109007128"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109007",
+        "level": 2,
+        "name": {
+          "local": "Mazabuka",
+          "en": "Mazabuka",
+          "slug": "mazabuka-zm109007"
+        }
+      },
+      {
+        "id": "ZM109007128",
+        "level": 3,
+        "name": {
+          "local": "Magoye",
+          "en": "Magoye",
+          "slug": "magoye-zm109007128"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.654",
+      "lon": "27.438"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109007128010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kalama",
+      "en": "Kalama",
+      "slug": "kalama"
+    },
+    "code": {
+      "id": "ZM109007128010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109007128",
+      "level": 3,
+      "name": {
+        "local": "Magoye",
+        "en": "Magoye",
+        "slug": "magoye-zm109007128"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109007",
+        "level": 2,
+        "name": {
+          "local": "Mazabuka",
+          "en": "Mazabuka",
+          "slug": "mazabuka-zm109007"
+        }
+      },
+      {
+        "id": "ZM109007128",
+        "level": 3,
+        "name": {
+          "local": "Magoye",
+          "en": "Magoye",
+          "slug": "magoye-zm109007128"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.881",
+      "lon": "27.48"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109007128003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbaya",
+      "en": "Mbaya",
+      "slug": "mbaya"
+    },
+    "code": {
+      "id": "ZM109007128003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109007128",
+      "level": 3,
+      "name": {
+        "local": "Magoye",
+        "en": "Magoye",
+        "slug": "magoye-zm109007128"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109007",
+        "level": 2,
+        "name": {
+          "local": "Mazabuka",
+          "en": "Mazabuka",
+          "slug": "mazabuka-zm109007"
+        }
+      },
+      {
+        "id": "ZM109007128",
+        "level": 3,
+        "name": {
+          "local": "Magoye",
+          "en": "Magoye",
+          "slug": "magoye-zm109007128"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.137",
+      "lon": "27.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109007128009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Munenga",
+      "en": "Munenga",
+      "slug": "munenga"
+    },
+    "code": {
+      "id": "ZM109007128009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109007128",
+      "level": 3,
+      "name": {
+        "local": "Magoye",
+        "en": "Magoye",
+        "slug": "magoye-zm109007128"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109007",
+        "level": 2,
+        "name": {
+          "local": "Mazabuka",
+          "en": "Mazabuka",
+          "slug": "mazabuka-zm109007"
+        }
+      },
+      {
+        "id": "ZM109007128",
+        "level": 3,
+        "name": {
+          "local": "Magoye",
+          "en": "Magoye",
+          "slug": "magoye-zm109007128"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.925",
+      "lon": "27.571"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109007128005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Munjile",
+      "en": "Munjile",
+      "slug": "munjile"
+    },
+    "code": {
+      "id": "ZM109007128005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109007128",
+      "level": 3,
+      "name": {
+        "local": "Magoye",
+        "en": "Magoye",
+        "slug": "magoye-zm109007128"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109007",
+        "level": 2,
+        "name": {
+          "local": "Mazabuka",
+          "en": "Mazabuka",
+          "slug": "mazabuka-zm109007"
+        }
+      },
+      {
+        "id": "ZM109007128",
+        "level": 3,
+        "name": {
+          "local": "Magoye",
+          "en": "Magoye",
+          "slug": "magoye-zm109007128"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.124",
+      "lon": "27.665"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109007128004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Musuma",
+      "en": "Musuma",
+      "slug": "musuma"
+    },
+    "code": {
+      "id": "ZM109007128004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109007128",
+      "level": 3,
+      "name": {
+        "local": "Magoye",
+        "en": "Magoye",
+        "slug": "magoye-zm109007128"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109007",
+        "level": 2,
+        "name": {
+          "local": "Mazabuka",
+          "en": "Mazabuka",
+          "slug": "mazabuka-zm109007"
+        }
+      },
+      {
+        "id": "ZM109007128",
+        "level": 3,
+        "name": {
+          "local": "Magoye",
+          "en": "Magoye",
+          "slug": "magoye-zm109007128"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.07",
+      "lon": "27.714"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109007128008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwanachingwala",
+      "en": "Mwanachingwala",
+      "slug": "mwanachingwala"
+    },
+    "code": {
+      "id": "ZM109007128008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109007128",
+      "level": 3,
+      "name": {
+        "local": "Magoye",
+        "en": "Magoye",
+        "slug": "magoye-zm109007128"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109007",
+        "level": 2,
+        "name": {
+          "local": "Mazabuka",
+          "en": "Mazabuka",
+          "slug": "mazabuka-zm109007"
+        }
+      },
+      {
+        "id": "ZM109007128",
+        "level": 3,
+        "name": {
+          "local": "Magoye",
+          "en": "Magoye",
+          "slug": "magoye-zm109007128"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.885",
+      "lon": "27.598"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109007128007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nachipooma",
+      "en": "Nachipooma",
+      "slug": "nachipooma"
+    },
+    "code": {
+      "id": "ZM109007128007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109007128",
+      "level": 3,
+      "name": {
+        "local": "Magoye",
+        "en": "Magoye",
+        "slug": "magoye-zm109007128"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109007",
+        "level": 2,
+        "name": {
+          "local": "Mazabuka",
+          "en": "Mazabuka",
+          "slug": "mazabuka-zm109007"
+        }
+      },
+      {
+        "id": "ZM109007128",
+        "level": 3,
+        "name": {
+          "local": "Magoye",
+          "en": "Magoye",
+          "slug": "magoye-zm109007128"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.902",
+      "lon": "27.653"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109007128006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ngwezi",
+      "en": "Ngwezi",
+      "slug": "ngwezi"
+    },
+    "code": {
+      "id": "ZM109007128006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109007128",
+      "level": 3,
+      "name": {
+        "local": "Magoye",
+        "en": "Magoye",
+        "slug": "magoye-zm109007128"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109007",
+        "level": 2,
+        "name": {
+          "local": "Mazabuka",
+          "en": "Mazabuka",
+          "slug": "mazabuka-zm109007"
+        }
+      },
+      {
+        "id": "ZM109007128",
+        "level": 3,
+        "name": {
+          "local": "Magoye",
+          "en": "Magoye",
+          "slug": "magoye-zm109007128"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.988",
+      "lon": "27.661"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109007128001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nkonkola",
+      "en": "Nkonkola",
+      "slug": "nkonkola"
+    },
+    "code": {
+      "id": "ZM109007128001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109007128",
+      "level": 3,
+      "name": {
+        "local": "Magoye",
+        "en": "Magoye",
+        "slug": "magoye-zm109007128"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109007",
+        "level": 2,
+        "name": {
+          "local": "Mazabuka",
+          "en": "Mazabuka",
+          "slug": "mazabuka-zm109007"
+        }
+      },
+      {
+        "id": "ZM109007128",
+        "level": 3,
+        "name": {
+          "local": "Magoye",
+          "en": "Magoye",
+          "slug": "magoye-zm109007128"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.251",
+      "lon": "27.957"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

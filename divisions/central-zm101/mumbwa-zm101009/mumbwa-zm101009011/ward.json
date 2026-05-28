@@ -1,0 +1,758 @@
+[
+  {
+    "id": "ZM101009011003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chibolyo",
+      "en": "Chibolyo",
+      "slug": "chibolyo"
+    },
+    "code": {
+      "id": "ZM101009011003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101009011",
+      "level": 3,
+      "name": {
+        "local": "Mumbwa",
+        "en": "Mumbwa",
+        "slug": "mumbwa-zm101009011"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101009",
+        "level": 2,
+        "name": {
+          "local": "Mumbwa",
+          "en": "Mumbwa",
+          "slug": "mumbwa-zm101009"
+        }
+      },
+      {
+        "id": "ZM101009011",
+        "level": 3,
+        "name": {
+          "local": "Mumbwa",
+          "en": "Mumbwa",
+          "slug": "mumbwa-zm101009011"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.187",
+      "lon": "26.803"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101009011007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kalwanyembe",
+      "en": "Kalwanyembe",
+      "slug": "kalwanyembe"
+    },
+    "code": {
+      "id": "ZM101009011007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101009011",
+      "level": 3,
+      "name": {
+        "local": "Mumbwa",
+        "en": "Mumbwa",
+        "slug": "mumbwa-zm101009011"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101009",
+        "level": 2,
+        "name": {
+          "local": "Mumbwa",
+          "en": "Mumbwa",
+          "slug": "mumbwa-zm101009"
+        }
+      },
+      {
+        "id": "ZM101009011",
+        "level": 3,
+        "name": {
+          "local": "Mumbwa",
+          "en": "Mumbwa",
+          "slug": "mumbwa-zm101009011"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.706",
+      "lon": "26.881"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101009011009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kamilambo",
+      "en": "Kamilambo",
+      "slug": "kamilambo"
+    },
+    "code": {
+      "id": "ZM101009011009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101009011",
+      "level": 3,
+      "name": {
+        "local": "Mumbwa",
+        "en": "Mumbwa",
+        "slug": "mumbwa-zm101009011"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101009",
+        "level": 2,
+        "name": {
+          "local": "Mumbwa",
+          "en": "Mumbwa",
+          "slug": "mumbwa-zm101009"
+        }
+      },
+      {
+        "id": "ZM101009011",
+        "level": 3,
+        "name": {
+          "local": "Mumbwa",
+          "en": "Mumbwa",
+          "slug": "mumbwa-zm101009011"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.716",
+      "lon": "27.107"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101009011002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lutale",
+      "en": "Lutale",
+      "slug": "lutale"
+    },
+    "code": {
+      "id": "ZM101009011002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101009011",
+      "level": 3,
+      "name": {
+        "local": "Mumbwa",
+        "en": "Mumbwa",
+        "slug": "mumbwa-zm101009011"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101009",
+        "level": 2,
+        "name": {
+          "local": "Mumbwa",
+          "en": "Mumbwa",
+          "slug": "mumbwa-zm101009"
+        }
+      },
+      {
+        "id": "ZM101009011",
+        "level": 3,
+        "name": {
+          "local": "Mumbwa",
+          "en": "Mumbwa",
+          "slug": "mumbwa-zm101009011"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.931",
+      "lon": "26.8"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101009011012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Makebo",
+      "en": "Makebo",
+      "slug": "makebo"
+    },
+    "code": {
+      "id": "ZM101009011012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101009011",
+      "level": 3,
+      "name": {
+        "local": "Mumbwa",
+        "en": "Mumbwa",
+        "slug": "mumbwa-zm101009011"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101009",
+        "level": 2,
+        "name": {
+          "local": "Mumbwa",
+          "en": "Mumbwa",
+          "slug": "mumbwa-zm101009"
+        }
+      },
+      {
+        "id": "ZM101009011",
+        "level": 3,
+        "name": {
+          "local": "Mumbwa",
+          "en": "Mumbwa",
+          "slug": "mumbwa-zm101009011"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.951",
+      "lon": "27.011"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101009011008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mpusu",
+      "en": "Mpusu",
+      "slug": "mpusu"
+    },
+    "code": {
+      "id": "ZM101009011008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101009011",
+      "level": 3,
+      "name": {
+        "local": "Mumbwa",
+        "en": "Mumbwa",
+        "slug": "mumbwa-zm101009011"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101009",
+        "level": 2,
+        "name": {
+          "local": "Mumbwa",
+          "en": "Mumbwa",
+          "slug": "mumbwa-zm101009"
+        }
+      },
+      {
+        "id": "ZM101009011",
+        "level": 3,
+        "name": {
+          "local": "Mumbwa",
+          "en": "Mumbwa",
+          "slug": "mumbwa-zm101009011"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.353",
+      "lon": "27.088"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101009011010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mumba",
+      "en": "Mumba",
+      "slug": "mumba"
+    },
+    "code": {
+      "id": "ZM101009011010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101009011",
+      "level": 3,
+      "name": {
+        "local": "Mumbwa",
+        "en": "Mumbwa",
+        "slug": "mumbwa-zm101009011"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101009",
+        "level": 2,
+        "name": {
+          "local": "Mumbwa",
+          "en": "Mumbwa",
+          "slug": "mumbwa-zm101009"
+        }
+      },
+      {
+        "id": "ZM101009011",
+        "level": 3,
+        "name": {
+          "local": "Mumbwa",
+          "en": "Mumbwa",
+          "slug": "mumbwa-zm101009011"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.933",
+      "lon": "27.119"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101009011011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mupona",
+      "en": "Mupona",
+      "slug": "mupona"
+    },
+    "code": {
+      "id": "ZM101009011011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101009011",
+      "level": 3,
+      "name": {
+        "local": "Mumbwa",
+        "en": "Mumbwa",
+        "slug": "mumbwa-zm101009011"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101009",
+        "level": 2,
+        "name": {
+          "local": "Mumbwa",
+          "en": "Mumbwa",
+          "slug": "mumbwa-zm101009"
+        }
+      },
+      {
+        "id": "ZM101009011",
+        "level": 3,
+        "name": {
+          "local": "Mumbwa",
+          "en": "Mumbwa",
+          "slug": "mumbwa-zm101009011"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.981",
+      "lon": "27.061"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101009011001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nalusanga",
+      "en": "Nalusanga",
+      "slug": "nalusanga"
+    },
+    "code": {
+      "id": "ZM101009011001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101009011",
+      "level": 3,
+      "name": {
+        "local": "Mumbwa",
+        "en": "Mumbwa",
+        "slug": "mumbwa-zm101009011"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101009",
+        "level": 2,
+        "name": {
+          "local": "Mumbwa",
+          "en": "Mumbwa",
+          "slug": "mumbwa-zm101009"
+        }
+      },
+      {
+        "id": "ZM101009011",
+        "level": 3,
+        "name": {
+          "local": "Mumbwa",
+          "en": "Mumbwa",
+          "slug": "mumbwa-zm101009011"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.894",
+      "lon": "26.092"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101009011006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Naluvwi",
+      "en": "Naluvwi",
+      "slug": "naluvwi"
+    },
+    "code": {
+      "id": "ZM101009011006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101009011",
+      "level": 3,
+      "name": {
+        "local": "Mumbwa",
+        "en": "Mumbwa",
+        "slug": "mumbwa-zm101009011"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101009",
+        "level": 2,
+        "name": {
+          "local": "Mumbwa",
+          "en": "Mumbwa",
+          "slug": "mumbwa-zm101009"
+        }
+      },
+      {
+        "id": "ZM101009011",
+        "level": 3,
+        "name": {
+          "local": "Mumbwa",
+          "en": "Mumbwa",
+          "slug": "mumbwa-zm101009011"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.257",
+      "lon": "27.06"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101009011004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nambala",
+      "en": "Nambala",
+      "slug": "nambala"
+    },
+    "code": {
+      "id": "ZM101009011004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101009011",
+      "level": 3,
+      "name": {
+        "local": "Mumbwa",
+        "en": "Mumbwa",
+        "slug": "mumbwa-zm101009011"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101009",
+        "level": 2,
+        "name": {
+          "local": "Mumbwa",
+          "en": "Mumbwa",
+          "slug": "mumbwa-zm101009"
+        }
+      },
+      {
+        "id": "ZM101009011",
+        "level": 3,
+        "name": {
+          "local": "Mumbwa",
+          "en": "Mumbwa",
+          "slug": "mumbwa-zm101009011"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.161",
+      "lon": "27.057"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM101009011005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Shimbizhi",
+      "en": "Shimbizhi",
+      "slug": "shimbizhi"
+    },
+    "code": {
+      "id": "ZM101009011005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM101009011",
+      "level": 3,
+      "name": {
+        "local": "Mumbwa",
+        "en": "Mumbwa",
+        "slug": "mumbwa-zm101009011"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM101",
+        "level": 1,
+        "name": {
+          "local": "Central",
+          "en": "Central",
+          "slug": "central-zm101"
+        }
+      },
+      {
+        "id": "ZM101009",
+        "level": 2,
+        "name": {
+          "local": "Mumbwa",
+          "en": "Mumbwa",
+          "slug": "mumbwa-zm101009"
+        }
+      },
+      {
+        "id": "ZM101009011",
+        "level": 3,
+        "name": {
+          "local": "Mumbwa",
+          "en": "Mumbwa",
+          "slug": "mumbwa-zm101009011"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.069",
+      "lon": "27.078"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

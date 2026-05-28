@@ -1,0 +1,56 @@
+{
+  "id": "ZM104011069",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Bangweulu",
+    "en": "Bangweulu",
+    "slug": "bangweulu-zm104011069"
+  },
+  "code": {
+    "id": "ZM104011069",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM104011",
+    "level": 2,
+    "name": {
+      "local": "Samfya",
+      "en": "Samfya",
+      "slug": "samfya-zm104011"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM104",
+      "level": 1,
+      "name": {
+        "local": "Luapula",
+        "en": "Luapula",
+        "slug": "luapula-zm104"
+      }
+    },
+    {
+      "id": "ZM104011",
+      "level": 2,
+      "name": {
+        "local": "Samfya",
+        "en": "Samfya",
+        "slug": "samfya-zm104011"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 10
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-11.747",
+    "lon": "29.648"
+  },
+  "metadata": {},
+  "source": {}
+}

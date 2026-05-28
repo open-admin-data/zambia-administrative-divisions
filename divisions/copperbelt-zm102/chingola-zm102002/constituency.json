@@ -1,0 +1,114 @@
+[
+  {
+    "id": "ZM102002017",
+    "level": 3,
+    "level_name": {
+      "local": "Constituency",
+      "en": "Constituency"
+    },
+    "name": {
+      "local": "Chingola",
+      "en": "Chingola",
+      "slug": "chingola-zm102002017"
+    },
+    "code": {
+      "id": "ZM102002017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102002",
+      "level": 2,
+      "name": {
+        "local": "Chingola",
+        "en": "Chingola",
+        "slug": "chingola-zm102002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102002",
+        "level": 2,
+        "name": {
+          "local": "Chingola",
+          "en": "Chingola",
+          "slug": "chingola-zm102002"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 18
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.505",
+      "lon": "27.693"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102002018",
+    "level": 3,
+    "level_name": {
+      "local": "Constituency",
+      "en": "Constituency"
+    },
+    "name": {
+      "local": "Nchanga",
+      "en": "Nchanga",
+      "slug": "nchanga-zm102002018"
+    },
+    "code": {
+      "id": "ZM102002018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102002",
+      "level": 2,
+      "name": {
+        "local": "Chingola",
+        "en": "Chingola",
+        "slug": "chingola-zm102002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102002",
+        "level": 2,
+        "name": {
+          "local": "Chingola",
+          "en": "Chingola",
+          "slug": "chingola-zm102002"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.534",
+      "lon": "27.966"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

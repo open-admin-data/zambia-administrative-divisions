@@ -1,0 +1,317 @@
+[
+  {
+    "id": "ZM109008132024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chona",
+      "en": "Chona",
+      "slug": "chona"
+    },
+    "code": {
+      "id": "ZM109008132024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109008132",
+      "level": 3,
+      "name": {
+        "local": "Moomba",
+        "en": "Moomba",
+        "slug": "moomba-zm109008132"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109008",
+        "level": 2,
+        "name": {
+          "local": "Monze",
+          "en": "Monze",
+          "slug": "monze-zm109008"
+        }
+      },
+      {
+        "id": "ZM109008132",
+        "level": 3,
+        "name": {
+          "local": "Moomba",
+          "en": "Moomba",
+          "slug": "moomba-zm109008132"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.341",
+      "lon": "27.7"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109008132025",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Moomba",
+      "en": "Moomba",
+      "slug": "moomba"
+    },
+    "code": {
+      "id": "ZM109008132025",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109008132",
+      "level": 3,
+      "name": {
+        "local": "Moomba",
+        "en": "Moomba",
+        "slug": "moomba-zm109008132"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109008",
+        "level": 2,
+        "name": {
+          "local": "Monze",
+          "en": "Monze",
+          "slug": "monze-zm109008"
+        }
+      },
+      {
+        "id": "ZM109008132",
+        "level": 3,
+        "name": {
+          "local": "Moomba",
+          "en": "Moomba",
+          "slug": "moomba-zm109008132"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.332",
+      "lon": "27.918"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109008132022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwanza Central",
+      "en": "Mwanza Central",
+      "slug": "mwanza-central"
+    },
+    "code": {
+      "id": "ZM109008132022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109008132",
+      "level": 3,
+      "name": {
+        "local": "Moomba",
+        "en": "Moomba",
+        "slug": "moomba-zm109008132"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109008",
+        "level": 2,
+        "name": {
+          "local": "Monze",
+          "en": "Monze",
+          "slug": "monze-zm109008"
+        }
+      },
+      {
+        "id": "ZM109008132",
+        "level": 3,
+        "name": {
+          "local": "Moomba",
+          "en": "Moomba",
+          "slug": "moomba-zm109008132"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.217",
+      "lon": "27.634"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109008132023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwanza East",
+      "en": "Mwanza East",
+      "slug": "mwanza-east"
+    },
+    "code": {
+      "id": "ZM109008132023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109008132",
+      "level": 3,
+      "name": {
+        "local": "Moomba",
+        "en": "Moomba",
+        "slug": "moomba-zm109008132"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109008",
+        "level": 2,
+        "name": {
+          "local": "Monze",
+          "en": "Monze",
+          "slug": "monze-zm109008"
+        }
+      },
+      {
+        "id": "ZM109008132",
+        "level": 3,
+        "name": {
+          "local": "Moomba",
+          "en": "Moomba",
+          "slug": "moomba-zm109008132"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.259",
+      "lon": "27.731"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109008132021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwanza West",
+      "en": "Mwanza West",
+      "slug": "mwanza-west"
+    },
+    "code": {
+      "id": "ZM109008132021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109008132",
+      "level": 3,
+      "name": {
+        "local": "Moomba",
+        "en": "Moomba",
+        "slug": "moomba-zm109008132"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109008",
+        "level": 2,
+        "name": {
+          "local": "Monze",
+          "en": "Monze",
+          "slug": "monze-zm109008"
+        }
+      },
+      {
+        "id": "ZM109008132",
+        "level": 3,
+        "name": {
+          "local": "Moomba",
+          "en": "Moomba",
+          "slug": "moomba-zm109008132"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.129",
+      "lon": "27.585"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

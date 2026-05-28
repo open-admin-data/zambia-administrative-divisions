@@ -1,0 +1,48 @@
+{
+  "id": "ZM105006",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Lusaka",
+    "en": "Lusaka",
+    "slug": "lusaka-zm105006"
+  },
+  "code": {
+    "id": "ZM105006",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM105",
+    "level": 1,
+    "name": {
+      "local": "Lusaka",
+      "en": "Lusaka",
+      "slug": "lusaka-zm105"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM105",
+      "level": 1,
+      "name": {
+        "local": "Lusaka",
+        "en": "Lusaka",
+        "slug": "lusaka-zm105"
+      }
+    }
+  ],
+  "children_count": {
+    "constituency": 7,
+    "ward": 38
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-15.426",
+    "lon": "28.313"
+  },
+  "metadata": {},
+  "source": {}
+}

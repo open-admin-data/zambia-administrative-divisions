@@ -1,0 +1,48 @@
+{
+  "id": "ZM102004",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kitwe",
+    "en": "Kitwe",
+    "slug": "kitwe-zm102004"
+  },
+  "code": {
+    "id": "ZM102004",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM102",
+    "level": 1,
+    "name": {
+      "local": "Copperbelt",
+      "en": "Copperbelt",
+      "slug": "copperbelt-zm102"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM102",
+      "level": 1,
+      "name": {
+        "local": "Copperbelt",
+        "en": "Copperbelt",
+        "slug": "copperbelt-zm102"
+      }
+    }
+  ],
+  "children_count": {
+    "constituency": 5,
+    "ward": 32
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-12.83",
+    "lon": "28.262"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,506 @@
+[
+  {
+    "id": "ZM103008054002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chilongozi",
+      "en": "Chilongozi",
+      "slug": "chilongozi"
+    },
+    "code": {
+      "id": "ZM103008054002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103008054",
+      "level": 3,
+      "name": {
+        "local": "Sinda",
+        "en": "Sinda",
+        "slug": "sinda-zm103008054"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103008",
+        "level": 2,
+        "name": {
+          "local": "Sinda",
+          "en": "Sinda",
+          "slug": "sinda-zm103008"
+        }
+      },
+      {
+        "id": "ZM103008054",
+        "level": 3,
+        "name": {
+          "local": "Sinda",
+          "en": "Sinda",
+          "slug": "sinda-zm103008054"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.2",
+      "lon": "31.63"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103008054004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chitawe",
+      "en": "Chitawe",
+      "slug": "chitawe"
+    },
+    "code": {
+      "id": "ZM103008054004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103008054",
+      "level": 3,
+      "name": {
+        "local": "Sinda",
+        "en": "Sinda",
+        "slug": "sinda-zm103008054"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103008",
+        "level": 2,
+        "name": {
+          "local": "Sinda",
+          "en": "Sinda",
+          "slug": "sinda-zm103008"
+        }
+      },
+      {
+        "id": "ZM103008054",
+        "level": 3,
+        "name": {
+          "local": "Sinda",
+          "en": "Sinda",
+          "slug": "sinda-zm103008054"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.01",
+      "lon": "31.637"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103008054008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chiwuyu",
+      "en": "Chiwuyu",
+      "slug": "chiwuyu"
+    },
+    "code": {
+      "id": "ZM103008054008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103008054",
+      "level": 3,
+      "name": {
+        "local": "Sinda",
+        "en": "Sinda",
+        "slug": "sinda-zm103008054"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103008",
+        "level": 2,
+        "name": {
+          "local": "Sinda",
+          "en": "Sinda",
+          "slug": "sinda-zm103008"
+        }
+      },
+      {
+        "id": "ZM103008054",
+        "level": 3,
+        "name": {
+          "local": "Sinda",
+          "en": "Sinda",
+          "slug": "sinda-zm103008054"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.197",
+      "lon": "31.843"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103008054006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kasangazi",
+      "en": "Kasangazi",
+      "slug": "kasangazi"
+    },
+    "code": {
+      "id": "ZM103008054006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103008054",
+      "level": 3,
+      "name": {
+        "local": "Sinda",
+        "en": "Sinda",
+        "slug": "sinda-zm103008054"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103008",
+        "level": 2,
+        "name": {
+          "local": "Sinda",
+          "en": "Sinda",
+          "slug": "sinda-zm103008"
+        }
+      },
+      {
+        "id": "ZM103008054",
+        "level": 3,
+        "name": {
+          "local": "Sinda",
+          "en": "Sinda",
+          "slug": "sinda-zm103008054"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.069",
+      "lon": "31.75"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103008054003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mng'omba",
+      "en": "Mng'omba",
+      "slug": "mngomba"
+    },
+    "code": {
+      "id": "ZM103008054003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103008054",
+      "level": 3,
+      "name": {
+        "local": "Sinda",
+        "en": "Sinda",
+        "slug": "sinda-zm103008054"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103008",
+        "level": 2,
+        "name": {
+          "local": "Sinda",
+          "en": "Sinda",
+          "slug": "sinda-zm103008"
+        }
+      },
+      {
+        "id": "ZM103008054",
+        "level": 3,
+        "name": {
+          "local": "Sinda",
+          "en": "Sinda",
+          "slug": "sinda-zm103008054"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.138",
+      "lon": "31.564"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103008054005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mnyamanzi",
+      "en": "Mnyamanzi",
+      "slug": "mnyamanzi"
+    },
+    "code": {
+      "id": "ZM103008054005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103008054",
+      "level": 3,
+      "name": {
+        "local": "Sinda",
+        "en": "Sinda",
+        "slug": "sinda-zm103008054"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103008",
+        "level": 2,
+        "name": {
+          "local": "Sinda",
+          "en": "Sinda",
+          "slug": "sinda-zm103008"
+        }
+      },
+      {
+        "id": "ZM103008054",
+        "level": 3,
+        "name": {
+          "local": "Sinda",
+          "en": "Sinda",
+          "slug": "sinda-zm103008054"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.143",
+      "lon": "31.673"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103008054001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyamasonkho",
+      "en": "Nyamasonkho",
+      "slug": "nyamasonkho"
+    },
+    "code": {
+      "id": "ZM103008054001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103008054",
+      "level": 3,
+      "name": {
+        "local": "Sinda",
+        "en": "Sinda",
+        "slug": "sinda-zm103008054"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103008",
+        "level": 2,
+        "name": {
+          "local": "Sinda",
+          "en": "Sinda",
+          "slug": "sinda-zm103008"
+        }
+      },
+      {
+        "id": "ZM103008054",
+        "level": 3,
+        "name": {
+          "local": "Sinda",
+          "en": "Sinda",
+          "slug": "sinda-zm103008054"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.248",
+      "lon": "31.596"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103008054007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sinda",
+      "en": "Sinda",
+      "slug": "sinda"
+    },
+    "code": {
+      "id": "ZM103008054007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103008054",
+      "level": 3,
+      "name": {
+        "local": "Sinda",
+        "en": "Sinda",
+        "slug": "sinda-zm103008054"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103008",
+        "level": 2,
+        "name": {
+          "local": "Sinda",
+          "en": "Sinda",
+          "slug": "sinda-zm103008"
+        }
+      },
+      {
+        "id": "ZM103008054",
+        "level": 3,
+        "name": {
+          "local": "Sinda",
+          "en": "Sinda",
+          "slug": "sinda-zm103008054"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.165",
+      "lon": "31.777"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

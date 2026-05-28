@@ -1,0 +1,58 @@
+[
+  {
+    "id": "ZM103006049",
+    "level": 3,
+    "level_name": {
+      "local": "Constituency",
+      "en": "Constituency"
+    },
+    "name": {
+      "local": "Nyimba",
+      "en": "Nyimba",
+      "slug": "nyimba-zm103006049"
+    },
+    "code": {
+      "id": "ZM103006049",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103006",
+      "level": 2,
+      "name": {
+        "local": "Nyimba",
+        "en": "Nyimba",
+        "slug": "nyimba-zm103006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103006",
+        "level": 2,
+        "name": {
+          "local": "Nyimba",
+          "en": "Nyimba",
+          "slug": "nyimba-zm103006"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 15
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.393",
+      "lon": "30.582"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

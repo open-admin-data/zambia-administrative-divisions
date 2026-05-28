@@ -1,0 +1,569 @@
+[
+  {
+    "id": "ZM107003097003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bululu",
+      "en": "Bululu",
+      "slug": "bululu"
+    },
+    "code": {
+      "id": "ZM107003097003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107003097",
+      "level": 3,
+      "name": {
+        "local": "Kasama Central",
+        "en": "Kasama Central",
+        "slug": "kasama-central-zm107003097"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107003",
+        "level": 2,
+        "name": {
+          "local": "Kasama",
+          "en": "Kasama",
+          "slug": "kasama-zm107003"
+        }
+      },
+      {
+        "id": "ZM107003097",
+        "level": 3,
+        "name": {
+          "local": "Kasama Central",
+          "en": "Kasama Central",
+          "slug": "kasama-central-zm107003097"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.07",
+      "lon": "31.026"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107003097009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Buseko",
+      "en": "Buseko",
+      "slug": "buseko"
+    },
+    "code": {
+      "id": "ZM107003097009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107003097",
+      "level": 3,
+      "name": {
+        "local": "Kasama Central",
+        "en": "Kasama Central",
+        "slug": "kasama-central-zm107003097"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107003",
+        "level": 2,
+        "name": {
+          "local": "Kasama",
+          "en": "Kasama",
+          "slug": "kasama-zm107003"
+        }
+      },
+      {
+        "id": "ZM107003097",
+        "level": 3,
+        "name": {
+          "local": "Kasama Central",
+          "en": "Kasama Central",
+          "slug": "kasama-central-zm107003097"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.221",
+      "lon": "31.18"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107003097005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chilunga",
+      "en": "Chilunga",
+      "slug": "chilunga"
+    },
+    "code": {
+      "id": "ZM107003097005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107003097",
+      "level": 3,
+      "name": {
+        "local": "Kasama Central",
+        "en": "Kasama Central",
+        "slug": "kasama-central-zm107003097"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107003",
+        "level": 2,
+        "name": {
+          "local": "Kasama",
+          "en": "Kasama",
+          "slug": "kasama-zm107003"
+        }
+      },
+      {
+        "id": "ZM107003097",
+        "level": 3,
+        "name": {
+          "local": "Kasama Central",
+          "en": "Kasama Central",
+          "slug": "kasama-central-zm107003097"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.958",
+      "lon": "31.22"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107003097004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ituna",
+      "en": "Ituna",
+      "slug": "ituna"
+    },
+    "code": {
+      "id": "ZM107003097004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107003097",
+      "level": 3,
+      "name": {
+        "local": "Kasama Central",
+        "en": "Kasama Central",
+        "slug": "kasama-central-zm107003097"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107003",
+        "level": 2,
+        "name": {
+          "local": "Kasama",
+          "en": "Kasama",
+          "slug": "kasama-zm107003"
+        }
+      },
+      {
+        "id": "ZM107003097",
+        "level": 3,
+        "name": {
+          "local": "Kasama Central",
+          "en": "Kasama Central",
+          "slug": "kasama-central-zm107003097"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.964",
+      "lon": "31.055"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107003097007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Julia Chikamoneka",
+      "en": "Julia Chikamoneka",
+      "slug": "julia-chikamoneka"
+    },
+    "code": {
+      "id": "ZM107003097007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107003097",
+      "level": 3,
+      "name": {
+        "local": "Kasama Central",
+        "en": "Kasama Central",
+        "slug": "kasama-central-zm107003097"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107003",
+        "level": 2,
+        "name": {
+          "local": "Kasama",
+          "en": "Kasama",
+          "slug": "kasama-zm107003"
+        }
+      },
+      {
+        "id": "ZM107003097",
+        "level": 3,
+        "name": {
+          "local": "Kasama Central",
+          "en": "Kasama Central",
+          "slug": "kasama-central-zm107003097"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.161",
+      "lon": "31.099"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107003097002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kasenga",
+      "en": "Kasenga",
+      "slug": "kasenga"
+    },
+    "code": {
+      "id": "ZM107003097002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107003097",
+      "level": 3,
+      "name": {
+        "local": "Kasama Central",
+        "en": "Kasama Central",
+        "slug": "kasama-central-zm107003097"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107003",
+        "level": 2,
+        "name": {
+          "local": "Kasama",
+          "en": "Kasama",
+          "slug": "kasama-zm107003"
+        }
+      },
+      {
+        "id": "ZM107003097",
+        "level": 3,
+        "name": {
+          "local": "Kasama Central",
+          "en": "Kasama Central",
+          "slug": "kasama-central-zm107003097"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.995",
+      "lon": "30.764"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107003097001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lukulu",
+      "en": "Lukulu",
+      "slug": "lukulu"
+    },
+    "code": {
+      "id": "ZM107003097001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107003097",
+      "level": 3,
+      "name": {
+        "local": "Kasama Central",
+        "en": "Kasama Central",
+        "slug": "kasama-central-zm107003097"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107003",
+        "level": 2,
+        "name": {
+          "local": "Kasama",
+          "en": "Kasama",
+          "slug": "kasama-zm107003"
+        }
+      },
+      {
+        "id": "ZM107003097",
+        "level": 3,
+        "name": {
+          "local": "Kasama Central",
+          "en": "Kasama Central",
+          "slug": "kasama-central-zm107003097"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.217",
+      "lon": "30.695"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107003097006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lukupa",
+      "en": "Lukupa",
+      "slug": "lukupa"
+    },
+    "code": {
+      "id": "ZM107003097006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107003097",
+      "level": 3,
+      "name": {
+        "local": "Kasama Central",
+        "en": "Kasama Central",
+        "slug": "kasama-central-zm107003097"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107003",
+        "level": 2,
+        "name": {
+          "local": "Kasama",
+          "en": "Kasama",
+          "slug": "kasama-zm107003"
+        }
+      },
+      {
+        "id": "ZM107003097",
+        "level": 3,
+        "name": {
+          "local": "Kasama Central",
+          "en": "Kasama Central",
+          "slug": "kasama-central-zm107003097"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.16",
+      "lon": "31.207"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM107003097008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mulilansolo",
+      "en": "Mulilansolo",
+      "slug": "mulilansolo"
+    },
+    "code": {
+      "id": "ZM107003097008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107003097",
+      "level": 3,
+      "name": {
+        "local": "Kasama Central",
+        "en": "Kasama Central",
+        "slug": "kasama-central-zm107003097"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107003",
+        "level": 2,
+        "name": {
+          "local": "Kasama",
+          "en": "Kasama",
+          "slug": "kasama-zm107003"
+        }
+      },
+      {
+        "id": "ZM107003097",
+        "level": 3,
+        "name": {
+          "local": "Kasama Central",
+          "en": "Kasama Central",
+          "slug": "kasama-central-zm107003097"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.206",
+      "lon": "31.199"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

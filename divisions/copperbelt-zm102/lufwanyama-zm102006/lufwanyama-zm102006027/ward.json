@@ -1,0 +1,1262 @@
+[
+  {
+    "id": "ZM102006027010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Bulaya",
+      "en": "Bulaya",
+      "slug": "bulaya"
+    },
+    "code": {
+      "id": "ZM102006027010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102006027",
+      "level": 3,
+      "name": {
+        "local": "Lufwanyama",
+        "en": "Lufwanyama",
+        "slug": "lufwanyama-zm102006027"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102006",
+        "level": 2,
+        "name": {
+          "local": "Lufwanyama",
+          "en": "Lufwanyama",
+          "slug": "lufwanyama-zm102006"
+        }
+      },
+      {
+        "id": "ZM102006027",
+        "level": 3,
+        "name": {
+          "local": "Lufwanyama",
+          "en": "Lufwanyama",
+          "slug": "lufwanyama-zm102006027"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.966",
+      "lon": "28.128"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102006027011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chantete",
+      "en": "Chantete",
+      "slug": "chantete"
+    },
+    "code": {
+      "id": "ZM102006027011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102006027",
+      "level": 3,
+      "name": {
+        "local": "Lufwanyama",
+        "en": "Lufwanyama",
+        "slug": "lufwanyama-zm102006027"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102006",
+        "level": 2,
+        "name": {
+          "local": "Lufwanyama",
+          "en": "Lufwanyama",
+          "slug": "lufwanyama-zm102006"
+        }
+      },
+      {
+        "id": "ZM102006027",
+        "level": 3,
+        "name": {
+          "local": "Lufwanyama",
+          "en": "Lufwanyama",
+          "slug": "lufwanyama-zm102006027"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.015",
+      "lon": "28.129"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102006027008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chibanga",
+      "en": "Chibanga",
+      "slug": "chibanga"
+    },
+    "code": {
+      "id": "ZM102006027008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102006027",
+      "level": 3,
+      "name": {
+        "local": "Lufwanyama",
+        "en": "Lufwanyama",
+        "slug": "lufwanyama-zm102006027"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102006",
+        "level": 2,
+        "name": {
+          "local": "Lufwanyama",
+          "en": "Lufwanyama",
+          "slug": "lufwanyama-zm102006"
+        }
+      },
+      {
+        "id": "ZM102006027",
+        "level": 3,
+        "name": {
+          "local": "Lufwanyama",
+          "en": "Lufwanyama",
+          "slug": "lufwanyama-zm102006027"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.921",
+      "lon": "27.983"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102006027004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chinemu",
+      "en": "Chinemu",
+      "slug": "chinemu"
+    },
+    "code": {
+      "id": "ZM102006027004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102006027",
+      "level": 3,
+      "name": {
+        "local": "Lufwanyama",
+        "en": "Lufwanyama",
+        "slug": "lufwanyama-zm102006027"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102006",
+        "level": 2,
+        "name": {
+          "local": "Lufwanyama",
+          "en": "Lufwanyama",
+          "slug": "lufwanyama-zm102006"
+        }
+      },
+      {
+        "id": "ZM102006027",
+        "level": 3,
+        "name": {
+          "local": "Lufwanyama",
+          "en": "Lufwanyama",
+          "slug": "lufwanyama-zm102006027"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.774",
+      "lon": "27.433"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102006027018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kabundia",
+      "en": "Kabundia",
+      "slug": "kabundia"
+    },
+    "code": {
+      "id": "ZM102006027018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102006027",
+      "level": 3,
+      "name": {
+        "local": "Lufwanyama",
+        "en": "Lufwanyama",
+        "slug": "lufwanyama-zm102006027"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102006",
+        "level": 2,
+        "name": {
+          "local": "Lufwanyama",
+          "en": "Lufwanyama",
+          "slug": "lufwanyama-zm102006"
+        }
+      },
+      {
+        "id": "ZM102006027",
+        "level": 3,
+        "name": {
+          "local": "Lufwanyama",
+          "en": "Lufwanyama",
+          "slug": "lufwanyama-zm102006027"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.018",
+      "lon": "27.382"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102006027007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kafubu",
+      "en": "Kafubu",
+      "slug": "kafubu"
+    },
+    "code": {
+      "id": "ZM102006027007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102006027",
+      "level": 3,
+      "name": {
+        "local": "Lufwanyama",
+        "en": "Lufwanyama",
+        "slug": "lufwanyama-zm102006027"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102006",
+        "level": 2,
+        "name": {
+          "local": "Lufwanyama",
+          "en": "Lufwanyama",
+          "slug": "lufwanyama-zm102006"
+        }
+      },
+      {
+        "id": "ZM102006027",
+        "level": 3,
+        "name": {
+          "local": "Lufwanyama",
+          "en": "Lufwanyama",
+          "slug": "lufwanyama-zm102006027"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.946",
+      "lon": "27.855"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102006027001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kansanta",
+      "en": "Kansanta",
+      "slug": "kansanta"
+    },
+    "code": {
+      "id": "ZM102006027001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102006027",
+      "level": 3,
+      "name": {
+        "local": "Lufwanyama",
+        "en": "Lufwanyama",
+        "slug": "lufwanyama-zm102006027"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102006",
+        "level": 2,
+        "name": {
+          "local": "Lufwanyama",
+          "en": "Lufwanyama",
+          "slug": "lufwanyama-zm102006"
+        }
+      },
+      {
+        "id": "ZM102006027",
+        "level": 3,
+        "name": {
+          "local": "Lufwanyama",
+          "en": "Lufwanyama",
+          "slug": "lufwanyama-zm102006027"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.557",
+      "lon": "27.273"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102006027003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kansoka",
+      "en": "Kansoka",
+      "slug": "kansoka"
+    },
+    "code": {
+      "id": "ZM102006027003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102006027",
+      "level": 3,
+      "name": {
+        "local": "Lufwanyama",
+        "en": "Lufwanyama",
+        "slug": "lufwanyama-zm102006027"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102006",
+        "level": 2,
+        "name": {
+          "local": "Lufwanyama",
+          "en": "Lufwanyama",
+          "slug": "lufwanyama-zm102006"
+        }
+      },
+      {
+        "id": "ZM102006027",
+        "level": 3,
+        "name": {
+          "local": "Lufwanyama",
+          "en": "Lufwanyama",
+          "slug": "lufwanyama-zm102006027"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.696",
+      "lon": "27.655"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102006027005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Katembula",
+      "en": "Katembula",
+      "slug": "katembula"
+    },
+    "code": {
+      "id": "ZM102006027005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102006027",
+      "level": 3,
+      "name": {
+        "local": "Lufwanyama",
+        "en": "Lufwanyama",
+        "slug": "lufwanyama-zm102006027"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102006",
+        "level": 2,
+        "name": {
+          "local": "Lufwanyama",
+          "en": "Lufwanyama",
+          "slug": "lufwanyama-zm102006"
+        }
+      },
+      {
+        "id": "ZM102006027",
+        "level": 3,
+        "name": {
+          "local": "Lufwanyama",
+          "en": "Lufwanyama",
+          "slug": "lufwanyama-zm102006027"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.902",
+      "lon": "27.684"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102006027016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lufwanyama",
+      "en": "Lufwanyama",
+      "slug": "lufwanyama"
+    },
+    "code": {
+      "id": "ZM102006027016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102006027",
+      "level": 3,
+      "name": {
+        "local": "Lufwanyama",
+        "en": "Lufwanyama",
+        "slug": "lufwanyama-zm102006027"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102006",
+        "level": 2,
+        "name": {
+          "local": "Lufwanyama",
+          "en": "Lufwanyama",
+          "slug": "lufwanyama-zm102006"
+        }
+      },
+      {
+        "id": "ZM102006027",
+        "level": 3,
+        "name": {
+          "local": "Lufwanyama",
+          "en": "Lufwanyama",
+          "slug": "lufwanyama-zm102006027"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.007",
+      "lon": "27.549"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102006027019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Luswishi",
+      "en": "Luswishi",
+      "slug": "luswishi"
+    },
+    "code": {
+      "id": "ZM102006027019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102006027",
+      "level": 3,
+      "name": {
+        "local": "Lufwanyama",
+        "en": "Lufwanyama",
+        "slug": "lufwanyama-zm102006027"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102006",
+        "level": 2,
+        "name": {
+          "local": "Lufwanyama",
+          "en": "Lufwanyama",
+          "slug": "lufwanyama-zm102006"
+        }
+      },
+      {
+        "id": "ZM102006027",
+        "level": 3,
+        "name": {
+          "local": "Lufwanyama",
+          "en": "Lufwanyama",
+          "slug": "lufwanyama-zm102006027"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.941",
+      "lon": "27.237"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102006027015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lwabufubo",
+      "en": "Lwabufubo",
+      "slug": "lwabufubo"
+    },
+    "code": {
+      "id": "ZM102006027015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102006027",
+      "level": 3,
+      "name": {
+        "local": "Lufwanyama",
+        "en": "Lufwanyama",
+        "slug": "lufwanyama-zm102006027"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102006",
+        "level": 2,
+        "name": {
+          "local": "Lufwanyama",
+          "en": "Lufwanyama",
+          "slug": "lufwanyama-zm102006"
+        }
+      },
+      {
+        "id": "ZM102006027",
+        "level": 3,
+        "name": {
+          "local": "Lufwanyama",
+          "en": "Lufwanyama",
+          "slug": "lufwanyama-zm102006027"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.317",
+      "lon": "27.555"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102006027012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mibenge",
+      "en": "Mibenge",
+      "slug": "mibenge"
+    },
+    "code": {
+      "id": "ZM102006027012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102006027",
+      "level": 3,
+      "name": {
+        "local": "Lufwanyama",
+        "en": "Lufwanyama",
+        "slug": "lufwanyama-zm102006027"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102006",
+        "level": 2,
+        "name": {
+          "local": "Lufwanyama",
+          "en": "Lufwanyama",
+          "slug": "lufwanyama-zm102006"
+        }
+      },
+      {
+        "id": "ZM102006027",
+        "level": 3,
+        "name": {
+          "local": "Lufwanyama",
+          "en": "Lufwanyama",
+          "slug": "lufwanyama-zm102006027"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.028",
+      "lon": "27.962"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102006027002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Milopa",
+      "en": "Milopa",
+      "slug": "milopa"
+    },
+    "code": {
+      "id": "ZM102006027002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102006027",
+      "level": 3,
+      "name": {
+        "local": "Lufwanyama",
+        "en": "Lufwanyama",
+        "slug": "lufwanyama-zm102006027"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102006",
+        "level": 2,
+        "name": {
+          "local": "Lufwanyama",
+          "en": "Lufwanyama",
+          "slug": "lufwanyama-zm102006"
+        }
+      },
+      {
+        "id": "ZM102006027",
+        "level": 3,
+        "name": {
+          "local": "Lufwanyama",
+          "en": "Lufwanyama",
+          "slug": "lufwanyama-zm102006027"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.591",
+      "lon": "27.579"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102006027006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mitwe",
+      "en": "Mitwe",
+      "slug": "mitwe"
+    },
+    "code": {
+      "id": "ZM102006027006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102006027",
+      "level": 3,
+      "name": {
+        "local": "Lufwanyama",
+        "en": "Lufwanyama",
+        "slug": "lufwanyama-zm102006027"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102006",
+        "level": 2,
+        "name": {
+          "local": "Lufwanyama",
+          "en": "Lufwanyama",
+          "slug": "lufwanyama-zm102006"
+        }
+      },
+      {
+        "id": "ZM102006027",
+        "level": 3,
+        "name": {
+          "local": "Lufwanyama",
+          "en": "Lufwanyama",
+          "slug": "lufwanyama-zm102006027"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.038",
+      "lon": "27.768"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102006027017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mpindi",
+      "en": "Mpindi",
+      "slug": "mpindi"
+    },
+    "code": {
+      "id": "ZM102006027017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102006027",
+      "level": 3,
+      "name": {
+        "local": "Lufwanyama",
+        "en": "Lufwanyama",
+        "slug": "lufwanyama-zm102006027"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102006",
+        "level": 2,
+        "name": {
+          "local": "Lufwanyama",
+          "en": "Lufwanyama",
+          "slug": "lufwanyama-zm102006"
+        }
+      },
+      {
+        "id": "ZM102006027",
+        "level": 3,
+        "name": {
+          "local": "Lufwanyama",
+          "en": "Lufwanyama",
+          "slug": "lufwanyama-zm102006027"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.233",
+      "lon": "27.225"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102006027013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mukumbo",
+      "en": "Mukumbo",
+      "slug": "mukumbo"
+    },
+    "code": {
+      "id": "ZM102006027013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102006027",
+      "level": 3,
+      "name": {
+        "local": "Lufwanyama",
+        "en": "Lufwanyama",
+        "slug": "lufwanyama-zm102006027"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102006",
+        "level": 2,
+        "name": {
+          "local": "Lufwanyama",
+          "en": "Lufwanyama",
+          "slug": "lufwanyama-zm102006"
+        }
+      },
+      {
+        "id": "ZM102006027",
+        "level": 3,
+        "name": {
+          "local": "Lufwanyama",
+          "en": "Lufwanyama",
+          "slug": "lufwanyama-zm102006027"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.223",
+      "lon": "28.051"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102006027020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mushingashi",
+      "en": "Mushingashi",
+      "slug": "mushingashi"
+    },
+    "code": {
+      "id": "ZM102006027020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102006027",
+      "level": 3,
+      "name": {
+        "local": "Lufwanyama",
+        "en": "Lufwanyama",
+        "slug": "lufwanyama-zm102006027"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102006",
+        "level": 2,
+        "name": {
+          "local": "Lufwanyama",
+          "en": "Lufwanyama",
+          "slug": "lufwanyama-zm102006"
+        }
+      },
+      {
+        "id": "ZM102006027",
+        "level": 3,
+        "name": {
+          "local": "Lufwanyama",
+          "en": "Lufwanyama",
+          "slug": "lufwanyama-zm102006027"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.821",
+      "lon": "27.035"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102006027014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwelushi",
+      "en": "Mwelushi",
+      "slug": "mwelushi"
+    },
+    "code": {
+      "id": "ZM102006027014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102006027",
+      "level": 3,
+      "name": {
+        "local": "Lufwanyama",
+        "en": "Lufwanyama",
+        "slug": "lufwanyama-zm102006027"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102006",
+        "level": 2,
+        "name": {
+          "local": "Lufwanyama",
+          "en": "Lufwanyama",
+          "slug": "lufwanyama-zm102006"
+        }
+      },
+      {
+        "id": "ZM102006027",
+        "level": 3,
+        "name": {
+          "local": "Lufwanyama",
+          "en": "Lufwanyama",
+          "slug": "lufwanyama-zm102006027"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.218",
+      "lon": "27.829"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102006027009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sokontwe",
+      "en": "Sokontwe",
+      "slug": "sokontwe"
+    },
+    "code": {
+      "id": "ZM102006027009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102006027",
+      "level": 3,
+      "name": {
+        "local": "Lufwanyama",
+        "en": "Lufwanyama",
+        "slug": "lufwanyama-zm102006027"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102006",
+        "level": 2,
+        "name": {
+          "local": "Lufwanyama",
+          "en": "Lufwanyama",
+          "slug": "lufwanyama-zm102006"
+        }
+      },
+      {
+        "id": "ZM102006027",
+        "level": 3,
+        "name": {
+          "local": "Lufwanyama",
+          "en": "Lufwanyama",
+          "slug": "lufwanyama-zm102006027"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.912",
+      "lon": "28.085"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,48 @@
+{
+  "id": "ZM107001",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Chilubi",
+    "en": "Chilubi",
+    "slug": "chilubi-zm107001"
+  },
+  "code": {
+    "id": "ZM107001",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM107",
+    "level": 1,
+    "name": {
+      "local": "Northern",
+      "en": "Northern",
+      "slug": "northern-zm107"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM107",
+      "level": 1,
+      "name": {
+        "local": "Northern",
+        "en": "Northern",
+        "slug": "northern-zm107"
+      }
+    }
+  ],
+  "children_count": {
+    "constituency": 1,
+    "ward": 24
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-11.09",
+    "lon": "30.295"
+  },
+  "metadata": {},
+  "source": {}
+}

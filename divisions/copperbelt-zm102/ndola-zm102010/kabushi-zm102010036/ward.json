@@ -1,0 +1,506 @@
+[
+  {
+    "id": "ZM102010036022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kabushi",
+      "en": "Kabushi",
+      "slug": "kabushi"
+    },
+    "code": {
+      "id": "ZM102010036022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102010036",
+      "level": 3,
+      "name": {
+        "local": "Kabushi",
+        "en": "Kabushi",
+        "slug": "kabushi-zm102010036"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102010",
+        "level": 2,
+        "name": {
+          "local": "Ndola",
+          "en": "Ndola",
+          "slug": "ndola-zm102010"
+        }
+      },
+      {
+        "id": "ZM102010036",
+        "level": 3,
+        "name": {
+          "local": "Kabushi",
+          "en": "Kabushi",
+          "slug": "kabushi-zm102010036"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.001",
+      "lon": "28.628"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102010036018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kafubu",
+      "en": "Kafubu",
+      "slug": "kafubu"
+    },
+    "code": {
+      "id": "ZM102010036018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102010036",
+      "level": 3,
+      "name": {
+        "local": "Kabushi",
+        "en": "Kabushi",
+        "slug": "kabushi-zm102010036"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102010",
+        "level": 2,
+        "name": {
+          "local": "Ndola",
+          "en": "Ndola",
+          "slug": "ndola-zm102010"
+        }
+      },
+      {
+        "id": "ZM102010036",
+        "level": 3,
+        "name": {
+          "local": "Kabushi",
+          "en": "Kabushi",
+          "slug": "kabushi-zm102010036"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.993",
+      "lon": "28.638"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102010036021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kaloko",
+      "en": "Kaloko",
+      "slug": "kaloko"
+    },
+    "code": {
+      "id": "ZM102010036021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102010036",
+      "level": 3,
+      "name": {
+        "local": "Kabushi",
+        "en": "Kabushi",
+        "slug": "kabushi-zm102010036"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102010",
+        "level": 2,
+        "name": {
+          "local": "Ndola",
+          "en": "Ndola",
+          "slug": "ndola-zm102010"
+        }
+      },
+      {
+        "id": "ZM102010036",
+        "level": 3,
+        "name": {
+          "local": "Kabushi",
+          "en": "Kabushi",
+          "slug": "kabushi-zm102010036"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.007",
+      "lon": "28.632"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102010036016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lubuto",
+      "en": "Lubuto",
+      "slug": "lubuto"
+    },
+    "code": {
+      "id": "ZM102010036016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102010036",
+      "level": 3,
+      "name": {
+        "local": "Kabushi",
+        "en": "Kabushi",
+        "slug": "kabushi-zm102010036"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102010",
+        "level": 2,
+        "name": {
+          "local": "Ndola",
+          "en": "Ndola",
+          "slug": "ndola-zm102010"
+        }
+      },
+      {
+        "id": "ZM102010036",
+        "level": 3,
+        "name": {
+          "local": "Kabushi",
+          "en": "Kabushi",
+          "slug": "kabushi-zm102010036"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.003",
+      "lon": "28.612"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102010036020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Masala",
+      "en": "Masala",
+      "slug": "masala"
+    },
+    "code": {
+      "id": "ZM102010036020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102010036",
+      "level": 3,
+      "name": {
+        "local": "Kabushi",
+        "en": "Kabushi",
+        "slug": "kabushi-zm102010036"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102010",
+        "level": 2,
+        "name": {
+          "local": "Ndola",
+          "en": "Ndola",
+          "slug": "ndola-zm102010"
+        }
+      },
+      {
+        "id": "ZM102010036",
+        "level": 3,
+        "name": {
+          "local": "Kabushi",
+          "en": "Kabushi",
+          "slug": "kabushi-zm102010036"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.012",
+      "lon": "28.638"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102010036017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mukuba",
+      "en": "Mukuba",
+      "slug": "mukuba"
+    },
+    "code": {
+      "id": "ZM102010036017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102010036",
+      "level": 3,
+      "name": {
+        "local": "Kabushi",
+        "en": "Kabushi",
+        "slug": "kabushi-zm102010036"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102010",
+        "level": 2,
+        "name": {
+          "local": "Ndola",
+          "en": "Ndola",
+          "slug": "ndola-zm102010"
+        }
+      },
+      {
+        "id": "ZM102010036",
+        "level": 3,
+        "name": {
+          "local": "Kabushi",
+          "en": "Kabushi",
+          "slug": "kabushi-zm102010036"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.999",
+      "lon": "28.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102010036019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Skyways",
+      "en": "Skyways",
+      "slug": "skyways"
+    },
+    "code": {
+      "id": "ZM102010036019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102010036",
+      "level": 3,
+      "name": {
+        "local": "Kabushi",
+        "en": "Kabushi",
+        "slug": "kabushi-zm102010036"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102010",
+        "level": 2,
+        "name": {
+          "local": "Ndola",
+          "en": "Ndola",
+          "slug": "ndola-zm102010"
+        }
+      },
+      {
+        "id": "ZM102010036",
+        "level": 3,
+        "name": {
+          "local": "Kabushi",
+          "en": "Kabushi",
+          "slug": "kabushi-zm102010036"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.001",
+      "lon": "28.641"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM102010036023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Toka",
+      "en": "Toka",
+      "slug": "toka"
+    },
+    "code": {
+      "id": "ZM102010036023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM102010036",
+      "level": 3,
+      "name": {
+        "local": "Kabushi",
+        "en": "Kabushi",
+        "slug": "kabushi-zm102010036"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM102",
+        "level": 1,
+        "name": {
+          "local": "Copperbelt",
+          "en": "Copperbelt",
+          "slug": "copperbelt-zm102"
+        }
+      },
+      {
+        "id": "ZM102010",
+        "level": 2,
+        "name": {
+          "local": "Ndola",
+          "en": "Ndola",
+          "slug": "ndola-zm102010"
+        }
+      },
+      {
+        "id": "ZM102010036",
+        "level": 3,
+        "name": {
+          "local": "Kabushi",
+          "en": "Kabushi",
+          "slug": "kabushi-zm102010036"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.008",
+      "lon": "28.621"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

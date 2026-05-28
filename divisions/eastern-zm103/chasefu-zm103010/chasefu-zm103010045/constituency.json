@@ -1,0 +1,56 @@
+{
+  "id": "ZM103010045",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Chasefu",
+    "en": "Chasefu",
+    "slug": "chasefu-zm103010045"
+  },
+  "code": {
+    "id": "ZM103010045",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM103010",
+    "level": 2,
+    "name": {
+      "local": "Chasefu",
+      "en": "Chasefu",
+      "slug": "chasefu-zm103010"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM103",
+      "level": 1,
+      "name": {
+        "local": "Eastern",
+        "en": "Eastern",
+        "slug": "eastern-zm103"
+      }
+    },
+    {
+      "id": "ZM103010",
+      "level": 2,
+      "name": {
+        "local": "Chasefu",
+        "en": "Chasefu",
+        "slug": "chasefu-zm103010"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 10
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-11.922",
+    "lon": "33.154"
+  },
+  "metadata": {},
+  "source": {}
+}

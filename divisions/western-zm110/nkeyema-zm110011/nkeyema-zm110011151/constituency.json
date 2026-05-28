@@ -1,0 +1,56 @@
+{
+  "id": "ZM110011151",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Nkeyema",
+    "en": "Nkeyema",
+    "slug": "nkeyema-zm110011151"
+  },
+  "code": {
+    "id": "ZM110011151",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM110011",
+    "level": 2,
+    "name": {
+      "local": "Nkeyema",
+      "en": "Nkeyema",
+      "slug": "nkeyema-zm110011"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM110",
+      "level": 1,
+      "name": {
+        "local": "Western",
+        "en": "Western",
+        "slug": "western-zm110"
+      }
+    },
+    {
+      "id": "ZM110011",
+      "level": 2,
+      "name": {
+        "local": "Nkeyema",
+        "en": "Nkeyema",
+        "slug": "nkeyema-zm110011"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-14.861",
+    "lon": "25.162"
+  },
+  "metadata": {},
+  "source": {}
+}

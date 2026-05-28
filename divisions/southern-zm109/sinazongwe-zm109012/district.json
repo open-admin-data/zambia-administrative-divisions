@@ -1,0 +1,48 @@
+{
+  "id": "ZM109012",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Sinazongwe",
+    "en": "Sinazongwe",
+    "slug": "sinazongwe-zm109012"
+  },
+  "code": {
+    "id": "ZM109012",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM109",
+    "level": 1,
+    "name": {
+      "local": "Southern",
+      "en": "Southern",
+      "slug": "southern-zm109"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM109",
+      "level": 1,
+      "name": {
+        "local": "Southern",
+        "en": "Southern",
+        "slug": "southern-zm109"
+      }
+    }
+  ],
+  "children_count": {
+    "constituency": 1,
+    "ward": 16
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-17.457",
+    "lon": "27.282"
+  },
+  "metadata": {},
+  "source": {}
+}

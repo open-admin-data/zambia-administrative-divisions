@@ -1,0 +1,58 @@
+[
+  {
+    "id": "ZM109001120",
+    "level": 3,
+    "level_name": {
+      "local": "Constituency",
+      "en": "Constituency"
+    },
+    "name": {
+      "local": "Chikankata",
+      "en": "Chikankata",
+      "slug": "chikankata-zm109001120"
+    },
+    "code": {
+      "id": "ZM109001120",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109001",
+      "level": 2,
+      "name": {
+        "local": "Chikankata",
+        "en": "Chikankata",
+        "slug": "chikankata-zm109001"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109001",
+        "level": 2,
+        "name": {
+          "local": "Chikankata",
+          "en": "Chikankata",
+          "slug": "chikankata-zm109001"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 14
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.032",
+      "lon": "28.22"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

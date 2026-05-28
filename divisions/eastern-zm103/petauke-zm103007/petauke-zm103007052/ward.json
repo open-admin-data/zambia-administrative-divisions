@@ -1,0 +1,821 @@
+[
+  {
+    "id": "ZM103007052008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chilimanyama",
+      "en": "Chilimanyama",
+      "slug": "chilimanyama"
+    },
+    "code": {
+      "id": "ZM103007052008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103007052",
+      "level": 3,
+      "name": {
+        "local": "Petauke",
+        "en": "Petauke",
+        "slug": "petauke-zm103007052"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103007",
+        "level": 2,
+        "name": {
+          "local": "Petauke",
+          "en": "Petauke",
+          "slug": "petauke-zm103007"
+        }
+      },
+      {
+        "id": "ZM103007052",
+        "level": 3,
+        "name": {
+          "local": "Petauke",
+          "en": "Petauke",
+          "slug": "petauke-zm103007052"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.196",
+      "lon": "31.435"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103007052001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chingolo",
+      "en": "Chingolo",
+      "slug": "chingolo"
+    },
+    "code": {
+      "id": "ZM103007052001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103007052",
+      "level": 3,
+      "name": {
+        "local": "Petauke",
+        "en": "Petauke",
+        "slug": "petauke-zm103007052"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103007",
+        "level": 2,
+        "name": {
+          "local": "Petauke",
+          "en": "Petauke",
+          "slug": "petauke-zm103007"
+        }
+      },
+      {
+        "id": "ZM103007052",
+        "level": 3,
+        "name": {
+          "local": "Petauke",
+          "en": "Petauke",
+          "slug": "petauke-zm103007052"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.141",
+      "lon": "31.109"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103007052009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kovyane",
+      "en": "Kovyane",
+      "slug": "kovyane"
+    },
+    "code": {
+      "id": "ZM103007052009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103007052",
+      "level": 3,
+      "name": {
+        "local": "Petauke",
+        "en": "Petauke",
+        "slug": "petauke-zm103007052"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103007",
+        "level": 2,
+        "name": {
+          "local": "Petauke",
+          "en": "Petauke",
+          "slug": "petauke-zm103007"
+        }
+      },
+      {
+        "id": "ZM103007052",
+        "level": 3,
+        "name": {
+          "local": "Petauke",
+          "en": "Petauke",
+          "slug": "petauke-zm103007052"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.397",
+      "lon": "31.413"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103007052003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lutwazi",
+      "en": "Lutwazi",
+      "slug": "lutwazi"
+    },
+    "code": {
+      "id": "ZM103007052003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103007052",
+      "level": 3,
+      "name": {
+        "local": "Petauke",
+        "en": "Petauke",
+        "slug": "petauke-zm103007052"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103007",
+        "level": 2,
+        "name": {
+          "local": "Petauke",
+          "en": "Petauke",
+          "slug": "petauke-zm103007"
+        }
+      },
+      {
+        "id": "ZM103007052",
+        "level": 3,
+        "name": {
+          "local": "Petauke",
+          "en": "Petauke",
+          "slug": "petauke-zm103007052"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.065",
+      "lon": "31.267"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103007052002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mateyo Mzeka",
+      "en": "Mateyo Mzeka",
+      "slug": "mateyo-mzeka"
+    },
+    "code": {
+      "id": "ZM103007052002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103007052",
+      "level": 3,
+      "name": {
+        "local": "Petauke",
+        "en": "Petauke",
+        "slug": "petauke-zm103007052"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103007",
+        "level": 2,
+        "name": {
+          "local": "Petauke",
+          "en": "Petauke",
+          "slug": "petauke-zm103007"
+        }
+      },
+      {
+        "id": "ZM103007052",
+        "level": 3,
+        "name": {
+          "local": "Petauke",
+          "en": "Petauke",
+          "slug": "petauke-zm103007052"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.077",
+      "lon": "31.149"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103007052010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbala",
+      "en": "Mbala",
+      "slug": "mbala"
+    },
+    "code": {
+      "id": "ZM103007052010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103007052",
+      "level": 3,
+      "name": {
+        "local": "Petauke",
+        "en": "Petauke",
+        "slug": "petauke-zm103007052"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103007",
+        "level": 2,
+        "name": {
+          "local": "Petauke",
+          "en": "Petauke",
+          "slug": "petauke-zm103007"
+        }
+      },
+      {
+        "id": "ZM103007052",
+        "level": 3,
+        "name": {
+          "local": "Petauke",
+          "en": "Petauke",
+          "slug": "petauke-zm103007052"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.342",
+      "lon": "31.353"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103007052012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Minga",
+      "en": "Minga",
+      "slug": "minga"
+    },
+    "code": {
+      "id": "ZM103007052012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103007052",
+      "level": 3,
+      "name": {
+        "local": "Petauke",
+        "en": "Petauke",
+        "slug": "petauke-zm103007052"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103007",
+        "level": 2,
+        "name": {
+          "local": "Petauke",
+          "en": "Petauke",
+          "slug": "petauke-zm103007"
+        }
+      },
+      {
+        "id": "ZM103007052",
+        "level": 3,
+        "name": {
+          "local": "Petauke",
+          "en": "Petauke",
+          "slug": "petauke-zm103007052"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.455",
+      "lon": "31.16"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103007052011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Msumbazi",
+      "en": "Msumbazi",
+      "slug": "msumbazi"
+    },
+    "code": {
+      "id": "ZM103007052011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103007052",
+      "level": 3,
+      "name": {
+        "local": "Petauke",
+        "en": "Petauke",
+        "slug": "petauke-zm103007052"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103007",
+        "level": 2,
+        "name": {
+          "local": "Petauke",
+          "en": "Petauke",
+          "slug": "petauke-zm103007"
+        }
+      },
+      {
+        "id": "ZM103007052",
+        "level": 3,
+        "name": {
+          "local": "Petauke",
+          "en": "Petauke",
+          "slug": "petauke-zm103007052"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.343",
+      "lon": "31.138"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103007052006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nsimbo",
+      "en": "Nsimbo",
+      "slug": "nsimbo"
+    },
+    "code": {
+      "id": "ZM103007052006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103007052",
+      "level": 3,
+      "name": {
+        "local": "Petauke",
+        "en": "Petauke",
+        "slug": "petauke-zm103007052"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103007",
+        "level": 2,
+        "name": {
+          "local": "Petauke",
+          "en": "Petauke",
+          "slug": "petauke-zm103007"
+        }
+      },
+      {
+        "id": "ZM103007052",
+        "level": 3,
+        "name": {
+          "local": "Petauke",
+          "en": "Petauke",
+          "slug": "petauke-zm103007052"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.255",
+      "lon": "31.144"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103007052005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyakawise",
+      "en": "Nyakawise",
+      "slug": "nyakawise"
+    },
+    "code": {
+      "id": "ZM103007052005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103007052",
+      "level": 3,
+      "name": {
+        "local": "Petauke",
+        "en": "Petauke",
+        "slug": "petauke-zm103007052"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103007",
+        "level": 2,
+        "name": {
+          "local": "Petauke",
+          "en": "Petauke",
+          "slug": "petauke-zm103007"
+        }
+      },
+      {
+        "id": "ZM103007052",
+        "level": 3,
+        "name": {
+          "local": "Petauke",
+          "en": "Petauke",
+          "slug": "petauke-zm103007052"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.219",
+      "lon": "31.221"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103007052007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyika",
+      "en": "Nyika",
+      "slug": "nyika"
+    },
+    "code": {
+      "id": "ZM103007052007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103007052",
+      "level": 3,
+      "name": {
+        "local": "Petauke",
+        "en": "Petauke",
+        "slug": "petauke-zm103007052"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103007",
+        "level": 2,
+        "name": {
+          "local": "Petauke",
+          "en": "Petauke",
+          "slug": "petauke-zm103007"
+        }
+      },
+      {
+        "id": "ZM103007052",
+        "level": 3,
+        "name": {
+          "local": "Petauke",
+          "en": "Petauke",
+          "slug": "petauke-zm103007052"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.183",
+      "lon": "31.336"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103007052013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ongolwe",
+      "en": "Ongolwe",
+      "slug": "ongolwe"
+    },
+    "code": {
+      "id": "ZM103007052013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103007052",
+      "level": 3,
+      "name": {
+        "local": "Petauke",
+        "en": "Petauke",
+        "slug": "petauke-zm103007052"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103007",
+        "level": 2,
+        "name": {
+          "local": "Petauke",
+          "en": "Petauke",
+          "slug": "petauke-zm103007"
+        }
+      },
+      {
+        "id": "ZM103007052",
+        "level": 3,
+        "name": {
+          "local": "Petauke",
+          "en": "Petauke",
+          "slug": "petauke-zm103007052"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.456",
+      "lon": "31.309"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103007052004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Singozi",
+      "en": "Singozi",
+      "slug": "singozi"
+    },
+    "code": {
+      "id": "ZM103007052004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103007052",
+      "level": 3,
+      "name": {
+        "local": "Petauke",
+        "en": "Petauke",
+        "slug": "petauke-zm103007052"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103007",
+        "level": 2,
+        "name": {
+          "local": "Petauke",
+          "en": "Petauke",
+          "slug": "petauke-zm103007"
+        }
+      },
+      {
+        "id": "ZM103007052",
+        "level": 3,
+        "name": {
+          "local": "Petauke",
+          "en": "Petauke",
+          "slug": "petauke-zm103007052"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.019",
+      "lon": "31.347"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

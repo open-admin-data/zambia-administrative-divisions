@@ -1,0 +1,695 @@
+[
+  {
+    "id": "ZM104009067014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chachacha",
+      "en": "Chachacha",
+      "slug": "chachacha"
+    },
+    "code": {
+      "id": "ZM104009067014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104009067",
+      "level": 3,
+      "name": {
+        "local": "Mwense",
+        "en": "Mwense",
+        "slug": "mwense-zm104009067"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104009",
+        "level": 2,
+        "name": {
+          "local": "Mwense",
+          "en": "Mwense",
+          "slug": "mwense-zm104009"
+        }
+      },
+      {
+        "id": "ZM104009067",
+        "level": 3,
+        "name": {
+          "local": "Mwense",
+          "en": "Mwense",
+          "slug": "mwense-zm104009067"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.298",
+      "lon": "28.76"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104009067019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chiwasha",
+      "en": "Chiwasha",
+      "slug": "chiwasha"
+    },
+    "code": {
+      "id": "ZM104009067019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104009067",
+      "level": 3,
+      "name": {
+        "local": "Mwense",
+        "en": "Mwense",
+        "slug": "mwense-zm104009067"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104009",
+        "level": 2,
+        "name": {
+          "local": "Mwense",
+          "en": "Mwense",
+          "slug": "mwense-zm104009"
+        }
+      },
+      {
+        "id": "ZM104009067",
+        "level": 3,
+        "name": {
+          "local": "Mwense",
+          "en": "Mwense",
+          "slug": "mwense-zm104009067"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.127",
+      "lon": "28.676"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104009067021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kaombe",
+      "en": "Kaombe",
+      "slug": "kaombe"
+    },
+    "code": {
+      "id": "ZM104009067021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104009067",
+      "level": 3,
+      "name": {
+        "local": "Mwense",
+        "en": "Mwense",
+        "slug": "mwense-zm104009067"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104009",
+        "level": 2,
+        "name": {
+          "local": "Mwense",
+          "en": "Mwense",
+          "slug": "mwense-zm104009"
+        }
+      },
+      {
+        "id": "ZM104009067",
+        "level": 3,
+        "name": {
+          "local": "Mwense",
+          "en": "Mwense",
+          "slug": "mwense-zm104009067"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.028",
+      "lon": "28.693"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104009067018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kapamba",
+      "en": "Kapamba",
+      "slug": "kapamba"
+    },
+    "code": {
+      "id": "ZM104009067018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104009067",
+      "level": 3,
+      "name": {
+        "local": "Mwense",
+        "en": "Mwense",
+        "slug": "mwense-zm104009067"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104009",
+        "level": 2,
+        "name": {
+          "local": "Mwense",
+          "en": "Mwense",
+          "slug": "mwense-zm104009"
+        }
+      },
+      {
+        "id": "ZM104009067",
+        "level": 3,
+        "name": {
+          "local": "Mwense",
+          "en": "Mwense",
+          "slug": "mwense-zm104009067"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.155",
+      "lon": "28.79"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104009067015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kapela",
+      "en": "Kapela",
+      "slug": "kapela"
+    },
+    "code": {
+      "id": "ZM104009067015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104009067",
+      "level": 3,
+      "name": {
+        "local": "Mwense",
+        "en": "Mwense",
+        "slug": "mwense-zm104009067"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104009",
+        "level": 2,
+        "name": {
+          "local": "Mwense",
+          "en": "Mwense",
+          "slug": "mwense-zm104009"
+        }
+      },
+      {
+        "id": "ZM104009067",
+        "level": 3,
+        "name": {
+          "local": "Mwense",
+          "en": "Mwense",
+          "slug": "mwense-zm104009067"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.248",
+      "lon": "28.701"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104009067012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kasengu",
+      "en": "Kasengu",
+      "slug": "kasengu"
+    },
+    "code": {
+      "id": "ZM104009067012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104009067",
+      "level": 3,
+      "name": {
+        "local": "Mwense",
+        "en": "Mwense",
+        "slug": "mwense-zm104009067"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104009",
+        "level": 2,
+        "name": {
+          "local": "Mwense",
+          "en": "Mwense",
+          "slug": "mwense-zm104009"
+        }
+      },
+      {
+        "id": "ZM104009067",
+        "level": 3,
+        "name": {
+          "local": "Mwense",
+          "en": "Mwense",
+          "slug": "mwense-zm104009067"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.372",
+      "lon": "28.774"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104009067013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Katiti",
+      "en": "Katiti",
+      "slug": "katiti"
+    },
+    "code": {
+      "id": "ZM104009067013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104009067",
+      "level": 3,
+      "name": {
+        "local": "Mwense",
+        "en": "Mwense",
+        "slug": "mwense-zm104009067"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104009",
+        "level": 2,
+        "name": {
+          "local": "Mwense",
+          "en": "Mwense",
+          "slug": "mwense-zm104009"
+        }
+      },
+      {
+        "id": "ZM104009067",
+        "level": 3,
+        "name": {
+          "local": "Mwense",
+          "en": "Mwense",
+          "slug": "mwense-zm104009067"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.329",
+      "lon": "28.686"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104009067017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Luche",
+      "en": "Luche",
+      "slug": "luche"
+    },
+    "code": {
+      "id": "ZM104009067017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104009067",
+      "level": 3,
+      "name": {
+        "local": "Mwense",
+        "en": "Mwense",
+        "slug": "mwense-zm104009067"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104009",
+        "level": 2,
+        "name": {
+          "local": "Mwense",
+          "en": "Mwense",
+          "slug": "mwense-zm104009"
+        }
+      },
+      {
+        "id": "ZM104009067",
+        "level": 3,
+        "name": {
+          "local": "Mwense",
+          "en": "Mwense",
+          "slug": "mwense-zm104009067"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.167",
+      "lon": "28.675"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104009067011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwense",
+      "en": "Mwense",
+      "slug": "mwense"
+    },
+    "code": {
+      "id": "ZM104009067011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104009067",
+      "level": 3,
+      "name": {
+        "local": "Mwense",
+        "en": "Mwense",
+        "slug": "mwense-zm104009067"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104009",
+        "level": 2,
+        "name": {
+          "local": "Mwense",
+          "en": "Mwense",
+          "slug": "mwense-zm104009"
+        }
+      },
+      {
+        "id": "ZM104009067",
+        "level": 3,
+        "name": {
+          "local": "Mwense",
+          "en": "Mwense",
+          "slug": "mwense-zm104009067"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.431",
+      "lon": "28.808"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104009067020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nkanga",
+      "en": "Nkanga",
+      "slug": "nkanga"
+    },
+    "code": {
+      "id": "ZM104009067020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104009067",
+      "level": 3,
+      "name": {
+        "local": "Mwense",
+        "en": "Mwense",
+        "slug": "mwense-zm104009067"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104009",
+        "level": 2,
+        "name": {
+          "local": "Mwense",
+          "en": "Mwense",
+          "slug": "mwense-zm104009"
+        }
+      },
+      {
+        "id": "ZM104009067",
+        "level": 3,
+        "name": {
+          "local": "Mwense",
+          "en": "Mwense",
+          "slug": "mwense-zm104009067"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.079",
+      "lon": "28.699"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104009067016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Pebekabesa",
+      "en": "Pebekabesa",
+      "slug": "pebekabesa"
+    },
+    "code": {
+      "id": "ZM104009067016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104009067",
+      "level": 3,
+      "name": {
+        "local": "Mwense",
+        "en": "Mwense",
+        "slug": "mwense-zm104009067"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104009",
+        "level": 2,
+        "name": {
+          "local": "Mwense",
+          "en": "Mwense",
+          "slug": "mwense-zm104009"
+        }
+      },
+      {
+        "id": "ZM104009067",
+        "level": 3,
+        "name": {
+          "local": "Mwense",
+          "en": "Mwense",
+          "slug": "mwense-zm104009067"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.195",
+      "lon": "28.655"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

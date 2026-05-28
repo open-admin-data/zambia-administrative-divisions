@@ -1,0 +1,48 @@
+{
+  "id": "ZM106009",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Lavushimanda",
+    "en": "Lavushimanda",
+    "slug": "lavushimanda-zm106009"
+  },
+  "code": {
+    "id": "ZM106009",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM106",
+    "level": 1,
+    "name": {
+      "local": "Muchinga",
+      "en": "Muchinga",
+      "slug": "muchinga-zm106"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM106",
+      "level": 1,
+      "name": {
+        "local": "Muchinga",
+        "en": "Muchinga",
+        "slug": "muchinga-zm106"
+      }
+    }
+  ],
+  "children_count": {
+    "constituency": 1,
+    "ward": 6
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-12.593",
+    "lon": "31.023"
+  },
+  "metadata": {},
+  "source": {}
+}

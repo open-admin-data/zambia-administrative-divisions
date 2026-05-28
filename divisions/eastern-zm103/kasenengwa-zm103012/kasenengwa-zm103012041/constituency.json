@@ -1,0 +1,56 @@
+{
+  "id": "ZM103012041",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Kasenengwa",
+    "en": "Kasenengwa",
+    "slug": "kasenengwa-zm103012041"
+  },
+  "code": {
+    "id": "ZM103012041",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM103012",
+    "level": 2,
+    "name": {
+      "local": "Kasenengwa",
+      "en": "Kasenengwa",
+      "slug": "kasenengwa-zm103012"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM103",
+      "level": 1,
+      "name": {
+        "local": "Eastern",
+        "en": "Eastern",
+        "slug": "eastern-zm103"
+      }
+    },
+    {
+      "id": "ZM103012",
+      "level": 2,
+      "name": {
+        "local": "Kasenengwa",
+        "en": "Kasenengwa",
+        "slug": "kasenengwa-zm103012"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-13.666",
+    "lon": "32.265"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,48 @@
+{
+  "id": "ZM107011",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Lunte",
+    "en": "Lunte",
+    "slug": "lunte-zm107011"
+  },
+  "code": {
+    "id": "ZM107011",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM107",
+    "level": 1,
+    "name": {
+      "local": "Northern",
+      "en": "Northern",
+      "slug": "northern-zm107"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM107",
+      "level": 1,
+      "name": {
+        "local": "Northern",
+        "en": "Northern",
+        "slug": "northern-zm107"
+      }
+    }
+  ],
+  "children_count": {
+    "constituency": 1,
+    "ward": 14
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-9.828",
+    "lon": "30.257"
+  },
+  "metadata": {},
+  "source": {}
+}

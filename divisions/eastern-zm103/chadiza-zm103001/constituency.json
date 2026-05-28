@@ -1,0 +1,58 @@
+[
+  {
+    "id": "ZM103001038",
+    "level": 3,
+    "level_name": {
+      "local": "Constituency",
+      "en": "Constituency"
+    },
+    "name": {
+      "local": "Chadiza",
+      "en": "Chadiza",
+      "slug": "chadiza-zm103001038"
+    },
+    "code": {
+      "id": "ZM103001038",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103001",
+      "level": 2,
+      "name": {
+        "local": "Chadiza",
+        "en": "Chadiza",
+        "slug": "chadiza-zm103001"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103001",
+        "level": 2,
+        "name": {
+          "local": "Chadiza",
+          "en": "Chadiza",
+          "slug": "chadiza-zm103001"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 20
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.113",
+      "lon": "32.476"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

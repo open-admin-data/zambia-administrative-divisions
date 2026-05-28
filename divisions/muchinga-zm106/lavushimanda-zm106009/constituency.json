@@ -1,0 +1,58 @@
+[
+  {
+    "id": "ZM106009091",
+    "level": 3,
+    "level_name": {
+      "local": "Constituency",
+      "en": "Constituency"
+    },
+    "name": {
+      "local": "Mfuwe",
+      "en": "Mfuwe",
+      "slug": "mfuwe-zm106009091"
+    },
+    "code": {
+      "id": "ZM106009091",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106009",
+      "level": 2,
+      "name": {
+        "local": "Lavushimanda",
+        "en": "Lavushimanda",
+        "slug": "lavushimanda-zm106009"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106009",
+        "level": 2,
+        "name": {
+          "local": "Lavushimanda",
+          "en": "Lavushimanda",
+          "slug": "lavushimanda-zm106009"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.593",
+      "lon": "31.023"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

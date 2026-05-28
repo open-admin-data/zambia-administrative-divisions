@@ -1,0 +1,1073 @@
+[
+  {
+    "id": "ZM106007094008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chamusenga",
+      "en": "Chamusenga",
+      "slug": "chamusenga"
+    },
+    "code": {
+      "id": "ZM106007094008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106007094",
+      "level": 3,
+      "name": {
+        "local": "Shiwang'andu",
+        "en": "Shiwang'andu",
+        "slug": "shiwangandu-zm106007094"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106007",
+        "level": 2,
+        "name": {
+          "local": "Shiwang'andu",
+          "en": "Shiwang'andu",
+          "slug": "shiwangandu-zm106007"
+        }
+      },
+      {
+        "id": "ZM106007094",
+        "level": 3,
+        "name": {
+          "local": "Shiwang'andu",
+          "en": "Shiwang'andu",
+          "slug": "shiwangandu-zm106007094"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.032",
+      "lon": "32.29"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106007094009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chandaula",
+      "en": "Chandaula",
+      "slug": "chandaula"
+    },
+    "code": {
+      "id": "ZM106007094009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106007094",
+      "level": 3,
+      "name": {
+        "local": "Shiwang'andu",
+        "en": "Shiwang'andu",
+        "slug": "shiwangandu-zm106007094"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106007",
+        "level": 2,
+        "name": {
+          "local": "Shiwang'andu",
+          "en": "Shiwang'andu",
+          "slug": "shiwangandu-zm106007"
+        }
+      },
+      {
+        "id": "ZM106007094",
+        "level": 3,
+        "name": {
+          "local": "Shiwang'andu",
+          "en": "Shiwang'andu",
+          "slug": "shiwangandu-zm106007094"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.037",
+      "lon": "32.007"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106007094015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chibinda",
+      "en": "Chibinda",
+      "slug": "chibinda"
+    },
+    "code": {
+      "id": "ZM106007094015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106007094",
+      "level": 3,
+      "name": {
+        "local": "Shiwang'andu",
+        "en": "Shiwang'andu",
+        "slug": "shiwangandu-zm106007094"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106007",
+        "level": 2,
+        "name": {
+          "local": "Shiwang'andu",
+          "en": "Shiwang'andu",
+          "slug": "shiwangandu-zm106007"
+        }
+      },
+      {
+        "id": "ZM106007094",
+        "level": 3,
+        "name": {
+          "local": "Shiwang'andu",
+          "en": "Shiwang'andu",
+          "slug": "shiwangandu-zm106007094"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.036",
+      "lon": "31.634"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106007094003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chimpundu",
+      "en": "Chimpundu",
+      "slug": "chimpundu"
+    },
+    "code": {
+      "id": "ZM106007094003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106007094",
+      "level": 3,
+      "name": {
+        "local": "Shiwang'andu",
+        "en": "Shiwang'andu",
+        "slug": "shiwangandu-zm106007094"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106007",
+        "level": 2,
+        "name": {
+          "local": "Shiwang'andu",
+          "en": "Shiwang'andu",
+          "slug": "shiwangandu-zm106007"
+        }
+      },
+      {
+        "id": "ZM106007094",
+        "level": 3,
+        "name": {
+          "local": "Shiwang'andu",
+          "en": "Shiwang'andu",
+          "slug": "shiwangandu-zm106007094"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.721",
+      "lon": "31.686"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106007094016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ichingo",
+      "en": "Ichingo",
+      "slug": "ichingo"
+    },
+    "code": {
+      "id": "ZM106007094016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106007094",
+      "level": 3,
+      "name": {
+        "local": "Shiwang'andu",
+        "en": "Shiwang'andu",
+        "slug": "shiwangandu-zm106007094"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106007",
+        "level": 2,
+        "name": {
+          "local": "Shiwang'andu",
+          "en": "Shiwang'andu",
+          "slug": "shiwangandu-zm106007"
+        }
+      },
+      {
+        "id": "ZM106007094",
+        "level": 3,
+        "name": {
+          "local": "Shiwang'andu",
+          "en": "Shiwang'andu",
+          "slug": "shiwangandu-zm106007094"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.918",
+      "lon": "31.511"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106007094004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kalebe",
+      "en": "Kalebe",
+      "slug": "kalebe"
+    },
+    "code": {
+      "id": "ZM106007094004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106007094",
+      "level": 3,
+      "name": {
+        "local": "Shiwang'andu",
+        "en": "Shiwang'andu",
+        "slug": "shiwangandu-zm106007094"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106007",
+        "level": 2,
+        "name": {
+          "local": "Shiwang'andu",
+          "en": "Shiwang'andu",
+          "slug": "shiwangandu-zm106007"
+        }
+      },
+      {
+        "id": "ZM106007094",
+        "level": 3,
+        "name": {
+          "local": "Shiwang'andu",
+          "en": "Shiwang'andu",
+          "slug": "shiwangandu-zm106007094"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.855",
+      "lon": "31.754"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106007094012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kulamwele",
+      "en": "Kulamwele",
+      "slug": "kulamwele"
+    },
+    "code": {
+      "id": "ZM106007094012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106007094",
+      "level": 3,
+      "name": {
+        "local": "Shiwang'andu",
+        "en": "Shiwang'andu",
+        "slug": "shiwangandu-zm106007094"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106007",
+        "level": 2,
+        "name": {
+          "local": "Shiwang'andu",
+          "en": "Shiwang'andu",
+          "slug": "shiwangandu-zm106007"
+        }
+      },
+      {
+        "id": "ZM106007094",
+        "level": 3,
+        "name": {
+          "local": "Shiwang'andu",
+          "en": "Shiwang'andu",
+          "slug": "shiwangandu-zm106007094"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.528",
+      "lon": "31.676"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106007094013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lukalashi",
+      "en": "Lukalashi",
+      "slug": "lukalashi"
+    },
+    "code": {
+      "id": "ZM106007094013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106007094",
+      "level": 3,
+      "name": {
+        "local": "Shiwang'andu",
+        "en": "Shiwang'andu",
+        "slug": "shiwangandu-zm106007094"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106007",
+        "level": 2,
+        "name": {
+          "local": "Shiwang'andu",
+          "en": "Shiwang'andu",
+          "slug": "shiwangandu-zm106007"
+        }
+      },
+      {
+        "id": "ZM106007094",
+        "level": 3,
+        "name": {
+          "local": "Shiwang'andu",
+          "en": "Shiwang'andu",
+          "slug": "shiwangandu-zm106007094"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.338",
+      "lon": "31.566"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106007094010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Manshya",
+      "en": "Manshya",
+      "slug": "manshya"
+    },
+    "code": {
+      "id": "ZM106007094010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106007094",
+      "level": 3,
+      "name": {
+        "local": "Shiwang'andu",
+        "en": "Shiwang'andu",
+        "slug": "shiwangandu-zm106007094"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106007",
+        "level": 2,
+        "name": {
+          "local": "Shiwang'andu",
+          "en": "Shiwang'andu",
+          "slug": "shiwangandu-zm106007"
+        }
+      },
+      {
+        "id": "ZM106007094",
+        "level": 3,
+        "name": {
+          "local": "Shiwang'andu",
+          "en": "Shiwang'andu",
+          "slug": "shiwangandu-zm106007094"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.263",
+      "lon": "31.878"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106007094014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mayembe",
+      "en": "Mayembe",
+      "slug": "mayembe"
+    },
+    "code": {
+      "id": "ZM106007094014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106007094",
+      "level": 3,
+      "name": {
+        "local": "Shiwang'andu",
+        "en": "Shiwang'andu",
+        "slug": "shiwangandu-zm106007094"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106007",
+        "level": 2,
+        "name": {
+          "local": "Shiwang'andu",
+          "en": "Shiwang'andu",
+          "slug": "shiwangandu-zm106007"
+        }
+      },
+      {
+        "id": "ZM106007094",
+        "level": 3,
+        "name": {
+          "local": "Shiwang'andu",
+          "en": "Shiwang'andu",
+          "slug": "shiwangandu-zm106007094"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.245",
+      "lon": "31.491"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106007094006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Muchinga",
+      "en": "Muchinga",
+      "slug": "muchinga"
+    },
+    "code": {
+      "id": "ZM106007094006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106007094",
+      "level": 3,
+      "name": {
+        "local": "Shiwang'andu",
+        "en": "Shiwang'andu",
+        "slug": "shiwangandu-zm106007094"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106007",
+        "level": 2,
+        "name": {
+          "local": "Shiwang'andu",
+          "en": "Shiwang'andu",
+          "slug": "shiwangandu-zm106007"
+        }
+      },
+      {
+        "id": "ZM106007094",
+        "level": 3,
+        "name": {
+          "local": "Shiwang'andu",
+          "en": "Shiwang'andu",
+          "slug": "shiwangandu-zm106007094"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.907",
+      "lon": "32.051"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106007094011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mukumbi",
+      "en": "Mukumbi",
+      "slug": "mukumbi"
+    },
+    "code": {
+      "id": "ZM106007094011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106007094",
+      "level": 3,
+      "name": {
+        "local": "Shiwang'andu",
+        "en": "Shiwang'andu",
+        "slug": "shiwangandu-zm106007094"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106007",
+        "level": 2,
+        "name": {
+          "local": "Shiwang'andu",
+          "en": "Shiwang'andu",
+          "slug": "shiwangandu-zm106007"
+        }
+      },
+      {
+        "id": "ZM106007094",
+        "level": 3,
+        "name": {
+          "local": "Shiwang'andu",
+          "en": "Shiwang'andu",
+          "slug": "shiwangandu-zm106007094"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.373",
+      "lon": "31.75"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106007094007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwambwa",
+      "en": "Mwambwa",
+      "slug": "mwambwa"
+    },
+    "code": {
+      "id": "ZM106007094007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106007094",
+      "level": 3,
+      "name": {
+        "local": "Shiwang'andu",
+        "en": "Shiwang'andu",
+        "slug": "shiwangandu-zm106007094"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106007",
+        "level": 2,
+        "name": {
+          "local": "Shiwang'andu",
+          "en": "Shiwang'andu",
+          "slug": "shiwangandu-zm106007"
+        }
+      },
+      {
+        "id": "ZM106007094",
+        "level": 3,
+        "name": {
+          "local": "Shiwang'andu",
+          "en": "Shiwang'andu",
+          "slug": "shiwangandu-zm106007094"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.93",
+      "lon": "32.154"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106007094017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwiche",
+      "en": "Mwiche",
+      "slug": "mwiche"
+    },
+    "code": {
+      "id": "ZM106007094017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106007094",
+      "level": 3,
+      "name": {
+        "local": "Shiwang'andu",
+        "en": "Shiwang'andu",
+        "slug": "shiwangandu-zm106007094"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106007",
+        "level": 2,
+        "name": {
+          "local": "Shiwang'andu",
+          "en": "Shiwang'andu",
+          "slug": "shiwangandu-zm106007"
+        }
+      },
+      {
+        "id": "ZM106007094",
+        "level": 3,
+        "name": {
+          "local": "Shiwang'andu",
+          "en": "Shiwang'andu",
+          "slug": "shiwangandu-zm106007094"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.821",
+      "lon": "31.345"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106007094005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwilakabuswe",
+      "en": "Mwilakabuswe",
+      "slug": "mwilakabuswe"
+    },
+    "code": {
+      "id": "ZM106007094005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106007094",
+      "level": 3,
+      "name": {
+        "local": "Shiwang'andu",
+        "en": "Shiwang'andu",
+        "slug": "shiwangandu-zm106007094"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106007",
+        "level": 2,
+        "name": {
+          "local": "Shiwang'andu",
+          "en": "Shiwang'andu",
+          "slug": "shiwangandu-zm106007"
+        }
+      },
+      {
+        "id": "ZM106007094",
+        "level": 3,
+        "name": {
+          "local": "Shiwang'andu",
+          "en": "Shiwang'andu",
+          "slug": "shiwangandu-zm106007094"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.874",
+      "lon": "31.941"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106007094001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nkulungwe",
+      "en": "Nkulungwe",
+      "slug": "nkulungwe"
+    },
+    "code": {
+      "id": "ZM106007094001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106007094",
+      "level": 3,
+      "name": {
+        "local": "Shiwang'andu",
+        "en": "Shiwang'andu",
+        "slug": "shiwangandu-zm106007094"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106007",
+        "level": 2,
+        "name": {
+          "local": "Shiwang'andu",
+          "en": "Shiwang'andu",
+          "slug": "shiwangandu-zm106007"
+        }
+      },
+      {
+        "id": "ZM106007094",
+        "level": 3,
+        "name": {
+          "local": "Shiwang'andu",
+          "en": "Shiwang'andu",
+          "slug": "shiwangandu-zm106007094"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.578",
+      "lon": "31.668"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM106007094002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nyimbwe",
+      "en": "Nyimbwe",
+      "slug": "nyimbwe"
+    },
+    "code": {
+      "id": "ZM106007094002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM106007094",
+      "level": 3,
+      "name": {
+        "local": "Shiwang'andu",
+        "en": "Shiwang'andu",
+        "slug": "shiwangandu-zm106007094"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM106",
+        "level": 1,
+        "name": {
+          "local": "Muchinga",
+          "en": "Muchinga",
+          "slug": "muchinga-zm106"
+        }
+      },
+      {
+        "id": "ZM106007",
+        "level": 2,
+        "name": {
+          "local": "Shiwang'andu",
+          "en": "Shiwang'andu",
+          "slug": "shiwangandu-zm106007"
+        }
+      },
+      {
+        "id": "ZM106007094",
+        "level": 3,
+        "name": {
+          "local": "Shiwang'andu",
+          "en": "Shiwang'andu",
+          "slug": "shiwangandu-zm106007094"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.597",
+      "lon": "31.78"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "ZM109003123",
+    "level": 3,
+    "level_name": {
+      "local": "Constituency",
+      "en": "Constituency"
+    },
+    "name": {
+      "local": "Gwembe",
+      "en": "Gwembe",
+      "slug": "gwembe-zm109003123"
+    },
+    "code": {
+      "id": "ZM109003123",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109003",
+      "level": 2,
+      "name": {
+        "local": "Gwembe",
+        "en": "Gwembe",
+        "slug": "gwembe-zm109003"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109003",
+        "level": 2,
+        "name": {
+          "local": "Gwembe",
+          "en": "Gwembe",
+          "slug": "gwembe-zm109003"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 16
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.661",
+      "lon": "28.005"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

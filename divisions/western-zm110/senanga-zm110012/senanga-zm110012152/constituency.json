@@ -1,0 +1,56 @@
+{
+  "id": "ZM110012152",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Senanga",
+    "en": "Senanga",
+    "slug": "senanga-zm110012152"
+  },
+  "code": {
+    "id": "ZM110012152",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM110012",
+    "level": 2,
+    "name": {
+      "local": "Senanga",
+      "en": "Senanga",
+      "slug": "senanga-zm110012"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM110",
+      "level": 1,
+      "name": {
+        "local": "Western",
+        "en": "Western",
+        "slug": "western-zm110"
+      }
+    },
+    {
+      "id": "ZM110012",
+      "level": 2,
+      "name": {
+        "local": "Senanga",
+        "en": "Senanga",
+        "slug": "senanga-zm110012"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 14
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-16.023",
+    "lon": "23.693"
+  },
+  "metadata": {},
+  "source": {}
+}

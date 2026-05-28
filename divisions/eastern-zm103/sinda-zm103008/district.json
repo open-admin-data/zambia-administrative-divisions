@@ -1,0 +1,48 @@
+{
+  "id": "ZM103008",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Sinda",
+    "en": "Sinda",
+    "slug": "sinda-zm103008"
+  },
+  "code": {
+    "id": "ZM103008",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM103",
+    "level": 1,
+    "name": {
+      "local": "Eastern",
+      "en": "Eastern",
+      "slug": "eastern-zm103"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM103",
+      "level": 1,
+      "name": {
+        "local": "Eastern",
+        "en": "Eastern",
+        "slug": "eastern-zm103"
+      }
+    }
+  ],
+  "children_count": {
+    "constituency": 2,
+    "ward": 19
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-14.258",
+    "lon": "31.778"
+  },
+  "metadata": {},
+  "source": {}
+}

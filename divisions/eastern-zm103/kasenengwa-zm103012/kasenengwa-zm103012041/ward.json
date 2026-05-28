@@ -1,0 +1,506 @@
+[
+  {
+    "id": "ZM103012041004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chingazi",
+      "en": "Chingazi",
+      "slug": "chingazi"
+    },
+    "code": {
+      "id": "ZM103012041004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103012041",
+      "level": 3,
+      "name": {
+        "local": "Kasenengwa",
+        "en": "Kasenengwa",
+        "slug": "kasenengwa-zm103012041"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103012",
+        "level": 2,
+        "name": {
+          "local": "Kasenengwa",
+          "en": "Kasenengwa",
+          "slug": "kasenengwa-zm103012"
+        }
+      },
+      {
+        "id": "ZM103012041",
+        "level": 3,
+        "name": {
+          "local": "Kasenengwa",
+          "en": "Kasenengwa",
+          "slug": "kasenengwa-zm103012041"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.802",
+      "lon": "32.343"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103012041008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chiparamba",
+      "en": "Chiparamba",
+      "slug": "chiparamba"
+    },
+    "code": {
+      "id": "ZM103012041008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103012041",
+      "level": 3,
+      "name": {
+        "local": "Kasenengwa",
+        "en": "Kasenengwa",
+        "slug": "kasenengwa-zm103012041"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103012",
+        "level": 2,
+        "name": {
+          "local": "Kasenengwa",
+          "en": "Kasenengwa",
+          "slug": "kasenengwa-zm103012"
+        }
+      },
+      {
+        "id": "ZM103012041",
+        "level": 3,
+        "name": {
+          "local": "Kasenengwa",
+          "en": "Kasenengwa",
+          "slug": "kasenengwa-zm103012041"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.598",
+      "lon": "32.484"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103012041001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kwenje",
+      "en": "Kwenje",
+      "slug": "kwenje"
+    },
+    "code": {
+      "id": "ZM103012041001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103012041",
+      "level": 3,
+      "name": {
+        "local": "Kasenengwa",
+        "en": "Kasenengwa",
+        "slug": "kasenengwa-zm103012041"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103012",
+        "level": 2,
+        "name": {
+          "local": "Kasenengwa",
+          "en": "Kasenengwa",
+          "slug": "kasenengwa-zm103012"
+        }
+      },
+      {
+        "id": "ZM103012041",
+        "level": 3,
+        "name": {
+          "local": "Kasenengwa",
+          "en": "Kasenengwa",
+          "slug": "kasenengwa-zm103012041"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.883",
+      "lon": "32.214"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103012041005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Makungwa",
+      "en": "Makungwa",
+      "slug": "makungwa"
+    },
+    "code": {
+      "id": "ZM103012041005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103012041",
+      "level": 3,
+      "name": {
+        "local": "Kasenengwa",
+        "en": "Kasenengwa",
+        "slug": "kasenengwa-zm103012041"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103012",
+        "level": 2,
+        "name": {
+          "local": "Kasenengwa",
+          "en": "Kasenengwa",
+          "slug": "kasenengwa-zm103012"
+        }
+      },
+      {
+        "id": "ZM103012041",
+        "level": 3,
+        "name": {
+          "local": "Kasenengwa",
+          "en": "Kasenengwa",
+          "slug": "kasenengwa-zm103012041"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.706",
+      "lon": "32.425"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103012041006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mboza",
+      "en": "Mboza",
+      "slug": "mboza"
+    },
+    "code": {
+      "id": "ZM103012041006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103012041",
+      "level": 3,
+      "name": {
+        "local": "Kasenengwa",
+        "en": "Kasenengwa",
+        "slug": "kasenengwa-zm103012041"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103012",
+        "level": 2,
+        "name": {
+          "local": "Kasenengwa",
+          "en": "Kasenengwa",
+          "slug": "kasenengwa-zm103012"
+        }
+      },
+      {
+        "id": "ZM103012041",
+        "level": 3,
+        "name": {
+          "local": "Kasenengwa",
+          "en": "Kasenengwa",
+          "slug": "kasenengwa-zm103012041"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.508",
+      "lon": "32.203"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103012041007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mkowe",
+      "en": "Mkowe",
+      "slug": "mkowe"
+    },
+    "code": {
+      "id": "ZM103012041007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103012041",
+      "level": 3,
+      "name": {
+        "local": "Kasenengwa",
+        "en": "Kasenengwa",
+        "slug": "kasenengwa-zm103012041"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103012",
+        "level": 2,
+        "name": {
+          "local": "Kasenengwa",
+          "en": "Kasenengwa",
+          "slug": "kasenengwa-zm103012"
+        }
+      },
+      {
+        "id": "ZM103012041",
+        "level": 3,
+        "name": {
+          "local": "Kasenengwa",
+          "en": "Kasenengwa",
+          "slug": "kasenengwa-zm103012041"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.509",
+      "lon": "32.39"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103012041002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mpunza",
+      "en": "Mpunza",
+      "slug": "mpunza"
+    },
+    "code": {
+      "id": "ZM103012041002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103012041",
+      "level": 3,
+      "name": {
+        "local": "Kasenengwa",
+        "en": "Kasenengwa",
+        "slug": "kasenengwa-zm103012041"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103012",
+        "level": 2,
+        "name": {
+          "local": "Kasenengwa",
+          "en": "Kasenengwa",
+          "slug": "kasenengwa-zm103012"
+        }
+      },
+      {
+        "id": "ZM103012041",
+        "level": 3,
+        "name": {
+          "local": "Kasenengwa",
+          "en": "Kasenengwa",
+          "slug": "kasenengwa-zm103012041"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.761",
+      "lon": "32.164"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM103012041003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ng'ongwe",
+      "en": "Ng'ongwe",
+      "slug": "ngongwe"
+    },
+    "code": {
+      "id": "ZM103012041003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103012041",
+      "level": 3,
+      "name": {
+        "local": "Kasenengwa",
+        "en": "Kasenengwa",
+        "slug": "kasenengwa-zm103012041"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103012",
+        "level": 2,
+        "name": {
+          "local": "Kasenengwa",
+          "en": "Kasenengwa",
+          "slug": "kasenengwa-zm103012"
+        }
+      },
+      {
+        "id": "ZM103012041",
+        "level": 3,
+        "name": {
+          "local": "Kasenengwa",
+          "en": "Kasenengwa",
+          "slug": "kasenengwa-zm103012041"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.695",
+      "lon": "32.186"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

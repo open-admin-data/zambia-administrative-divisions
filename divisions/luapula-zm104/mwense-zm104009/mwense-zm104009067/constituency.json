@@ -1,0 +1,56 @@
+{
+  "id": "ZM104009067",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Mwense",
+    "en": "Mwense",
+    "slug": "mwense-zm104009067"
+  },
+  "code": {
+    "id": "ZM104009067",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM104009",
+    "level": 2,
+    "name": {
+      "local": "Mwense",
+      "en": "Mwense",
+      "slug": "mwense-zm104009"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM104",
+      "level": 1,
+      "name": {
+        "local": "Luapula",
+        "en": "Luapula",
+        "slug": "luapula-zm104"
+      }
+    },
+    {
+      "id": "ZM104009",
+      "level": 2,
+      "name": {
+        "local": "Mwense",
+        "en": "Mwense",
+        "slug": "mwense-zm104009"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 11
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-10.234",
+    "lon": "28.741"
+  },
+  "metadata": {},
+  "source": {}
+}

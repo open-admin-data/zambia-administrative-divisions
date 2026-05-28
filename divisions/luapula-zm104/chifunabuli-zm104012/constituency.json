@@ -1,0 +1,58 @@
+[
+  {
+    "id": "ZM104012070",
+    "level": 3,
+    "level_name": {
+      "local": "Constituency",
+      "en": "Constituency"
+    },
+    "name": {
+      "local": "Chifunabuli",
+      "en": "Chifunabuli",
+      "slug": "chifunabuli-zm104012070"
+    },
+    "code": {
+      "id": "ZM104012070",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104012",
+      "level": 2,
+      "name": {
+        "local": "Chifunabuli",
+        "en": "Chifunabuli",
+        "slug": "chifunabuli-zm104012"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104012",
+        "level": 2,
+        "name": {
+          "local": "Chifunabuli",
+          "en": "Chifunabuli",
+          "slug": "chifunabuli-zm104012"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 13
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.09",
+      "lon": "29.657"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

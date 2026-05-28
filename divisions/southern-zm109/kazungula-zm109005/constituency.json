@@ -1,0 +1,58 @@
+[
+  {
+    "id": "ZM109005126",
+    "level": 3,
+    "level_name": {
+      "local": "Constituency",
+      "en": "Constituency"
+    },
+    "name": {
+      "local": "Katombola",
+      "en": "Katombola",
+      "slug": "katombola-zm109005126"
+    },
+    "code": {
+      "id": "ZM109005126",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109005",
+      "level": 2,
+      "name": {
+        "local": "Kazungula",
+        "en": "Kazungula",
+        "slug": "kazungula-zm109005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109005",
+        "level": 2,
+        "name": {
+          "local": "Kazungula",
+          "en": "Kazungula",
+          "slug": "kazungula-zm109005"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 16
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.051",
+      "lon": "25.695"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

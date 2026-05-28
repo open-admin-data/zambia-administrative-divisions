@@ -1,0 +1,12 @@
+id,name.local,name.en,name.slug,code.id,children_count.constituency,children_count.ward,geo.lat,geo.lon
+ZM108001,Chavuma,Chavuma,chavuma-zm108001,ZM108001,1,15,-13.293,22.32
+ZM108002,Ikelenge,Ikelenge,ikelenge-zm108002,ZM108002,1,10,-11.254,24.215
+ZM108003,Kabompo,Kabompo,kabompo-zm108003,ZM108003,1,17,-13.517,23.988
+ZM108010,Kalumbila,Kalumbila,kalumbila-zm108010,ZM108010,1,12,-12.362,25.671
+ZM108004,Kasempa,Kasempa,kasempa-zm108004,ZM108004,1,24,-13.795,26.257
+ZM108005,Manyinga,Manyinga,manyinga-zm108005,ZM108005,1,14,-13.081,24.312
+ZM108006,Mufumbwe,Mufumbwe,mufumbwe-zm108006,ZM108006,1,18,-13.766,25.035
+ZM108011,Mushindamo,Mushindamo,mushindamo-zm108011,ZM108011,1,8,-12.5,26.836
+ZM108007,Mwinilunga,Mwinilunga,mwinilunga-zm108007,ZM108007,1,21,-12.156,24.586
+ZM108008,Solwezi,Solwezi,solwezi-zm108008,ZM108008,1,7,-12.304,26.51
+ZM108009,Zambezi,Zambezi,zambezi-zm108009,ZM108009,2,16,-13.599,22.832

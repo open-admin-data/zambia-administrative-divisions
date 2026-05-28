@@ -1,0 +1,48 @@
+{
+  "id": "ZM109011",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Siavonga",
+    "en": "Siavonga",
+    "slug": "siavonga-zm109011"
+  },
+  "code": {
+    "id": "ZM109011",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM109",
+    "level": 1,
+    "name": {
+      "local": "Southern",
+      "en": "Southern",
+      "slug": "southern-zm109"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM109",
+      "level": 1,
+      "name": {
+        "local": "Southern",
+        "en": "Southern",
+        "slug": "southern-zm109"
+      }
+    }
+  ],
+  "children_count": {
+    "constituency": 1,
+    "ward": 12
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-16.408",
+    "lon": "28.478"
+  },
+  "metadata": {},
+  "source": {}
+}

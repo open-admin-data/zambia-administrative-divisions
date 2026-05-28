@@ -1,0 +1,947 @@
+[
+  {
+    "id": "ZM104007064010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chipundu",
+      "en": "Chipundu",
+      "slug": "chipundu"
+    },
+    "code": {
+      "id": "ZM104007064010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104007064",
+      "level": 3,
+      "name": {
+        "local": "Milenge",
+        "en": "Milenge",
+        "slug": "milenge-zm104007064"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104007",
+        "level": 2,
+        "name": {
+          "local": "Milenge",
+          "en": "Milenge",
+          "slug": "milenge-zm104007"
+        }
+      },
+      {
+        "id": "ZM104007064",
+        "level": 3,
+        "name": {
+          "local": "Milenge",
+          "en": "Milenge",
+          "slug": "milenge-zm104007064"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.18",
+      "lon": "29.273"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104007064005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Fibalala",
+      "en": "Fibalala",
+      "slug": "fibalala"
+    },
+    "code": {
+      "id": "ZM104007064005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104007064",
+      "level": 3,
+      "name": {
+        "local": "Milenge",
+        "en": "Milenge",
+        "slug": "milenge-zm104007064"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104007",
+        "level": 2,
+        "name": {
+          "local": "Milenge",
+          "en": "Milenge",
+          "slug": "milenge-zm104007"
+        }
+      },
+      {
+        "id": "ZM104007064",
+        "level": 3,
+        "name": {
+          "local": "Milenge",
+          "en": "Milenge",
+          "slug": "milenge-zm104007064"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.657",
+      "lon": "29.41"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104007064003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Fishikwa",
+      "en": "Fishikwa",
+      "slug": "fishikwa"
+    },
+    "code": {
+      "id": "ZM104007064003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104007064",
+      "level": 3,
+      "name": {
+        "local": "Milenge",
+        "en": "Milenge",
+        "slug": "milenge-zm104007064"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104007",
+        "level": 2,
+        "name": {
+          "local": "Milenge",
+          "en": "Milenge",
+          "slug": "milenge-zm104007"
+        }
+      },
+      {
+        "id": "ZM104007064",
+        "level": 3,
+        "name": {
+          "local": "Milenge",
+          "en": "Milenge",
+          "slug": "milenge-zm104007064"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.577",
+      "lon": "29.098"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104007064014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kapalala",
+      "en": "Kapalala",
+      "slug": "kapalala"
+    },
+    "code": {
+      "id": "ZM104007064014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104007064",
+      "level": 3,
+      "name": {
+        "local": "Milenge",
+        "en": "Milenge",
+        "slug": "milenge-zm104007064"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104007",
+        "level": 2,
+        "name": {
+          "local": "Milenge",
+          "en": "Milenge",
+          "slug": "milenge-zm104007"
+        }
+      },
+      {
+        "id": "ZM104007064",
+        "level": 3,
+        "name": {
+          "local": "Milenge",
+          "en": "Milenge",
+          "slug": "milenge-zm104007064"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.374",
+      "lon": "29.375"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104007064013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Katena",
+      "en": "Katena",
+      "slug": "katena"
+    },
+    "code": {
+      "id": "ZM104007064013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104007064",
+      "level": 3,
+      "name": {
+        "local": "Milenge",
+        "en": "Milenge",
+        "slug": "milenge-zm104007064"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104007",
+        "level": 2,
+        "name": {
+          "local": "Milenge",
+          "en": "Milenge",
+          "slug": "milenge-zm104007"
+        }
+      },
+      {
+        "id": "ZM104007064",
+        "level": 3,
+        "name": {
+          "local": "Milenge",
+          "en": "Milenge",
+          "slug": "milenge-zm104007064"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.387",
+      "lon": "29.433"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104007064006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lusumbwe",
+      "en": "Lusumbwe",
+      "slug": "lusumbwe"
+    },
+    "code": {
+      "id": "ZM104007064006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104007064",
+      "level": 3,
+      "name": {
+        "local": "Milenge",
+        "en": "Milenge",
+        "slug": "milenge-zm104007064"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104007",
+        "level": 2,
+        "name": {
+          "local": "Milenge",
+          "en": "Milenge",
+          "slug": "milenge-zm104007"
+        }
+      },
+      {
+        "id": "ZM104007064",
+        "level": 3,
+        "name": {
+          "local": "Milenge",
+          "en": "Milenge",
+          "slug": "milenge-zm104007064"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.896",
+      "lon": "29.431"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104007064002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lwela",
+      "en": "Lwela",
+      "slug": "lwela"
+    },
+    "code": {
+      "id": "ZM104007064002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104007064",
+      "level": 3,
+      "name": {
+        "local": "Milenge",
+        "en": "Milenge",
+        "slug": "milenge-zm104007064"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104007",
+        "level": 2,
+        "name": {
+          "local": "Milenge",
+          "en": "Milenge",
+          "slug": "milenge-zm104007"
+        }
+      },
+      {
+        "id": "ZM104007064",
+        "level": 3,
+        "name": {
+          "local": "Milenge",
+          "en": "Milenge",
+          "slug": "milenge-zm104007064"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.629",
+      "lon": "28.99"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104007064001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Matontola",
+      "en": "Matontola",
+      "slug": "matontola"
+    },
+    "code": {
+      "id": "ZM104007064001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104007064",
+      "level": 3,
+      "name": {
+        "local": "Milenge",
+        "en": "Milenge",
+        "slug": "milenge-zm104007064"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104007",
+        "level": 2,
+        "name": {
+          "local": "Milenge",
+          "en": "Milenge",
+          "slug": "milenge-zm104007"
+        }
+      },
+      {
+        "id": "ZM104007064",
+        "level": 3,
+        "name": {
+          "local": "Milenge",
+          "en": "Milenge",
+          "slug": "milenge-zm104007064"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.476",
+      "lon": "29.018"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104007064012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mikula",
+      "en": "Mikula",
+      "slug": "mikula"
+    },
+    "code": {
+      "id": "ZM104007064012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104007064",
+      "level": 3,
+      "name": {
+        "local": "Milenge",
+        "en": "Milenge",
+        "slug": "milenge-zm104007064"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104007",
+        "level": 2,
+        "name": {
+          "local": "Milenge",
+          "en": "Milenge",
+          "slug": "milenge-zm104007"
+        }
+      },
+      {
+        "id": "ZM104007064",
+        "level": 3,
+        "name": {
+          "local": "Milenge",
+          "en": "Milenge",
+          "slug": "milenge-zm104007064"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.414",
+      "lon": "29.506"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104007064008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Milambo",
+      "en": "Milambo",
+      "slug": "milambo"
+    },
+    "code": {
+      "id": "ZM104007064008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104007064",
+      "level": 3,
+      "name": {
+        "local": "Milenge",
+        "en": "Milenge",
+        "slug": "milenge-zm104007064"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104007",
+        "level": 2,
+        "name": {
+          "local": "Milenge",
+          "en": "Milenge",
+          "slug": "milenge-zm104007"
+        }
+      },
+      {
+        "id": "ZM104007064",
+        "level": 3,
+        "name": {
+          "local": "Milenge",
+          "en": "Milenge",
+          "slug": "milenge-zm104007064"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.866",
+      "lon": "29.087"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104007064004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mulumbi",
+      "en": "Mulumbi",
+      "slug": "mulumbi"
+    },
+    "code": {
+      "id": "ZM104007064004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104007064",
+      "level": 3,
+      "name": {
+        "local": "Milenge",
+        "en": "Milenge",
+        "slug": "milenge-zm104007064"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104007",
+        "level": 2,
+        "name": {
+          "local": "Milenge",
+          "en": "Milenge",
+          "slug": "milenge-zm104007"
+        }
+      },
+      {
+        "id": "ZM104007064",
+        "level": 3,
+        "name": {
+          "local": "Milenge",
+          "en": "Milenge",
+          "slug": "milenge-zm104007064"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.533",
+      "lon": "29.152"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104007064015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mumbotuta",
+      "en": "Mumbotuta",
+      "slug": "mumbotuta"
+    },
+    "code": {
+      "id": "ZM104007064015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104007064",
+      "level": 3,
+      "name": {
+        "local": "Milenge",
+        "en": "Milenge",
+        "slug": "milenge-zm104007064"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104007",
+        "level": 2,
+        "name": {
+          "local": "Milenge",
+          "en": "Milenge",
+          "slug": "milenge-zm104007"
+        }
+      },
+      {
+        "id": "ZM104007064",
+        "level": 3,
+        "name": {
+          "local": "Milenge",
+          "en": "Milenge",
+          "slug": "milenge-zm104007064"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.308",
+      "lon": "29.178"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104007064007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nsaka",
+      "en": "Nsaka",
+      "slug": "nsaka"
+    },
+    "code": {
+      "id": "ZM104007064007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104007064",
+      "level": 3,
+      "name": {
+        "local": "Milenge",
+        "en": "Milenge",
+        "slug": "milenge-zm104007064"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104007",
+        "level": 2,
+        "name": {
+          "local": "Milenge",
+          "en": "Milenge",
+          "slug": "milenge-zm104007"
+        }
+      },
+      {
+        "id": "ZM104007064",
+        "level": 3,
+        "name": {
+          "local": "Milenge",
+          "en": "Milenge",
+          "slug": "milenge-zm104007064"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.865",
+      "lon": "29.3"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104007064009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nsunga",
+      "en": "Nsunga",
+      "slug": "nsunga"
+    },
+    "code": {
+      "id": "ZM104007064009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104007064",
+      "level": 3,
+      "name": {
+        "local": "Milenge",
+        "en": "Milenge",
+        "slug": "milenge-zm104007064"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104007",
+        "level": 2,
+        "name": {
+          "local": "Milenge",
+          "en": "Milenge",
+          "slug": "milenge-zm104007"
+        }
+      },
+      {
+        "id": "ZM104007064",
+        "level": 3,
+        "name": {
+          "local": "Milenge",
+          "en": "Milenge",
+          "slug": "milenge-zm104007064"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.152",
+      "lon": "28.98"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104007064011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sokontwe",
+      "en": "Sokontwe",
+      "slug": "sokontwe"
+    },
+    "code": {
+      "id": "ZM104007064011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104007064",
+      "level": 3,
+      "name": {
+        "local": "Milenge",
+        "en": "Milenge",
+        "slug": "milenge-zm104007064"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104007",
+        "level": 2,
+        "name": {
+          "local": "Milenge",
+          "en": "Milenge",
+          "slug": "milenge-zm104007"
+        }
+      },
+      {
+        "id": "ZM104007064",
+        "level": 3,
+        "name": {
+          "local": "Milenge",
+          "en": "Milenge",
+          "slug": "milenge-zm104007064"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.247",
+      "lon": "29.478"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

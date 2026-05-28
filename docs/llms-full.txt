@@ -1,0 +1,31 @@
+# Zambia Administrative Divisions — Full Reference
+
+> Last updated: 2026-05-28. License: CC-BY-4.0.
+
+## Per-Province Data Files
+
+- [Central](https://github.com/open-admin-data/zambia-administrative-divisions/blob/main/docs/llms-full/central-zm101.txt) — 11 districts, 15 constituencys, 180 wards
+- [Copperbelt](https://github.com/open-admin-data/zambia-administrative-divisions/blob/main/docs/llms-full/copperbelt-zm102.txt) — 10 districts, 22 constituencys, 253 wards
+- [Eastern](https://github.com/open-admin-data/zambia-administrative-divisions/blob/main/docs/llms-full/eastern-zm103.txt) — 15 districts, 20 constituencys, 206 wards
+- [Luapula](https://github.com/open-admin-data/zambia-administrative-divisions/blob/main/docs/llms-full/luapula-zm104.txt) — 12 districts, 15 constituencys, 169 wards
+- [Lusaka](https://github.com/open-admin-data/zambia-administrative-divisions/blob/main/docs/llms-full/lusaka-zm105.txt) — 7 districts, 13 constituencys, 130 wards
+- [Muchinga](https://github.com/open-admin-data/zambia-administrative-divisions/blob/main/docs/llms-full/muchinga-zm106.txt) — 8 districts, 8 constituencys, 104 wards
+- [Northern](https://github.com/open-admin-data/zambia-administrative-divisions/blob/main/docs/llms-full/northern-zm107.txt) — 12 districts, 13 constituencys, 180 wards
+- [North-Western](https://github.com/open-admin-data/zambia-administrative-divisions/blob/main/docs/llms-full/north-western-zm108.txt) — 11 districts, 12 constituencys, 162 wards
+- [Southern](https://github.com/open-admin-data/zambia-administrative-divisions/blob/main/docs/llms-full/southern-zm109.txt) — 14 districts, 19 constituencys, 242 wards
+- [Western](https://github.com/open-admin-data/zambia-administrative-divisions/blob/main/docs/llms-full/western-zm110.txt) — 16 districts, 19 constituencys, 227 wards
+
+## Summary
+
+| Province | Districts | Constituencys | Wards | 
+|---|---|---|---|
+| Central | 11 | 15 | 180 | 
+| Copperbelt | 10 | 22 | 253 | 
+| Eastern | 15 | 20 | 206 | 
+| Luapula | 12 | 15 | 169 | 
+| Lusaka | 7 | 13 | 130 | 
+| Muchinga | 8 | 8 | 104 | 
+| Northern | 12 | 13 | 180 | 
+| North-Western | 11 | 12 | 162 | 
+| Southern | 14 | 19 | 242 | 
+| Western | 16 | 19 | 227 | 

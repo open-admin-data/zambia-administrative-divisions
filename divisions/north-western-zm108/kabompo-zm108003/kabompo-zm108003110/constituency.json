@@ -1,0 +1,56 @@
+{
+  "id": "ZM108003110",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Kabompo",
+    "en": "Kabompo",
+    "slug": "kabompo-zm108003110"
+  },
+  "code": {
+    "id": "ZM108003110",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM108003",
+    "level": 2,
+    "name": {
+      "local": "Kabompo",
+      "en": "Kabompo",
+      "slug": "kabompo-zm108003"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM108",
+      "level": 1,
+      "name": {
+        "local": "North-Western",
+        "en": "North-Western",
+        "slug": "north-western-zm108"
+      }
+    },
+    {
+      "id": "ZM108003",
+      "level": 2,
+      "name": {
+        "local": "Kabompo",
+        "en": "Kabompo",
+        "slug": "kabompo-zm108003"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 17
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-13.517",
+    "lon": "23.988"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,56 @@
+{
+  "id": "ZM102004023",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Nkana",
+    "en": "Nkana",
+    "slug": "nkana-zm102004023"
+  },
+  "code": {
+    "id": "ZM102004023",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM102004",
+    "level": 2,
+    "name": {
+      "local": "Kitwe",
+      "en": "Kitwe",
+      "slug": "kitwe-zm102004"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM102",
+      "level": 1,
+      "name": {
+        "local": "Copperbelt",
+        "en": "Copperbelt",
+        "slug": "copperbelt-zm102"
+      }
+    },
+    {
+      "id": "ZM102004",
+      "level": 2,
+      "name": {
+        "local": "Kitwe",
+        "en": "Kitwe",
+        "slug": "kitwe-zm102004"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-12.816",
+    "lon": "28.175"
+  },
+  "metadata": {},
+  "source": {}
+}

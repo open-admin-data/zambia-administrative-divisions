@@ -1,0 +1,578 @@
+[
+  {
+    "id": "ZM104001",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chembe",
+      "en": "Chembe",
+      "slug": "chembe-zm104001"
+    },
+    "code": {
+      "id": "ZM104001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104",
+      "level": 1,
+      "name": {
+        "local": "Luapula",
+        "en": "Luapula",
+        "slug": "luapula-zm104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.746",
+      "lon": "28.642"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104002",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chienge",
+      "en": "Chienge",
+      "slug": "chienge-zm104002"
+    },
+    "code": {
+      "id": "ZM104002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104",
+      "level": 1,
+      "name": {
+        "local": "Luapula",
+        "en": "Luapula",
+        "slug": "luapula-zm104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 15
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.777",
+      "lon": "29.11"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104012",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chifunabuli",
+      "en": "Chifunabuli",
+      "slug": "chifunabuli-zm104012"
+    },
+    "code": {
+      "id": "ZM104012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104",
+      "level": 1,
+      "name": {
+        "local": "Luapula",
+        "en": "Luapula",
+        "slug": "luapula-zm104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 13
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.09",
+      "lon": "29.657"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104003",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chipili",
+      "en": "Chipili",
+      "slug": "chipili-zm104003"
+    },
+    "code": {
+      "id": "ZM104003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104",
+      "level": 1,
+      "name": {
+        "local": "Luapula",
+        "en": "Luapula",
+        "slug": "luapula-zm104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.48",
+      "lon": "29.14"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104004",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kawambwa",
+      "en": "Kawambwa",
+      "slug": "kawambwa-zm104004"
+    },
+    "code": {
+      "id": "ZM104004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104",
+      "level": 1,
+      "name": {
+        "local": "Luapula",
+        "en": "Luapula",
+        "slug": "luapula-zm104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 2,
+      "ward": 18
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.765",
+      "lon": "29.376"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104005",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lunga",
+      "en": "Lunga",
+      "slug": "lunga-zm104005"
+    },
+    "code": {
+      "id": "ZM104005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104",
+      "level": 1,
+      "name": {
+        "local": "Luapula",
+        "en": "Luapula",
+        "slug": "luapula-zm104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.57",
+      "lon": "30.123"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104006",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mansa",
+      "en": "Mansa",
+      "slug": "mansa-zm104006"
+    },
+    "code": {
+      "id": "ZM104006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104",
+      "level": 1,
+      "name": {
+        "local": "Luapula",
+        "en": "Luapula",
+        "slug": "luapula-zm104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 2,
+      "ward": 20
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.124",
+      "lon": "28.965"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104007",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Milenge",
+      "en": "Milenge",
+      "slug": "milenge-zm104007"
+    },
+    "code": {
+      "id": "ZM104007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104",
+      "level": 1,
+      "name": {
+        "local": "Luapula",
+        "en": "Luapula",
+        "slug": "luapula-zm104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 15
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.938",
+      "lon": "29.212"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104008",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mwansabombwe",
+      "en": "Mwansabombwe",
+      "slug": "mwansabombwe-zm104008"
+    },
+    "code": {
+      "id": "ZM104008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104",
+      "level": 1,
+      "name": {
+        "local": "Luapula",
+        "en": "Luapula",
+        "slug": "luapula-zm104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.955",
+      "lon": "28.778"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104009",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mwense",
+      "en": "Mwense",
+      "slug": "mwense-zm104009"
+    },
+    "code": {
+      "id": "ZM104009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104",
+      "level": 1,
+      "name": {
+        "local": "Luapula",
+        "en": "Luapula",
+        "slug": "luapula-zm104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 2,
+      "ward": 21
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.52",
+      "lon": "28.74"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104010",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nchelenge",
+      "en": "Nchelenge",
+      "slug": "nchelenge-zm104010"
+    },
+    "code": {
+      "id": "ZM104010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104",
+      "level": 1,
+      "name": {
+        "local": "Luapula",
+        "en": "Luapula",
+        "slug": "luapula-zm104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 15
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.368",
+      "lon": "28.727"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104011",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Samfya",
+      "en": "Samfya",
+      "slug": "samfya-zm104011"
+    },
+    "code": {
+      "id": "ZM104011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104",
+      "level": 1,
+      "name": {
+        "local": "Luapula",
+        "en": "Luapula",
+        "slug": "luapula-zm104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      }
+    ],
+    "children_count": {
+      "constituency": 1,
+      "ward": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.747",
+      "lon": "29.648"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

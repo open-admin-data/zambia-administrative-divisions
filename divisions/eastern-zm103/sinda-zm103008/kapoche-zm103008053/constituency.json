@@ -1,0 +1,56 @@
+{
+  "id": "ZM103008053",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Kapoche",
+    "en": "Kapoche",
+    "slug": "kapoche-zm103008053"
+  },
+  "code": {
+    "id": "ZM103008053",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM103008",
+    "level": 2,
+    "name": {
+      "local": "Sinda",
+      "en": "Sinda",
+      "slug": "sinda-zm103008"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM103",
+      "level": 1,
+      "name": {
+        "local": "Eastern",
+        "en": "Eastern",
+        "slug": "eastern-zm103"
+      }
+    },
+    {
+      "id": "ZM103008",
+      "level": 2,
+      "name": {
+        "local": "Sinda",
+        "en": "Sinda",
+        "slug": "sinda-zm103008"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 11
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-14.369",
+    "lon": "31.768"
+  },
+  "metadata": {},
+  "source": {}
+}

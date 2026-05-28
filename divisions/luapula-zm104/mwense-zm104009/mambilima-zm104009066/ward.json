@@ -1,0 +1,632 @@
+[
+  {
+    "id": "ZM104009066009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chansha",
+      "en": "Chansha",
+      "slug": "chansha"
+    },
+    "code": {
+      "id": "ZM104009066009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104009066",
+      "level": 3,
+      "name": {
+        "local": "Mambilima",
+        "en": "Mambilima",
+        "slug": "mambilima-zm104009066"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104009",
+        "level": 2,
+        "name": {
+          "local": "Mwense",
+          "en": "Mwense",
+          "slug": "mwense-zm104009"
+        }
+      },
+      {
+        "id": "ZM104009066",
+        "level": 3,
+        "name": {
+          "local": "Mambilima",
+          "en": "Mambilima",
+          "slug": "mambilima-zm104009066"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.431",
+      "lon": "28.677"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104009066003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chibembe",
+      "en": "Chibembe",
+      "slug": "chibembe"
+    },
+    "code": {
+      "id": "ZM104009066003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104009066",
+      "level": 3,
+      "name": {
+        "local": "Mambilima",
+        "en": "Mambilima",
+        "slug": "mambilima-zm104009066"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104009",
+        "level": 2,
+        "name": {
+          "local": "Mwense",
+          "en": "Mwense",
+          "slug": "mwense-zm104009"
+        }
+      },
+      {
+        "id": "ZM104009066",
+        "level": 3,
+        "name": {
+          "local": "Mambilima",
+          "en": "Mambilima",
+          "slug": "mambilima-zm104009066"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.782",
+      "lon": "28.712"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104009066010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kalanga",
+      "en": "Kalanga",
+      "slug": "kalanga"
+    },
+    "code": {
+      "id": "ZM104009066010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104009066",
+      "level": 3,
+      "name": {
+        "local": "Mambilima",
+        "en": "Mambilima",
+        "slug": "mambilima-zm104009066"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104009",
+        "level": 2,
+        "name": {
+          "local": "Mwense",
+          "en": "Mwense",
+          "slug": "mwense-zm104009"
+        }
+      },
+      {
+        "id": "ZM104009066",
+        "level": 3,
+        "name": {
+          "local": "Mambilima",
+          "en": "Mambilima",
+          "slug": "mambilima-zm104009066"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.396",
+      "lon": "28.663"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104009066005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Lundashi",
+      "en": "Lundashi",
+      "slug": "lundashi"
+    },
+    "code": {
+      "id": "ZM104009066005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104009066",
+      "level": 3,
+      "name": {
+        "local": "Mambilima",
+        "en": "Mambilima",
+        "slug": "mambilima-zm104009066"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104009",
+        "level": 2,
+        "name": {
+          "local": "Mwense",
+          "en": "Mwense",
+          "slug": "mwense-zm104009"
+        }
+      },
+      {
+        "id": "ZM104009066",
+        "level": 3,
+        "name": {
+          "local": "Mambilima",
+          "en": "Mambilima",
+          "slug": "mambilima-zm104009066"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.601",
+      "lon": "28.763"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104009066006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mambilima",
+      "en": "Mambilima",
+      "slug": "mambilima"
+    },
+    "code": {
+      "id": "ZM104009066006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104009066",
+      "level": 3,
+      "name": {
+        "local": "Mambilima",
+        "en": "Mambilima",
+        "slug": "mambilima-zm104009066"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104009",
+        "level": 2,
+        "name": {
+          "local": "Mwense",
+          "en": "Mwense",
+          "slug": "mwense-zm104009"
+        }
+      },
+      {
+        "id": "ZM104009066",
+        "level": 3,
+        "name": {
+          "local": "Mambilima",
+          "en": "Mambilima",
+          "slug": "mambilima-zm104009066"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.538",
+      "lon": "28.752"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104009066001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Michelo",
+      "en": "Michelo",
+      "slug": "michelo"
+    },
+    "code": {
+      "id": "ZM104009066001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104009066",
+      "level": 3,
+      "name": {
+        "local": "Mambilima",
+        "en": "Mambilima",
+        "slug": "mambilima-zm104009066"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104009",
+        "level": 2,
+        "name": {
+          "local": "Mwense",
+          "en": "Mwense",
+          "slug": "mwense-zm104009"
+        }
+      },
+      {
+        "id": "ZM104009066",
+        "level": 3,
+        "name": {
+          "local": "Mambilima",
+          "en": "Mambilima",
+          "slug": "mambilima-zm104009066"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.945",
+      "lon": "28.654"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104009066002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mpasa",
+      "en": "Mpasa",
+      "slug": "mpasa"
+    },
+    "code": {
+      "id": "ZM104009066002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104009066",
+      "level": 3,
+      "name": {
+        "local": "Mambilima",
+        "en": "Mambilima",
+        "slug": "mambilima-zm104009066"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104009",
+        "level": 2,
+        "name": {
+          "local": "Mwense",
+          "en": "Mwense",
+          "slug": "mwense-zm104009"
+        }
+      },
+      {
+        "id": "ZM104009066",
+        "level": 3,
+        "name": {
+          "local": "Mambilima",
+          "en": "Mambilima",
+          "slug": "mambilima-zm104009066"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.82",
+      "lon": "28.642"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104009066007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Munwa",
+      "en": "Munwa",
+      "slug": "munwa"
+    },
+    "code": {
+      "id": "ZM104009066007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104009066",
+      "level": 3,
+      "name": {
+        "local": "Mambilima",
+        "en": "Mambilima",
+        "slug": "mambilima-zm104009066"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104009",
+        "level": 2,
+        "name": {
+          "local": "Mwense",
+          "en": "Mwense",
+          "slug": "mwense-zm104009"
+        }
+      },
+      {
+        "id": "ZM104009066",
+        "level": 3,
+        "name": {
+          "local": "Mambilima",
+          "en": "Mambilima",
+          "slug": "mambilima-zm104009066"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.504",
+      "lon": "28.695"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104009066004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Musonda",
+      "en": "Musonda",
+      "slug": "musonda"
+    },
+    "code": {
+      "id": "ZM104009066004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104009066",
+      "level": 3,
+      "name": {
+        "local": "Mambilima",
+        "en": "Mambilima",
+        "slug": "mambilima-zm104009066"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104009",
+        "level": 2,
+        "name": {
+          "local": "Mwense",
+          "en": "Mwense",
+          "slug": "mwense-zm104009"
+        }
+      },
+      {
+        "id": "ZM104009066",
+        "level": 3,
+        "name": {
+          "local": "Mambilima",
+          "en": "Mambilima",
+          "slug": "mambilima-zm104009066"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.671",
+      "lon": "28.779"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM104009066008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nsomfi",
+      "en": "Nsomfi",
+      "slug": "nsomfi"
+    },
+    "code": {
+      "id": "ZM104009066008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM104009066",
+      "level": 3,
+      "name": {
+        "local": "Mambilima",
+        "en": "Mambilima",
+        "slug": "mambilima-zm104009066"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM104",
+        "level": 1,
+        "name": {
+          "local": "Luapula",
+          "en": "Luapula",
+          "slug": "luapula-zm104"
+        }
+      },
+      {
+        "id": "ZM104009",
+        "level": 2,
+        "name": {
+          "local": "Mwense",
+          "en": "Mwense",
+          "slug": "mwense-zm104009"
+        }
+      },
+      {
+        "id": "ZM104009066",
+        "level": 3,
+        "name": {
+          "local": "Mambilima",
+          "en": "Mambilima",
+          "slug": "mambilima-zm104009066"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.488",
+      "lon": "28.753"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

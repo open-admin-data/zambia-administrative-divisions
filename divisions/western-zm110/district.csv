@@ -1,0 +1,17 @@
+id,name.local,name.en,name.slug,code.id,children_count.constituency,children_count.ward,geo.lat,geo.lon
+ZM110001,Kalabo,Kalabo,kalabo-zm110001,ZM110001,2,24,-14.856,22.786
+ZM110002,Kaoma,Kaoma,kaoma-zm110002,ZM110002,2,18,-14.518,24.621
+ZM110003,Limulunga,Limulunga,limulunga-zm110003,ZM110003,1,13,-14.96,23.389
+ZM110004,Luampa,Luampa,luampa-zm110004,ZM110004,1,12,-15.433,24.846
+ZM110005,Lukulu,Lukulu,lukulu-zm110005,ZM110005,1,17,-14.375,23.847
+ZM110006,Mitete,Mitete,mitete-zm110006,ZM110006,1,13,-14.284,22.938
+ZM110007,Mongu,Mongu,mongu-zm110007,ZM110007,2,27,-15.443,23.718
+ZM110008,Mulobezi,Mulobezi,mulobezi-zm110008,ZM110008,1,9,-16.28,24.727
+ZM110009,Mwandi,Mwandi,mwandi-zm110009,ZM110009,1,12,-17.112,24.684
+ZM110010,Nalolo,Nalolo,nalolo-zm110010,ZM110010,1,12,-15.831,22.879
+ZM110011,Nkeyema,Nkeyema,nkeyema-zm110011,ZM110011,1,8,-14.861,25.162
+ZM110012,Senanga,Senanga,senanga-zm110012,ZM110012,1,14,-16.023,23.693
+ZM110013,Sesheke,Sesheke,sesheke-zm110013,ZM110013,1,10,-16.931,23.864
+ZM110014,Shangombo,Shangombo,shangombo-zm110014,ZM110014,1,12,-16.495,22.485
+ZM110015,Sikongo,Sikongo,sikongo-zm110015,ZM110015,1,14,-15.323,22.247
+ZM110016,Sioma,Sioma,sioma-zm110016,ZM110016,1,12,-16.757,23.145

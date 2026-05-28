@@ -1,0 +1,56 @@
+{
+  "id": "ZM109013137",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Mapatizya",
+    "en": "Mapatizya",
+    "slug": "mapatizya-zm109013137"
+  },
+  "code": {
+    "id": "ZM109013137",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM109013",
+    "level": 2,
+    "name": {
+      "local": "Zimba",
+      "en": "Zimba",
+      "slug": "zimba-zm109013"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM109",
+      "level": 1,
+      "name": {
+        "local": "Southern",
+        "en": "Southern",
+        "slug": "southern-zm109"
+      }
+    },
+    {
+      "id": "ZM109013",
+      "level": 2,
+      "name": {
+        "local": "Zimba",
+        "en": "Zimba",
+        "slug": "zimba-zm109013"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 12
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-17.667",
+    "lon": "26.619"
+  },
+  "metadata": {},
+  "source": {}
+}

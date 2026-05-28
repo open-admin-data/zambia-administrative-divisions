@@ -1,0 +1,758 @@
+[
+  {
+    "id": "ZM109004125018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chawila",
+      "en": "Chawila",
+      "slug": "chawila"
+    },
+    "code": {
+      "id": "ZM109004125018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109004125",
+      "level": 3,
+      "name": {
+        "local": "Kalomo Central",
+        "en": "Kalomo Central",
+        "slug": "kalomo-central-zm109004125"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109004",
+        "level": 2,
+        "name": {
+          "local": "Kalomo",
+          "en": "Kalomo",
+          "slug": "kalomo-zm109004"
+        }
+      },
+      {
+        "id": "ZM109004125",
+        "level": 3,
+        "name": {
+          "local": "Kalomo Central",
+          "en": "Kalomo Central",
+          "slug": "kalomo-central-zm109004125"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.209",
+      "lon": "26.682"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109004125009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chifusa",
+      "en": "Chifusa",
+      "slug": "chifusa"
+    },
+    "code": {
+      "id": "ZM109004125009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109004125",
+      "level": 3,
+      "name": {
+        "local": "Kalomo Central",
+        "en": "Kalomo Central",
+        "slug": "kalomo-central-zm109004125"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109004",
+        "level": 2,
+        "name": {
+          "local": "Kalomo",
+          "en": "Kalomo",
+          "slug": "kalomo-zm109004"
+        }
+      },
+      {
+        "id": "ZM109004125",
+        "level": 3,
+        "name": {
+          "local": "Kalomo Central",
+          "en": "Kalomo Central",
+          "slug": "kalomo-central-zm109004125"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.657",
+      "lon": "26.746"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109004125014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chilesha",
+      "en": "Chilesha",
+      "slug": "chilesha"
+    },
+    "code": {
+      "id": "ZM109004125014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109004125",
+      "level": 3,
+      "name": {
+        "local": "Kalomo Central",
+        "en": "Kalomo Central",
+        "slug": "kalomo-central-zm109004125"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109004",
+        "level": 2,
+        "name": {
+          "local": "Kalomo",
+          "en": "Kalomo",
+          "slug": "kalomo-zm109004"
+        }
+      },
+      {
+        "id": "ZM109004125",
+        "level": 3,
+        "name": {
+          "local": "Kalomo Central",
+          "en": "Kalomo Central",
+          "slug": "kalomo-central-zm109004125"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.037",
+      "lon": "26.356"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109004125012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Choonga",
+      "en": "Choonga",
+      "slug": "choonga"
+    },
+    "code": {
+      "id": "ZM109004125012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109004125",
+      "level": 3,
+      "name": {
+        "local": "Kalomo Central",
+        "en": "Kalomo Central",
+        "slug": "kalomo-central-zm109004125"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109004",
+        "level": 2,
+        "name": {
+          "local": "Kalomo",
+          "en": "Kalomo",
+          "slug": "kalomo-zm109004"
+        }
+      },
+      {
+        "id": "ZM109004125",
+        "level": 3,
+        "name": {
+          "local": "Kalomo Central",
+          "en": "Kalomo Central",
+          "slug": "kalomo-central-zm109004125"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.948",
+      "lon": "26.5"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109004125011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kalonda",
+      "en": "Kalonda",
+      "slug": "kalonda"
+    },
+    "code": {
+      "id": "ZM109004125011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109004125",
+      "level": 3,
+      "name": {
+        "local": "Kalomo Central",
+        "en": "Kalomo Central",
+        "slug": "kalomo-central-zm109004125"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109004",
+        "level": 2,
+        "name": {
+          "local": "Kalomo",
+          "en": "Kalomo",
+          "slug": "kalomo-zm109004"
+        }
+      },
+      {
+        "id": "ZM109004125",
+        "level": 3,
+        "name": {
+          "local": "Kalomo Central",
+          "en": "Kalomo Central",
+          "slug": "kalomo-central-zm109004125"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.841",
+      "lon": "26.556"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109004125015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mayoba",
+      "en": "Mayoba",
+      "slug": "mayoba"
+    },
+    "code": {
+      "id": "ZM109004125015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109004125",
+      "level": 3,
+      "name": {
+        "local": "Kalomo Central",
+        "en": "Kalomo Central",
+        "slug": "kalomo-central-zm109004125"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109004",
+        "level": 2,
+        "name": {
+          "local": "Kalomo",
+          "en": "Kalomo",
+          "slug": "kalomo-zm109004"
+        }
+      },
+      {
+        "id": "ZM109004125",
+        "level": 3,
+        "name": {
+          "local": "Kalomo Central",
+          "en": "Kalomo Central",
+          "slug": "kalomo-central-zm109004125"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.247",
+      "lon": "26.257"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109004125013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mwaata",
+      "en": "Mwaata",
+      "slug": "mwaata"
+    },
+    "code": {
+      "id": "ZM109004125013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109004125",
+      "level": 3,
+      "name": {
+        "local": "Kalomo Central",
+        "en": "Kalomo Central",
+        "slug": "kalomo-central-zm109004125"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109004",
+        "level": 2,
+        "name": {
+          "local": "Kalomo",
+          "en": "Kalomo",
+          "slug": "kalomo-zm109004"
+        }
+      },
+      {
+        "id": "ZM109004125",
+        "level": 3,
+        "name": {
+          "local": "Kalomo Central",
+          "en": "Kalomo Central",
+          "slug": "kalomo-central-zm109004125"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.014",
+      "lon": "26.513"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109004125020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nachikungu",
+      "en": "Nachikungu",
+      "slug": "nachikungu"
+    },
+    "code": {
+      "id": "ZM109004125020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109004125",
+      "level": 3,
+      "name": {
+        "local": "Kalomo Central",
+        "en": "Kalomo Central",
+        "slug": "kalomo-central-zm109004125"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109004",
+        "level": 2,
+        "name": {
+          "local": "Kalomo",
+          "en": "Kalomo",
+          "slug": "kalomo-zm109004"
+        }
+      },
+      {
+        "id": "ZM109004125",
+        "level": 3,
+        "name": {
+          "local": "Kalomo Central",
+          "en": "Kalomo Central",
+          "slug": "kalomo-central-zm109004125"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.167",
+      "lon": "26.907"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109004125016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Namwianga",
+      "en": "Namwianga",
+      "slug": "namwianga"
+    },
+    "code": {
+      "id": "ZM109004125016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109004125",
+      "level": 3,
+      "name": {
+        "local": "Kalomo Central",
+        "en": "Kalomo Central",
+        "slug": "kalomo-central-zm109004125"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109004",
+        "level": 2,
+        "name": {
+          "local": "Kalomo",
+          "en": "Kalomo",
+          "slug": "kalomo-zm109004"
+        }
+      },
+      {
+        "id": "ZM109004125",
+        "level": 3,
+        "name": {
+          "local": "Kalomo Central",
+          "en": "Kalomo Central",
+          "slug": "kalomo-central-zm109004125"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.063",
+      "lon": "26.598"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109004125010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Siachitema",
+      "en": "Siachitema",
+      "slug": "siachitema"
+    },
+    "code": {
+      "id": "ZM109004125010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109004125",
+      "level": 3,
+      "name": {
+        "local": "Kalomo Central",
+        "en": "Kalomo Central",
+        "slug": "kalomo-central-zm109004125"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109004",
+        "level": 2,
+        "name": {
+          "local": "Kalomo",
+          "en": "Kalomo",
+          "slug": "kalomo-zm109004"
+        }
+      },
+      {
+        "id": "ZM109004125",
+        "level": 3,
+        "name": {
+          "local": "Kalomo Central",
+          "en": "Kalomo Central",
+          "slug": "kalomo-central-zm109004125"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.744",
+      "lon": "26.703"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109004125019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Simayakwe",
+      "en": "Simayakwe",
+      "slug": "simayakwe"
+    },
+    "code": {
+      "id": "ZM109004125019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109004125",
+      "level": 3,
+      "name": {
+        "local": "Kalomo Central",
+        "en": "Kalomo Central",
+        "slug": "kalomo-central-zm109004125"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109004",
+        "level": 2,
+        "name": {
+          "local": "Kalomo",
+          "en": "Kalomo",
+          "slug": "kalomo-zm109004"
+        }
+      },
+      {
+        "id": "ZM109004125",
+        "level": 3,
+        "name": {
+          "local": "Kalomo Central",
+          "en": "Kalomo Central",
+          "slug": "kalomo-central-zm109004125"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.11",
+      "lon": "26.778"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109004125017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Sipatunyana",
+      "en": "Sipatunyana",
+      "slug": "sipatunyana"
+    },
+    "code": {
+      "id": "ZM109004125017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109004125",
+      "level": 3,
+      "name": {
+        "local": "Kalomo Central",
+        "en": "Kalomo Central",
+        "slug": "kalomo-central-zm109004125"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109004",
+        "level": 2,
+        "name": {
+          "local": "Kalomo",
+          "en": "Kalomo",
+          "slug": "kalomo-zm109004"
+        }
+      },
+      {
+        "id": "ZM109004125",
+        "level": 3,
+        "name": {
+          "local": "Kalomo Central",
+          "en": "Kalomo Central",
+          "slug": "kalomo-central-zm109004125"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.273",
+      "lon": "26.546"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

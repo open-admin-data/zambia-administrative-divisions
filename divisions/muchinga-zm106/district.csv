@@ -1,0 +1,9 @@
+id,name.local,name.en,name.slug,code.id,children_count.constituency,children_count.ward,geo.lat,geo.lon
+ZM106002,Chinsali,Chinsali,chinsali-zm106002,ZM106002,1,17,-10.298,32.215
+ZM106003,Isoka,Isoka,isoka-zm106003,ZM106003,1,14,-10.022,32.773
+ZM106008,Kanchibiya,Kanchibiya,kanchibiya-zm106008,ZM106008,1,10,-11.535,30.863
+ZM106009,Lavushimanda,Lavushimanda,lavushimanda-zm106009,ZM106009,1,6,-12.593,31.023
+ZM106004,Mafinga,Mafinga,mafinga-zm106004,ZM106004,1,13,-10.323,33.263
+ZM106005,Mpika,Mpika,mpika-zm106005,ZM106005,1,12,-12.05,31.764
+ZM106006,Nakonde,Nakonde,nakonde-zm106006,ZM106006,1,15,-9.465,32.609
+ZM106007,Shiwang'andu,Shiwang'andu,shiwangandu-zm106007,ZM106007,1,17,-11.088,31.835

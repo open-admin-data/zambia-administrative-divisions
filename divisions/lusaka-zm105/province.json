@@ -1,0 +1,31 @@
+{
+  "id": "ZM105",
+  "level": 1,
+  "level_name": {
+    "local": "Province",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Lusaka",
+    "en": "Lusaka",
+    "slug": "lusaka-zm105"
+  },
+  "code": {
+    "id": "ZM105",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 7,
+    "ward": 130,
+    "constituency": 13
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-15.477",
+    "lon": "29.18"
+  },
+  "metadata": {},
+  "source": {}
+}

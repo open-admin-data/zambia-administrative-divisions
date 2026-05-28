@@ -1,0 +1,56 @@
+{
+  "id": "ZM110007146",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Mongu Central",
+    "en": "Mongu Central",
+    "slug": "mongu-central-zm110007146"
+  },
+  "code": {
+    "id": "ZM110007146",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM110007",
+    "level": 2,
+    "name": {
+      "local": "Mongu",
+      "en": "Mongu",
+      "slug": "mongu-zm110007"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM110",
+      "level": 1,
+      "name": {
+        "local": "Western",
+        "en": "Western",
+        "slug": "western-zm110"
+      }
+    },
+    {
+      "id": "ZM110007",
+      "level": 2,
+      "name": {
+        "local": "Mongu",
+        "en": "Mongu",
+        "slug": "mongu-zm110007"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 16
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-15.327",
+    "lon": "23.089"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "ZM107012100",
+    "level": 3,
+    "level_name": {
+      "local": "Constituency",
+      "en": "Constituency"
+    },
+    "name": {
+      "local": "Lupososhi",
+      "en": "Lupososhi",
+      "slug": "lupososhi-zm107012100"
+    },
+    "code": {
+      "id": "ZM107012100",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM107012",
+      "level": 2,
+      "name": {
+        "local": "Lupososhi",
+        "en": "Lupososhi",
+        "slug": "lupososhi-zm107012"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM107",
+        "level": 1,
+        "name": {
+          "local": "Northern",
+          "en": "Northern",
+          "slug": "northern-zm107"
+        }
+      },
+      {
+        "id": "ZM107012",
+        "level": 2,
+        "name": {
+          "local": "Lupososhi",
+          "en": "Lupososhi",
+          "slug": "lupososhi-zm107012"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 13
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.656",
+      "lon": "29.599"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

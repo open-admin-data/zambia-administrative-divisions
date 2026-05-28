@@ -1,0 +1,31 @@
+{
+  "id": "ZM109",
+  "level": 1,
+  "level_name": {
+    "local": "Province",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Southern",
+    "en": "Southern",
+    "slug": "southern-zm109"
+  },
+  "code": {
+    "id": "ZM109",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 14,
+    "ward": 242,
+    "constituency": 19
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-16.68",
+    "lon": "26.763"
+  },
+  "metadata": {},
+  "source": {}
+}

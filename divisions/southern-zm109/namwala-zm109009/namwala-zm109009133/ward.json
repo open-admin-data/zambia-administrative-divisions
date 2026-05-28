@@ -1,0 +1,1010 @@
+[
+  {
+    "id": "ZM109009133007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Baambwe",
+      "en": "Baambwe",
+      "slug": "baambwe"
+    },
+    "code": {
+      "id": "ZM109009133007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109009133",
+      "level": 3,
+      "name": {
+        "local": "Namwala",
+        "en": "Namwala",
+        "slug": "namwala-zm109009133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109009",
+        "level": 2,
+        "name": {
+          "local": "Namwala",
+          "en": "Namwala",
+          "slug": "namwala-zm109009"
+        }
+      },
+      {
+        "id": "ZM109009133",
+        "level": 3,
+        "name": {
+          "local": "Namwala",
+          "en": "Namwala",
+          "slug": "namwala-zm109009133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.743",
+      "lon": "26.558"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109009133015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Chitongo",
+      "en": "Chitongo",
+      "slug": "chitongo"
+    },
+    "code": {
+      "id": "ZM109009133015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109009133",
+      "level": 3,
+      "name": {
+        "local": "Namwala",
+        "en": "Namwala",
+        "slug": "namwala-zm109009133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109009",
+        "level": 2,
+        "name": {
+          "local": "Namwala",
+          "en": "Namwala",
+          "slug": "namwala-zm109009"
+        }
+      },
+      {
+        "id": "ZM109009133",
+        "level": 3,
+        "name": {
+          "local": "Namwala",
+          "en": "Namwala",
+          "slug": "namwala-zm109009133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.034",
+      "lon": "26.881"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109009133004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ichila",
+      "en": "Ichila",
+      "slug": "ichila"
+    },
+    "code": {
+      "id": "ZM109009133004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109009133",
+      "level": 3,
+      "name": {
+        "local": "Namwala",
+        "en": "Namwala",
+        "slug": "namwala-zm109009133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109009",
+        "level": 2,
+        "name": {
+          "local": "Namwala",
+          "en": "Namwala",
+          "slug": "namwala-zm109009"
+        }
+      },
+      {
+        "id": "ZM109009133",
+        "level": 3,
+        "name": {
+          "local": "Namwala",
+          "en": "Namwala",
+          "slug": "namwala-zm109009133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.03",
+      "lon": "26.613"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109009133003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Itapa",
+      "en": "Itapa",
+      "slug": "itapa"
+    },
+    "code": {
+      "id": "ZM109009133003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109009133",
+      "level": 3,
+      "name": {
+        "local": "Namwala",
+        "en": "Namwala",
+        "slug": "namwala-zm109009133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109009",
+        "level": 2,
+        "name": {
+          "local": "Namwala",
+          "en": "Namwala",
+          "slug": "namwala-zm109009"
+        }
+      },
+      {
+        "id": "ZM109009133",
+        "level": 3,
+        "name": {
+          "local": "Namwala",
+          "en": "Namwala",
+          "slug": "namwala-zm109009133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.034",
+      "lon": "26.448"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109009133010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kabulamwanda",
+      "en": "Kabulamwanda",
+      "slug": "kabulamwanda"
+    },
+    "code": {
+      "id": "ZM109009133010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109009133",
+      "level": 3,
+      "name": {
+        "local": "Namwala",
+        "en": "Namwala",
+        "slug": "namwala-zm109009133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109009",
+        "level": 2,
+        "name": {
+          "local": "Namwala",
+          "en": "Namwala",
+          "slug": "namwala-zm109009"
+        }
+      },
+      {
+        "id": "ZM109009133",
+        "level": 3,
+        "name": {
+          "local": "Namwala",
+          "en": "Namwala",
+          "slug": "namwala-zm109009133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.842",
+      "lon": "26.896"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109009133011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Kantengwa",
+      "en": "Kantengwa",
+      "slug": "kantengwa"
+    },
+    "code": {
+      "id": "ZM109009133011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109009133",
+      "level": 3,
+      "name": {
+        "local": "Namwala",
+        "en": "Namwala",
+        "slug": "namwala-zm109009133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109009",
+        "level": 2,
+        "name": {
+          "local": "Namwala",
+          "en": "Namwala",
+          "slug": "namwala-zm109009"
+        }
+      },
+      {
+        "id": "ZM109009133",
+        "level": 3,
+        "name": {
+          "local": "Namwala",
+          "en": "Namwala",
+          "slug": "namwala-zm109009133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.68",
+      "lon": "26.953"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109009133008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Maala",
+      "en": "Maala",
+      "slug": "maala"
+    },
+    "code": {
+      "id": "ZM109009133008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109009133",
+      "level": 3,
+      "name": {
+        "local": "Namwala",
+        "en": "Namwala",
+        "slug": "namwala-zm109009133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109009",
+        "level": 2,
+        "name": {
+          "local": "Namwala",
+          "en": "Namwala",
+          "slug": "namwala-zm109009"
+        }
+      },
+      {
+        "id": "ZM109009133",
+        "level": 3,
+        "name": {
+          "local": "Namwala",
+          "en": "Namwala",
+          "slug": "namwala-zm109009133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.706",
+      "lon": "26.73"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109009133012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mandondo",
+      "en": "Mandondo",
+      "slug": "mandondo"
+    },
+    "code": {
+      "id": "ZM109009133012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109009133",
+      "level": 3,
+      "name": {
+        "local": "Namwala",
+        "en": "Namwala",
+        "slug": "namwala-zm109009133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109009",
+        "level": 2,
+        "name": {
+          "local": "Namwala",
+          "en": "Namwala",
+          "slug": "namwala-zm109009"
+        }
+      },
+      {
+        "id": "ZM109009133",
+        "level": 3,
+        "name": {
+          "local": "Namwala",
+          "en": "Namwala",
+          "slug": "namwala-zm109009133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.823",
+      "lon": "27.091"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109009133013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Mbeza",
+      "en": "Mbeza",
+      "slug": "mbeza"
+    },
+    "code": {
+      "id": "ZM109009133013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109009133",
+      "level": 3,
+      "name": {
+        "local": "Namwala",
+        "en": "Namwala",
+        "slug": "namwala-zm109009133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109009",
+        "level": 2,
+        "name": {
+          "local": "Namwala",
+          "en": "Namwala",
+          "slug": "namwala-zm109009"
+        }
+      },
+      {
+        "id": "ZM109009133",
+        "level": 3,
+        "name": {
+          "local": "Namwala",
+          "en": "Namwala",
+          "slug": "namwala-zm109009133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.029",
+      "lon": "27.074"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109009133001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Moobola",
+      "en": "Moobola",
+      "slug": "moobola"
+    },
+    "code": {
+      "id": "ZM109009133001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109009133",
+      "level": 3,
+      "name": {
+        "local": "Namwala",
+        "en": "Namwala",
+        "slug": "namwala-zm109009133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109009",
+        "level": 2,
+        "name": {
+          "local": "Namwala",
+          "en": "Namwala",
+          "slug": "namwala-zm109009"
+        }
+      },
+      {
+        "id": "ZM109009133",
+        "level": 3,
+        "name": {
+          "local": "Namwala",
+          "en": "Namwala",
+          "slug": "namwala-zm109009133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.234",
+      "lon": "26.695"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109009133014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Nakamboma",
+      "en": "Nakamboma",
+      "slug": "nakamboma"
+    },
+    "code": {
+      "id": "ZM109009133014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109009133",
+      "level": 3,
+      "name": {
+        "local": "Namwala",
+        "en": "Namwala",
+        "slug": "namwala-zm109009133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109009",
+        "level": 2,
+        "name": {
+          "local": "Namwala",
+          "en": "Namwala",
+          "slug": "namwala-zm109009"
+        }
+      },
+      {
+        "id": "ZM109009133",
+        "level": 3,
+        "name": {
+          "local": "Namwala",
+          "en": "Namwala",
+          "slug": "namwala-zm109009133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.168",
+      "lon": "26.96"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109009133002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Namakube",
+      "en": "Namakube",
+      "slug": "namakube"
+    },
+    "code": {
+      "id": "ZM109009133002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109009133",
+      "level": 3,
+      "name": {
+        "local": "Namwala",
+        "en": "Namwala",
+        "slug": "namwala-zm109009133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109009",
+        "level": 2,
+        "name": {
+          "local": "Namwala",
+          "en": "Namwala",
+          "slug": "namwala-zm109009"
+        }
+      },
+      {
+        "id": "ZM109009133",
+        "level": 3,
+        "name": {
+          "local": "Namwala",
+          "en": "Namwala",
+          "slug": "namwala-zm109009133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.252",
+      "lon": "26.531"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109009133009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Namusonde",
+      "en": "Namusonde",
+      "slug": "namusonde"
+    },
+    "code": {
+      "id": "ZM109009133009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109009133",
+      "level": 3,
+      "name": {
+        "local": "Namwala",
+        "en": "Namwala",
+        "slug": "namwala-zm109009133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109009",
+        "level": 2,
+        "name": {
+          "local": "Namwala",
+          "en": "Namwala",
+          "slug": "namwala-zm109009"
+        }
+      },
+      {
+        "id": "ZM109009133",
+        "level": 3,
+        "name": {
+          "local": "Namwala",
+          "en": "Namwala",
+          "slug": "namwala-zm109009133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.855",
+      "lon": "26.761"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109009133006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Namwala Central",
+      "en": "Namwala Central",
+      "slug": "namwala-central"
+    },
+    "code": {
+      "id": "ZM109009133006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109009133",
+      "level": 3,
+      "name": {
+        "local": "Namwala",
+        "en": "Namwala",
+        "slug": "namwala-zm109009133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109009",
+        "level": 2,
+        "name": {
+          "local": "Namwala",
+          "en": "Namwala",
+          "slug": "namwala-zm109009"
+        }
+      },
+      {
+        "id": "ZM109009133",
+        "level": 3,
+        "name": {
+          "local": "Namwala",
+          "en": "Namwala",
+          "slug": "namwala-zm109009133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.758",
+      "lon": "26.403"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109009133016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ndema",
+      "en": "Ndema",
+      "slug": "ndema"
+    },
+    "code": {
+      "id": "ZM109009133016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109009133",
+      "level": 3,
+      "name": {
+        "local": "Namwala",
+        "en": "Namwala",
+        "slug": "namwala-zm109009133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109009",
+        "level": 2,
+        "name": {
+          "local": "Namwala",
+          "en": "Namwala",
+          "slug": "namwala-zm109009"
+        }
+      },
+      {
+        "id": "ZM109009133",
+        "level": 3,
+        "name": {
+          "local": "Namwala",
+          "en": "Namwala",
+          "slug": "namwala-zm109009133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.068",
+      "lon": "26.731"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZM109009133005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "Ngabo",
+      "en": "Ngabo",
+      "slug": "ngabo"
+    },
+    "code": {
+      "id": "ZM109009133005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM109009133",
+      "level": 3,
+      "name": {
+        "local": "Namwala",
+        "en": "Namwala",
+        "slug": "namwala-zm109009133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM109",
+        "level": 1,
+        "name": {
+          "local": "Southern",
+          "en": "Southern",
+          "slug": "southern-zm109"
+        }
+      },
+      {
+        "id": "ZM109009",
+        "level": 2,
+        "name": {
+          "local": "Namwala",
+          "en": "Namwala",
+          "slug": "namwala-zm109009"
+        }
+      },
+      {
+        "id": "ZM109009133",
+        "level": 3,
+        "name": {
+          "local": "Namwala",
+          "en": "Namwala",
+          "slug": "namwala-zm109009133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.892",
+      "lon": "26.547"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

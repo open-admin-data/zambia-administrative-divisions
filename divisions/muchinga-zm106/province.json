@@ -1,0 +1,31 @@
+{
+  "id": "ZM106",
+  "level": 1,
+  "level_name": {
+    "local": "Province",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Muchinga",
+    "en": "Muchinga",
+    "slug": "muchinga-zm106"
+  },
+  "code": {
+    "id": "ZM106",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 8,
+    "ward": 104,
+    "constituency": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-11.246",
+    "lon": "31.487"
+  },
+  "metadata": {},
+  "source": {}
+}

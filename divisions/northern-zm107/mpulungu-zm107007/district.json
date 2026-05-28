@@ -1,0 +1,48 @@
+{
+  "id": "ZM107007",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Mpulungu",
+    "en": "Mpulungu",
+    "slug": "mpulungu-zm107007"
+  },
+  "code": {
+    "id": "ZM107007",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM107",
+    "level": 1,
+    "name": {
+      "local": "Northern",
+      "en": "Northern",
+      "slug": "northern-zm107"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM107",
+      "level": 1,
+      "name": {
+        "local": "Northern",
+        "en": "Northern",
+        "slug": "northern-zm107"
+      }
+    }
+  ],
+  "children_count": {
+    "constituency": 1,
+    "ward": 17
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-8.983",
+    "lon": "30.717"
+  },
+  "metadata": {},
+  "source": {}
+}

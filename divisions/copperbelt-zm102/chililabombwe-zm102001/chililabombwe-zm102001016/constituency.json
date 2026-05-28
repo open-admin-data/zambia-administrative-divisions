@@ -1,0 +1,56 @@
+{
+  "id": "ZM102001016",
+  "level": 3,
+  "level_name": {
+    "local": "Constituency",
+    "en": "Constituency"
+  },
+  "name": {
+    "local": "Chililabombwe",
+    "en": "Chililabombwe",
+    "slug": "chililabombwe-zm102001016"
+  },
+  "code": {
+    "id": "ZM102001016",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM102001",
+    "level": 2,
+    "name": {
+      "local": "Chililabombwe",
+      "en": "Chililabombwe",
+      "slug": "chililabombwe-zm102001"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM102",
+      "level": 1,
+      "name": {
+        "local": "Copperbelt",
+        "en": "Copperbelt",
+        "slug": "copperbelt-zm102"
+      }
+    },
+    {
+      "id": "ZM102001",
+      "level": 2,
+      "name": {
+        "local": "Chililabombwe",
+        "en": "Chililabombwe",
+        "slug": "chililabombwe-zm102001"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 24
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-12.358",
+    "lon": "27.761"
+  },
+  "metadata": {},
+  "source": {}
+}

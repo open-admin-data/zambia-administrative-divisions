@@ -1,0 +1,58 @@
+[
+  {
+    "id": "ZM103005048",
+    "level": 3,
+    "level_name": {
+      "local": "Constituency",
+      "en": "Constituency"
+    },
+    "name": {
+      "local": "Malambo",
+      "en": "Malambo",
+      "slug": "malambo-zm103005048"
+    },
+    "code": {
+      "id": "ZM103005048",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZM103005",
+      "level": 2,
+      "name": {
+        "local": "Mambwe",
+        "en": "Mambwe",
+        "slug": "mambwe-zm103005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZM103",
+        "level": 1,
+        "name": {
+          "local": "Eastern",
+          "en": "Eastern",
+          "slug": "eastern-zm103"
+        }
+      },
+      {
+        "id": "ZM103005",
+        "level": 2,
+        "name": {
+          "local": "Mambwe",
+          "en": "Mambwe",
+          "slug": "mambwe-zm103005"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 15
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.357",
+      "lon": "32.024"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

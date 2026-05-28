@@ -1,0 +1,48 @@
+{
+  "id": "ZM101008",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Mkushi",
+    "en": "Mkushi",
+    "slug": "mkushi-zm101008"
+  },
+  "code": {
+    "id": "ZM101008",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM101",
+    "level": 1,
+    "name": {
+      "local": "Central",
+      "en": "Central",
+      "slug": "central-zm101"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM101",
+      "level": 1,
+      "name": {
+        "local": "Central",
+        "en": "Central",
+        "slug": "central-zm101"
+      }
+    }
+  ],
+  "children_count": {
+    "constituency": 1,
+    "ward": 16
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-13.765",
+    "lon": "29.483"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,31 @@
+{
+  "id": "ZM104",
+  "level": 1,
+  "level_name": {
+    "local": "Province",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Luapula",
+    "en": "Luapula",
+    "slug": "luapula-zm104"
+  },
+  "code": {
+    "id": "ZM104",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 12,
+    "ward": 169,
+    "constituency": 15
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-10.419",
+    "lon": "29.048"
+  },
+  "metadata": {},
+  "source": {}
+}

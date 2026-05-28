@@ -1,0 +1,48 @@
+{
+  "id": "ZM106003",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Isoka",
+    "en": "Isoka",
+    "slug": "isoka-zm106003"
+  },
+  "code": {
+    "id": "ZM106003",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZM106",
+    "level": 1,
+    "name": {
+      "local": "Muchinga",
+      "en": "Muchinga",
+      "slug": "muchinga-zm106"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZM106",
+      "level": 1,
+      "name": {
+        "local": "Muchinga",
+        "en": "Muchinga",
+        "slug": "muchinga-zm106"
+      }
+    }
+  ],
+  "children_count": {
+    "constituency": 1,
+    "ward": 14
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-10.022",
+    "lon": "32.773"
+  },
+  "metadata": {},
+  "source": {}
+}
