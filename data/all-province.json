@@ -28,7 +28,11 @@
       "lon": "29.725"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/zm/provinces/central-zm101/",
+      "api": "https://openadmindata.org/api/zm/"
+    }
   },
   {
     "id": "ZM102",
@@ -59,7 +63,11 @@
       "lon": "27.956"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/zm/provinces/copperbelt-zm102/",
+      "api": "https://openadmindata.org/api/zm/"
+    }
   },
   {
     "id": "ZM103",
@@ -90,7 +98,11 @@
       "lon": "32.557"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/zm/provinces/eastern-zm103/",
+      "api": "https://openadmindata.org/api/zm/"
+    }
   },
   {
     "id": "ZM104",
@@ -121,7 +133,11 @@
       "lon": "29.048"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/zm/provinces/luapula-zm104/",
+      "api": "https://openadmindata.org/api/zm/"
+    }
   },
   {
     "id": "ZM105",
@@ -152,7 +168,11 @@
       "lon": "29.18"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/zm/provinces/lusaka-zm105/",
+      "api": "https://openadmindata.org/api/zm/"
+    }
   },
   {
     "id": "ZM106",
@@ -183,7 +203,11 @@
       "lon": "31.487"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/zm/provinces/muchinga-zm106/",
+      "api": "https://openadmindata.org/api/zm/"
+    }
   },
   {
     "id": "ZM107",
@@ -214,7 +238,11 @@
       "lon": "31.051"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/zm/provinces/northern-zm107/",
+      "api": "https://openadmindata.org/api/zm/"
+    }
   },
   {
     "id": "ZM108",
@@ -245,7 +273,11 @@
       "lon": "25.402"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/zm/provinces/north-western-zm108/",
+      "api": "https://openadmindata.org/api/zm/"
+    }
   },
   {
     "id": "ZM109",
@@ -276,7 +308,11 @@
       "lon": "26.763"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/zm/provinces/southern-zm109/",
+      "api": "https://openadmindata.org/api/zm/"
+    }
   },
   {
     "id": "ZM110",
@@ -307,6 +343,10 @@
       "lon": "23.638"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/zm/provinces/western-zm110/",
+      "api": "https://openadmindata.org/api/zm/"
+    }
   }
 ]

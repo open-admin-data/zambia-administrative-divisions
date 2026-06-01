@@ -3,7 +3,7 @@
 > 16 districts, 19 constituencys, 227 wards
 > Code: ZM110
 > Coordinates: -15.676, 23.638
-> Last updated: 2026-05-28. License: CC-BY-4.0.
+> Last updated: 2026-06-01. License: CC-BY-4.0.
 
 ## Districts
 

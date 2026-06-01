@@ -27,5 +27,9 @@
     "lon": "29.048"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/zm/provinces/luapula-zm104/",
+    "api": "https://openadmindata.org/api/zm/"
+  }
 }

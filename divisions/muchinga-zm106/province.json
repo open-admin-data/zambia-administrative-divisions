@@ -27,5 +27,9 @@
     "lon": "31.487"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/zm/provinces/muchinga-zm106/",
+    "api": "https://openadmindata.org/api/zm/"
+  }
 }

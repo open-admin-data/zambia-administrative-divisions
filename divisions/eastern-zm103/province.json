@@ -27,5 +27,9 @@
     "lon": "32.557"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/zm/provinces/eastern-zm103/",
+    "api": "https://openadmindata.org/api/zm/"
+  }
 }

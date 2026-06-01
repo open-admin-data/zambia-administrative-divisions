@@ -27,5 +27,9 @@
     "lon": "25.402"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/zm/provinces/north-western-zm108/",
+    "api": "https://openadmindata.org/api/zm/"
+  }
 }

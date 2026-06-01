@@ -27,5 +27,9 @@
     "lon": "23.638"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/zm/provinces/western-zm110/",
+    "api": "https://openadmindata.org/api/zm/"
+  }
 }

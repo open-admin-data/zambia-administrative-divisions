@@ -27,5 +27,9 @@
     "lon": "26.763"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/zm/provinces/southern-zm109/",
+    "api": "https://openadmindata.org/api/zm/"
+  }
 }

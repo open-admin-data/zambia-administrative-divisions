@@ -27,5 +27,9 @@
     "lon": "27.956"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/zm/provinces/copperbelt-zm102/",
+    "api": "https://openadmindata.org/api/zm/"
+  }
 }

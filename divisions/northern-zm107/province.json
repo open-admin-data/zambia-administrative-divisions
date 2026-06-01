@@ -27,5 +27,9 @@
     "lon": "31.051"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/zm/provinces/northern-zm107/",
+    "api": "https://openadmindata.org/api/zm/"
+  }
 }
