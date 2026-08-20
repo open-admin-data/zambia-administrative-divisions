@@ -13,9 +13,10 @@
 | Coordinates | ✅ Included (all levels) |
 | Formats | JSON, NDJSON, CSV |
 | License | CC-BY-4.0 |
-| Last Updated | 2026-08-19 |
+| Last Updated | 2026-08-20 |
 | Website | [openadmindata.org/zm](https://openadmindata.org/zm/) |
 | API | [openadmindata.org/api/zm](https://openadmindata.org/api/zm/) |
+| Flag | [PNG](https://onlygames.me/flags-png/zm/) · [SVG](https://onlygames.me/flags-svg/zm/) · [PDF](https://onlygames.me/flags-pdf/zm/) |
 | National Anthem | [🎵 Listen & Download Zambia National Anthem MP3](https://onlygames.me/national-anthems/zm/) |
 
 ## Browse by Province

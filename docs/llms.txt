@@ -11,7 +11,7 @@
 - Total constituencys: 156
 - Total wards: 1,853
 - Coordinates: included (all levels)
-- Last updated: 2026-08-19
+- Last updated: 2026-08-20
 - License: CC-BY-4.0
 
 ## Aggregate Data Files
