@@ -3,7 +3,7 @@
 > 7 districts, 13 constituencys, 130 wards
 > Code: ZM105
 > Coordinates: -15.477, 29.18
-> Last updated: 2026-09-02. License: CC-BY-4.0.
+> Last updated: 2026-09-08. License: CC-BY-4.0.
 
 ## Districts
 
